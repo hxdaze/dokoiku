@@ -5,6 +5,24 @@
     "store": "コパンスポーツクラブ豊橋飯村",
     "region": "中部・北陸",
     "prefecture": "愛知県",
+    "day": "火",
+    "start": "09:15",
+    "end": "09:45",
+    "class_name": "ストレッチ",
+    "category": "STRETCH & RELAX",
+    "instructor": "水野",
+    "studio": "Aスタジオ",
+    "reservation_required": false,
+    "genre": null,
+    "note": null,
+    "instructor_id": "i1649"
+  },
+  {
+    "gym_id": "copan",
+    "store_id": "imure",
+    "store": "コパンスポーツクラブ豊橋飯村",
+    "region": "中部・北陸",
+    "prefecture": "愛知県",
     "day": "水",
     "start": "09:15",
     "end": "09:45",
@@ -15,7 +33,7 @@
     "reservation_required": false,
     "genre": null,
     "note": null,
-    "instructor_id": "i6092"
+    "instructor_id": "i6090"
   },
   {
     "gym_id": "copan",
@@ -33,7 +51,7 @@
     "reservation_required": false,
     "genre": null,
     "note": null,
-    "instructor_id": "i1662"
+    "instructor_id": "i1649"
   },
   {
     "gym_id": "copan",
@@ -42,16 +60,16 @@
     "region": "中部・北陸",
     "prefecture": "愛知県",
     "day": "火",
-    "start": "09:15",
-    "end": "09:45",
-    "class_name": "ストレッチ",
-    "category": "STRETCH & RELAX",
-    "instructor": "水野",
+    "start": "10:15",
+    "end": "10:45",
+    "class_name": "はじめてエアロ",
+    "category": "AEROBICS",
+    "instructor": "兼松",
     "studio": "Aスタジオ",
     "reservation_required": false,
     "genre": null,
     "note": null,
-    "instructor_id": "i1662"
+    "instructor_id": "i6091"
   },
   {
     "gym_id": "copan",
@@ -87,7 +105,7 @@
     "reservation_required": false,
     "genre": null,
     "note": null,
-    "instructor_id": "i1662"
+    "instructor_id": "i1649"
   },
   {
     "gym_id": "copan",
@@ -105,7 +123,7 @@
     "reservation_required": false,
     "genre": null,
     "note": null,
-    "instructor_id": "i6093"
+    "instructor_id": "i6092"
   },
   {
     "gym_id": "copan",
@@ -132,16 +150,16 @@
     "region": "中部・北陸",
     "prefecture": "愛知県",
     "day": "火",
-    "start": "10:15",
-    "end": "10:45",
-    "class_name": "はじめてエアロ",
+    "start": "11:00",
+    "end": "11:45",
+    "class_name": "わくわくエアロ",
     "category": "AEROBICS",
     "instructor": "兼松",
     "studio": "Aスタジオ",
     "reservation_required": false,
     "genre": null,
     "note": null,
-    "instructor_id": "i6094"
+    "instructor_id": "i6091"
   },
   {
     "gym_id": "copan",
@@ -177,7 +195,7 @@
     "reservation_required": false,
     "genre": null,
     "note": null,
-    "instructor_id": "i6092"
+    "instructor_id": "i6090"
   },
   {
     "gym_id": "copan",
@@ -195,7 +213,7 @@
     "reservation_required": false,
     "genre": null,
     "note": null,
-    "instructor_id": "i6093"
+    "instructor_id": "i6092"
   },
   {
     "gym_id": "copan",
@@ -222,16 +240,16 @@
     "region": "中部・北陸",
     "prefecture": "愛知県",
     "day": "火",
-    "start": "11:00",
-    "end": "11:45",
-    "class_name": "わくわくエアロ",
-    "category": "AEROBICS",
-    "instructor": "兼松",
+    "start": "12:15",
+    "end": "12:45",
+    "class_name": "ピラティス",
+    "category": "PILATES",
+    "instructor": "加藤文子",
     "studio": "Aスタジオ",
     "reservation_required": false,
     "genre": null,
     "note": null,
-    "instructor_id": "i6094"
+    "instructor_id": "i6093"
   },
   {
     "gym_id": "copan",
@@ -244,78 +262,6 @@
     "end": "12:45",
     "class_name": "脂肪燃焼エアロ",
     "category": "FAT BURN",
-    "instructor": "橋本",
-    "studio": "Aスタジオ",
-    "reservation_required": false,
-    "genre": null,
-    "note": null,
-    "instructor_id": "i62"
-  },
-  {
-    "gym_id": "copan",
-    "store_id": "imure",
-    "store": "コパンスポーツクラブ豊橋飯村",
-    "region": "中部・北陸",
-    "prefecture": "愛知県",
-    "day": "火",
-    "start": "12:15",
-    "end": "12:45",
-    "class_name": "ピラティス",
-    "category": "PILATES",
-    "instructor": "加藤文子",
-    "studio": "Aスタジオ",
-    "reservation_required": false,
-    "genre": null,
-    "note": null,
-    "instructor_id": "i6095"
-  },
-  {
-    "gym_id": "copan",
-    "store_id": "imure",
-    "store": "コパンスポーツクラブ豊橋飯村",
-    "region": "中部・北陸",
-    "prefecture": "愛知県",
-    "day": "水",
-    "start": "13:05",
-    "end": "13:50",
-    "class_name": "かんたんヨーガ",
-    "category": "YOGA",
-    "instructor": "加藤文子",
-    "studio": "Aスタジオ",
-    "reservation_required": false,
-    "genre": null,
-    "note": null,
-    "instructor_id": "i6095"
-  },
-  {
-    "gym_id": "copan",
-    "store_id": "imure",
-    "store": "コパンスポーツクラブ豊橋飯村",
-    "region": "中部・北陸",
-    "prefecture": "愛知県",
-    "day": "木",
-    "start": "13:35",
-    "end": "14:20",
-    "class_name": "ヨーガ",
-    "category": "YOGA",
-    "instructor": "内田",
-    "studio": "Aスタジオ",
-    "reservation_required": false,
-    "genre": null,
-    "note": null,
-    "instructor_id": "i6096"
-  },
-  {
-    "gym_id": "copan",
-    "store_id": "imure",
-    "store": "コパンスポーツクラブ豊橋飯村",
-    "region": "中部・北陸",
-    "prefecture": "愛知県",
-    "day": "金",
-    "start": "13:00",
-    "end": "13:30",
-    "class_name": "ZUMBA",
-    "category": "ZUMBA",
     "instructor": "橋本",
     "studio": "Aスタジオ",
     "reservation_required": false,
@@ -348,6 +294,60 @@
     "region": "中部・北陸",
     "prefecture": "愛知県",
     "day": "水",
+    "start": "13:05",
+    "end": "13:50",
+    "class_name": "かんたんヨーガ",
+    "category": "YOGA",
+    "instructor": "加藤文子",
+    "studio": "Aスタジオ",
+    "reservation_required": false,
+    "genre": null,
+    "note": null,
+    "instructor_id": "i6093"
+  },
+  {
+    "gym_id": "copan",
+    "store_id": "imure",
+    "store": "コパンスポーツクラブ豊橋飯村",
+    "region": "中部・北陸",
+    "prefecture": "愛知県",
+    "day": "木",
+    "start": "13:35",
+    "end": "14:20",
+    "class_name": "ヨーガ",
+    "category": "YOGA",
+    "instructor": "内田",
+    "studio": "Aスタジオ",
+    "reservation_required": false,
+    "genre": null,
+    "note": null,
+    "instructor_id": "i6094"
+  },
+  {
+    "gym_id": "copan",
+    "store_id": "imure",
+    "store": "コパンスポーツクラブ豊橋飯村",
+    "region": "中部・北陸",
+    "prefecture": "愛知県",
+    "day": "金",
+    "start": "13:00",
+    "end": "13:30",
+    "class_name": "ZUMBA",
+    "category": "ZUMBA",
+    "instructor": "橋本",
+    "studio": "Aスタジオ",
+    "reservation_required": false,
+    "genre": null,
+    "note": null,
+    "instructor_id": "i62"
+  },
+  {
+    "gym_id": "copan",
+    "store_id": "imure",
+    "store": "コパンスポーツクラブ豊橋飯村",
+    "region": "中部・北陸",
+    "prefecture": "愛知県",
+    "day": "水",
     "start": "14:15",
     "end": "14:45",
     "class_name": "はじめてエアロ",
@@ -357,7 +357,7 @@
     "reservation_required": false,
     "genre": null,
     "note": null,
-    "instructor_id": "i1474"
+    "instructor_id": "i1461"
   },
   {
     "gym_id": "copan",
@@ -375,7 +375,7 @@
     "reservation_required": false,
     "genre": null,
     "note": null,
-    "instructor_id": "i6096"
+    "instructor_id": "i6094"
   },
   {
     "gym_id": "copan",
@@ -393,7 +393,7 @@
     "reservation_required": false,
     "genre": null,
     "note": null,
-    "instructor_id": "i6096"
+    "instructor_id": "i6094"
   },
   {
     "gym_id": "copan",
@@ -429,7 +429,7 @@
     "reservation_required": false,
     "genre": null,
     "note": null,
-    "instructor_id": "i1474"
+    "instructor_id": "i1461"
   },
   {
     "gym_id": "copan",
@@ -447,7 +447,7 @@
     "reservation_required": false,
     "genre": null,
     "note": null,
-    "instructor_id": "i1474"
+    "instructor_id": "i1461"
   },
   {
     "gym_id": "copan",
@@ -465,7 +465,25 @@
     "reservation_required": false,
     "genre": null,
     "note": null,
-    "instructor_id": "i1474"
+    "instructor_id": "i1461"
+  },
+  {
+    "gym_id": "copan",
+    "store_id": "imure",
+    "store": "コパンスポーツクラブ豊橋飯村",
+    "region": "中部・北陸",
+    "prefecture": "愛知県",
+    "day": "火",
+    "start": "19:30",
+    "end": "20:00",
+    "class_name": "バレトン",
+    "category": "BALLET",
+    "instructor": "MISAKI",
+    "studio": "Aスタジオ",
+    "reservation_required": false,
+    "genre": null,
+    "note": null,
+    "instructor_id": "i6027"
   },
   {
     "gym_id": "copan",
@@ -501,7 +519,7 @@
     "reservation_required": false,
     "genre": null,
     "note": null,
-    "instructor_id": "i6096"
+    "instructor_id": "i6094"
   },
   {
     "gym_id": "copan",
@@ -546,16 +564,16 @@
     "region": "中部・北陸",
     "prefecture": "愛知県",
     "day": "火",
-    "start": "19:45",
-    "end": "20:15",
-    "class_name": "バレトン",
-    "category": "BALLET",
+    "start": "20:05",
+    "end": "21:05",
+    "class_name": "ヨーガ",
+    "category": "YOGA",
     "instructor": "MISAKI",
     "studio": "Aスタジオ",
     "reservation_required": false,
     "genre": null,
     "note": null,
-    "instructor_id": "i6046"
+    "instructor_id": "i6027"
   },
   {
     "gym_id": "copan",
@@ -582,8 +600,8 @@
     "region": "中部・北陸",
     "prefecture": "愛知県",
     "day": "木",
-    "start": "20:15",
-    "end": "20:45",
+    "start": "20:00",
+    "end": "20:30",
     "class_name": "かんたんエアロ",
     "category": "AEROBICS",
     "instructor": "内田",
@@ -591,7 +609,25 @@
     "reservation_required": false,
     "genre": null,
     "note": null,
-    "instructor_id": "i6096"
+    "instructor_id": "i6094"
+  },
+  {
+    "gym_id": "copan",
+    "store_id": "imure",
+    "store": "コパンスポーツクラブ豊橋飯村",
+    "region": "中部・北陸",
+    "prefecture": "愛知県",
+    "day": "木",
+    "start": "20:45",
+    "end": "21:05",
+    "class_name": "背中すっきり",
+    "category": "OTHER",
+    "instructor": "荒木",
+    "studio": "Aスタジオ",
+    "reservation_required": false,
+    "genre": null,
+    "note": null,
+    "instructor_id": "i1648"
   },
   {
     "gym_id": "copan",
@@ -617,42 +653,6 @@
     "store": "コパンスポーツクラブ豊橋飯村",
     "region": "中部・北陸",
     "prefecture": "愛知県",
-    "day": "火",
-    "start": "20:25",
-    "end": "21:25",
-    "class_name": "ヨーガ",
-    "category": "YOGA",
-    "instructor": "MISAKI",
-    "studio": "Aスタジオ",
-    "reservation_required": false,
-    "genre": null,
-    "note": null,
-    "instructor_id": "i6046"
-  },
-  {
-    "gym_id": "copan",
-    "store_id": "imure",
-    "store": "コパンスポーツクラブ豊橋飯村",
-    "region": "中部・北陸",
-    "prefecture": "愛知県",
-    "day": "木",
-    "start": "21:00",
-    "end": "21:20",
-    "class_name": "背中すっきり",
-    "category": "OTHER",
-    "instructor": "荒木",
-    "studio": "Aスタジオ",
-    "reservation_required": false,
-    "genre": null,
-    "note": null,
-    "instructor_id": "i1661"
-  },
-  {
-    "gym_id": "copan",
-    "store_id": "imure",
-    "store": "コパンスポーツクラブ豊橋飯村",
-    "region": "中部・北陸",
-    "prefecture": "愛知県",
     "day": "金",
     "start": "21:00",
     "end": "21:30",
@@ -663,6 +663,6 @@
     "reservation_required": false,
     "genre": null,
     "note": null,
-    "instructor_id": "i6096"
+    "instructor_id": "i6094"
   }
 ]

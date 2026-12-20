@@ -15,7 +15,7 @@
     "reservation_required": true,
     "genre": null,
     "note": null,
-    "instructor_id": "i5229"
+    "instructor_id": "i5199"
   },
   {
     "gym_id": "central",
@@ -33,7 +33,7 @@
     "reservation_required": false,
     "genre": null,
     "note": null,
-    "instructor_id": "i5230"
+    "instructor_id": "i5200"
   },
   {
     "gym_id": "central",
@@ -51,7 +51,7 @@
     "reservation_required": false,
     "genre": null,
     "note": null,
-    "instructor_id": "i2929"
+    "instructor_id": "i2865"
   },
   {
     "gym_id": "central",
@@ -69,7 +69,7 @@
     "reservation_required": true,
     "genre": null,
     "note": null,
-    "instructor_id": "i4376"
+    "instructor_id": "i4100"
   },
   {
     "gym_id": "central",
@@ -87,7 +87,7 @@
     "reservation_required": true,
     "genre": null,
     "note": null,
-    "instructor_id": "i4460"
+    "instructor_id": "i4410"
   },
   {
     "gym_id": "central",
@@ -105,7 +105,7 @@
     "reservation_required": true,
     "genre": null,
     "note": null,
-    "instructor_id": "i3873"
+    "instructor_id": "i3811"
   },
   {
     "gym_id": "central",
@@ -123,7 +123,7 @@
     "reservation_required": true,
     "genre": null,
     "note": "R",
-    "instructor_id": "i3080"
+    "instructor_id": "i3011"
   },
   {
     "gym_id": "central",
@@ -141,7 +141,7 @@
     "reservation_required": false,
     "genre": null,
     "note": null,
-    "instructor_id": "i4820"
+    "instructor_id": "i4790"
   },
   {
     "gym_id": "central",
@@ -159,7 +159,7 @@
     "reservation_required": false,
     "genre": null,
     "note": null,
-    "instructor_id": "i5231"
+    "instructor_id": "i5201"
   },
   {
     "gym_id": "central",
@@ -177,7 +177,7 @@
     "reservation_required": false,
     "genre": null,
     "note": null,
-    "instructor_id": "i5232"
+    "instructor_id": "i5202"
   },
   {
     "gym_id": "central",
@@ -195,7 +195,7 @@
     "reservation_required": false,
     "genre": null,
     "note": "R / *ｸﾗﾌﾞ限定",
-    "instructor_id": "i2929"
+    "instructor_id": "i2865"
   },
   {
     "gym_id": "central",
@@ -213,7 +213,7 @@
     "reservation_required": true,
     "genre": null,
     "note": null,
-    "instructor_id": "i5233"
+    "instructor_id": "i5203"
   },
   {
     "gym_id": "central",
@@ -231,7 +231,7 @@
     "reservation_required": true,
     "genre": null,
     "note": null,
-    "instructor_id": "i5231"
+    "instructor_id": "i5201"
   },
   {
     "gym_id": "central",
@@ -249,7 +249,7 @@
     "reservation_required": true,
     "genre": null,
     "note": null,
-    "instructor_id": "i3863"
+    "instructor_id": "i3801"
   },
   {
     "gym_id": "central",
@@ -267,7 +267,7 @@
     "reservation_required": true,
     "genre": null,
     "note": null,
-    "instructor_id": "i2930"
+    "instructor_id": "i2866"
   },
   {
     "gym_id": "central",
@@ -296,14 +296,14 @@
     "day": "金",
     "start": "11:40",
     "end": "12:10",
-    "class_name": "バタフライ",
-    "category": "HULA",
+    "class_name": "クロール",
+    "category": "SWIMMING",
     "instructor": "田中",
     "studio": null,
     "reservation_required": false,
     "genre": null,
     "note": null,
-    "instructor_id": "i3873"
+    "instructor_id": "i3811"
   },
   {
     "gym_id": "central",
@@ -321,7 +321,7 @@
     "reservation_required": true,
     "genre": null,
     "note": null,
-    "instructor_id": "i4460"
+    "instructor_id": "i4410"
   },
   {
     "gym_id": "central",
@@ -339,7 +339,7 @@
     "reservation_required": false,
     "genre": null,
     "note": null,
-    "instructor_id": "i5230"
+    "instructor_id": "i5200"
   },
   {
     "gym_id": "central",
@@ -368,14 +368,14 @@
     "day": "月",
     "start": "12:10",
     "end": "12:40",
-    "class_name": "X−CORE FIGHTING",
-    "category": "MARTIAL ARTS",
-    "instructor": null,
+    "class_name": "ボディメイクトレーニング",
+    "category": "STRENGTH & CORE",
+    "instructor": "CSLive",
     "studio": "スタジオ",
     "reservation_required": true,
     "genre": null,
     "note": "CSLive",
-    "instructor_id": null
+    "instructor_id": "i2887"
   },
   {
     "gym_id": "central",
@@ -393,7 +393,7 @@
     "reservation_required": true,
     "genre": null,
     "note": null,
-    "instructor_id": "i3863"
+    "instructor_id": "i3801"
   },
   {
     "gym_id": "central",
@@ -411,7 +411,7 @@
     "reservation_required": true,
     "genre": null,
     "note": "R",
-    "instructor_id": "i2929"
+    "instructor_id": "i2865"
   },
   {
     "gym_id": "central",
@@ -422,14 +422,14 @@
     "day": "金",
     "start": "12:20",
     "end": "13:00",
-    "class_name": "シェイプパンプ40",
+    "class_name": "シェイプパンプ",
     "category": "STRENGTH & CORE",
     "instructor": "鈴木",
     "studio": "スタジオ",
     "reservation_required": true,
     "genre": null,
     "note": null,
-    "instructor_id": "i2901"
+    "instructor_id": "i2838"
   },
   {
     "gym_id": "central",
@@ -447,7 +447,7 @@
     "reservation_required": false,
     "genre": null,
     "note": null,
-    "instructor_id": "i5234"
+    "instructor_id": "i5204"
   },
   {
     "gym_id": "central",
@@ -463,9 +463,9 @@
     "instructor": "橋場",
     "studio": null,
     "reservation_required": true,
-    "genre": null,
+    "genre": "有料",
     "note": null,
-    "instructor_id": "i5232"
+    "instructor_id": "i5202"
   },
   {
     "gym_id": "central",
@@ -483,7 +483,7 @@
     "reservation_required": true,
     "genre": null,
     "note": null,
-    "instructor_id": "i5235"
+    "instructor_id": "i5205"
   },
   {
     "gym_id": "central",
@@ -501,7 +501,7 @@
     "reservation_required": true,
     "genre": null,
     "note": null,
-    "instructor_id": "i5236"
+    "instructor_id": "i5206"
   },
   {
     "gym_id": "central",
@@ -519,7 +519,7 @@
     "reservation_required": false,
     "genre": null,
     "note": null,
-    "instructor_id": "i3873"
+    "instructor_id": "i3811"
   },
   {
     "gym_id": "central",
@@ -537,7 +537,7 @@
     "reservation_required": true,
     "genre": null,
     "note": null,
-    "instructor_id": "i3853"
+    "instructor_id": "i3792"
   },
   {
     "gym_id": "central",
@@ -553,9 +553,9 @@
     "instructor": "橋場",
     "studio": null,
     "reservation_required": true,
-    "genre": null,
+    "genre": "有料",
     "note": null,
-    "instructor_id": "i5232"
+    "instructor_id": "i5202"
   },
   {
     "gym_id": "central",
@@ -573,7 +573,7 @@
     "reservation_required": false,
     "genre": null,
     "note": null,
-    "instructor_id": "i5234"
+    "instructor_id": "i5204"
   },
   {
     "gym_id": "central",
@@ -584,14 +584,14 @@
     "day": "火",
     "start": "13:10",
     "end": "13:40",
-    "class_name": "エアサイクルフィットネス/リズムライド",
-    "category": "JAZZ DANCE",
-    "instructor": "鈴木",
+    "class_name": "X-CORE TRAINING",
+    "category": "STRENGTH & CORE",
+    "instructor": "CSLive",
     "studio": "スタジオ",
     "reservation_required": true,
     "genre": null,
-    "note": null,
-    "instructor_id": "i2901"
+    "note": "CSLive",
+    "instructor_id": "i2887"
   },
   {
     "gym_id": "central",
@@ -602,14 +602,14 @@
     "day": "水",
     "start": "13:15",
     "end": "13:55",
-    "class_name": "シェイプパンプ40",
+    "class_name": "シェイプパンプ",
     "category": "STRENGTH & CORE",
     "instructor": "吉永",
     "studio": "スタジオ",
     "reservation_required": true,
     "genre": null,
     "note": null,
-    "instructor_id": "i4820"
+    "instructor_id": "i4790"
   },
   {
     "gym_id": "central",
@@ -620,14 +620,14 @@
     "day": "土",
     "start": "13:15",
     "end": "13:55",
-    "class_name": "シェイプパンプ40",
+    "class_name": "シェイプパンプ",
     "category": "STRENGTH & CORE",
     "instructor": "有竹",
     "studio": "スタジオ",
     "reservation_required": true,
     "genre": null,
     "note": null,
-    "instructor_id": "i5235"
+    "instructor_id": "i5205"
   },
   {
     "gym_id": "central",
@@ -645,7 +645,7 @@
     "reservation_required": false,
     "genre": null,
     "note": null,
-    "instructor_id": "i5234"
+    "instructor_id": "i5204"
   },
   {
     "gym_id": "central",
@@ -676,12 +676,12 @@
     "end": "14:10",
     "class_name": "ファイトアタックBEAT",
     "category": "MARTIAL ARTS",
-    "instructor": null,
+    "instructor": "CSLive",
     "studio": "スタジオ",
     "reservation_required": true,
     "genre": null,
     "note": "CSLive",
-    "instructor_id": null
+    "instructor_id": "i2887"
   },
   {
     "gym_id": "central",
@@ -699,7 +699,7 @@
     "reservation_required": false,
     "genre": null,
     "note": null,
-    "instructor_id": "i5232"
+    "instructor_id": "i5202"
   },
   {
     "gym_id": "central",
@@ -717,7 +717,7 @@
     "reservation_required": true,
     "genre": null,
     "note": "R",
-    "instructor_id": "i3080"
+    "instructor_id": "i3011"
   },
   {
     "gym_id": "central",
@@ -735,7 +735,7 @@
     "reservation_required": false,
     "genre": null,
     "note": null,
-    "instructor_id": "i5234"
+    "instructor_id": "i5204"
   },
   {
     "gym_id": "central",
@@ -746,14 +746,14 @@
     "day": "火",
     "start": "13:40",
     "end": "14:10",
-    "class_name": "バタフライ",
-    "category": "HULA",
+    "class_name": "初級水泳",
+    "category": "SWIMMING",
     "instructor": "中村",
     "studio": null,
     "reservation_required": false,
     "genre": null,
     "note": null,
-    "instructor_id": "i3844"
+    "instructor_id": "i3499"
   },
   {
     "gym_id": "central",
@@ -762,8 +762,8 @@
     "region": "関東",
     "prefecture": "東京都",
     "day": "月",
-    "start": "13:50",
-    "end": "14:20",
+    "start": "14:00",
+    "end": "14:30",
     "class_name": "ダンスWAVE",
     "category": "JAZZ DANCE",
     "instructor": "鈴木",
@@ -771,7 +771,7 @@
     "reservation_required": true,
     "genre": null,
     "note": null,
-    "instructor_id": "i2901"
+    "instructor_id": "i2838"
   },
   {
     "gym_id": "central",
@@ -787,9 +787,9 @@
     "instructor": "橋場",
     "studio": null,
     "reservation_required": true,
-    "genre": null,
+    "genre": "有料",
     "note": null,
-    "instructor_id": "i5232"
+    "instructor_id": "i5202"
   },
   {
     "gym_id": "central",
@@ -800,14 +800,14 @@
     "day": "火",
     "start": "14:10",
     "end": "14:50",
-    "class_name": "フィールピラティス",
-    "category": "PILATES",
-    "instructor": null,
+    "class_name": "カラダデトックス",
+    "category": "STRETCH & RELAX",
+    "instructor": "CSLive",
     "studio": "スタジオ",
     "reservation_required": true,
     "genre": null,
-    "note": null,
-    "instructor_id": null
+    "note": "CSLive",
+    "instructor_id": "i2887"
   },
   {
     "gym_id": "central",
@@ -825,7 +825,7 @@
     "reservation_required": true,
     "genre": null,
     "note": null,
-    "instructor_id": "i5237"
+    "instructor_id": "i5207"
   },
   {
     "gym_id": "central",
@@ -836,14 +836,14 @@
     "day": "土",
     "start": "14:10",
     "end": "14:40",
-    "class_name": "バタフライ",
-    "category": "HULA",
+    "class_name": "クロール",
+    "category": "SWIMMING",
     "instructor": "吉永",
     "studio": null,
     "reservation_required": false,
     "genre": null,
     "note": null,
-    "instructor_id": "i4820"
+    "instructor_id": "i4790"
   },
   {
     "gym_id": "central",
@@ -859,9 +859,9 @@
     "instructor": "橋場",
     "studio": null,
     "reservation_required": true,
-    "genre": null,
+    "genre": "有料",
     "note": null,
-    "instructor_id": "i5232"
+    "instructor_id": "i5202"
   },
   {
     "gym_id": "central",
@@ -879,7 +879,7 @@
     "reservation_required": false,
     "genre": null,
     "note": null,
-    "instructor_id": "i3844"
+    "instructor_id": "i3499"
   },
   {
     "gym_id": "central",
@@ -890,14 +890,14 @@
     "day": "土",
     "start": "14:15",
     "end": "14:55",
-    "class_name": "エアサイクルフィットネス/パワーライド",
+    "class_name": "エアサイクルフィットネス パワーライド",
     "category": "CYCLING",
-    "instructor": null,
+    "instructor": "CSLive",
     "studio": "スタジオ",
     "reservation_required": true,
     "genre": null,
     "note": "CSLive",
-    "instructor_id": null
+    "instructor_id": "i2887"
   },
   {
     "gym_id": "central",
@@ -913,9 +913,9 @@
     "instructor": "橋場",
     "studio": null,
     "reservation_required": true,
-    "genre": null,
+    "genre": "有料",
     "note": null,
-    "instructor_id": "i5232"
+    "instructor_id": "i5202"
   },
   {
     "gym_id": "central",
@@ -946,30 +946,12 @@
     "end": "15:10",
     "class_name": "シェイプパンプ",
     "category": "STRENGTH & CORE",
-    "instructor": null,
+    "instructor": "CSLive",
     "studio": "スタジオ",
     "reservation_required": true,
     "genre": null,
     "note": "CSLive",
-    "instructor_id": null
-  },
-  {
-    "gym_id": "central",
-    "store_id": "tennozu",
-    "store": "セントラルフィットネスクラブ 天王洲",
-    "region": "関東",
-    "prefecture": "東京都",
-    "day": "月",
-    "start": "14:40",
-    "end": "15:20",
-    "class_name": "ポールdeリラックス",
-    "category": "STRETCH & RELAX",
-    "instructor": "山本",
-    "studio": "スタジオ",
-    "reservation_required": true,
-    "genre": null,
-    "note": null,
-    "instructor_id": "i159"
+    "instructor_id": "i2887"
   },
   {
     "gym_id": "central",
@@ -987,7 +969,7 @@
     "reservation_required": false,
     "genre": null,
     "note": "R / *ｸﾗﾌﾞ限定",
-    "instructor_id": "i3080"
+    "instructor_id": "i3011"
   },
   {
     "gym_id": "central",
@@ -1003,9 +985,27 @@
     "instructor": "橋場",
     "studio": null,
     "reservation_required": true,
+    "genre": "有料",
+    "note": null,
+    "instructor_id": "i5202"
+  },
+  {
+    "gym_id": "central",
+    "store_id": "tennozu",
+    "store": "セントラルフィットネスクラブ 天王洲",
+    "region": "関東",
+    "prefecture": "東京都",
+    "day": "月",
+    "start": "14:45",
+    "end": "15:25",
+    "class_name": "ポールdeリラックス",
+    "category": "STRETCH & RELAX",
+    "instructor": "山本",
+    "studio": "スタジオ",
+    "reservation_required": true,
     "genre": null,
     "note": null,
-    "instructor_id": "i5232"
+    "instructor_id": "i159"
   },
   {
     "gym_id": "central",
@@ -1023,7 +1023,7 @@
     "reservation_required": false,
     "genre": null,
     "note": null,
-    "instructor_id": "i3844"
+    "instructor_id": "i3499"
   },
   {
     "gym_id": "central",
@@ -1034,14 +1034,14 @@
     "day": "水",
     "start": "15:05",
     "end": "15:35",
-    "class_name": "ビューティプロジェクト/HIP",
-    "category": "OTHER",
-    "instructor": null,
+    "class_name": "ビューティプロジェクト/アームス&バックライン",
+    "category": "STRENGTH & CORE",
+    "instructor": "CSLive",
     "studio": "スタジオ",
     "reservation_required": true,
     "genre": null,
-    "note": "CSLive",
-    "instructor_id": null
+    "note": null,
+    "instructor_id": "i2887"
   },
   {
     "gym_id": "central",
@@ -1054,12 +1054,12 @@
     "end": "15:55",
     "class_name": "パワーヨガ",
     "category": "YOGA",
-    "instructor": null,
+    "instructor": "CSLive",
     "studio": "スタジオ",
     "reservation_required": true,
     "genre": null,
     "note": "CSLive",
-    "instructor_id": null
+    "instructor_id": "i2887"
   },
   {
     "gym_id": "central",
@@ -1077,7 +1077,7 @@
     "reservation_required": true,
     "genre": null,
     "note": null,
-    "instructor_id": "i4460"
+    "instructor_id": "i4410"
   },
   {
     "gym_id": "central",
@@ -1108,12 +1108,12 @@
     "end": "16:50",
     "class_name": "ファイトアタックBEAT",
     "category": "MARTIAL ARTS",
-    "instructor": null,
+    "instructor": "CSLive",
     "studio": "スタジオ",
     "reservation_required": true,
     "genre": null,
     "note": "CSLive",
-    "instructor_id": null
+    "instructor_id": "i2887"
   },
   {
     "gym_id": "central",
@@ -1131,7 +1131,7 @@
     "reservation_required": true,
     "genre": null,
     "note": null,
-    "instructor_id": "i4860"
+    "instructor_id": "i4829"
   },
   {
     "gym_id": "central",
@@ -1144,12 +1144,12 @@
     "end": "19:50",
     "class_name": "Lati",
     "category": "LATIN",
-    "instructor": null,
+    "instructor": "CSLive",
     "studio": "スタジオ",
     "reservation_required": true,
     "genre": null,
     "note": "CSLive",
-    "instructor_id": null
+    "instructor_id": "i2887"
   },
   {
     "gym_id": "central",
@@ -1167,7 +1167,7 @@
     "reservation_required": true,
     "genre": null,
     "note": null,
-    "instructor_id": "i2901"
+    "instructor_id": "i2838"
   },
   {
     "gym_id": "central",
@@ -1185,7 +1185,7 @@
     "reservation_required": true,
     "genre": null,
     "note": null,
-    "instructor_id": "i3873"
+    "instructor_id": "i3811"
   },
   {
     "gym_id": "central",
@@ -1214,14 +1214,14 @@
     "day": "水",
     "start": "19:35",
     "end": "20:05",
-    "class_name": "バタフライ",
-    "category": "HULA",
+    "class_name": "クロール",
+    "category": "SWIMMING",
     "instructor": "橋場",
     "studio": null,
     "reservation_required": false,
     "genre": null,
     "note": null,
-    "instructor_id": "i5232"
+    "instructor_id": "i5202"
   },
   {
     "gym_id": "central",
@@ -1239,7 +1239,7 @@
     "reservation_required": false,
     "genre": null,
     "note": null,
-    "instructor_id": "i3844"
+    "instructor_id": "i3499"
   },
   {
     "gym_id": "central",
@@ -1252,12 +1252,12 @@
     "end": "20:40",
     "class_name": "シェイプパンプ",
     "category": "STRENGTH & CORE",
-    "instructor": null,
+    "instructor": "CSLive",
     "studio": "スタジオ",
     "reservation_required": true,
     "genre": null,
     "note": "CSLive",
-    "instructor_id": null
+    "instructor_id": "i2887"
   },
   {
     "gym_id": "central",
@@ -1268,14 +1268,14 @@
     "day": "火",
     "start": "20:10",
     "end": "20:50",
-    "class_name": "ヨガ",
-    "category": "YOGA",
+    "class_name": "ビューティプロジェクト/スムース&ヒーリング",
+    "category": "OTHER",
     "instructor": "吉永",
     "studio": "スタジオ",
     "reservation_required": true,
     "genre": null,
     "note": null,
-    "instructor_id": "i4820"
+    "instructor_id": "i4790"
   },
   {
     "gym_id": "central",
@@ -1293,7 +1293,7 @@
     "reservation_required": false,
     "genre": null,
     "note": null,
-    "instructor_id": "i5232"
+    "instructor_id": "i5202"
   },
   {
     "gym_id": "central",
@@ -1311,7 +1311,7 @@
     "reservation_required": true,
     "genre": null,
     "note": null,
-    "instructor_id": "i5235"
+    "instructor_id": "i5205"
   },
   {
     "gym_id": "central",
@@ -1329,6 +1329,6 @@
     "reservation_required": true,
     "genre": null,
     "note": null,
-    "instructor_id": "i5235"
+    "instructor_id": "i5205"
   }
 ]

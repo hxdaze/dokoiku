@@ -28,12 +28,12 @@
     "end": "10:00",
     "class_name": "メディカルフィットネスシリーズ",
     "category": "OTHER",
-    "instructor": "糖尿病予防 改善",
+    "instructor": "膝痛予防 改善",
     "studio": "スタジオ",
     "reservation_required": false,
     "genre": null,
     "note": "CSLive",
-    "instructor_id": "i3231"
+    "instructor_id": "i3157"
   },
   {
     "gym_id": "central",
@@ -51,7 +51,7 @@
     "reservation_required": false,
     "genre": null,
     "note": null,
-    "instructor_id": "i3232"
+    "instructor_id": "i3158"
   },
   {
     "gym_id": "central",
@@ -62,14 +62,14 @@
     "day": "火",
     "start": "10:00",
     "end": "10:20",
-    "class_name": "メディカルF/骨盤底筋群トレーニング",
-    "category": "STRENGTH & CORE",
-    "instructor": null,
+    "class_name": "メディカルフィットネス/ロコモ予防・改善",
+    "category": "WELLNESS",
+    "instructor": "西出",
     "studio": "スタジオ",
     "reservation_required": false,
     "genre": null,
-    "note": "CSLive",
-    "instructor_id": null
+    "note": null,
+    "instructor_id": "i3159"
   },
   {
     "gym_id": "central",
@@ -87,7 +87,7 @@
     "reservation_required": false,
     "genre": null,
     "note": null,
-    "instructor_id": "i3167"
+    "instructor_id": "i3099"
   },
   {
     "gym_id": "central",
@@ -113,6 +113,24 @@
     "store": "セントラルフィットネスクラブ 谷津（ラボ・トレーニングセンター）",
     "region": "関東",
     "prefecture": "千葉県",
+    "day": "土",
+    "start": "10:05",
+    "end": "10:10",
+    "class_name": "みんなで体操",
+    "category": "WELLNESS",
+    "instructor": null,
+    "studio": null,
+    "reservation_required": false,
+    "genre": null,
+    "note": null,
+    "instructor_id": null
+  },
+  {
+    "gym_id": "central",
+    "store_id": "cf-yatsu",
+    "store": "セントラルフィットネスクラブ 谷津（ラボ・トレーニングセンター）",
+    "region": "関東",
+    "prefecture": "千葉県",
     "day": "月",
     "start": "10:10",
     "end": "10:55",
@@ -123,43 +141,7 @@
     "reservation_required": false,
     "genre": null,
     "note": null,
-    "instructor_id": "i3192"
-  },
-  {
-    "gym_id": "central",
-    "store_id": "cf-yatsu",
-    "store": "セントラルフィットネスクラブ 谷津（ラボ・トレーニングセンター）",
-    "region": "関東",
-    "prefecture": "千葉県",
-    "day": "火",
-    "start": "10:10",
-    "end": "10:40",
-    "class_name": "アクアダンス",
-    "category": "JAZZ DANCE",
-    "instructor": "伊藤",
-    "studio": null,
-    "reservation_required": false,
-    "genre": null,
-    "note": null,
-    "instructor_id": "i3233"
-  },
-  {
-    "gym_id": "central",
-    "store_id": "cf-yatsu",
-    "store": "セントラルフィットネスクラブ 谷津（ラボ・トレーニングセンター）",
-    "region": "関東",
-    "prefecture": "千葉県",
-    "day": "木",
-    "start": "10:10",
-    "end": "10:50",
-    "class_name": "フラエクササイズ",
-    "category": "HULA",
-    "instructor": "hiromi",
-    "studio": "スタジオ",
-    "reservation_required": false,
-    "genre": null,
-    "note": null,
-    "instructor_id": "i1892"
+    "instructor_id": "i3121"
   },
   {
     "gym_id": "central",
@@ -177,7 +159,25 @@
     "reservation_required": false,
     "genre": null,
     "note": null,
-    "instructor_id": "i3191"
+    "instructor_id": "i3120"
+  },
+  {
+    "gym_id": "central",
+    "store_id": "cf-yatsu",
+    "store": "セントラルフィットネスクラブ 谷津（ラボ・トレーニングセンター）",
+    "region": "関東",
+    "prefecture": "千葉県",
+    "day": "木",
+    "start": "10:10",
+    "end": "10:50",
+    "class_name": "フラエクササイズ",
+    "category": "HULA",
+    "instructor": "hiromi",
+    "studio": "スタジオ",
+    "reservation_required": false,
+    "genre": null,
+    "note": null,
+    "instructor_id": "i1880"
   },
   {
     "gym_id": "central",
@@ -195,7 +195,7 @@
     "reservation_required": false,
     "genre": null,
     "note": null,
-    "instructor_id": "i3234"
+    "instructor_id": "i3160"
   },
   {
     "gym_id": "central",
@@ -206,14 +206,14 @@
     "day": "土",
     "start": "10:10",
     "end": "10:40",
-    "class_name": "アクアウォーク",
+    "class_name": "アクアウォーク&トレーニング",
     "category": "AQUA",
     "instructor": "畠山",
     "studio": null,
     "reservation_required": false,
     "genre": null,
     "note": null,
-    "instructor_id": "i3234"
+    "instructor_id": "i3160"
   },
   {
     "gym_id": "central",
@@ -249,7 +249,7 @@
     "reservation_required": false,
     "genre": null,
     "note": null,
-    "instructor_id": "i3235"
+    "instructor_id": "i3161"
   },
   {
     "gym_id": "central",
@@ -267,7 +267,7 @@
     "reservation_required": false,
     "genre": null,
     "note": null,
-    "instructor_id": "i3236"
+    "instructor_id": "i3162"
   },
   {
     "gym_id": "central",
@@ -285,7 +285,7 @@
     "reservation_required": false,
     "genre": null,
     "note": null,
-    "instructor_id": "i3237"
+    "instructor_id": "i3163"
   },
   {
     "gym_id": "central",
@@ -303,7 +303,7 @@
     "reservation_required": false,
     "genre": null,
     "note": null,
-    "instructor_id": "i3167"
+    "instructor_id": "i3099"
   },
   {
     "gym_id": "central",
@@ -321,7 +321,7 @@
     "reservation_required": false,
     "genre": "有料",
     "note": null,
-    "instructor_id": "i3234"
+    "instructor_id": "i3160"
   },
   {
     "gym_id": "central",
@@ -339,7 +339,7 @@
     "reservation_required": false,
     "genre": null,
     "note": null,
-    "instructor_id": "i3232"
+    "instructor_id": "i3158"
   },
   {
     "gym_id": "central",
@@ -350,14 +350,14 @@
     "day": "日",
     "start": "11:10",
     "end": "11:40",
-    "class_name": "上級バタフライ",
-    "category": "HULA",
+    "class_name": "中級背泳ぎ",
+    "category": "SWIMMING",
     "instructor": "松村",
     "studio": null,
     "reservation_required": false,
     "genre": null,
     "note": null,
-    "instructor_id": "i3238"
+    "instructor_id": "i3164"
   },
   {
     "gym_id": "central",
@@ -368,14 +368,14 @@
     "day": "月",
     "start": "11:20",
     "end": "11:50",
-    "class_name": "中級クロール",
+    "class_name": "初級背泳ぎ",
     "category": "SWIMMING",
-    "instructor": "齋藤",
+    "instructor": "坂本",
     "studio": null,
     "reservation_required": false,
     "genre": null,
     "note": null,
-    "instructor_id": "i3239"
+    "instructor_id": "i3158"
   },
   {
     "gym_id": "central",
@@ -393,7 +393,7 @@
     "reservation_required": false,
     "genre": null,
     "note": null,
-    "instructor_id": "i3237"
+    "instructor_id": "i3163"
   },
   {
     "gym_id": "central",
@@ -411,7 +411,7 @@
     "reservation_required": false,
     "genre": null,
     "note": null,
-    "instructor_id": "i3233"
+    "instructor_id": "i3165"
   },
   {
     "gym_id": "central",
@@ -429,7 +429,7 @@
     "reservation_required": false,
     "genre": null,
     "note": null,
-    "instructor_id": "i3236"
+    "instructor_id": "i3162"
   },
   {
     "gym_id": "central",
@@ -442,12 +442,12 @@
     "end": "12:10",
     "class_name": "Down-Up Core",
     "category": "STRENGTH & CORE",
-    "instructor": "坂本",
+    "instructor": "西出",
     "studio": "スタジオ",
     "reservation_required": false,
     "genre": null,
     "note": null,
-    "instructor_id": "i3232"
+    "instructor_id": "i3159"
   },
   {
     "gym_id": "central",
@@ -465,7 +465,7 @@
     "reservation_required": false,
     "genre": null,
     "note": null,
-    "instructor_id": "i3238"
+    "instructor_id": "i3164"
   },
   {
     "gym_id": "central",
@@ -483,7 +483,7 @@
     "reservation_required": false,
     "genre": null,
     "note": null,
-    "instructor_id": "i3234"
+    "instructor_id": "i3160"
   },
   {
     "gym_id": "central",
@@ -493,15 +493,15 @@
     "prefecture": "千葉県",
     "day": "木",
     "start": "11:50",
-    "end": "12:20",
-    "class_name": "フィールピラティス",
-    "category": "PILATES",
-    "instructor": "坂本",
+    "end": "12:30",
+    "class_name": "ヨガ",
+    "category": "YOGA",
+    "instructor": "矢野",
     "studio": "スタジオ",
     "reservation_required": false,
     "genre": null,
     "note": null,
-    "instructor_id": "i3232"
+    "instructor_id": "i3144"
   },
   {
     "gym_id": "central",
@@ -519,7 +519,7 @@
     "reservation_required": false,
     "genre": null,
     "note": null,
-    "instructor_id": "i3167"
+    "instructor_id": "i3099"
   },
   {
     "gym_id": "central",
@@ -537,7 +537,7 @@
     "reservation_required": false,
     "genre": null,
     "note": null,
-    "instructor_id": "i3232"
+    "instructor_id": "i3158"
   },
   {
     "gym_id": "central",
@@ -555,7 +555,7 @@
     "reservation_required": false,
     "genre": null,
     "note": null,
-    "instructor_id": "i3237"
+    "instructor_id": "i3163"
   },
   {
     "gym_id": "central",
@@ -573,25 +573,7 @@
     "reservation_required": false,
     "genre": null,
     "note": null,
-    "instructor_id": "i3167"
-  },
-  {
-    "gym_id": "central",
-    "store_id": "cf-yatsu",
-    "store": "セントラルフィットネスクラブ 谷津（ラボ・トレーニングセンター）",
-    "region": "関東",
-    "prefecture": "千葉県",
-    "day": "木",
-    "start": "12:10",
-    "end": "12:40",
-    "class_name": "初級平泳ぎ",
-    "category": "SWIMMING",
-    "instructor": "松村",
-    "studio": null,
-    "reservation_required": false,
-    "genre": null,
-    "note": null,
-    "instructor_id": "i3238"
+    "instructor_id": "i3099"
   },
   {
     "gym_id": "central",
@@ -601,15 +583,15 @@
     "prefecture": "千葉県",
     "day": "月",
     "start": "12:25",
-    "end": "12:55",
-    "class_name": "シェイプパンプ",
-    "category": "STRENGTH & CORE",
-    "instructor": "齋藤",
+    "end": "13:05",
+    "class_name": "ピラティス",
+    "category": "PILATES",
+    "instructor": "純子",
     "studio": "スタジオ",
     "reservation_required": false,
     "genre": null,
     "note": null,
-    "instructor_id": "i3239"
+    "instructor_id": "i399"
   },
   {
     "gym_id": "central",
@@ -627,25 +609,7 @@
     "reservation_required": false,
     "genre": null,
     "note": null,
-    "instructor_id": "i3233"
-  },
-  {
-    "gym_id": "central",
-    "store_id": "cf-yatsu",
-    "store": "セントラルフィットネスクラブ 谷津（ラボ・トレーニングセンター）",
-    "region": "関東",
-    "prefecture": "千葉県",
-    "day": "木",
-    "start": "12:35",
-    "end": "13:15",
-    "class_name": "ZUMBA",
-    "category": "ZUMBA",
-    "instructor": "矢野",
-    "studio": "スタジオ",
-    "reservation_required": false,
-    "genre": null,
-    "note": "R",
-    "instructor_id": "i3214"
+    "instructor_id": "i3165"
   },
   {
     "gym_id": "central",
@@ -663,7 +627,7 @@
     "reservation_required": false,
     "genre": null,
     "note": null,
-    "instructor_id": "i3239"
+    "instructor_id": "i3166"
   },
   {
     "gym_id": "central",
@@ -681,7 +645,7 @@
     "reservation_required": false,
     "genre": null,
     "note": null,
-    "instructor_id": "i3214"
+    "instructor_id": "i3144"
   },
   {
     "gym_id": "central",
@@ -689,17 +653,17 @@
     "store": "セントラルフィットネスクラブ 谷津（ラボ・トレーニングセンター）",
     "region": "関東",
     "prefecture": "千葉県",
-    "day": "金",
+    "day": "木",
     "start": "12:45",
-    "end": "13:15",
-    "class_name": "中級バタフライ",
-    "category": "HULA",
-    "instructor": "齋藤",
-    "studio": null,
+    "end": "13:25",
+    "class_name": "ZUMBA",
+    "category": "ZUMBA",
+    "instructor": "矢野",
+    "studio": "スタジオ",
     "reservation_required": false,
     "genre": null,
-    "note": null,
-    "instructor_id": "i3239"
+    "note": "R",
+    "instructor_id": "i3144"
   },
   {
     "gym_id": "central",
@@ -736,6 +700,24 @@
     "genre": null,
     "note": null,
     "instructor_id": null
+  },
+  {
+    "gym_id": "central",
+    "store_id": "cf-yatsu",
+    "store": "セントラルフィットネスクラブ 谷津（ラボ・トレーニングセンター）",
+    "region": "関東",
+    "prefecture": "千葉県",
+    "day": "金",
+    "start": "13:00",
+    "end": "13:40",
+    "class_name": "スイムトレーニング",
+    "category": "SWIMMING",
+    "instructor": "伊藤",
+    "studio": null,
+    "reservation_required": false,
+    "genre": null,
+    "note": null,
+    "instructor_id": "i3165"
   },
   {
     "gym_id": "central",
@@ -764,14 +746,14 @@
     "day": "日",
     "start": "13:00",
     "end": "13:40",
-    "class_name": "ファイトアタックBEAT",
-    "category": "MARTIAL ARTS",
+    "class_name": "Pilates Shape",
+    "category": "PILATES",
     "instructor": "袴田",
     "studio": "スタジオ",
     "reservation_required": false,
     "genre": null,
     "note": null,
-    "instructor_id": "i3240"
+    "instructor_id": "i3167"
   },
   {
     "gym_id": "central",
@@ -789,7 +771,7 @@
     "reservation_required": false,
     "genre": null,
     "note": null,
-    "instructor_id": "i3167"
+    "instructor_id": "i3099"
   },
   {
     "gym_id": "central",
@@ -798,34 +780,16 @@
     "region": "関東",
     "prefecture": "千葉県",
     "day": "月",
-    "start": "13:10",
-    "end": "13:50",
-    "class_name": "ピラティス",
-    "category": "PILATES",
-    "instructor": "純子",
+    "start": "13:25",
+    "end": "13:55",
+    "class_name": "シェイプパンプ",
+    "category": "STRENGTH & CORE",
+    "instructor": "松村",
     "studio": "スタジオ",
     "reservation_required": false,
     "genre": null,
     "note": null,
-    "instructor_id": "i399"
-  },
-  {
-    "gym_id": "central",
-    "store_id": "cf-yatsu",
-    "store": "セントラルフィットネスクラブ 谷津（ラボ・トレーニングセンター）",
-    "region": "関東",
-    "prefecture": "千葉県",
-    "day": "金",
-    "start": "13:20",
-    "end": "14:00",
-    "class_name": "スイムトレーニング",
-    "category": "SWIMMING",
-    "instructor": "齋藤",
-    "studio": null,
-    "reservation_required": false,
-    "genre": null,
-    "note": null,
-    "instructor_id": "i3239"
+    "instructor_id": "i3164"
   },
   {
     "gym_id": "central",
@@ -836,32 +800,14 @@
     "day": "土",
     "start": "13:25",
     "end": "14:05",
-    "class_name": "ZUMBA",
-    "category": "ZUMBA",
-    "instructor": "矢野",
-    "studio": "スタジオ",
-    "reservation_required": false,
-    "genre": null,
-    "note": "R",
-    "instructor_id": "i3214"
-  },
-  {
-    "gym_id": "central",
-    "store_id": "cf-yatsu",
-    "store": "セントラルフィットネスクラブ 谷津（ラボ・トレーニングセンター）",
-    "region": "関東",
-    "prefecture": "千葉県",
-    "day": "木",
-    "start": "13:30",
-    "end": "14:10",
-    "class_name": "ヨガ",
-    "category": "YOGA",
+    "class_name": "ダンスWAVE",
+    "category": "JAZZ DANCE",
     "instructor": "矢野",
     "studio": "スタジオ",
     "reservation_required": false,
     "genre": null,
     "note": null,
-    "instructor_id": "i3214"
+    "instructor_id": "i3144"
   },
   {
     "gym_id": "central",
@@ -897,7 +843,43 @@
     "reservation_required": false,
     "genre": "有料",
     "note": "中級",
-    "instructor_id": "i3241"
+    "instructor_id": "i3168"
+  },
+  {
+    "gym_id": "central",
+    "store_id": "cf-yatsu",
+    "store": "セントラルフィットネスクラブ 谷津（ラボ・トレーニングセンター）",
+    "region": "関東",
+    "prefecture": "千葉県",
+    "day": "木",
+    "start": "13:40",
+    "end": "14:10",
+    "class_name": "初級背泳ぎ",
+    "category": "SWIMMING",
+    "instructor": "松村",
+    "studio": null,
+    "reservation_required": false,
+    "genre": null,
+    "note": null,
+    "instructor_id": "i3164"
+  },
+  {
+    "gym_id": "central",
+    "store_id": "cf-yatsu",
+    "store": "セントラルフィットネスクラブ 谷津（ラボ・トレーニングセンター）",
+    "region": "関東",
+    "prefecture": "千葉県",
+    "day": "木",
+    "start": "13:40",
+    "end": "14:20",
+    "class_name": "Pilates Shape",
+    "category": "PILATES",
+    "instructor": "袴田",
+    "studio": "スタジオ",
+    "reservation_required": false,
+    "genre": null,
+    "note": null,
+    "instructor_id": "i3167"
   },
   {
     "gym_id": "central",
@@ -907,15 +889,15 @@
     "prefecture": "千葉県",
     "day": "火",
     "start": "14:00",
-    "end": "14:30",
-    "class_name": "有料セッション/ウェーブヨガ",
+    "end": null,
+    "class_name": "有料セッション/ヨガ",
     "category": "YOGA",
     "instructor": "是川",
     "studio": "スタジオ",
     "reservation_required": true,
-    "genre": null,
+    "genre": "有料",
     "note": null,
-    "instructor_id": "i3167"
+    "instructor_id": "i3099"
   },
   {
     "gym_id": "central",
@@ -933,7 +915,25 @@
     "reservation_required": false,
     "genre": null,
     "note": null,
-    "instructor_id": "i3235"
+    "instructor_id": "i3161"
+  },
+  {
+    "gym_id": "central",
+    "store_id": "cf-yatsu",
+    "store": "セントラルフィットネスクラブ 谷津（ラボ・トレーニングセンター）",
+    "region": "関東",
+    "prefecture": "千葉県",
+    "day": "月",
+    "start": "14:10",
+    "end": "14:40",
+    "class_name": "からだアクティブ",
+    "category": "OTHER",
+    "instructor": null,
+    "studio": "スタジオ",
+    "reservation_required": false,
+    "genre": null,
+    "note": "CSLive",
+    "instructor_id": null
   },
   {
     "gym_id": "central",
@@ -964,12 +964,12 @@
     "end": "15:30",
     "class_name": "成人スイミングスクール",
     "category": "SWIMMING",
-    "instructor": "南島",
+    "instructor": "坂本",
     "studio": null,
     "reservation_required": false,
     "genre": "有料",
     "note": "初級",
-    "instructor_id": "i3242"
+    "instructor_id": "i3158"
   },
   {
     "gym_id": "central",
@@ -982,12 +982,12 @@
     "end": "15:30",
     "class_name": "成人スイミングスクール",
     "category": "SWIMMING",
-    "instructor": "齋藤",
+    "instructor": "南島",
     "studio": null,
     "reservation_required": false,
     "genre": "有料",
     "note": "中級",
-    "instructor_id": "i3239"
+    "instructor_id": "i3169"
   },
   {
     "gym_id": "central",
@@ -1005,7 +1005,7 @@
     "reservation_required": false,
     "genre": "有料",
     "note": "初級",
-    "instructor_id": "i3242"
+    "instructor_id": "i3169"
   },
   {
     "gym_id": "central",
@@ -1023,7 +1023,7 @@
     "reservation_required": false,
     "genre": "有料",
     "note": "中級",
-    "instructor_id": "i3233"
+    "instructor_id": "i3165"
   },
   {
     "gym_id": "central",
@@ -1077,7 +1077,7 @@
     "reservation_required": false,
     "genre": null,
     "note": null,
-    "instructor_id": "i3181"
+    "instructor_id": "i3112"
   },
   {
     "gym_id": "central",
@@ -1088,14 +1088,14 @@
     "day": "土",
     "start": "18:40",
     "end": "19:10",
-    "class_name": "モビリティストレッチ",
-    "category": "STRETCH & RELAX",
-    "instructor": null,
+    "class_name": "ダンスWAVE",
+    "category": "JAZZ DANCE",
+    "instructor": "奥野",
     "studio": "スタジオ",
     "reservation_required": false,
     "genre": null,
     "note": null,
-    "instructor_id": null
+    "instructor_id": "i3102"
   },
   {
     "gym_id": "central",
@@ -1176,9 +1176,9 @@
     "region": "関東",
     "prefecture": "千葉県",
     "day": "火",
-    "start": "19:15",
-    "end": "19:55",
-    "class_name": "ZenYoga",
+    "start": "19:10",
+    "end": "19:50",
+    "class_name": "ヨガ",
     "category": "YOGA",
     "instructor": null,
     "studio": "スタジオ",
@@ -1193,26 +1193,8 @@
     "store": "セントラルフィットネスクラブ 谷津（ラボ・トレーニングセンター）",
     "region": "関東",
     "prefecture": "千葉県",
-    "day": "月",
-    "start": "19:20",
-    "end": "20:00",
-    "class_name": "X-CORE RIDING",
-    "category": "STRENGTH & CORE",
-    "instructor": "江口",
-    "studio": "スタジオ",
-    "reservation_required": false,
-    "genre": null,
-    "note": null,
-    "instructor_id": "i3235"
-  },
-  {
-    "gym_id": "central",
-    "store_id": "cf-yatsu",
-    "store": "セントラルフィットネスクラブ 谷津（ラボ・トレーニングセンター）",
-    "region": "関東",
-    "prefecture": "千葉県",
     "day": "木",
-    "start": "19:20",
+    "start": "19:10",
     "end": "19:50",
     "class_name": "フィールピラティス",
     "category": "PILATES",
@@ -1221,7 +1203,25 @@
     "reservation_required": false,
     "genre": null,
     "note": null,
-    "instructor_id": "i3240"
+    "instructor_id": "i3167"
+  },
+  {
+    "gym_id": "central",
+    "store_id": "cf-yatsu",
+    "store": "セントラルフィットネスクラブ 谷津（ラボ・トレーニングセンター）",
+    "region": "関東",
+    "prefecture": "千葉県",
+    "day": "月",
+    "start": "19:20",
+    "end": "19:50",
+    "class_name": "X-CORE RIDING",
+    "category": "STRENGTH & CORE",
+    "instructor": "江口",
+    "studio": "スタジオ",
+    "reservation_required": false,
+    "genre": null,
+    "note": null,
+    "instructor_id": "i3161"
   },
   {
     "gym_id": "central",
@@ -1239,7 +1239,7 @@
     "reservation_required": false,
     "genre": null,
     "note": null,
-    "instructor_id": "i3232"
+    "instructor_id": "i3158"
   },
   {
     "gym_id": "central",
@@ -1257,25 +1257,7 @@
     "reservation_required": false,
     "genre": null,
     "note": null,
-    "instructor_id": "i3235"
-  },
-  {
-    "gym_id": "central",
-    "store_id": "cf-yatsu",
-    "store": "セントラルフィットネスクラブ 谷津（ラボ・トレーニングセンター）",
-    "region": "関東",
-    "prefecture": "千葉県",
-    "day": "木",
-    "start": "20:00",
-    "end": "20:30",
-    "class_name": "ファイトアタックBEAT",
-    "category": "MARTIAL ARTS",
-    "instructor": "袴田",
-    "studio": "スタジオ",
-    "reservation_required": false,
-    "genre": null,
-    "note": null,
-    "instructor_id": "i3240"
+    "instructor_id": "i3161"
   },
   {
     "gym_id": "central",
@@ -1293,7 +1275,25 @@
     "reservation_required": false,
     "genre": null,
     "note": null,
-    "instructor_id": "i3181"
+    "instructor_id": "i3112"
+  },
+  {
+    "gym_id": "central",
+    "store_id": "cf-yatsu",
+    "store": "セントラルフィットネスクラブ 谷津（ラボ・トレーニングセンター）",
+    "region": "関東",
+    "prefecture": "千葉県",
+    "day": "木",
+    "start": "20:10",
+    "end": "20:50",
+    "class_name": "ファイトアタックBEAT",
+    "category": "MARTIAL ARTS",
+    "instructor": "袴田",
+    "studio": "スタジオ",
+    "reservation_required": false,
+    "genre": null,
+    "note": null,
+    "instructor_id": "i3167"
   },
   {
     "gym_id": "central",
@@ -1303,15 +1303,15 @@
     "prefecture": "千葉県",
     "day": "金",
     "start": "20:10",
-    "end": "20:50",
-    "class_name": "ファイトアタックPRO",
-    "category": "MARTIAL ARTS",
+    "end": "20:40",
+    "class_name": "EXCITE-BODY",
+    "category": "OTHER",
     "instructor": "松村",
     "studio": "スタジオ",
     "reservation_required": false,
     "genre": null,
     "note": null,
-    "instructor_id": "i3238"
+    "instructor_id": "i3164"
   },
   {
     "gym_id": "central",
@@ -1322,14 +1322,14 @@
     "day": "月",
     "start": "20:50",
     "end": "21:20",
-    "class_name": "初級背泳ぎ",
+    "class_name": "初級平泳ぎ",
     "category": "SWIMMING",
     "instructor": "松村",
     "studio": null,
     "reservation_required": false,
     "genre": null,
     "note": null,
-    "instructor_id": "i3238"
+    "instructor_id": "i3164"
   },
   {
     "gym_id": "central",
@@ -1347,7 +1347,25 @@
     "reservation_required": false,
     "genre": null,
     "note": null,
-    "instructor_id": "i3238"
+    "instructor_id": "i3164"
+  },
+  {
+    "gym_id": "central",
+    "store_id": "cf-yatsu",
+    "store": "セントラルフィットネスクラブ 谷津（ラボ・トレーニングセンター）",
+    "region": "関東",
+    "prefecture": "千葉県",
+    "day": "金",
+    "start": "20:50",
+    "end": "21:30",
+    "class_name": "ファイトアタックPRO",
+    "category": "MARTIAL ARTS",
+    "instructor": "松村",
+    "studio": "スタジオ",
+    "reservation_required": false,
+    "genre": null,
+    "note": null,
+    "instructor_id": "i3164"
   },
   {
     "gym_id": "central",
@@ -1358,14 +1376,14 @@
     "day": "火",
     "start": "20:55",
     "end": "21:25",
-    "class_name": "シェイプパンプ30",
+    "class_name": "シェイプパンプ",
     "category": "STRENGTH & CORE",
     "instructor": "岡田",
     "studio": "スタジオ",
     "reservation_required": false,
     "genre": null,
     "note": null,
-    "instructor_id": "i3199"
+    "instructor_id": "i3129"
   },
   {
     "gym_id": "central",
@@ -1383,24 +1401,6 @@
     "reservation_required": false,
     "genre": null,
     "note": null,
-    "instructor_id": "i3233"
-  },
-  {
-    "gym_id": "central",
-    "store_id": "cf-yatsu",
-    "store": "セントラルフィットネスクラブ 谷津（ラボ・トレーニングセンター）",
-    "region": "関東",
-    "prefecture": "千葉県",
-    "day": "金",
-    "start": "21:00",
-    "end": "21:20",
-    "class_name": "ストレッチ",
-    "category": "STRETCH & RELAX",
-    "instructor": null,
-    "studio": "スタジオ",
-    "reservation_required": false,
-    "genre": null,
-    "note": null,
-    "instructor_id": null
+    "instructor_id": "i3165"
   }
 ]

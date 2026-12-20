@@ -12,10 +12,10 @@
     "category": "STRETCH & RELAX",
     "instructor": "竹本",
     "studio": "第1スタジオ",
-    "reservation_required": false,
+    "reservation_required": true,
     "genre": null,
     "note": null,
-    "instructor_id": "i3259"
+    "instructor_id": "i3186"
   },
   {
     "gym_id": "central",
@@ -30,7 +30,7 @@
     "category": "OTHER",
     "instructor": null,
     "studio": "第2スタジオ",
-    "reservation_required": false,
+    "reservation_required": true,
     "genre": null,
     "note": "CSLive",
     "instructor_id": null
@@ -48,7 +48,7 @@
     "category": "KUNG FU",
     "instructor": null,
     "studio": "第2スタジオ",
-    "reservation_required": false,
+    "reservation_required": true,
     "genre": null,
     "note": "CSLive",
     "instructor_id": null
@@ -66,10 +66,10 @@
     "category": "YOGA",
     "instructor": "比呂",
     "studio": "第1スタジオ",
-    "reservation_required": false,
+    "reservation_required": true,
     "genre": null,
     "note": null,
-    "instructor_id": "i3260"
+    "instructor_id": "i3187"
   },
   {
     "gym_id": "central",
@@ -84,7 +84,7 @@
     "category": "OTHER",
     "instructor": null,
     "studio": "第2スタジオ",
-    "reservation_required": false,
+    "reservation_required": true,
     "genre": null,
     "note": "CSLive",
     "instructor_id": null
@@ -102,10 +102,10 @@
     "category": "AEROBICS",
     "instructor": "竹本",
     "studio": "第1スタジオ",
-    "reservation_required": false,
+    "reservation_required": true,
     "genre": null,
     "note": null,
-    "instructor_id": "i3259"
+    "instructor_id": "i3186"
   },
   {
     "gym_id": "central",
@@ -120,10 +120,10 @@
     "category": "WELLNESS",
     "instructor": "山口",
     "studio": "第1スタジオ",
-    "reservation_required": false,
+    "reservation_required": true,
     "genre": null,
-    "note": null,
-    "instructor_id": "i3261"
+    "note": "*ｸﾗﾌﾞ限定",
+    "instructor_id": "i3188"
   },
   {
     "gym_id": "central",
@@ -134,14 +134,14 @@
     "day": "月",
     "start": "11:00",
     "end": "11:30",
-    "class_name": "アクアウォーク&トレーニング",
-    "category": "AQUA",
-    "instructor": "渡辺",
+    "class_name": "水泳入門",
+    "category": "SWIMMING",
+    "instructor": "澤",
     "studio": "25mﾌﾟｰﾙ",
     "reservation_required": false,
     "genre": null,
     "note": null,
-    "instructor_id": "i3262"
+    "instructor_id": "i3189"
   },
   {
     "gym_id": "central",
@@ -156,7 +156,7 @@
     "category": "JAZZ DANCE",
     "instructor": null,
     "studio": "第2スタジオ",
-    "reservation_required": false,
+    "reservation_required": true,
     "genre": null,
     "note": "CSLive",
     "instructor_id": null
@@ -174,7 +174,7 @@
     "category": "PILATES",
     "instructor": null,
     "studio": "第2スタジオ",
-    "reservation_required": false,
+    "reservation_required": true,
     "genre": null,
     "note": "CSLive",
     "instructor_id": null
@@ -190,12 +190,12 @@
     "end": "11:30",
     "class_name": "アクアウォーク",
     "category": "AQUA",
-    "instructor": null,
+    "instructor": "尾崎",
     "studio": "25mﾌﾟｰﾙ",
     "reservation_required": false,
     "genre": null,
     "note": null,
-    "instructor_id": null
+    "instructor_id": "i3190"
   },
   {
     "gym_id": "central",
@@ -210,7 +210,7 @@
     "category": "JAZZ DANCE",
     "instructor": null,
     "studio": "第2スタジオ",
-    "reservation_required": false,
+    "reservation_required": true,
     "genre": null,
     "note": "CSLive",
     "instructor_id": null
@@ -228,10 +228,10 @@
     "category": "YOGA",
     "instructor": "米倉",
     "studio": "第1スタジオ",
-    "reservation_required": false,
+    "reservation_required": true,
     "genre": null,
     "note": null,
-    "instructor_id": "i3263"
+    "instructor_id": "i3191"
   },
   {
     "gym_id": "central",
@@ -242,8 +242,26 @@
     "day": "土",
     "start": "11:00",
     "end": "11:40",
-    "class_name": "カラダデトックス",
-    "category": "STRETCH & RELAX",
+    "class_name": "Lati",
+    "category": "LATIN",
+    "instructor": null,
+    "studio": "第2スタジオ",
+    "reservation_required": true,
+    "genre": null,
+    "note": "CSLive",
+    "instructor_id": null
+  },
+  {
+    "gym_id": "central",
+    "store_id": "chiba_newtown",
+    "store": "セントラルフィットネスクラブ24千葉ニュータウン",
+    "region": "関東",
+    "prefecture": "千葉県",
+    "day": "日",
+    "start": "11:10",
+    "end": "11:40",
+    "class_name": "ビューティプロジェクト/HIP",
+    "category": "OTHER",
     "instructor": null,
     "studio": "第2スタジオ",
     "reservation_required": false,
@@ -257,14 +275,14 @@
     "store": "セントラルフィットネスクラブ24千葉ニュータウン",
     "region": "関東",
     "prefecture": "千葉県",
-    "day": "日",
-    "start": "11:00",
-    "end": "11:40",
-    "class_name": "カラダデトックス",
-    "category": "STRETCH & RELAX",
+    "day": "水",
+    "start": "11:15",
+    "end": "11:45",
+    "class_name": "ボディメイクトレーニング",
+    "category": "STRENGTH & CORE",
     "instructor": null,
     "studio": "第2スタジオ",
-    "reservation_required": false,
+    "reservation_required": true,
     "genre": null,
     "note": "CSLive",
     "instructor_id": null
@@ -285,7 +303,7 @@
     "reservation_required": false,
     "genre": null,
     "note": null,
-    "instructor_id": "i3264"
+    "instructor_id": "i3189"
   },
   {
     "gym_id": "central",
@@ -300,10 +318,10 @@
     "category": "OTHER",
     "instructor": "重原",
     "studio": "第1スタジオ",
-    "reservation_required": false,
+    "reservation_required": true,
     "genre": null,
     "note": null,
-    "instructor_id": "i3265"
+    "instructor_id": "i3192"
   },
   {
     "gym_id": "central",
@@ -321,7 +339,7 @@
     "reservation_required": false,
     "genre": null,
     "note": null,
-    "instructor_id": "i3259"
+    "instructor_id": "i3186"
   },
   {
     "gym_id": "central",
@@ -336,10 +354,10 @@
     "category": "YOGA",
     "instructor": "大塚",
     "studio": "第1スタジオ",
-    "reservation_required": false,
+    "reservation_required": true,
     "genre": null,
     "note": null,
-    "instructor_id": "i3266"
+    "instructor_id": "i3193"
   },
   {
     "gym_id": "central",
@@ -354,10 +372,10 @@
     "category": "AEROBICS",
     "instructor": "館崎",
     "studio": "第1スタジオ",
-    "reservation_required": false,
+    "reservation_required": true,
     "genre": null,
     "note": null,
-    "instructor_id": "i3267"
+    "instructor_id": "i3194"
   },
   {
     "gym_id": "central",
@@ -368,14 +386,14 @@
     "day": "月",
     "start": "11:35",
     "end": "12:05",
-    "class_name": "水泳入門",
-    "category": "SWIMMING",
-    "instructor": "渡辺",
+    "class_name": "アクアウォーク&トレーニング",
+    "category": "AQUA",
+    "instructor": "竹本",
     "studio": "25mﾌﾟｰﾙ",
     "reservation_required": false,
     "genre": null,
     "note": null,
-    "instructor_id": "i3262"
+    "instructor_id": "i3186"
   },
   {
     "gym_id": "central",
@@ -388,11 +406,29 @@
     "end": "12:15",
     "class_name": "中級水泳",
     "category": "SWIMMING",
-    "instructor": null,
+    "instructor": "尾崎",
     "studio": "25mﾌﾟｰﾙ",
     "reservation_required": false,
     "genre": null,
     "note": null,
+    "instructor_id": "i3190"
+  },
+  {
+    "gym_id": "central",
+    "store_id": "chiba_newtown",
+    "store": "セントラルフィットネスクラブ24千葉ニュータウン",
+    "region": "関東",
+    "prefecture": "千葉県",
+    "day": "金",
+    "start": "11:55",
+    "end": "12:15",
+    "class_name": "メディカルフィットネス/腰痛予防・改善",
+    "category": "STRETCH & RELAX",
+    "instructor": null,
+    "studio": "第2スタジオ",
+    "reservation_required": true,
+    "genre": null,
+    "note": "CSLive",
     "instructor_id": null
   },
   {
@@ -401,17 +437,17 @@
     "store": "セントラルフィットネスクラブ24千葉ニュータウン",
     "region": "関東",
     "prefecture": "千葉県",
-    "day": "土",
-    "start": "11:50",
-    "end": "12:20",
-    "class_name": "エアサイクルフィットネス/リズムライド",
-    "category": "JAZZ DANCE",
-    "instructor": "小島",
-    "studio": "第2スタジオ",
+    "day": "金",
+    "start": "11:55",
+    "end": "12:35",
+    "class_name": "ZUMBA",
+    "category": "ZUMBA",
+    "instructor": "米倉",
+    "studio": "第1スタジオ",
     "reservation_required": true,
     "genre": null,
-    "note": null,
-    "instructor_id": "i3268"
+    "note": "R",
+    "instructor_id": "i3191"
   },
   {
     "gym_id": "central",
@@ -429,7 +465,7 @@
     "reservation_required": false,
     "genre": null,
     "note": null,
-    "instructor_id": "i3264"
+    "instructor_id": "i3189"
   },
   {
     "gym_id": "central",
@@ -437,14 +473,14 @@
     "store": "セントラルフィットネスクラブ24千葉ニュータウン",
     "region": "関東",
     "prefecture": "千葉県",
-    "day": "木",
+    "day": "土",
     "start": "12:00",
     "end": "12:40",
-    "class_name": "シェイプパンプ",
-    "category": "STRENGTH & CORE",
+    "class_name": "ヨガ",
+    "category": "YOGA",
     "instructor": null,
     "studio": "第2スタジオ",
-    "reservation_required": false,
+    "reservation_required": true,
     "genre": null,
     "note": "CSLive",
     "instructor_id": null
@@ -455,17 +491,53 @@
     "store": "セントラルフィットネスクラブ24千葉ニュータウン",
     "region": "関東",
     "prefecture": "千葉県",
-    "day": "金",
+    "day": "土",
+    "start": "12:00",
+    "end": "12:30",
+    "class_name": "プライベートレッスン",
+    "category": "OTHER",
+    "instructor": null,
+    "studio": "25mﾌﾟｰﾙ",
+    "reservation_required": true,
+    "genre": "有料",
+    "note": null,
+    "instructor_id": null
+  },
+  {
+    "gym_id": "central",
+    "store_id": "chiba_newtown",
+    "store": "セントラルフィットネスクラブ24千葉ニュータウン",
+    "region": "関東",
+    "prefecture": "千葉県",
+    "day": "土",
     "start": "12:00",
     "end": "12:40",
-    "class_name": "ZUMBA",
-    "category": "ZUMBA",
-    "instructor": "米倉",
+    "class_name": "シェイプパンプ",
+    "category": "STRENGTH & CORE",
+    "instructor": "小島",
     "studio": "第1スタジオ",
-    "reservation_required": false,
+    "reservation_required": true,
     "genre": null,
-    "note": "R",
-    "instructor_id": "i3263"
+    "note": null,
+    "instructor_id": "i3195"
+  },
+  {
+    "gym_id": "central",
+    "store_id": "chiba_newtown",
+    "store": "セントラルフィットネスクラブ24千葉ニュータウン",
+    "region": "関東",
+    "prefecture": "千葉県",
+    "day": "日",
+    "start": "12:00",
+    "end": "12:30",
+    "class_name": "ストレッチ",
+    "category": "STRETCH & RELAX",
+    "instructor": "伊原",
+    "studio": "第2スタジオ",
+    "reservation_required": true,
+    "genre": null,
+    "note": null,
+    "instructor_id": "i3196"
   },
   {
     "gym_id": "central",
@@ -480,10 +552,10 @@
     "category": "ZUMBA",
     "instructor": "藤曲",
     "studio": "第1スタジオ",
-    "reservation_required": false,
+    "reservation_required": true,
     "genre": null,
     "note": "R",
-    "instructor_id": "i3269"
+    "instructor_id": "i3197"
   },
   {
     "gym_id": "central",
@@ -501,7 +573,7 @@
     "reservation_required": true,
     "genre": null,
     "note": null,
-    "instructor_id": "i3265"
+    "instructor_id": "i3192"
   },
   {
     "gym_id": "central",
@@ -519,7 +591,7 @@
     "reservation_required": false,
     "genre": null,
     "note": null,
-    "instructor_id": "i3262"
+    "instructor_id": "i3198"
   },
   {
     "gym_id": "central",
@@ -534,7 +606,7 @@
     "category": "STRETCH & RELAX",
     "instructor": null,
     "studio": "第2スタジオ",
-    "reservation_required": false,
+    "reservation_required": true,
     "genre": null,
     "note": "CSLive",
     "instructor_id": null
@@ -555,7 +627,25 @@
     "reservation_required": false,
     "genre": null,
     "note": null,
-    "instructor_id": "i3259"
+    "instructor_id": "i3186"
+  },
+  {
+    "gym_id": "central",
+    "store_id": "chiba_newtown",
+    "store": "セントラルフィットネスクラブ24千葉ニュータウン",
+    "region": "関東",
+    "prefecture": "千葉県",
+    "day": "木",
+    "start": "12:20",
+    "end": "13:00",
+    "class_name": "ヨガ",
+    "category": "YOGA",
+    "instructor": "館崎",
+    "studio": "第1スタジオ",
+    "reservation_required": true,
+    "genre": null,
+    "note": null,
+    "instructor_id": "i3194"
   },
   {
     "gym_id": "central",
@@ -573,25 +663,7 @@
     "reservation_required": false,
     "genre": null,
     "note": null,
-    "instructor_id": "i3264"
-  },
-  {
-    "gym_id": "central",
-    "store_id": "chiba_newtown",
-    "store": "セントラルフィットネスクラブ24千葉ニュータウン",
-    "region": "関東",
-    "prefecture": "千葉県",
-    "day": "木",
-    "start": "12:20",
-    "end": "13:00",
-    "class_name": "ヨガ",
-    "category": "YOGA",
-    "instructor": "館崎",
-    "studio": "第1スタジオ",
-    "reservation_required": false,
-    "genre": null,
-    "note": null,
-    "instructor_id": "i3267"
+    "instructor_id": "i3189"
   },
   {
     "gym_id": "central",
@@ -606,10 +678,28 @@
     "category": "BALLET",
     "instructor": "大塚",
     "studio": "第1スタジオ",
-    "reservation_required": false,
+    "reservation_required": true,
     "genre": null,
     "note": "*ｸﾗﾌﾞ限定",
-    "instructor_id": "i3266"
+    "instructor_id": "i3193"
+  },
+  {
+    "gym_id": "central",
+    "store_id": "chiba_newtown",
+    "store": "セントラルフィットネスクラブ24千葉ニュータウン",
+    "region": "関東",
+    "prefecture": "千葉県",
+    "day": "土",
+    "start": "12:30",
+    "end": "13:00",
+    "class_name": "プライベートレッスン",
+    "category": "OTHER",
+    "instructor": null,
+    "studio": "25mﾌﾟｰﾙ",
+    "reservation_required": true,
+    "genre": "有料",
+    "note": null,
+    "instructor_id": null
   },
   {
     "gym_id": "central",
@@ -627,7 +717,7 @@
     "reservation_required": true,
     "genre": null,
     "note": null,
-    "instructor_id": "i3181"
+    "instructor_id": "i3112"
   },
   {
     "gym_id": "central",
@@ -635,17 +725,17 @@
     "store": "セントラルフィットネスクラブ24千葉ニュータウン",
     "region": "関東",
     "prefecture": "千葉県",
-    "day": "土",
-    "start": "12:40",
-    "end": "13:20",
-    "class_name": "シェイプパンプ",
-    "category": "STRENGTH & CORE",
-    "instructor": "重原",
-    "studio": "第1スタジオ",
+    "day": "木",
+    "start": "12:50",
+    "end": "13:10",
+    "class_name": "メディカルフィットネス/メタボ予防・改善",
+    "category": "OTHER",
+    "instructor": null,
+    "studio": "第2スタジオ",
     "reservation_required": true,
     "genre": null,
-    "note": null,
-    "instructor_id": "i3265"
+    "note": "CSLive",
+    "instructor_id": null
   },
   {
     "gym_id": "central",
@@ -656,14 +746,14 @@
     "day": "水",
     "start": "13:00",
     "end": "13:40",
-    "class_name": "シェイプパンプ40",
+    "class_name": "シェイプパンプ",
     "category": "STRENGTH & CORE",
     "instructor": "会田",
     "studio": "第1スタジオ",
     "reservation_required": true,
     "genre": null,
     "note": null,
-    "instructor_id": "i3181"
+    "instructor_id": "i3112"
   },
   {
     "gym_id": "central",
@@ -681,7 +771,43 @@
     "reservation_required": false,
     "genre": null,
     "note": null,
-    "instructor_id": "i3270"
+    "instructor_id": "i3199"
+  },
+  {
+    "gym_id": "central",
+    "store_id": "chiba_newtown",
+    "store": "セントラルフィットネスクラブ24千葉ニュータウン",
+    "region": "関東",
+    "prefecture": "千葉県",
+    "day": "金",
+    "start": "13:00",
+    "end": "13:30",
+    "class_name": "プライベートレッスン",
+    "category": "OTHER",
+    "instructor": "澤",
+    "studio": "25mﾌﾟｰﾙ",
+    "reservation_required": true,
+    "genre": "有料",
+    "note": null,
+    "instructor_id": "i3189"
+  },
+  {
+    "gym_id": "central",
+    "store_id": "chiba_newtown",
+    "store": "セントラルフィットネスクラブ24千葉ニュータウン",
+    "region": "関東",
+    "prefecture": "千葉県",
+    "day": "金",
+    "start": "13:00",
+    "end": "13:40",
+    "class_name": "ピラティス",
+    "category": "PILATES",
+    "instructor": "千夏子",
+    "studio": "第1スタジオ",
+    "reservation_required": true,
+    "genre": null,
+    "note": null,
+    "instructor_id": "i3200"
   },
   {
     "gym_id": "central",
@@ -699,7 +825,7 @@
     "reservation_required": false,
     "genre": null,
     "note": null,
-    "instructor_id": "i3262"
+    "instructor_id": "i3198"
   },
   {
     "gym_id": "central",
@@ -707,17 +833,17 @@
     "store": "セントラルフィットネスクラブ24千葉ニュータウン",
     "region": "関東",
     "prefecture": "千葉県",
-    "day": "金",
+    "day": "土",
     "start": "13:00",
     "end": "13:40",
-    "class_name": "ピラティス",
-    "category": "PILATES",
-    "instructor": "千夏子",
+    "class_name": "ファイトアタックPRO",
+    "category": "MARTIAL ARTS",
+    "instructor": "重原",
     "studio": "第1スタジオ",
-    "reservation_required": false,
+    "reservation_required": true,
     "genre": null,
     "note": null,
-    "instructor_id": "i3271"
+    "instructor_id": "i3192"
   },
   {
     "gym_id": "central",
@@ -748,12 +874,12 @@
     "end": "13:40",
     "class_name": "シェイプパンプ",
     "category": "STRENGTH & CORE",
-    "instructor": "小島",
+    "instructor": "タウファ",
     "studio": "第1スタジオ",
     "reservation_required": true,
     "genre": null,
     "note": null,
-    "instructor_id": "i3268"
+    "instructor_id": "i3201"
   },
   {
     "gym_id": "central",
@@ -768,7 +894,7 @@
     "category": "LATIN",
     "instructor": null,
     "studio": "第2スタジオ",
-    "reservation_required": false,
+    "reservation_required": true,
     "genre": null,
     "note": "CSLive",
     "instructor_id": null
@@ -779,17 +905,17 @@
     "store": "セントラルフィットネスクラブ24千葉ニュータウン",
     "region": "関東",
     "prefecture": "千葉県",
-    "day": "木",
+    "day": "土",
     "start": "13:10",
     "end": "13:40",
-    "class_name": "メディカルフィットネス/糖尿病予防・改善",
-    "category": "OTHER",
-    "instructor": "渡辺",
-    "studio": "第1スタジオ",
-    "reservation_required": false,
+    "class_name": "エアサイクルフィットネス リズムライド",
+    "category": "JAZZ DANCE",
+    "instructor": null,
+    "studio": "第2スタジオ",
+    "reservation_required": true,
     "genre": null,
-    "note": null,
-    "instructor_id": "i3262"
+    "note": "CSLive",
+    "instructor_id": null
   },
   {
     "gym_id": "central",
@@ -802,12 +928,30 @@
     "end": "14:15",
     "class_name": "目指せマスターズ",
     "category": "OTHER",
-    "instructor": null,
+    "instructor": "尾崎",
     "studio": "25mﾌﾟｰﾙ",
     "reservation_required": false,
     "genre": null,
     "note": null,
-    "instructor_id": null
+    "instructor_id": "i3190"
+  },
+  {
+    "gym_id": "central",
+    "store_id": "chiba_newtown",
+    "store": "セントラルフィットネスクラブ24千葉ニュータウン",
+    "region": "関東",
+    "prefecture": "千葉県",
+    "day": "木",
+    "start": "13:20",
+    "end": "14:00",
+    "class_name": "シェイプパンプ",
+    "category": "STRENGTH & CORE",
+    "instructor": "尾崎",
+    "studio": "第1スタジオ",
+    "reservation_required": true,
+    "genre": null,
+    "note": null,
+    "instructor_id": "i3190"
   },
   {
     "gym_id": "central",
@@ -818,14 +962,32 @@
     "day": "月",
     "start": "13:30",
     "end": "14:10",
-    "class_name": "シェイプパンプ40",
+    "class_name": "シェイプパンプ",
     "category": "STRENGTH & CORE",
     "instructor": "宮川",
     "studio": "第1スタジオ",
     "reservation_required": true,
     "genre": null,
     "note": null,
-    "instructor_id": "i3272"
+    "instructor_id": "i3202"
+  },
+  {
+    "gym_id": "central",
+    "store_id": "chiba_newtown",
+    "store": "セントラルフィットネスクラブ24千葉ニュータウン",
+    "region": "関東",
+    "prefecture": "千葉県",
+    "day": "木",
+    "start": "13:30",
+    "end": "14:00",
+    "class_name": "プライベートレッスン",
+    "category": "OTHER",
+    "instructor": "澤",
+    "studio": "25mﾌﾟｰﾙ",
+    "reservation_required": true,
+    "genre": "有料",
+    "note": null,
+    "instructor_id": "i3189"
   },
   {
     "gym_id": "central",
@@ -840,10 +1002,28 @@
     "category": "MARTIAL ARTS",
     "instructor": null,
     "studio": "第2スタジオ",
-    "reservation_required": false,
+    "reservation_required": true,
     "genre": null,
     "note": "CSLive",
     "instructor_id": null
+  },
+  {
+    "gym_id": "central",
+    "store_id": "chiba_newtown",
+    "store": "セントラルフィットネスクラブ24千葉ニュータウン",
+    "region": "関東",
+    "prefecture": "千葉県",
+    "day": "金",
+    "start": "13:30",
+    "end": "14:00",
+    "class_name": "プライベートレッスン",
+    "category": "OTHER",
+    "instructor": "澤",
+    "studio": "25mﾌﾟｰﾙ",
+    "reservation_required": true,
+    "genre": "有料",
+    "note": null,
+    "instructor_id": "i3189"
   },
   {
     "gym_id": "central",
@@ -858,28 +1038,10 @@
     "category": "OTHER",
     "instructor": null,
     "studio": "第2スタジオ",
-    "reservation_required": false,
+    "reservation_required": true,
     "genre": null,
     "note": "CSLive",
     "instructor_id": null
-  },
-  {
-    "gym_id": "central",
-    "store_id": "chiba_newtown",
-    "store": "セントラルフィットネスクラブ24千葉ニュータウン",
-    "region": "関東",
-    "prefecture": "千葉県",
-    "day": "土",
-    "start": "13:40",
-    "end": "14:20",
-    "class_name": "ファイトアタックPRO",
-    "category": "MARTIAL ARTS",
-    "instructor": "重原",
-    "studio": "第1スタジオ",
-    "reservation_required": false,
-    "genre": null,
-    "note": null,
-    "instructor_id": "i3265"
   },
   {
     "gym_id": "central",
@@ -894,10 +1056,10 @@
     "category": "MARTIAL ARTS",
     "instructor": "会田",
     "studio": "第1スタジオ",
-    "reservation_required": false,
+    "reservation_required": true,
     "genre": null,
     "note": null,
-    "instructor_id": "i3181"
+    "instructor_id": "i3112"
   },
   {
     "gym_id": "central",
@@ -915,7 +1077,7 @@
     "reservation_required": true,
     "genre": null,
     "note": null,
-    "instructor_id": "i3271"
+    "instructor_id": "i3200"
   },
   {
     "gym_id": "central",
@@ -925,15 +1087,33 @@
     "prefecture": "千葉県",
     "day": "日",
     "start": "14:00",
-    "end": "14:30",
-    "class_name": "X−CORE FIGHTING",
+    "end": "14:40",
+    "class_name": "ファイトアタックBEAT",
     "category": "MARTIAL ARTS",
-    "instructor": "重原",
+    "instructor": "小島",
     "studio": "第1スタジオ",
-    "reservation_required": false,
+    "reservation_required": true,
     "genre": null,
     "note": null,
-    "instructor_id": "i3265"
+    "instructor_id": "i3195"
+  },
+  {
+    "gym_id": "central",
+    "store_id": "chiba_newtown",
+    "store": "セントラルフィットネスクラブ24千葉ニュータウン",
+    "region": "関東",
+    "prefecture": "千葉県",
+    "day": "土",
+    "start": "14:05",
+    "end": "14:45",
+    "class_name": "エアサイクルフィットネス/パワーライド",
+    "category": "CYCLING",
+    "instructor": "重原",
+    "studio": "第2スタジオ",
+    "reservation_required": true,
+    "genre": null,
+    "note": null,
+    "instructor_id": "i3192"
   },
   {
     "gym_id": "central",
@@ -948,9 +1128,27 @@
     "category": "YOGA",
     "instructor": null,
     "studio": "第2スタジオ",
-    "reservation_required": false,
+    "reservation_required": true,
     "genre": null,
     "note": "CSLive",
+    "instructor_id": null
+  },
+  {
+    "gym_id": "central",
+    "store_id": "chiba_newtown",
+    "store": "セントラルフィットネスクラブ24千葉ニュータウン",
+    "region": "関東",
+    "prefecture": "千葉県",
+    "day": "月",
+    "start": "14:30",
+    "end": "15:00",
+    "class_name": "プライベートレッスン",
+    "category": "OTHER",
+    "instructor": null,
+    "studio": "25mﾌﾟｰﾙ",
+    "reservation_required": true,
+    "genre": "有料",
+    "note": null,
     "instructor_id": null
   },
   {
@@ -966,7 +1164,7 @@
     "category": "JAZZ DANCE",
     "instructor": null,
     "studio": "第2スタジオ",
-    "reservation_required": false,
+    "reservation_required": true,
     "genre": null,
     "note": "CSLive",
     "instructor_id": null
@@ -979,12 +1177,12 @@
     "prefecture": "千葉県",
     "day": "金",
     "start": "14:30",
-    "end": "14:50",
-    "class_name": "メディカルフィットネスシリーズ",
-    "category": "OTHER",
+    "end": "15:00",
+    "class_name": "ビューティプロジェクト/ウエストライン",
+    "category": "STRENGTH & CORE",
     "instructor": null,
     "studio": "第2スタジオ",
-    "reservation_required": false,
+    "reservation_required": true,
     "genre": null,
     "note": "CSLive",
     "instructor_id": null
@@ -1000,12 +1198,12 @@
     "end": "15:00",
     "class_name": "初級水泳",
     "category": "SWIMMING",
-    "instructor": null,
+    "instructor": "尾崎",
     "studio": "25mﾌﾟｰﾙ",
     "reservation_required": false,
     "genre": null,
     "note": null,
-    "instructor_id": null
+    "instructor_id": "i3190"
   },
   {
     "gym_id": "central",
@@ -1016,29 +1214,11 @@
     "day": "月",
     "start": "14:40",
     "end": "15:10",
-    "class_name": "フラエクササイズ",
-    "category": "HULA",
+    "class_name": "エアロサーキット",
+    "category": "STRENGTH & CORE",
     "instructor": null,
     "studio": "第2スタジオ",
-    "reservation_required": false,
-    "genre": null,
-    "note": "CSLive",
-    "instructor_id": null
-  },
-  {
-    "gym_id": "central",
-    "store_id": "chiba_newtown",
-    "store": "セントラルフィットネスクラブ24千葉ニュータウン",
-    "region": "関東",
-    "prefecture": "千葉県",
-    "day": "土",
-    "start": "14:40",
-    "end": "15:20",
-    "class_name": "Lati",
-    "category": "LATIN",
-    "instructor": null,
-    "studio": "第2スタジオ",
-    "reservation_required": false,
+    "reservation_required": true,
     "genre": null,
     "note": "CSLive",
     "instructor_id": null
@@ -1050,16 +1230,16 @@
     "region": "関東",
     "prefecture": "千葉県",
     "day": "日",
-    "start": "14:50",
-    "end": "15:30",
+    "start": "15:00",
+    "end": "15:40",
     "class_name": "エアサイクルフィットネス/パワーライド",
     "category": "CYCLING",
-    "instructor": "重原",
+    "instructor": "小島",
     "studio": "第2スタジオ",
     "reservation_required": true,
     "genre": null,
     "note": null,
-    "instructor_id": "i3265"
+    "instructor_id": "i3195"
   },
   {
     "gym_id": "central",
@@ -1074,7 +1254,7 @@
     "category": "STRETCH & RELAX",
     "instructor": null,
     "studio": "第2スタジオ",
-    "reservation_required": false,
+    "reservation_required": true,
     "genre": null,
     "note": "CSLive",
     "instructor_id": null
@@ -1090,12 +1270,12 @@
     "end": "16:10",
     "class_name": "目指せマスターズ",
     "category": "OTHER",
-    "instructor": null,
+    "instructor": "尾崎",
     "studio": "25mﾌﾟｰﾙ",
     "reservation_required": false,
     "genre": null,
     "note": null,
-    "instructor_id": null
+    "instructor_id": "i3190"
   },
   {
     "gym_id": "central",
@@ -1104,13 +1284,13 @@
     "region": "関東",
     "prefecture": "千葉県",
     "day": "土",
-    "start": "15:40",
-    "end": "16:20",
+    "start": "15:30",
+    "end": "16:10",
     "class_name": "ピラティス",
     "category": "PILATES",
     "instructor": null,
     "studio": "第2スタジオ",
-    "reservation_required": false,
+    "reservation_required": true,
     "genre": null,
     "note": "CSLive",
     "instructor_id": null
@@ -1128,10 +1308,10 @@
     "category": "YOGA",
     "instructor": "武藤",
     "studio": "第1スタジオ",
-    "reservation_required": false,
+    "reservation_required": true,
     "genre": null,
     "note": null,
-    "instructor_id": "i3273"
+    "instructor_id": "i3203"
   },
   {
     "gym_id": "central",
@@ -1146,10 +1326,10 @@
     "category": "ZUMBA",
     "instructor": "山下",
     "studio": "第1スタジオ",
-    "reservation_required": false,
+    "reservation_required": true,
     "genre": null,
     "note": "R",
-    "instructor_id": "i3274"
+    "instructor_id": "i3204"
   },
   {
     "gym_id": "central",
@@ -1164,7 +1344,43 @@
     "category": "YOGA",
     "instructor": null,
     "studio": "第2スタジオ",
-    "reservation_required": false,
+    "reservation_required": true,
+    "genre": null,
+    "note": "CSLive",
+    "instructor_id": null
+  },
+  {
+    "gym_id": "central",
+    "store_id": "chiba_newtown",
+    "store": "セントラルフィットネスクラブ24千葉ニュータウン",
+    "region": "関東",
+    "prefecture": "千葉県",
+    "day": "水",
+    "start": "19:00",
+    "end": "19:40",
+    "class_name": "パワーヨガ",
+    "category": "YOGA",
+    "instructor": null,
+    "studio": "第2スタジオ",
+    "reservation_required": true,
+    "genre": null,
+    "note": "CSLive",
+    "instructor_id": null
+  },
+  {
+    "gym_id": "central",
+    "store_id": "chiba_newtown",
+    "store": "セントラルフィットネスクラブ24千葉ニュータウン",
+    "region": "関東",
+    "prefecture": "千葉県",
+    "day": "金",
+    "start": "19:00",
+    "end": "19:40",
+    "class_name": "Pilates Shape",
+    "category": "PILATES",
+    "instructor": null,
+    "studio": "第2スタジオ",
+    "reservation_required": true,
     "genre": null,
     "note": "CSLive",
     "instructor_id": null
@@ -1176,8 +1392,8 @@
     "region": "関東",
     "prefecture": "千葉県",
     "day": "月",
-    "start": "19:00",
-    "end": "19:30",
+    "start": "19:10",
+    "end": "19:40",
     "class_name": "エアサイクルフィットネス/リズムライド",
     "category": "JAZZ DANCE",
     "instructor": "小島",
@@ -1185,25 +1401,7 @@
     "reservation_required": true,
     "genre": null,
     "note": null,
-    "instructor_id": "i3268"
-  },
-  {
-    "gym_id": "central",
-    "store_id": "chiba_newtown",
-    "store": "セントラルフィットネスクラブ24千葉ニュータウン",
-    "region": "関東",
-    "prefecture": "千葉県",
-    "day": "金",
-    "start": "19:00",
-    "end": "19:40",
-    "class_name": "Lati",
-    "category": "LATIN",
-    "instructor": null,
-    "studio": "第2スタジオ",
-    "reservation_required": false,
-    "genre": null,
-    "note": "CSLive",
-    "instructor_id": null
+    "instructor_id": "i3195"
   },
   {
     "gym_id": "central",
@@ -1216,12 +1414,12 @@
     "end": "19:40",
     "class_name": "シェイプパンプPOWER",
     "category": "STRENGTH & CORE",
-    "instructor": null,
-    "studio": "第2スタジオ",
+    "instructor": "小島",
+    "studio": "第1スタジオ",
     "reservation_required": true,
     "genre": null,
-    "note": "CSLive",
-    "instructor_id": null
+    "note": null,
+    "instructor_id": "i3195"
   },
   {
     "gym_id": "central",
@@ -1239,7 +1437,7 @@
     "reservation_required": true,
     "genre": null,
     "note": null,
-    "instructor_id": "i3265"
+    "instructor_id": "i3192"
   },
   {
     "gym_id": "central",
@@ -1254,10 +1452,10 @@
     "category": "ZUMBA",
     "instructor": "山下",
     "studio": "第1スタジオ",
-    "reservation_required": false,
+    "reservation_required": true,
     "genre": null,
     "note": "R",
-    "instructor_id": "i3274"
+    "instructor_id": "i3204"
   },
   {
     "gym_id": "central",
@@ -1268,14 +1466,14 @@
     "day": "金",
     "start": "19:10",
     "end": "19:50",
-    "class_name": "シェイプパンプ40",
+    "class_name": "シェイプパンプ",
     "category": "STRENGTH & CORE",
     "instructor": "宮川",
     "studio": "第1スタジオ",
     "reservation_required": true,
     "genre": null,
     "note": null,
-    "instructor_id": "i3272"
+    "instructor_id": "i3202"
   },
   {
     "gym_id": "central",
@@ -1285,15 +1483,33 @@
     "prefecture": "千葉県",
     "day": "水",
     "start": "19:20",
-    "end": "20:00",
+    "end": "19:50",
+    "class_name": "初級水泳",
+    "category": "SWIMMING",
+    "instructor": "尾崎",
+    "studio": "25mﾌﾟｰﾙ",
+    "reservation_required": false,
+    "genre": null,
+    "note": null,
+    "instructor_id": "i3190"
+  },
+  {
+    "gym_id": "central",
+    "store_id": "chiba_newtown",
+    "store": "セントラルフィットネスクラブ24千葉ニュータウン",
+    "region": "関東",
+    "prefecture": "千葉県",
+    "day": "月",
+    "start": "19:30",
+    "end": "20:10",
     "class_name": "フィールピラティス",
     "category": "PILATES",
     "instructor": "渡辺",
     "studio": "第1スタジオ",
-    "reservation_required": false,
+    "reservation_required": true,
     "genre": null,
     "note": null,
-    "instructor_id": "i3262"
+    "instructor_id": "i3198"
   },
   {
     "gym_id": "central",
@@ -1319,24 +1535,6 @@
     "store": "セントラルフィットネスクラブ24千葉ニュータウン",
     "region": "関東",
     "prefecture": "千葉県",
-    "day": "月",
-    "start": "20:00",
-    "end": "20:30",
-    "class_name": "ストレッチ",
-    "category": "STRETCH & RELAX",
-    "instructor": "小島",
-    "studio": "第1スタジオ",
-    "reservation_required": false,
-    "genre": null,
-    "note": null,
-    "instructor_id": "i3268"
-  },
-  {
-    "gym_id": "central",
-    "store_id": "chiba_newtown",
-    "store": "セントラルフィットネスクラブ24千葉ニュータウン",
-    "region": "関東",
-    "prefecture": "千葉県",
     "day": "水",
     "start": "20:00",
     "end": "20:30",
@@ -1344,7 +1542,7 @@
     "category": "MARTIAL ARTS",
     "instructor": null,
     "studio": "第2スタジオ",
-    "reservation_required": false,
+    "reservation_required": true,
     "genre": null,
     "note": "CSLive",
     "instructor_id": null
@@ -1357,51 +1555,15 @@
     "prefecture": "千葉県",
     "day": "水",
     "start": "20:00",
-    "end": "21:00",
+    "end": "20:45",
     "class_name": "目指せマスターズ",
     "category": "OTHER",
-    "instructor": null,
+    "instructor": "尾崎",
     "studio": "25mﾌﾟｰﾙ",
     "reservation_required": false,
     "genre": null,
     "note": null,
-    "instructor_id": null
-  },
-  {
-    "gym_id": "central",
-    "store_id": "chiba_newtown",
-    "store": "セントラルフィットネスクラブ24千葉ニュータウン",
-    "region": "関東",
-    "prefecture": "千葉県",
-    "day": "木",
-    "start": "20:00",
-    "end": "20:40",
-    "class_name": "ヨガ",
-    "category": "YOGA",
-    "instructor": null,
-    "studio": "第2スタジオ",
-    "reservation_required": false,
-    "genre": null,
-    "note": "CSLive",
-    "instructor_id": null
-  },
-  {
-    "gym_id": "central",
-    "store_id": "chiba_newtown",
-    "store": "セントラルフィットネスクラブ24千葉ニュータウン",
-    "region": "関東",
-    "prefecture": "千葉県",
-    "day": "木",
-    "start": "20:00",
-    "end": "20:30",
-    "class_name": "中級水泳",
-    "category": "SWIMMING",
-    "instructor": "渡辺",
-    "studio": "25mﾌﾟｰﾙ",
-    "reservation_required": false,
-    "genre": null,
-    "note": null,
-    "instructor_id": "i3262"
+    "instructor_id": "i3190"
   },
   {
     "gym_id": "central",
@@ -1412,7 +1574,7 @@
     "day": "金",
     "start": "20:00",
     "end": "20:40",
-    "class_name": "エアサイクルフィットネス/パワーライド",
+    "class_name": "エアサイクルフィットネス パワーライド",
     "category": "CYCLING",
     "instructor": null,
     "studio": "第2スタジオ",
@@ -1420,6 +1582,42 @@
     "genre": null,
     "note": "CSLive",
     "instructor_id": null
+  },
+  {
+    "gym_id": "central",
+    "store_id": "chiba_newtown",
+    "store": "セントラルフィットネスクラブ24千葉ニュータウン",
+    "region": "関東",
+    "prefecture": "千葉県",
+    "day": "木",
+    "start": "20:05",
+    "end": "20:45",
+    "class_name": "ファイトアタックPRO",
+    "category": "MARTIAL ARTS",
+    "instructor": null,
+    "studio": "第2スタジオ",
+    "reservation_required": true,
+    "genre": null,
+    "note": "CSLive",
+    "instructor_id": null
+  },
+  {
+    "gym_id": "central",
+    "store_id": "chiba_newtown",
+    "store": "セントラルフィットネスクラブ24千葉ニュータウン",
+    "region": "関東",
+    "prefecture": "千葉県",
+    "day": "木",
+    "start": "20:05",
+    "end": "20:45",
+    "class_name": "ヨガ",
+    "category": "YOGA",
+    "instructor": "Akiyo",
+    "studio": "第1スタジオ",
+    "reservation_required": true,
+    "genre": null,
+    "note": null,
+    "instructor_id": "i3205"
   },
   {
     "gym_id": "central",
@@ -1437,7 +1635,7 @@
     "reservation_required": false,
     "genre": null,
     "note": null,
-    "instructor_id": "i3272"
+    "instructor_id": "i3202"
   },
   {
     "gym_id": "central",
@@ -1452,10 +1650,10 @@
     "category": "MARTIAL ARTS",
     "instructor": "小島",
     "studio": "第1スタジオ",
-    "reservation_required": false,
+    "reservation_required": true,
     "genre": null,
     "note": null,
-    "instructor_id": "i3268"
+    "instructor_id": "i3195"
   },
   {
     "gym_id": "central",
@@ -1463,16 +1661,16 @@
     "store": "セントラルフィットネスクラブ24千葉ニュータウン",
     "region": "関東",
     "prefecture": "千葉県",
-    "day": "水",
-    "start": "20:20",
-    "end": "21:00",
+    "day": "月",
+    "start": "20:25",
+    "end": "21:05",
     "class_name": "ダンスWAVE",
     "category": "JAZZ DANCE",
     "instructor": "渡辺",
     "studio": "第1スタジオ",
-    "reservation_required": false,
+    "reservation_required": true,
     "genre": null,
     "note": null,
-    "instructor_id": "i3262"
+    "instructor_id": "i3198"
   }
 ]

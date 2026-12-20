@@ -13,9 +13,9 @@
     "instructor": "水口",
     "studio": null,
     "reservation_required": true,
-    "genre": null,
+    "genre": "有料",
     "note": null,
-    "instructor_id": "i4178"
+    "instructor_id": "i4118"
   },
   {
     "gym_id": "central",
@@ -31,9 +31,9 @@
     "instructor": "水口",
     "studio": null,
     "reservation_required": true,
-    "genre": null,
+    "genre": "有料",
     "note": null,
-    "instructor_id": "i4178"
+    "instructor_id": "i4118"
   },
   {
     "gym_id": "central",
@@ -51,7 +51,7 @@
     "reservation_required": false,
     "genre": null,
     "note": null,
-    "instructor_id": "i4179"
+    "instructor_id": "i4119"
   },
   {
     "gym_id": "central",
@@ -69,7 +69,7 @@
     "reservation_required": false,
     "genre": null,
     "note": null,
-    "instructor_id": "i4180"
+    "instructor_id": "i4120"
   },
   {
     "gym_id": "central",
@@ -170,8 +170,8 @@
     "day": "金",
     "start": "09:20",
     "end": "09:40",
-    "class_name": "メディカルフィットネス/糖尿病予防・改善",
-    "category": "OTHER",
+    "class_name": "メディカルフィットネス/ロコモ予防・改善",
+    "category": "WELLNESS",
     "instructor": null,
     "studio": "No.1スタジオ",
     "reservation_required": false,
@@ -195,7 +195,7 @@
     "reservation_required": false,
     "genre": null,
     "note": null,
-    "instructor_id": "i4180"
+    "instructor_id": "i4120"
   },
   {
     "gym_id": "central",
@@ -213,7 +213,7 @@
     "reservation_required": false,
     "genre": null,
     "note": null,
-    "instructor_id": "i4180"
+    "instructor_id": "i4120"
   },
   {
     "gym_id": "central",
@@ -231,25 +231,7 @@
     "reservation_required": false,
     "genre": null,
     "note": null,
-    "instructor_id": "i4181"
-  },
-  {
-    "gym_id": "central",
-    "store_id": "kanazawa",
-    "store": "セントラルフィットネスクラブ 金沢",
-    "region": "中部・北陸",
-    "prefecture": "石川県",
-    "day": "木",
-    "start": "09:40",
-    "end": "09:50",
-    "class_name": "かんたんストレッチ",
-    "category": "STRETCH & RELAX",
-    "instructor": null,
-    "studio": "ジム",
-    "reservation_required": false,
-    "genre": null,
-    "note": "ｼﾞﾑｽﾓ",
-    "instructor_id": null
+    "instructor_id": "i4121"
   },
   {
     "gym_id": "central",
@@ -285,7 +267,7 @@
     "reservation_required": false,
     "genre": null,
     "note": "颯爽",
-    "instructor_id": "i4182"
+    "instructor_id": "i4122"
   },
   {
     "gym_id": "central",
@@ -296,8 +278,8 @@
     "day": "火",
     "start": "10:10",
     "end": "10:40",
-    "class_name": "ビューティプロジェクト/ウエストライン",
-    "category": "STRENGTH & CORE",
+    "class_name": "ビューティプロジェクト/ヒップライン",
+    "category": "HIP HOP",
     "instructor": null,
     "studio": "No.2スタジオ",
     "reservation_required": false,
@@ -321,7 +303,7 @@
     "reservation_required": false,
     "genre": null,
     "note": null,
-    "instructor_id": "i4183"
+    "instructor_id": "i4123"
   },
   {
     "gym_id": "central",
@@ -339,7 +321,7 @@
     "reservation_required": false,
     "genre": null,
     "note": "R / *ｸﾗﾌﾞ限定",
-    "instructor_id": "i4180"
+    "instructor_id": "i4120"
   },
   {
     "gym_id": "central",
@@ -357,7 +339,7 @@
     "reservation_required": false,
     "genre": null,
     "note": null,
-    "instructor_id": "i4184"
+    "instructor_id": "i4124"
   },
   {
     "gym_id": "central",
@@ -375,7 +357,7 @@
     "reservation_required": false,
     "genre": null,
     "note": null,
-    "instructor_id": "i4180"
+    "instructor_id": "i4120"
   },
   {
     "gym_id": "central",
@@ -386,7 +368,7 @@
     "day": "金",
     "start": "10:15",
     "end": "10:45",
-    "class_name": "エアサイクルフィットネス/リズムライド",
+    "class_name": "エアサイクルフィットネス リズムライド",
     "category": "JAZZ DANCE",
     "instructor": null,
     "studio": "No.2スタジオ",
@@ -411,7 +393,7 @@
     "reservation_required": false,
     "genre": null,
     "note": "R / *ｸﾗﾌﾞ限定",
-    "instructor_id": "i4180"
+    "instructor_id": "i4120"
   },
   {
     "gym_id": "central",
@@ -429,7 +411,7 @@
     "reservation_required": false,
     "genre": null,
     "note": null,
-    "instructor_id": "i4180"
+    "instructor_id": "i4120"
   },
   {
     "gym_id": "central",
@@ -447,7 +429,7 @@
     "reservation_required": false,
     "genre": null,
     "note": null,
-    "instructor_id": "i4182"
+    "instructor_id": "i4122"
   },
   {
     "gym_id": "central",
@@ -465,7 +447,7 @@
     "reservation_required": false,
     "genre": null,
     "note": null,
-    "instructor_id": "i4181"
+    "instructor_id": "i4121"
   },
   {
     "gym_id": "central",
@@ -483,7 +465,7 @@
     "reservation_required": false,
     "genre": null,
     "note": null,
-    "instructor_id": "i4185"
+    "instructor_id": "i4125"
   },
   {
     "gym_id": "central",
@@ -519,7 +501,7 @@
     "reservation_required": false,
     "genre": null,
     "note": null,
-    "instructor_id": "i4180"
+    "instructor_id": "i4120"
   },
   {
     "gym_id": "central",
@@ -537,7 +519,7 @@
     "reservation_required": false,
     "genre": "有料",
     "note": "中級",
-    "instructor_id": "i4178"
+    "instructor_id": "i4118"
   },
   {
     "gym_id": "central",
@@ -555,7 +537,7 @@
     "reservation_required": false,
     "genre": "有料",
     "note": "初中級",
-    "instructor_id": "i4186"
+    "instructor_id": "i4126"
   },
   {
     "gym_id": "central",
@@ -573,7 +555,7 @@
     "reservation_required": false,
     "genre": null,
     "note": null,
-    "instructor_id": "i4187"
+    "instructor_id": "i4127"
   },
   {
     "gym_id": "central",
@@ -608,7 +590,7 @@
     "studio": "ジム",
     "reservation_required": false,
     "genre": null,
-    "note": "ｼﾞﾑｽﾓ",
+    "note": "ジムスモ",
     "instructor_id": null
   },
   {
@@ -644,7 +626,7 @@
     "studio": "ジム",
     "reservation_required": false,
     "genre": null,
-    "note": "ｼﾞﾑｽﾓ",
+    "note": "ジムスモ",
     "instructor_id": null
   },
   {
@@ -663,7 +645,7 @@
     "reservation_required": false,
     "genre": null,
     "note": null,
-    "instructor_id": "i4180"
+    "instructor_id": "i4120"
   },
   {
     "gym_id": "central",
@@ -680,7 +662,7 @@
     "studio": "ジム",
     "reservation_required": false,
     "genre": null,
-    "note": "ｼﾞﾑｽﾓ",
+    "note": "ジムスモ",
     "instructor_id": null
   },
   {
@@ -698,7 +680,7 @@
     "studio": "ジム",
     "reservation_required": false,
     "genre": null,
-    "note": "ｼﾞﾑｽﾓ",
+    "note": "ジムスモ",
     "instructor_id": null
   },
   {
@@ -717,7 +699,7 @@
     "reservation_required": false,
     "genre": null,
     "note": null,
-    "instructor_id": "i4179"
+    "instructor_id": "i4119"
   },
   {
     "gym_id": "central",
@@ -751,9 +733,9 @@
     "instructor": "水口",
     "studio": null,
     "reservation_required": true,
-    "genre": null,
+    "genre": "有料",
     "note": null,
-    "instructor_id": "i4178"
+    "instructor_id": "i4118"
   },
   {
     "gym_id": "central",
@@ -771,7 +753,7 @@
     "reservation_required": false,
     "genre": null,
     "note": null,
-    "instructor_id": "i4182"
+    "instructor_id": "i4122"
   },
   {
     "gym_id": "central",
@@ -789,7 +771,7 @@
     "reservation_required": false,
     "genre": null,
     "note": null,
-    "instructor_id": "i4188"
+    "instructor_id": "i4128"
   },
   {
     "gym_id": "central",
@@ -824,7 +806,7 @@
     "studio": "ジム",
     "reservation_required": false,
     "genre": null,
-    "note": "ｼﾞﾑｽﾓ",
+    "note": "ジムスモ",
     "instructor_id": null
   },
   {
@@ -861,7 +843,7 @@
     "reservation_required": false,
     "genre": null,
     "note": null,
-    "instructor_id": "i4189"
+    "instructor_id": "i4129"
   },
   {
     "gym_id": "central",
@@ -879,25 +861,7 @@
     "reservation_required": false,
     "genre": null,
     "note": null,
-    "instructor_id": "i4183"
-  },
-  {
-    "gym_id": "central",
-    "store_id": "kanazawa",
-    "store": "セントラルフィットネスクラブ 金沢",
-    "region": "中部・北陸",
-    "prefecture": "石川県",
-    "day": "日",
-    "start": "12:50",
-    "end": "13:20",
-    "class_name": "エアサイクルフィットネス/リズムライド",
-    "category": "JAZZ DANCE",
-    "instructor": null,
-    "studio": "No.2スタジオ",
-    "reservation_required": false,
-    "genre": null,
-    "note": "CSLive",
-    "instructor_id": null
+    "instructor_id": "i4123"
   },
   {
     "gym_id": "central",
@@ -915,7 +879,25 @@
     "reservation_required": false,
     "genre": "有料",
     "note": "上級",
-    "instructor_id": "i4186"
+    "instructor_id": "i4126"
+  },
+  {
+    "gym_id": "central",
+    "store_id": "kanazawa",
+    "store": "セントラルフィットネスクラブ 金沢",
+    "region": "中部・北陸",
+    "prefecture": "石川県",
+    "day": "土",
+    "start": "13:05",
+    "end": "13:45",
+    "class_name": "ダンスファン",
+    "category": "JAZZ DANCE",
+    "instructor": "土橋",
+    "studio": "No.1スタジオ",
+    "reservation_required": false,
+    "genre": null,
+    "note": null,
+    "instructor_id": "i4124"
   },
   {
     "gym_id": "central",
@@ -933,25 +915,7 @@
     "reservation_required": false,
     "genre": null,
     "note": null,
-    "instructor_id": "i4190"
-  },
-  {
-    "gym_id": "central",
-    "store_id": "kanazawa",
-    "store": "セントラルフィットネスクラブ 金沢",
-    "region": "中部・北陸",
-    "prefecture": "石川県",
-    "day": "土",
-    "start": "13:10",
-    "end": "13:50",
-    "class_name": "ダンスファン",
-    "category": "JAZZ DANCE",
-    "instructor": "土橋",
-    "studio": "No.1スタジオ",
-    "reservation_required": false,
-    "genre": null,
-    "note": null,
-    "instructor_id": "i4184"
+    "instructor_id": "i4130"
   },
   {
     "gym_id": "central",
@@ -969,7 +933,7 @@
     "reservation_required": false,
     "genre": "有料",
     "note": "初中級",
-    "instructor_id": "i4186"
+    "instructor_id": "i4126"
   },
   {
     "gym_id": "central",
@@ -1000,12 +964,12 @@
     "end": "14:00",
     "class_name": "コンビネーションエアロ",
     "category": "AEROBICS",
-    "instructor": "北市",
+    "instructor": "下杉",
     "studio": "No.1スタジオ",
     "reservation_required": false,
     "genre": null,
     "note": null,
-    "instructor_id": "i4191"
+    "instructor_id": "i4131"
   },
   {
     "gym_id": "central",
@@ -1023,7 +987,7 @@
     "reservation_required": false,
     "genre": "有料",
     "note": "上級",
-    "instructor_id": "i4192"
+    "instructor_id": "i4132"
   },
   {
     "gym_id": "central",
@@ -1058,7 +1022,7 @@
     "studio": "ジム",
     "reservation_required": false,
     "genre": null,
-    "note": "ｼﾞﾑｽﾓ",
+    "note": "ジムスモ",
     "instructor_id": null
   },
   {
@@ -1077,25 +1041,7 @@
     "reservation_required": false,
     "genre": null,
     "note": null,
-    "instructor_id": "i4183"
-  },
-  {
-    "gym_id": "central",
-    "store_id": "kanazawa",
-    "store": "セントラルフィットネスクラブ 金沢",
-    "region": "中部・北陸",
-    "prefecture": "石川県",
-    "day": "日",
-    "start": "13:30",
-    "end": "14:10",
-    "class_name": "エアサイクルフィットネス/パワーライド",
-    "category": "CYCLING",
-    "instructor": "田口",
-    "studio": "No.2スタジオ",
-    "reservation_required": false,
-    "genre": null,
-    "note": null,
-    "instructor_id": "i4193"
+    "instructor_id": "i4123"
   },
   {
     "gym_id": "central",
@@ -1130,7 +1076,7 @@
     "studio": "ジム",
     "reservation_required": false,
     "genre": null,
-    "note": "ｼﾞﾑｽﾓ",
+    "note": "ジムスモ",
     "instructor_id": null
   },
   {
@@ -1142,14 +1088,14 @@
     "day": "土",
     "start": "13:50",
     "end": "14:30",
-    "class_name": "エアサイクルフィットネス/リズムライド",
-    "category": "JAZZ DANCE",
-    "instructor": "竹林",
+    "class_name": "エアサイクルフィットネス/パワーライド",
+    "category": "CYCLING",
+    "instructor": "田口",
     "studio": "No.2スタジオ",
     "reservation_required": false,
     "genre": null,
     "note": null,
-    "instructor_id": "i4194"
+    "instructor_id": "i4133"
   },
   {
     "gym_id": "central",
@@ -1167,7 +1113,25 @@
     "reservation_required": false,
     "genre": null,
     "note": null,
-    "instructor_id": "i4184"
+    "instructor_id": "i4124"
+  },
+  {
+    "gym_id": "central",
+    "store_id": "kanazawa",
+    "store": "セントラルフィットネスクラブ 金沢",
+    "region": "中部・北陸",
+    "prefecture": "石川県",
+    "day": "土",
+    "start": "13:55",
+    "end": "14:35",
+    "class_name": "カラダデトックス",
+    "category": "STRETCH & RELAX",
+    "instructor": "齋藤",
+    "studio": "No.1スタジオ",
+    "reservation_required": false,
+    "genre": null,
+    "note": null,
+    "instructor_id": "i4132"
   },
   {
     "gym_id": "central",
@@ -1185,25 +1149,7 @@
     "reservation_required": false,
     "genre": "有料",
     "note": "中上級",
-    "instructor_id": "i4186"
-  },
-  {
-    "gym_id": "central",
-    "store_id": "kanazawa",
-    "store": "セントラルフィットネスクラブ 金沢",
-    "region": "中部・北陸",
-    "prefecture": "石川県",
-    "day": "日",
-    "start": "14:00",
-    "end": "14:30",
-    "class_name": "アクアダンス",
-    "category": "JAZZ DANCE",
-    "instructor": "日佐古田",
-    "studio": null,
-    "reservation_required": false,
-    "genre": null,
-    "note": null,
-    "instructor_id": "i4195"
+    "instructor_id": "i4126"
   },
   {
     "gym_id": "central",
@@ -1221,7 +1167,7 @@
     "reservation_required": false,
     "genre": null,
     "note": "R / *ｸﾗﾌﾞ限定",
-    "instructor_id": "i4196"
+    "instructor_id": "i4134"
   },
   {
     "gym_id": "central",
@@ -1239,7 +1185,7 @@
     "reservation_required": false,
     "genre": null,
     "note": "R / *ｸﾗﾌﾞ限定",
-    "instructor_id": "i4197"
+    "instructor_id": "i4135"
   },
   {
     "gym_id": "central",
@@ -1257,25 +1203,7 @@
     "reservation_required": false,
     "genre": null,
     "note": null,
-    "instructor_id": "i4198"
-  },
-  {
-    "gym_id": "central",
-    "store_id": "kanazawa",
-    "store": "セントラルフィットネスクラブ 金沢",
-    "region": "中部・北陸",
-    "prefecture": "石川県",
-    "day": "土",
-    "start": "14:00",
-    "end": "14:40",
-    "class_name": "カラダデトックス",
-    "category": "STRETCH & RELAX",
-    "instructor": "齋藤",
-    "studio": "No.1スタジオ",
-    "reservation_required": false,
-    "genre": null,
-    "note": null,
-    "instructor_id": "i4192"
+    "instructor_id": "i4136"
   },
   {
     "gym_id": "central",
@@ -1301,35 +1229,17 @@
     "store": "セントラルフィットネスクラブ 金沢",
     "region": "中部・北陸",
     "prefecture": "石川県",
-    "day": "木",
-    "start": "14:10",
-    "end": "14:40",
-    "class_name": "スキンダイビング",
-    "category": "SWIMMING",
-    "instructor": "直江",
-    "studio": null,
-    "reservation_required": false,
-    "genre": null,
-    "note": null,
-    "instructor_id": "i4186"
-  },
-  {
-    "gym_id": "central",
-    "store_id": "kanazawa",
-    "store": "セントラルフィットネスクラブ 金沢",
-    "region": "中部・北陸",
-    "prefecture": "石川県",
     "day": "火",
     "start": "14:20",
-    "end": "15:00",
-    "class_name": "エアサイクルフィットネス/リズムライド",
+    "end": "14:50",
+    "class_name": "エアサイクルフィットネス リズムライド",
     "category": "JAZZ DANCE",
-    "instructor": "竹林",
+    "instructor": null,
     "studio": "No.2スタジオ",
     "reservation_required": false,
     "genre": null,
-    "note": null,
-    "instructor_id": "i4194"
+    "note": "CSLive",
+    "instructor_id": null
   },
   {
     "gym_id": "central",
@@ -1347,7 +1257,7 @@
     "reservation_required": false,
     "genre": null,
     "note": null,
-    "instructor_id": "i4193"
+    "instructor_id": "i4133"
   },
   {
     "gym_id": "central",
@@ -1383,7 +1293,7 @@
     "reservation_required": false,
     "genre": null,
     "note": null,
-    "instructor_id": "i4184"
+    "instructor_id": "i4124"
   },
   {
     "gym_id": "central",
@@ -1401,7 +1311,7 @@
     "reservation_required": false,
     "genre": null,
     "note": null,
-    "instructor_id": "i4189"
+    "instructor_id": "i4129"
   },
   {
     "gym_id": "central",
@@ -1419,7 +1329,7 @@
     "reservation_required": false,
     "genre": null,
     "note": null,
-    "instructor_id": "i4184"
+    "instructor_id": "i4124"
   },
   {
     "gym_id": "central",
@@ -1437,7 +1347,7 @@
     "reservation_required": false,
     "genre": null,
     "note": null,
-    "instructor_id": "i4186"
+    "instructor_id": "i4126"
   },
   {
     "gym_id": "central",
@@ -1455,7 +1365,25 @@
     "reservation_required": false,
     "genre": null,
     "note": null,
-    "instructor_id": "i4192"
+    "instructor_id": "i4132"
+  },
+  {
+    "gym_id": "central",
+    "store_id": "kanazawa",
+    "store": "セントラルフィットネスクラブ 金沢",
+    "region": "中部・北陸",
+    "prefecture": "石川県",
+    "day": "土",
+    "start": "14:45",
+    "end": "15:15",
+    "class_name": "エアサイクルフィットネス リズムライド",
+    "category": "JAZZ DANCE",
+    "instructor": null,
+    "studio": "No.2スタジオ",
+    "reservation_required": false,
+    "genre": null,
+    "note": "CSLive",
+    "instructor_id": null
   },
   {
     "gym_id": "central",
@@ -1486,12 +1414,12 @@
     "end": "15:30",
     "class_name": "シェイプパンプ",
     "category": "STRENGTH & CORE",
-    "instructor": null,
+    "instructor": "中村",
     "studio": "No.1スタジオ",
     "reservation_required": false,
     "genre": null,
-    "note": "CSLive",
-    "instructor_id": null
+    "note": null,
+    "instructor_id": "i446"
   },
   {
     "gym_id": "central",
@@ -1509,7 +1437,7 @@
     "reservation_required": false,
     "genre": null,
     "note": null,
-    "instructor_id": "i4193"
+    "instructor_id": "i4133"
   },
   {
     "gym_id": "central",
@@ -1527,7 +1455,7 @@
     "reservation_required": false,
     "genre": null,
     "note": null,
-    "instructor_id": "i4199"
+    "instructor_id": "i4137"
   },
   {
     "gym_id": "central",
@@ -1563,7 +1491,7 @@
     "reservation_required": false,
     "genre": null,
     "note": "R / *ｸﾗﾌﾞ限定",
-    "instructor_id": "i4186"
+    "instructor_id": "i4126"
   },
   {
     "gym_id": "central",
@@ -1581,7 +1509,7 @@
     "reservation_required": false,
     "genre": null,
     "note": null,
-    "instructor_id": "i4187"
+    "instructor_id": "i4127"
   },
   {
     "gym_id": "central",
@@ -1599,7 +1527,7 @@
     "reservation_required": false,
     "genre": null,
     "note": "R / *ｸﾗﾌﾞ限定",
-    "instructor_id": "i4186"
+    "instructor_id": "i4126"
   },
   {
     "gym_id": "central",
@@ -1617,25 +1545,7 @@
     "reservation_required": false,
     "genre": null,
     "note": null,
-    "instructor_id": "i4183"
-  },
-  {
-    "gym_id": "central",
-    "store_id": "kanazawa",
-    "store": "セントラルフィットネスクラブ 金沢",
-    "region": "中部・北陸",
-    "prefecture": "石川県",
-    "day": "日",
-    "start": "15:30",
-    "end": "15:40",
-    "class_name": "お腹引き締め",
-    "category": "STRENGTH & CORE",
-    "instructor": null,
-    "studio": "ジム",
-    "reservation_required": false,
-    "genre": null,
-    "note": "ｼﾞﾑｽﾓ",
-    "instructor_id": null
+    "instructor_id": "i4123"
   },
   {
     "gym_id": "central",
@@ -1653,7 +1563,7 @@
     "reservation_required": false,
     "genre": null,
     "note": null,
-    "instructor_id": "i4190"
+    "instructor_id": "i4130"
   },
   {
     "gym_id": "central",
@@ -1671,7 +1581,7 @@
     "reservation_required": false,
     "genre": null,
     "note": null,
-    "instructor_id": "i4183"
+    "instructor_id": "i4123"
   },
   {
     "gym_id": "central",
@@ -1689,7 +1599,7 @@
     "reservation_required": false,
     "genre": null,
     "note": null,
-    "instructor_id": "i4192"
+    "instructor_id": "i4132"
   },
   {
     "gym_id": "central",
@@ -1716,24 +1626,6 @@
     "region": "中部・北陸",
     "prefecture": "石川県",
     "day": "土",
-    "start": "17:30",
-    "end": "18:30",
-    "class_name": "太極拳スクール",
-    "category": "KUNG FU",
-    "instructor": "砂原",
-    "studio": "No.2スタジオ",
-    "reservation_required": false,
-    "genre": "有料",
-    "note": null,
-    "instructor_id": "i4200"
-  },
-  {
-    "gym_id": "central",
-    "store_id": "kanazawa",
-    "store": "セントラルフィットネスクラブ 金沢",
-    "region": "中部・北陸",
-    "prefecture": "石川県",
-    "day": "土",
     "start": "18:30",
     "end": "19:10",
     "class_name": "コンビネーションエアロ",
@@ -1743,25 +1635,7 @@
     "reservation_required": false,
     "genre": null,
     "note": null,
-    "instructor_id": "i4190"
-  },
-  {
-    "gym_id": "central",
-    "store_id": "kanazawa",
-    "store": "セントラルフィットネスクラブ 金沢",
-    "region": "中部・北陸",
-    "prefecture": "石川県",
-    "day": "火",
-    "start": "18:45",
-    "end": "19:15",
-    "class_name": "エアサイクルフィットネス/リズムライド",
-    "category": "JAZZ DANCE",
-    "instructor": null,
-    "studio": "No.2スタジオ",
-    "reservation_required": false,
-    "genre": null,
-    "note": "CSLive",
-    "instructor_id": null
+    "instructor_id": "i4130"
   },
   {
     "gym_id": "central",
@@ -1797,25 +1671,7 @@
     "reservation_required": false,
     "genre": "有料",
     "note": "中上級",
-    "instructor_id": "i4186"
-  },
-  {
-    "gym_id": "central",
-    "store_id": "kanazawa",
-    "store": "セントラルフィットネスクラブ 金沢",
-    "region": "中部・北陸",
-    "prefecture": "石川県",
-    "day": "火",
-    "start": "19:00",
-    "end": "19:20",
-    "class_name": "ボディメイクトレーニング",
-    "category": "STRENGTH & CORE",
-    "instructor": "猪田",
-    "studio": "No.1スタジオ",
-    "reservation_required": false,
-    "genre": null,
-    "note": null,
-    "instructor_id": "i4182"
+    "instructor_id": "i4126"
   },
   {
     "gym_id": "central",
@@ -1833,7 +1689,25 @@
     "reservation_required": false,
     "genre": "有料",
     "note": "初中級",
-    "instructor_id": "i4186"
+    "instructor_id": "i4126"
+  },
+  {
+    "gym_id": "central",
+    "store_id": "kanazawa",
+    "store": "セントラルフィットネスクラブ 金沢",
+    "region": "中部・北陸",
+    "prefecture": "石川県",
+    "day": "火",
+    "start": "19:00",
+    "end": "19:20",
+    "class_name": "ボディメイクトレーニング",
+    "category": "STRENGTH & CORE",
+    "instructor": "猪田",
+    "studio": "No.1スタジオ",
+    "reservation_required": false,
+    "genre": null,
+    "note": null,
+    "instructor_id": "i4122"
   },
   {
     "gym_id": "central",
@@ -1851,7 +1725,7 @@
     "reservation_required": false,
     "genre": null,
     "note": null,
-    "instructor_id": "i4193"
+    "instructor_id": "i4133"
   },
   {
     "gym_id": "central",
@@ -1869,7 +1743,7 @@
     "reservation_required": false,
     "genre": null,
     "note": null,
-    "instructor_id": "i4183"
+    "instructor_id": "i4123"
   },
   {
     "gym_id": "central",
@@ -1887,25 +1761,7 @@
     "reservation_required": false,
     "genre": null,
     "note": null,
-    "instructor_id": "i4185"
-  },
-  {
-    "gym_id": "central",
-    "store_id": "kanazawa",
-    "store": "セントラルフィットネスクラブ 金沢",
-    "region": "中部・北陸",
-    "prefecture": "石川県",
-    "day": "木",
-    "start": "19:30",
-    "end": "20:10",
-    "class_name": "エアサイクルフィットネス/パワーライド",
-    "category": "CYCLING",
-    "instructor": null,
-    "studio": "No.2スタジオ",
-    "reservation_required": false,
-    "genre": null,
-    "note": "CSLive",
-    "instructor_id": null
+    "instructor_id": "i4125"
   },
   {
     "gym_id": "central",
@@ -1923,7 +1779,7 @@
     "reservation_required": false,
     "genre": null,
     "note": null,
-    "instructor_id": "i4182"
+    "instructor_id": "i4122"
   },
   {
     "gym_id": "central",
@@ -1933,15 +1789,15 @@
     "prefecture": "石川県",
     "day": "月",
     "start": "19:40",
-    "end": "20:20",
-    "class_name": "エアサイクルフィットネス/リズムライド",
+    "end": "20:10",
+    "class_name": "エアサイクルフィットネス リズムライド",
     "category": "JAZZ DANCE",
-    "instructor": "竹林",
+    "instructor": null,
     "studio": "No.2スタジオ",
     "reservation_required": false,
     "genre": null,
-    "note": null,
-    "instructor_id": "i4194"
+    "note": "CSLive",
+    "instructor_id": null
   },
   {
     "gym_id": "central",
@@ -1967,10 +1823,10 @@
     "store": "セントラルフィットネスクラブ 金沢",
     "region": "中部・北陸",
     "prefecture": "石川県",
-    "day": "金",
-    "start": "20:00",
-    "end": "20:40",
-    "class_name": "エアサイクルフィットネス/パワーライド",
+    "day": "木",
+    "start": "19:50",
+    "end": "20:30",
+    "class_name": "エアサイクルフィットネス パワーライド",
     "category": "CYCLING",
     "instructor": null,
     "studio": "No.2スタジオ",
@@ -1995,25 +1851,7 @@
     "reservation_required": false,
     "genre": "有料",
     "note": "上級",
-    "instructor_id": "i4186"
-  },
-  {
-    "gym_id": "central",
-    "store_id": "kanazawa",
-    "store": "セントラルフィットネスクラブ 金沢",
-    "region": "中部・北陸",
-    "prefecture": "石川県",
-    "day": "月",
-    "start": "20:10",
-    "end": "20:40",
-    "class_name": "アクアダンス",
-    "category": "JAZZ DANCE",
-    "instructor": "佐古田",
-    "studio": null,
-    "reservation_required": false,
-    "genre": null,
-    "note": null,
-    "instructor_id": "i4201"
+    "instructor_id": "i4126"
   },
   {
     "gym_id": "central",
@@ -2023,15 +1861,15 @@
     "prefecture": "石川県",
     "day": "金",
     "start": "20:20",
-    "end": "20:50",
-    "class_name": "X−CORE FIGHTING",
+    "end": "21:00",
+    "class_name": "ファイトアタックBEAT",
     "category": "MARTIAL ARTS",
-    "instructor": null,
+    "instructor": "奥田",
     "studio": "No.1スタジオ",
     "reservation_required": false,
     "genre": null,
-    "note": "CSLive",
-    "instructor_id": null
+    "note": null,
+    "instructor_id": "i4138"
   },
   {
     "gym_id": "central",
@@ -2062,12 +1900,12 @@
     "end": "21:10",
     "class_name": "シェイプパンプ",
     "category": "STRENGTH & CORE",
-    "instructor": null,
+    "instructor": "中村",
     "studio": "No.1スタジオ",
     "reservation_required": false,
     "genre": null,
-    "note": "CSLive",
-    "instructor_id": null
+    "note": null,
+    "instructor_id": "i446"
   },
   {
     "gym_id": "central",
@@ -2085,6 +1923,6 @@
     "reservation_required": false,
     "genre": null,
     "note": null,
-    "instructor_id": "i4182"
+    "instructor_id": "i4122"
   }
 ]

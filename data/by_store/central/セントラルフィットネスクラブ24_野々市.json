@@ -51,7 +51,7 @@
     "reservation_required": false,
     "genre": null,
     "note": null,
-    "instructor_id": "i4179"
+    "instructor_id": "i4119"
   },
   {
     "gym_id": "central",
@@ -87,7 +87,7 @@
     "reservation_required": false,
     "genre": null,
     "note": null,
-    "instructor_id": "i4732"
+    "instructor_id": "i4698"
   },
   {
     "gym_id": "central",
@@ -98,14 +98,14 @@
     "day": "火",
     "start": "10:45",
     "end": "11:15",
-    "class_name": "アクアビクス",
-    "category": "AQUA",
+    "class_name": "アクアダンス",
+    "category": "JAZZ DANCE",
     "instructor": "能瀬",
     "studio": null,
     "reservation_required": false,
     "genre": null,
     "note": null,
-    "instructor_id": "i4733"
+    "instructor_id": "i4699"
   },
   {
     "gym_id": "central",
@@ -159,7 +159,7 @@
     "reservation_required": false,
     "genre": null,
     "note": null,
-    "instructor_id": "i4734"
+    "instructor_id": "i4700"
   },
   {
     "gym_id": "central",
@@ -177,7 +177,7 @@
     "reservation_required": false,
     "genre": null,
     "note": null,
-    "instructor_id": "i4735"
+    "instructor_id": "i4701"
   },
   {
     "gym_id": "central",
@@ -224,14 +224,14 @@
     "day": "水",
     "start": "11:10",
     "end": "11:40",
-    "class_name": "アクアウォーク&ジョグ",
+    "class_name": "アクアウォーク&トレーニング",
     "category": "AQUA",
     "instructor": "能瀬",
     "studio": null,
     "reservation_required": false,
     "genre": null,
     "note": null,
-    "instructor_id": "i4733"
+    "instructor_id": "i4699"
   },
   {
     "gym_id": "central",
@@ -242,14 +242,14 @@
     "day": "金",
     "start": "11:10",
     "end": "11:30",
-    "class_name": "メディカルF/骨盤底筋群トレーニング",
+    "class_name": "メディカルフィットネス/骨盤底筋群トレーニング",
     "category": "STRENGTH & CORE",
     "instructor": "能瀬",
     "studio": "第１スタジオ",
     "reservation_required": false,
     "genre": null,
     "note": null,
-    "instructor_id": "i4733"
+    "instructor_id": "i4699"
   },
   {
     "gym_id": "central",
@@ -267,7 +267,7 @@
     "reservation_required": false,
     "genre": null,
     "note": null,
-    "instructor_id": "i4179"
+    "instructor_id": "i4119"
   },
   {
     "gym_id": "central",
@@ -285,7 +285,7 @@
     "reservation_required": false,
     "genre": null,
     "note": null,
-    "instructor_id": "i4732"
+    "instructor_id": "i4698"
   },
   {
     "gym_id": "central",
@@ -303,7 +303,7 @@
     "reservation_required": false,
     "genre": null,
     "note": null,
-    "instructor_id": "i4732"
+    "instructor_id": "i4698"
   },
   {
     "gym_id": "central",
@@ -314,7 +314,7 @@
     "day": "金",
     "start": "11:50",
     "end": "12:20",
-    "class_name": "ビューティプロジェクト/KUBIRE",
+    "class_name": "ビューティプロジェクト/HIP",
     "category": "OTHER",
     "instructor": null,
     "studio": "サブスタジオ",
@@ -322,42 +322,6 @@
     "genre": null,
     "note": "CSLive",
     "instructor_id": null
-  },
-  {
-    "gym_id": "central",
-    "store_id": "nonoichi",
-    "store": "セントラルフィットネスクラブ24 野々市",
-    "region": "中部・北陸",
-    "prefecture": "石川県",
-    "day": "土",
-    "start": "11:50",
-    "end": "12:20",
-    "class_name": "X-CORE DANCING",
-    "category": "STRENGTH & CORE",
-    "instructor": null,
-    "studio": "サブスタジオ",
-    "reservation_required": false,
-    "genre": null,
-    "note": "CSLive",
-    "instructor_id": null
-  },
-  {
-    "gym_id": "central",
-    "store_id": "nonoichi",
-    "store": "セントラルフィットネスクラブ24 野々市",
-    "region": "中部・北陸",
-    "prefecture": "石川県",
-    "day": "土",
-    "start": "11:50",
-    "end": "12:20",
-    "class_name": "アクアウォーク&ジョグ",
-    "category": "AQUA",
-    "instructor": "北田",
-    "studio": null,
-    "reservation_required": false,
-    "genre": null,
-    "note": null,
-    "instructor_id": "i4736"
   },
   {
     "gym_id": "central",
@@ -375,7 +339,7 @@
     "reservation_required": false,
     "genre": null,
     "note": null,
-    "instructor_id": "i4734"
+    "instructor_id": "i4700"
   },
   {
     "gym_id": "central",
@@ -393,7 +357,7 @@
     "reservation_required": false,
     "genre": null,
     "note": null,
-    "instructor_id": "i4735"
+    "instructor_id": "i4701"
   },
   {
     "gym_id": "central",
@@ -422,32 +386,14 @@
     "day": "水",
     "start": "12:05",
     "end": "12:45",
-    "class_name": "Lati",
-    "category": "LATIN",
+    "class_name": "Pilates Shape",
+    "category": "PILATES",
     "instructor": null,
     "studio": "サブスタジオ",
     "reservation_required": false,
     "genre": null,
     "note": "CSLive",
     "instructor_id": null
-  },
-  {
-    "gym_id": "central",
-    "store_id": "nonoichi",
-    "store": "セントラルフィットネスクラブ24 野々市",
-    "region": "中部・北陸",
-    "prefecture": "石川県",
-    "day": "水",
-    "start": "12:05",
-    "end": "12:25",
-    "class_name": "エアーサイクルフィットネス/ジムライド",
-    "category": "CYCLING",
-    "instructor": "佐藤",
-    "studio": "第１スタジオ",
-    "reservation_required": false,
-    "genre": null,
-    "note": null,
-    "instructor_id": "i1452"
   },
   {
     "gym_id": "central",
@@ -473,6 +419,24 @@
     "store": "セントラルフィットネスクラブ24 野々市",
     "region": "中部・北陸",
     "prefecture": "石川県",
+    "day": "水",
+    "start": "12:10",
+    "end": "12:40",
+    "class_name": "エアサイクルフィットネス リズムライド",
+    "category": "JAZZ DANCE",
+    "instructor": null,
+    "studio": "第１スタジオ",
+    "reservation_required": false,
+    "genre": null,
+    "note": "CSLive",
+    "instructor_id": null
+  },
+  {
+    "gym_id": "central",
+    "store_id": "nonoichi",
+    "store": "セントラルフィットネスクラブ24 野々市",
+    "region": "中部・北陸",
+    "prefecture": "石川県",
     "day": "火",
     "start": "12:30",
     "end": "12:50",
@@ -483,7 +447,7 @@
     "reservation_required": false,
     "genre": null,
     "note": null,
-    "instructor_id": "i4737"
+    "instructor_id": "i4702"
   },
   {
     "gym_id": "central",
@@ -496,48 +460,12 @@
     "end": "12:50",
     "class_name": "かんたんストレッチ",
     "category": "STRETCH & RELAX",
-    "instructor": "佐藤",
-    "studio": "サブスタジオ",
-    "reservation_required": false,
-    "genre": null,
-    "note": "ｼﾞﾑｽﾓ",
-    "instructor_id": "i1452"
-  },
-  {
-    "gym_id": "central",
-    "store_id": "nonoichi",
-    "store": "セントラルフィットネスクラブ24 野々市",
-    "region": "中部・北陸",
-    "prefecture": "石川県",
-    "day": "土",
-    "start": "12:30",
-    "end": "12:45",
-    "class_name": "かんたんストレッチ",
-    "category": "STRETCH & RELAX",
     "instructor": "山田",
     "studio": "サブスタジオ",
     "reservation_required": false,
     "genre": null,
-    "note": "ｼﾞﾑｽﾓ",
+    "note": "ジムスモ",
     "instructor_id": "i416"
-  },
-  {
-    "gym_id": "central",
-    "store_id": "nonoichi",
-    "store": "セントラルフィットネスクラブ24 野々市",
-    "region": "中部・北陸",
-    "prefecture": "石川県",
-    "day": "水",
-    "start": "12:35",
-    "end": "12:50",
-    "class_name": "かんたん筋トレ",
-    "category": "STRENGTH & CORE",
-    "instructor": "佐藤",
-    "studio": "第１スタジオ",
-    "reservation_required": false,
-    "genre": null,
-    "note": "ｼﾞﾑｽﾓ",
-    "instructor_id": "i1452"
   },
   {
     "gym_id": "central",
@@ -571,9 +499,9 @@
     "instructor": "高木",
     "studio": "第１スタジオ",
     "reservation_required": false,
-    "genre": null,
+    "genre": "有料",
     "note": null,
-    "instructor_id": "i4738"
+    "instructor_id": "i4703"
   },
   {
     "gym_id": "central",
@@ -609,7 +537,43 @@
     "reservation_required": false,
     "genre": null,
     "note": null,
-    "instructor_id": "i4739"
+    "instructor_id": "i4704"
+  },
+  {
+    "gym_id": "central",
+    "store_id": "nonoichi",
+    "store": "セントラルフィットネスクラブ24 野々市",
+    "region": "中部・北陸",
+    "prefecture": "石川県",
+    "day": "土",
+    "start": "12:50",
+    "end": "13:20",
+    "class_name": "アクアウォーク&ジョグ",
+    "category": "AQUA",
+    "instructor": null,
+    "studio": null,
+    "reservation_required": false,
+    "genre": null,
+    "note": null,
+    "instructor_id": null
+  },
+  {
+    "gym_id": "central",
+    "store_id": "nonoichi",
+    "store": "セントラルフィットネスクラブ24 野々市",
+    "region": "中部・北陸",
+    "prefecture": "石川県",
+    "day": "土",
+    "start": "12:50",
+    "end": "13:30",
+    "class_name": "ワークアウトヨガ",
+    "category": "YOGA",
+    "instructor": "吉倉",
+    "studio": "サブスタジオ",
+    "reservation_required": false,
+    "genre": null,
+    "note": null,
+    "instructor_id": "i4698"
   },
   {
     "gym_id": "central",
@@ -645,7 +609,7 @@
     "reservation_required": false,
     "genre": null,
     "note": null,
-    "instructor_id": "i4190"
+    "instructor_id": "i4130"
   },
   {
     "gym_id": "central",
@@ -662,26 +626,8 @@
     "studio": "サブスタジオ",
     "reservation_required": false,
     "genre": null,
-    "note": "ｼﾞﾑｽﾓ",
+    "note": "ジムスモ",
     "instructor_id": "i416"
-  },
-  {
-    "gym_id": "central",
-    "store_id": "nonoichi",
-    "store": "セントラルフィットネスクラブ24 野々市",
-    "region": "中部・北陸",
-    "prefecture": "石川県",
-    "day": "土",
-    "start": "13:00",
-    "end": "13:40",
-    "class_name": "ワークアウトヨガ",
-    "category": "YOGA",
-    "instructor": "吉倉",
-    "studio": "サブスタジオ",
-    "reservation_required": false,
-    "genre": null,
-    "note": null,
-    "instructor_id": "i4732"
   },
   {
     "gym_id": "central",
@@ -710,14 +656,14 @@
     "day": "土",
     "start": "13:00",
     "end": "13:40",
-    "class_name": "シェイプパンプ",
-    "category": "STRENGTH & CORE",
-    "instructor": "吉田",
+    "class_name": "オリジナルエアロ",
+    "category": "AEROBICS",
+    "instructor": "大倉",
     "studio": "第１スタジオ",
     "reservation_required": false,
     "genre": null,
     "note": null,
-    "instructor_id": "i4734"
+    "instructor_id": "i4705"
   },
   {
     "gym_id": "central",
@@ -743,6 +689,24 @@
     "store": "セントラルフィットネスクラブ24 野々市",
     "region": "中部・北陸",
     "prefecture": "石川県",
+    "day": "土",
+    "start": "13:40",
+    "end": "13:55",
+    "class_name": "かんたんストレッチ",
+    "category": "STRETCH & RELAX",
+    "instructor": "山田",
+    "studio": "サブスタジオ",
+    "reservation_required": false,
+    "genre": null,
+    "note": "ジムスモ",
+    "instructor_id": "i416"
+  },
+  {
+    "gym_id": "central",
+    "store_id": "nonoichi",
+    "store": "セントラルフィットネスクラブ24 野々市",
+    "region": "中部・北陸",
+    "prefecture": "石川県",
     "day": "日",
     "start": "13:40",
     "end": "14:20",
@@ -761,6 +725,24 @@
     "store": "セントラルフィットネスクラブ24 野々市",
     "region": "中部・北陸",
     "prefecture": "石川県",
+    "day": "土",
+    "start": "13:50",
+    "end": "14:20",
+    "class_name": "中級水泳",
+    "category": "SWIMMING",
+    "instructor": null,
+    "studio": null,
+    "reservation_required": false,
+    "genre": null,
+    "note": null,
+    "instructor_id": null
+  },
+  {
+    "gym_id": "central",
+    "store_id": "nonoichi",
+    "store": "セントラルフィットネスクラブ24 野々市",
+    "region": "中部・北陸",
+    "prefecture": "石川県",
     "day": "水",
     "start": "13:50",
     "end": "14:30",
@@ -771,25 +753,7 @@
     "reservation_required": false,
     "genre": null,
     "note": null,
-    "instructor_id": "i4736"
-  },
-  {
-    "gym_id": "central",
-    "store_id": "nonoichi",
-    "store": "セントラルフィットネスクラブ24 野々市",
-    "region": "中部・北陸",
-    "prefecture": "石川県",
-    "day": "土",
-    "start": "13:50",
-    "end": "14:20",
-    "class_name": "中級水泳",
-    "category": "SWIMMING",
-    "instructor": "長尾",
-    "studio": null,
-    "reservation_required": false,
-    "genre": null,
-    "note": null,
-    "instructor_id": "i4739"
+    "instructor_id": "i4706"
   },
   {
     "gym_id": "central",
@@ -800,31 +764,13 @@
     "day": "火",
     "start": "13:55",
     "end": "14:25",
-    "class_name": "エアサイクルフィットネス/リズムライド",
+    "class_name": "エアサイクルフィットネス リズムライド",
     "category": "JAZZ DANCE",
     "instructor": null,
     "studio": "第１スタジオ",
     "reservation_required": false,
     "genre": null,
     "note": "CSLive",
-    "instructor_id": null
-  },
-  {
-    "gym_id": "central",
-    "store_id": "nonoichi",
-    "store": "セントラルフィットネスクラブ24 野々市",
-    "region": "中部・北陸",
-    "prefecture": "石川県",
-    "day": "土",
-    "start": "13:55",
-    "end": "14:25",
-    "class_name": "ビューティプロジェクト/くびれ",
-    "category": "OTHER",
-    "instructor": null,
-    "studio": "サブスタジオ",
-    "reservation_required": false,
-    "genre": null,
-    "note": null,
     "instructor_id": null
   },
   {
@@ -843,7 +789,7 @@
     "reservation_required": false,
     "genre": null,
     "note": null,
-    "instructor_id": "i4734"
+    "instructor_id": "i4700"
   },
   {
     "gym_id": "central",
@@ -854,14 +800,32 @@
     "day": "土",
     "start": "14:00",
     "end": "14:40",
-    "class_name": "オリジナルエアロ",
-    "category": "AEROBICS",
-    "instructor": "大倉",
+    "class_name": "シェイプパンプ",
+    "category": "STRENGTH & CORE",
+    "instructor": "吉田",
     "studio": "第１スタジオ",
     "reservation_required": false,
     "genre": null,
     "note": null,
-    "instructor_id": "i4740"
+    "instructor_id": "i4700"
+  },
+  {
+    "gym_id": "central",
+    "store_id": "nonoichi",
+    "store": "セントラルフィットネスクラブ24 野々市",
+    "region": "中部・北陸",
+    "prefecture": "石川県",
+    "day": "土",
+    "start": "14:20",
+    "end": "14:50",
+    "class_name": "ビューティプロジェクト/HIP",
+    "category": "OTHER",
+    "instructor": "吉倉",
+    "studio": "サブスタジオ",
+    "reservation_required": false,
+    "genre": null,
+    "note": "CSLive",
+    "instructor_id": "i4698"
   },
   {
     "gym_id": "central",
@@ -879,7 +843,7 @@
     "reservation_required": false,
     "genre": null,
     "note": null,
-    "instructor_id": "i4733"
+    "instructor_id": "i4699"
   },
   {
     "gym_id": "central",
@@ -908,13 +872,13 @@
     "day": "日",
     "start": "15:25",
     "end": "15:45",
-    "class_name": "メディカルフィットネス/糖尿病予防・改善",
-    "category": "OTHER",
+    "class_name": "メディカルフィットネス/ロコモ予防・改善",
+    "category": "WELLNESS",
     "instructor": null,
     "studio": "第１スタジオ",
     "reservation_required": false,
     "genre": null,
-    "note": null,
+    "note": "CSLive",
     "instructor_id": null
   },
   {
@@ -925,9 +889,9 @@
     "prefecture": "石川県",
     "day": "土",
     "start": "15:50",
-    "end": "16:30",
-    "class_name": "ファイトアタックBEAT",
-    "category": "MARTIAL ARTS",
+    "end": "16:20",
+    "class_name": "X-CORE DANCING",
+    "category": "STRENGTH & CORE",
     "instructor": null,
     "studio": "サブスタジオ",
     "reservation_required": false,
@@ -941,17 +905,35 @@
     "store": "セントラルフィットネスクラブ24 野々市",
     "region": "中部・北陸",
     "prefecture": "石川県",
-    "day": "金",
-    "start": "18:50",
-    "end": "19:20",
-    "class_name": "エアサイクルフィットネス/リズムライド",
-    "category": "JAZZ DANCE",
+    "day": "土",
+    "start": "15:55",
+    "end": "16:35",
+    "class_name": "ファイトアタックBEAT",
+    "category": "MARTIAL ARTS",
     "instructor": null,
     "studio": "第１スタジオ",
     "reservation_required": false,
     "genre": null,
     "note": "CSLive",
     "instructor_id": null
+  },
+  {
+    "gym_id": "central",
+    "store_id": "nonoichi",
+    "store": "セントラルフィットネスクラブ24 野々市",
+    "region": "中部・北陸",
+    "prefecture": "石川県",
+    "day": "火",
+    "start": "18:50",
+    "end": "19:30",
+    "class_name": "コンビネーションエアロ",
+    "category": "AEROBICS",
+    "instructor": "山崎",
+    "studio": "第１スタジオ",
+    "reservation_required": false,
+    "genre": null,
+    "note": null,
+    "instructor_id": "i404"
   },
   {
     "gym_id": "central",
@@ -977,35 +959,17 @@
     "store": "セントラルフィットネスクラブ24 野々市",
     "region": "中部・北陸",
     "prefecture": "石川県",
-    "day": "火",
-    "start": "19:00",
-    "end": "19:30",
-    "class_name": "エアロサーキット",
-    "category": "STRENGTH & CORE",
-    "instructor": null,
-    "studio": "第１スタジオ",
-    "reservation_required": false,
-    "genre": null,
-    "note": "CSLive",
-    "instructor_id": null
-  },
-  {
-    "gym_id": "central",
-    "store_id": "nonoichi",
-    "store": "セントラルフィットネスクラブ24 野々市",
-    "region": "中部・北陸",
-    "prefecture": "石川県",
     "day": "木",
     "start": "19:00",
     "end": "19:30",
     "class_name": "EXCITE-BODY",
     "category": "OTHER",
-    "instructor": "佐藤",
+    "instructor": "北田",
     "studio": "サブスタジオ",
     "reservation_required": false,
     "genre": null,
     "note": null,
-    "instructor_id": "i1452"
+    "instructor_id": "i4706"
   },
   {
     "gym_id": "central",
@@ -1023,7 +987,7 @@
     "reservation_required": false,
     "genre": null,
     "note": "R",
-    "instructor_id": "i4180"
+    "instructor_id": "i4120"
   },
   {
     "gym_id": "central",
@@ -1077,7 +1041,7 @@
     "reservation_required": false,
     "genre": null,
     "note": null,
-    "instructor_id": "i4736"
+    "instructor_id": "i4706"
   },
   {
     "gym_id": "central",
@@ -1090,12 +1054,12 @@
     "end": "20:00",
     "class_name": "初級水泳",
     "category": "SWIMMING",
-    "instructor": "佐藤",
+    "instructor": "栗原",
     "studio": null,
     "reservation_required": false,
     "genre": null,
     "note": null,
-    "instructor_id": "i1452"
+    "instructor_id": "i4707"
   },
   {
     "gym_id": "central",
@@ -1111,9 +1075,9 @@
     "instructor": "高木",
     "studio": "第１スタジオ",
     "reservation_required": false,
-    "genre": null,
+    "genre": "有料",
     "note": null,
-    "instructor_id": "i4738"
+    "instructor_id": "i4703"
   },
   {
     "gym_id": "central",
@@ -1142,14 +1106,14 @@
     "day": "水",
     "start": "19:50",
     "end": "20:30",
-    "class_name": "シェイプパンプ40",
+    "class_name": "シェイプパンプ",
     "category": "STRENGTH & CORE",
     "instructor": "長野",
     "studio": "第１スタジオ",
     "reservation_required": false,
     "genre": null,
     "note": null,
-    "instructor_id": "i4737"
+    "instructor_id": "i4702"
   },
   {
     "gym_id": "central",
@@ -1158,8 +1122,8 @@
     "region": "中部・北陸",
     "prefecture": "石川県",
     "day": "木",
-    "start": "19:55",
-    "end": "20:35",
+    "start": "19:50",
+    "end": "20:30",
     "class_name": "エアサイクルフィットネス/リズムライド",
     "category": "JAZZ DANCE",
     "instructor": "長野",
@@ -1167,7 +1131,7 @@
     "reservation_required": true,
     "genre": null,
     "note": null,
-    "instructor_id": "i4737"
+    "instructor_id": "i4702"
   },
   {
     "gym_id": "central",
@@ -1185,7 +1149,7 @@
     "reservation_required": false,
     "genre": null,
     "note": null,
-    "instructor_id": "i4741"
+    "instructor_id": "i4707"
   },
   {
     "gym_id": "central",
@@ -1202,7 +1166,7 @@
     "studio": "サブスタジオ",
     "reservation_required": false,
     "genre": null,
-    "note": null,
+    "note": "CSLive",
     "instructor_id": null
   },
   {
@@ -1221,7 +1185,7 @@
     "reservation_required": false,
     "genre": "有料",
     "note": null,
-    "instructor_id": "i4742"
+    "instructor_id": "i4708"
   },
   {
     "gym_id": "central",
@@ -1275,7 +1239,7 @@
     "reservation_required": false,
     "genre": null,
     "note": null,
-    "instructor_id": "i4190"
+    "instructor_id": "i4130"
   },
   {
     "gym_id": "central",
@@ -1293,7 +1257,25 @@
     "reservation_required": false,
     "genre": null,
     "note": null,
-    "instructor_id": "i4736"
+    "instructor_id": "i4706"
+  },
+  {
+    "gym_id": "central",
+    "store_id": "nonoichi",
+    "store": "セントラルフィットネスクラブ24 野々市",
+    "region": "中部・北陸",
+    "prefecture": "石川県",
+    "day": "木",
+    "start": "20:35",
+    "end": "20:45",
+    "class_name": "ストレッチ",
+    "category": "STRETCH & RELAX",
+    "instructor": "長野",
+    "studio": "第１スタジオ",
+    "reservation_required": false,
+    "genre": null,
+    "note": null,
+    "instructor_id": "i4702"
   },
   {
     "gym_id": "central",
@@ -1304,26 +1286,8 @@
     "day": "水",
     "start": "20:40",
     "end": "21:20",
-    "class_name": "エアサイクルフィットネス/パワーライド",
+    "class_name": "エアサイクルフィットネス パワーライド",
     "category": "CYCLING",
-    "instructor": null,
-    "studio": "第１スタジオ",
-    "reservation_required": false,
-    "genre": null,
-    "note": "CSLive",
-    "instructor_id": null
-  },
-  {
-    "gym_id": "central",
-    "store_id": "nonoichi",
-    "store": "セントラルフィットネスクラブ24 野々市",
-    "region": "中部・北陸",
-    "prefecture": "石川県",
-    "day": "木",
-    "start": "20:50",
-    "end": "21:20",
-    "class_name": "X-CORE TRAINING",
-    "category": "STRENGTH & CORE",
     "instructor": null,
     "studio": "第１スタジオ",
     "reservation_required": false,

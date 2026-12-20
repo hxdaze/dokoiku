@@ -15,7 +15,7 @@
     "reservation_required": false,
     "genre": "有料",
     "note": null,
-    "instructor_id": "i5539"
+    "instructor_id": "i5512"
   },
   {
     "gym_id": "central",
@@ -33,7 +33,7 @@
     "reservation_required": false,
     "genre": "有料",
     "note": null,
-    "instructor_id": "i4910"
+    "instructor_id": "i4881"
   },
   {
     "gym_id": "central",
@@ -51,7 +51,7 @@
     "reservation_required": false,
     "genre": "有料",
     "note": null,
-    "instructor_id": "i2959"
+    "instructor_id": "i2893"
   },
   {
     "gym_id": "central",
@@ -69,7 +69,7 @@
     "reservation_required": false,
     "genre": "有料",
     "note": null,
-    "instructor_id": "i4908"
+    "instructor_id": "i4880"
   },
   {
     "gym_id": "central",
@@ -87,7 +87,7 @@
     "reservation_required": false,
     "genre": "有料",
     "note": null,
-    "instructor_id": "i2959"
+    "instructor_id": "i2893"
   },
   {
     "gym_id": "central",
@@ -105,7 +105,7 @@
     "reservation_required": false,
     "genre": "有料",
     "note": null,
-    "instructor_id": "i5539"
+    "instructor_id": "i5512"
   },
   {
     "gym_id": "central",
@@ -123,7 +123,7 @@
     "reservation_required": false,
     "genre": "有料",
     "note": null,
-    "instructor_id": "i5540"
+    "instructor_id": "i5513"
   },
   {
     "gym_id": "central",
@@ -141,7 +141,7 @@
     "reservation_required": false,
     "genre": "有料",
     "note": null,
-    "instructor_id": "i2959"
+    "instructor_id": "i2893"
   },
   {
     "gym_id": "central",
@@ -152,14 +152,14 @@
     "day": "木",
     "start": "11:10",
     "end": "12:10",
-    "class_name": "HOTファンクショナルピラティス",
+    "class_name": "HOTピラティス",
     "category": "PILATES",
     "instructor": "児島",
     "studio": "スタジオ",
     "reservation_required": false,
     "genre": "有料",
     "note": null,
-    "instructor_id": "i4908"
+    "instructor_id": "i4880"
   },
   {
     "gym_id": "central",
@@ -177,7 +177,7 @@
     "reservation_required": false,
     "genre": "有料",
     "note": null,
-    "instructor_id": "i2959"
+    "instructor_id": "i2893"
   },
   {
     "gym_id": "central",
@@ -188,14 +188,14 @@
     "day": "土",
     "start": "12:00",
     "end": "13:00",
-    "class_name": "HOTフィールピラティス",
+    "class_name": "HOTピラティス",
     "category": "PILATES",
-    "instructor": "小寺山",
+    "instructor": "児島",
     "studio": "スタジオ",
     "reservation_required": false,
     "genre": "有料",
     "note": null,
-    "instructor_id": "i5541"
+    "instructor_id": "i4880"
   },
   {
     "gym_id": "central",
@@ -208,12 +208,12 @@
     "end": "14:15",
     "class_name": "HOTヨガ",
     "category": "HOT YOGA",
-    "instructor": "小寺山",
+    "instructor": "児島",
     "studio": "スタジオ",
     "reservation_required": false,
     "genre": "有料",
     "note": null,
-    "instructor_id": "i5541"
+    "instructor_id": "i4880"
   },
   {
     "gym_id": "central",
@@ -231,7 +231,7 @@
     "reservation_required": false,
     "genre": "有料",
     "note": null,
-    "instructor_id": "i2981"
+    "instructor_id": "i2918"
   },
   {
     "gym_id": "central",
@@ -249,7 +249,7 @@
     "reservation_required": false,
     "genre": "有料",
     "note": null,
-    "instructor_id": "i2981"
+    "instructor_id": "i2918"
   },
   {
     "gym_id": "central",
@@ -267,7 +267,7 @@
     "reservation_required": false,
     "genre": "有料",
     "note": null,
-    "instructor_id": "i5371"
+    "instructor_id": "i5352"
   },
   {
     "gym_id": "central",
@@ -285,7 +285,7 @@
     "reservation_required": false,
     "genre": "有料",
     "note": null,
-    "instructor_id": "i5370"
+    "instructor_id": "i5351"
   },
   {
     "gym_id": "central",
@@ -303,7 +303,7 @@
     "reservation_required": false,
     "genre": "有料",
     "note": null,
-    "instructor_id": "i5542"
+    "instructor_id": "i5514"
   },
   {
     "gym_id": "central",
@@ -321,7 +321,7 @@
     "reservation_required": false,
     "genre": "有料",
     "note": null,
-    "instructor_id": "i5360"
+    "instructor_id": "i5341"
   },
   {
     "gym_id": "central",
@@ -334,12 +334,12 @@
     "end": "20:40",
     "class_name": "HOTフィールピラティス",
     "category": "PILATES",
-    "instructor": "藤原",
+    "instructor": "清田",
     "studio": "スタジオ",
     "reservation_required": false,
     "genre": "有料",
     "note": null,
-    "instructor_id": "i5368"
+    "instructor_id": "i4876"
   },
   {
     "gym_id": "central",
@@ -357,7 +357,7 @@
     "reservation_required": false,
     "genre": "有料",
     "note": null,
-    "instructor_id": "i5542"
+    "instructor_id": "i5514"
   },
   {
     "gym_id": "central",
@@ -386,14 +386,14 @@
     "day": "金",
     "start": "19:40",
     "end": "20:40",
-    "class_name": "HOTヨガ",
-    "category": "HOT YOGA",
-    "instructor": "小寺山",
+    "class_name": "ヨガ",
+    "category": "YOGA",
+    "instructor": "石塚",
     "studio": "スタジオ",
     "reservation_required": false,
     "genre": "有料",
     "note": null,
-    "instructor_id": "i5541"
+    "instructor_id": "i2916"
   },
   {
     "gym_id": "central",
@@ -411,7 +411,7 @@
     "reservation_required": false,
     "genre": "有料",
     "note": null,
-    "instructor_id": "i5370"
+    "instructor_id": "i5351"
   },
   {
     "gym_id": "central",
@@ -429,7 +429,7 @@
     "reservation_required": false,
     "genre": "有料",
     "note": null,
-    "instructor_id": "i5368"
+    "instructor_id": "i5348"
   },
   {
     "gym_id": "central",
@@ -465,6 +465,6 @@
     "reservation_required": false,
     "genre": "有料",
     "note": null,
-    "instructor_id": "i2979"
+    "instructor_id": "i2916"
   }
 ]

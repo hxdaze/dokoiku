@@ -15,7 +15,7 @@
     "reservation_required": false,
     "genre": null,
     "note": null,
-    "instructor_id": "i7475"
+    "instructor_id": "i7509"
   },
   {
     "gym_id": "konami",
@@ -33,7 +33,7 @@
     "reservation_required": false,
     "genre": null,
     "note": null,
-    "instructor_id": "i13243"
+    "instructor_id": "i13310"
   },
   {
     "gym_id": "konami",
@@ -51,7 +51,7 @@
     "reservation_required": false,
     "genre": null,
     "note": null,
-    "instructor_id": "i13308"
+    "instructor_id": "i13380"
   },
   {
     "gym_id": "konami",
@@ -69,7 +69,7 @@
     "reservation_required": false,
     "genre": null,
     "note": null,
-    "instructor_id": "i13308"
+    "instructor_id": "i13380"
   },
   {
     "gym_id": "konami",
@@ -87,7 +87,7 @@
     "reservation_required": false,
     "genre": null,
     "note": null,
-    "instructor_id": "i8877"
+    "instructor_id": "i8909"
   },
   {
     "gym_id": "konami",
@@ -105,7 +105,7 @@
     "reservation_required": false,
     "genre": null,
     "note": null,
-    "instructor_id": "i13309"
+    "instructor_id": "i13381"
   },
   {
     "gym_id": "konami",
@@ -114,34 +114,16 @@
     "region": "近畿",
     "prefecture": "兵庫県",
     "day": "月",
-    "start": "20:30",
-    "end": "21:15",
-    "class_name": "ボディコンバット45",
+    "start": "20:20",
+    "end": "21:20",
+    "class_name": "ボディコンバット",
     "category": "MARTIAL ARTS",
     "instructor": "長野明祐",
     "studio": "スタジオ",
     "reservation_required": false,
     "genre": null,
     "note": null,
-    "instructor_id": "i13309"
-  },
-  {
-    "gym_id": "konami",
-    "store_id": "004097",
-    "store": "コナミスポーツクラブ 川西",
-    "region": "近畿",
-    "prefecture": "兵庫県",
-    "day": "月",
-    "start": "10:00",
-    "end": "11:00",
-    "class_name": "スイミングスクール",
-    "category": "SWIMMING",
-    "instructor": null,
-    "studio": "25m&times;7レーンプール",
-    "reservation_required": false,
-    "genre": null,
-    "note": null,
-    "instructor_id": null
+    "instructor_id": "i13381"
   },
   {
     "gym_id": "konami",
@@ -159,7 +141,7 @@
     "reservation_required": false,
     "genre": null,
     "note": "初級",
-    "instructor_id": "i13310"
+    "instructor_id": "i13382"
   },
   {
     "gym_id": "konami",
@@ -168,34 +150,16 @@
     "region": "近畿",
     "prefecture": "兵庫県",
     "day": "月",
-    "start": "13:45",
-    "end": "14:45",
-    "class_name": "スイミングスクール",
-    "category": "SWIMMING",
-    "instructor": null,
-    "studio": "25m&times;7レーンプール",
-    "reservation_required": false,
-    "genre": null,
-    "note": null,
-    "instructor_id": null
-  },
-  {
-    "gym_id": "konami",
-    "store_id": "004097",
-    "store": "コナミスポーツクラブ 川西",
-    "region": "近畿",
-    "prefecture": "兵庫県",
-    "day": "月",
-    "start": "15:00",
-    "end": "15:30",
+    "start": "14:30",
+    "end": "15:15",
     "class_name": "アクアビクス",
     "category": "AQUA",
     "instructor": "後藤智恵",
     "studio": "25m&times;7レーンプール",
     "reservation_required": false,
     "genre": null,
-    "note": "エンジョイ",
-    "instructor_id": "i13311"
+    "note": null,
+    "instructor_id": "i13383"
   },
   {
     "gym_id": "konami",
@@ -249,7 +213,7 @@
     "reservation_required": false,
     "genre": null,
     "note": null,
-    "instructor_id": "i1240"
+    "instructor_id": "i1227"
   },
   {
     "gym_id": "konami",
@@ -267,7 +231,7 @@
     "reservation_required": false,
     "genre": null,
     "note": null,
-    "instructor_id": "i12338"
+    "instructor_id": "i12394"
   },
   {
     "gym_id": "konami",
@@ -285,7 +249,7 @@
     "reservation_required": false,
     "genre": null,
     "note": "心",
-    "instructor_id": "i13053"
+    "instructor_id": "i13114"
   },
   {
     "gym_id": "konami",
@@ -303,7 +267,7 @@
     "reservation_required": false,
     "genre": null,
     "note": null,
-    "instructor_id": "i13311"
+    "instructor_id": "i13383"
   },
   {
     "gym_id": "konami",
@@ -321,7 +285,7 @@
     "reservation_required": false,
     "genre": null,
     "note": null,
-    "instructor_id": "i12418"
+    "instructor_id": "i12476"
   },
   {
     "gym_id": "konami",
@@ -339,7 +303,7 @@
     "reservation_required": false,
     "genre": null,
     "note": "体",
-    "instructor_id": "i12273"
+    "instructor_id": "i12330"
   },
   {
     "gym_id": "konami",
@@ -357,7 +321,7 @@
     "reservation_required": false,
     "genre": null,
     "note": null,
-    "instructor_id": "i12273"
+    "instructor_id": "i12330"
   },
   {
     "gym_id": "konami",
@@ -366,16 +330,16 @@
     "region": "近畿",
     "prefecture": "兵庫県",
     "day": "火",
-    "start": "10:00",
-    "end": "11:00",
-    "class_name": "スイミングスクール",
-    "category": "SWIMMING",
-    "instructor": null,
+    "start": "10:30",
+    "end": "11:15",
+    "class_name": "アクアビクス",
+    "category": "AQUA",
+    "instructor": "伊差川暢子",
     "studio": "25m&times;7レーンプール",
     "reservation_required": false,
     "genre": null,
-    "note": null,
-    "instructor_id": null
+    "note": "エンジョイ",
+    "instructor_id": "i12498"
   },
   {
     "gym_id": "konami",
@@ -393,7 +357,7 @@
     "reservation_required": false,
     "genre": null,
     "note": "中級",
-    "instructor_id": "i13310"
+    "instructor_id": "i13382"
   },
   {
     "gym_id": "konami",
@@ -402,16 +366,16 @@
     "region": "近畿",
     "prefecture": "兵庫県",
     "day": "火",
-    "start": "13:45",
+    "start": "14:15",
     "end": "14:45",
-    "class_name": "スイミングスクール",
-    "category": "SWIMMING",
-    "instructor": null,
+    "class_name": "バタフライ",
+    "category": "HULA",
+    "instructor": "永岡千恵",
     "studio": "25m&times;7レーンプール",
     "reservation_required": false,
     "genre": null,
-    "note": null,
-    "instructor_id": null
+    "note": "初級",
+    "instructor_id": "i13382"
   },
   {
     "gym_id": "konami",
@@ -429,7 +393,7 @@
     "reservation_required": false,
     "genre": null,
     "note": "フォーム",
-    "instructor_id": "i13310"
+    "instructor_id": "i13382"
   },
   {
     "gym_id": "konami",
@@ -447,7 +411,7 @@
     "reservation_required": false,
     "genre": null,
     "note": null,
-    "instructor_id": "i13311"
+    "instructor_id": "i13383"
   },
   {
     "gym_id": "konami",
@@ -465,7 +429,7 @@
     "reservation_required": false,
     "genre": null,
     "note": null,
-    "instructor_id": "i13311"
+    "instructor_id": "i13383"
   },
   {
     "gym_id": "konami",
@@ -483,7 +447,7 @@
     "reservation_required": false,
     "genre": null,
     "note": null,
-    "instructor_id": "i13308"
+    "instructor_id": "i13380"
   },
   {
     "gym_id": "konami",
@@ -501,7 +465,7 @@
     "reservation_required": false,
     "genre": null,
     "note": null,
-    "instructor_id": "i13020"
+    "instructor_id": "i13081"
   },
   {
     "gym_id": "konami",
@@ -519,7 +483,7 @@
     "reservation_required": false,
     "genre": null,
     "note": "心",
-    "instructor_id": "i7475"
+    "instructor_id": "i7509"
   },
   {
     "gym_id": "konami",
@@ -537,7 +501,7 @@
     "reservation_required": false,
     "genre": null,
     "note": null,
-    "instructor_id": "i13311"
+    "instructor_id": "i13383"
   },
   {
     "gym_id": "konami",
@@ -548,14 +512,14 @@
     "day": "水",
     "start": "19:15",
     "end": "19:45",
-    "class_name": "ボディパンプ30",
+    "class_name": "コアクロス",
     "category": "STRENGTH & CORE",
-    "instructor": "長野明祐",
+    "instructor": "内田竜太郎",
     "studio": "スタジオ",
     "reservation_required": false,
     "genre": null,
     "note": null,
-    "instructor_id": "i13309"
+    "instructor_id": "i12865"
   },
   {
     "gym_id": "konami",
@@ -568,12 +532,12 @@
     "end": "21:15",
     "class_name": "ボディコンバット",
     "category": "MARTIAL ARTS",
-    "instructor": "長野明祐",
+    "instructor": "内田竜太郎",
     "studio": "スタジオ",
     "reservation_required": false,
     "genre": null,
     "note": null,
-    "instructor_id": "i13309"
+    "instructor_id": "i12865"
   },
   {
     "gym_id": "konami",
@@ -582,26 +546,8 @@
     "region": "近畿",
     "prefecture": "兵庫県",
     "day": "水",
-    "start": "10:00",
-    "end": "11:00",
-    "class_name": "スイミングスクール",
-    "category": "SWIMMING",
-    "instructor": null,
-    "studio": "25m&times;7レーンプール",
-    "reservation_required": false,
-    "genre": null,
-    "note": null,
-    "instructor_id": null
-  },
-  {
-    "gym_id": "konami",
-    "store_id": "004097",
-    "store": "コナミスポーツクラブ 川西",
-    "region": "近畿",
-    "prefecture": "兵庫県",
-    "day": "水",
-    "start": "11:15",
-    "end": "11:45",
+    "start": "11:00",
+    "end": "11:30",
     "class_name": "ウォーク&amp;ジョグ",
     "category": "RUNNING",
     "instructor": "永岡千恵",
@@ -609,7 +555,7 @@
     "reservation_required": false,
     "genre": null,
     "note": null,
-    "instructor_id": "i13310"
+    "instructor_id": "i13382"
   },
   {
     "gym_id": "konami",
@@ -618,16 +564,16 @@
     "region": "近畿",
     "prefecture": "兵庫県",
     "day": "水",
-    "start": "13:45",
-    "end": "14:45",
-    "class_name": "スイミングスクール",
+    "start": "12:15",
+    "end": "12:45",
+    "class_name": "クロール",
     "category": "SWIMMING",
-    "instructor": null,
+    "instructor": "永岡千恵",
     "studio": "25m&times;7レーンプール",
     "reservation_required": false,
     "genre": null,
-    "note": null,
-    "instructor_id": null
+    "note": "初級",
+    "instructor_id": "i13382"
   },
   {
     "gym_id": "konami",
@@ -645,7 +591,7 @@
     "reservation_required": false,
     "genre": null,
     "note": "初級",
-    "instructor_id": "i13310"
+    "instructor_id": "i13382"
   },
   {
     "gym_id": "konami",
@@ -699,7 +645,7 @@
     "reservation_required": false,
     "genre": null,
     "note": null,
-    "instructor_id": "i13312"
+    "instructor_id": "i13384"
   },
   {
     "gym_id": "konami",
@@ -717,7 +663,7 @@
     "reservation_required": false,
     "genre": null,
     "note": "心",
-    "instructor_id": "i1209"
+    "instructor_id": "i1196"
   },
   {
     "gym_id": "konami",
@@ -735,7 +681,7 @@
     "reservation_required": false,
     "genre": null,
     "note": null,
-    "instructor_id": "i13313"
+    "instructor_id": "i13385"
   },
   {
     "gym_id": "konami",
@@ -753,7 +699,7 @@
     "reservation_required": false,
     "genre": null,
     "note": null,
-    "instructor_id": "i13313"
+    "instructor_id": "i13385"
   },
   {
     "gym_id": "konami",
@@ -771,7 +717,7 @@
     "reservation_required": false,
     "genre": null,
     "note": null,
-    "instructor_id": "i13314"
+    "instructor_id": "i13386"
   },
   {
     "gym_id": "konami",
@@ -789,7 +735,7 @@
     "reservation_required": false,
     "genre": null,
     "note": null,
-    "instructor_id": "i13311"
+    "instructor_id": "i13383"
   },
   {
     "gym_id": "konami",
@@ -807,7 +753,7 @@
     "reservation_required": false,
     "genre": null,
     "note": null,
-    "instructor_id": "i13311"
+    "instructor_id": "i13383"
   },
   {
     "gym_id": "konami",
@@ -816,26 +762,8 @@
     "region": "近畿",
     "prefecture": "兵庫県",
     "day": "金",
-    "start": "10:00",
-    "end": "11:00",
-    "class_name": "スイミングスクール",
-    "category": "SWIMMING",
-    "instructor": null,
-    "studio": "25m&times;7レーンプール",
-    "reservation_required": false,
-    "genre": null,
-    "note": null,
-    "instructor_id": null
-  },
-  {
-    "gym_id": "konami",
-    "store_id": "004097",
-    "store": "コナミスポーツクラブ 川西",
-    "region": "近畿",
-    "prefecture": "兵庫県",
-    "day": "金",
-    "start": "11:15",
-    "end": "12:15",
+    "start": "11:00",
+    "end": "12:00",
     "class_name": "健康水泳教室",
     "category": "SWIMMING",
     "instructor": "後藤智恵",
@@ -843,7 +771,7 @@
     "reservation_required": false,
     "genre": null,
     "note": null,
-    "instructor_id": "i13311"
+    "instructor_id": "i13383"
   },
   {
     "gym_id": "konami",
@@ -852,8 +780,8 @@
     "region": "近畿",
     "prefecture": "兵庫県",
     "day": "金",
-    "start": "12:45",
-    "end": "13:30",
+    "start": "13:30",
+    "end": "14:15",
     "class_name": "アクアビクス",
     "category": "AQUA",
     "instructor": "山本幸美",
@@ -861,25 +789,7 @@
     "reservation_required": false,
     "genre": null,
     "note": "シェイプ",
-    "instructor_id": "i13315"
-  },
-  {
-    "gym_id": "konami",
-    "store_id": "004097",
-    "store": "コナミスポーツクラブ 川西",
-    "region": "近畿",
-    "prefecture": "兵庫県",
-    "day": "金",
-    "start": "13:45",
-    "end": "14:45",
-    "class_name": "スイミングスクール",
-    "category": "SWIMMING",
-    "instructor": null,
-    "studio": "25m&times;7レーンプール",
-    "reservation_required": false,
-    "genre": null,
-    "note": null,
-    "instructor_id": null
+    "instructor_id": "i13387"
   },
   {
     "gym_id": "konami",
@@ -892,12 +802,12 @@
     "end": "15:45",
     "class_name": "クロールトレーニング",
     "category": "SWIMMING",
-    "instructor": "北村友汰",
+    "instructor": "小西布由",
     "studio": "25m&times;7レーンプール",
     "reservation_required": false,
     "genre": null,
     "note": null,
-    "instructor_id": "i13316"
+    "instructor_id": "i13369"
   },
   {
     "gym_id": "konami",
@@ -915,7 +825,7 @@
     "reservation_required": false,
     "genre": null,
     "note": "心",
-    "instructor_id": "i13317"
+    "instructor_id": "i13388"
   },
   {
     "gym_id": "konami",
@@ -933,7 +843,7 @@
     "reservation_required": false,
     "genre": null,
     "note": null,
-    "instructor_id": "i12418"
+    "instructor_id": "i12476"
   },
   {
     "gym_id": "konami",
@@ -951,7 +861,7 @@
     "reservation_required": false,
     "genre": null,
     "note": null,
-    "instructor_id": "i13020"
+    "instructor_id": "i13081"
   },
   {
     "gym_id": "konami",
@@ -969,7 +879,7 @@
     "reservation_required": false,
     "genre": null,
     "note": null,
-    "instructor_id": "i13020"
+    "instructor_id": "i13081"
   },
   {
     "gym_id": "konami",
@@ -987,7 +897,7 @@
     "reservation_required": false,
     "genre": null,
     "note": null,
-    "instructor_id": "i13311"
+    "instructor_id": "i13383"
   },
   {
     "gym_id": "konami",
@@ -1005,7 +915,7 @@
     "reservation_required": false,
     "genre": null,
     "note": null,
-    "instructor_id": "i13311"
+    "instructor_id": "i13383"
   },
   {
     "gym_id": "konami",
@@ -1023,7 +933,7 @@
     "reservation_required": false,
     "genre": null,
     "note": null,
-    "instructor_id": "i12273"
+    "instructor_id": "i12330"
   },
   {
     "gym_id": "konami",
@@ -1095,7 +1005,7 @@
     "reservation_required": false,
     "genre": null,
     "note": "エンジョイ",
-    "instructor_id": "i13311"
+    "instructor_id": "i13383"
   },
   {
     "gym_id": "konami",
@@ -1108,12 +1018,12 @@
     "end": "14:15",
     "class_name": "スイミング",
     "category": "SWIMMING",
-    "instructor": "西村隼",
+    "instructor": "小西布由",
     "studio": "25m&times;7レーンプール",
     "reservation_required": false,
     "genre": null,
     "note": "フォーム",
-    "instructor_id": "i13318"
+    "instructor_id": "i13369"
   },
   {
     "gym_id": "konami",
@@ -1131,7 +1041,7 @@
     "reservation_required": false,
     "genre": null,
     "note": null,
-    "instructor_id": "i2028"
+    "instructor_id": "i2016"
   },
   {
     "gym_id": "konami",
@@ -1149,7 +1059,7 @@
     "reservation_required": false,
     "genre": null,
     "note": null,
-    "instructor_id": "i2028"
+    "instructor_id": "i2016"
   },
   {
     "gym_id": "konami",
@@ -1167,7 +1077,7 @@
     "reservation_required": false,
     "genre": null,
     "note": null,
-    "instructor_id": "i9325"
+    "instructor_id": "i9358"
   },
   {
     "gym_id": "konami",
@@ -1185,7 +1095,7 @@
     "reservation_required": false,
     "genre": null,
     "note": null,
-    "instructor_id": "i9325"
+    "instructor_id": "i9358"
   },
   {
     "gym_id": "konami",
@@ -1250,14 +1160,14 @@
     "day": "日",
     "start": "13:15",
     "end": "13:45",
-    "class_name": "クロール",
+    "class_name": "背泳ぎ",
     "category": "SWIMMING",
     "instructor": "西村隼",
     "studio": "25m&times;7レーンプール",
     "reservation_required": false,
     "genre": null,
     "note": "中級",
-    "instructor_id": "i13318"
+    "instructor_id": "i13389"
   },
   {
     "gym_id": "konami",
@@ -1275,6 +1185,6 @@
     "reservation_required": false,
     "genre": null,
     "note": null,
-    "instructor_id": "i13318"
+    "instructor_id": "i13389"
   }
 ]

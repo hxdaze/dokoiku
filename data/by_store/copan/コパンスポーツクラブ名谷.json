@@ -5,24 +5,6 @@
     "store": "コパンスポーツクラブ名谷",
     "region": "近畿",
     "prefecture": "兵庫県",
-    "day": "金",
-    "start": "09:45",
-    "end": "10:30",
-    "class_name": "エアロIII",
-    "category": "AEROBICS",
-    "instructor": "江川すみれ",
-    "studio": "Aスタジオ",
-    "reservation_required": false,
-    "genre": null,
-    "note": null,
-    "instructor_id": "i6190"
-  },
-  {
-    "gym_id": "copan",
-    "store_id": "myodani",
-    "store": "コパンスポーツクラブ名谷",
-    "region": "近畿",
-    "prefecture": "兵庫県",
     "day": "日",
     "start": "09:45",
     "end": "10:30",
@@ -33,7 +15,7 @@
     "reservation_required": false,
     "genre": null,
     "note": null,
-    "instructor_id": "i6191"
+    "instructor_id": "i6197"
   },
   {
     "gym_id": "copan",
@@ -51,25 +33,7 @@
     "reservation_required": false,
     "genre": null,
     "note": "A",
-    "instructor_id": "i6192"
-  },
-  {
-    "gym_id": "copan",
-    "store_id": "myodani",
-    "store": "コパンスポーツクラブ名谷",
-    "region": "近畿",
-    "prefecture": "兵庫県",
-    "day": "水",
-    "start": "10:00",
-    "end": "10:45",
-    "class_name": "ステップII",
-    "category": "STEP",
-    "instructor": "竹内勇",
-    "studio": "Aスタジオ",
-    "reservation_required": false,
-    "genre": null,
-    "note": null,
-    "instructor_id": "i6193"
+    "instructor_id": "i6198"
   },
   {
     "gym_id": "copan",
@@ -78,34 +42,16 @@
     "region": "近畿",
     "prefecture": "兵庫県",
     "day": "金",
-    "start": "10:45",
-    "end": "11:30",
-    "class_name": "RITMOS",
-    "category": "RITMOS",
+    "start": "09:45",
+    "end": "10:30",
+    "class_name": "エアロIII",
+    "category": "AEROBICS",
     "instructor": "江川すみれ",
     "studio": "Aスタジオ",
     "reservation_required": false,
     "genre": null,
     "note": null,
-    "instructor_id": "i6190"
-  },
-  {
-    "gym_id": "copan",
-    "store_id": "myodani",
-    "store": "コパンスポーツクラブ名谷",
-    "region": "近畿",
-    "prefecture": "兵庫県",
-    "day": "土",
-    "start": "10:00",
-    "end": "10:45",
-    "class_name": "ボディジャム",
-    "category": "JAZZ DANCE",
-    "instructor": "いけち",
-    "studio": "Aスタジオ",
-    "reservation_required": false,
-    "genre": null,
-    "note": null,
-    "instructor_id": "i6194"
+    "instructor_id": "i6199"
   },
   {
     "gym_id": "copan",
@@ -123,7 +69,7 @@
     "reservation_required": false,
     "genre": null,
     "note": null,
-    "instructor_id": "i6195"
+    "instructor_id": "i6200"
   },
   {
     "gym_id": "copan",
@@ -141,7 +87,7 @@
     "reservation_required": false,
     "genre": null,
     "note": null,
-    "instructor_id": "i6196"
+    "instructor_id": "i6201"
   },
   {
     "gym_id": "copan",
@@ -150,16 +96,16 @@
     "region": "近畿",
     "prefecture": "兵庫県",
     "day": "水",
-    "start": "11:00",
-    "end": "11:45",
-    "class_name": "エアロIII",
-    "category": "AEROBICS",
+    "start": "10:00",
+    "end": "10:45",
+    "class_name": "ステップII",
+    "category": "STEP",
     "instructor": "竹内勇",
     "studio": "Aスタジオ",
     "reservation_required": false,
     "genre": null,
     "note": null,
-    "instructor_id": "i6193"
+    "instructor_id": "i6202"
   },
   {
     "gym_id": "copan",
@@ -168,16 +114,16 @@
     "region": "近畿",
     "prefecture": "兵庫県",
     "day": "金",
-    "start": "11:45",
-    "end": "12:30",
-    "class_name": "ウェーブストレッチ",
-    "category": "STRETCH & RELAX",
+    "start": "10:45",
+    "end": "11:30",
+    "class_name": "RITMOS",
+    "category": "RITMOS",
     "instructor": "江川すみれ",
     "studio": "Aスタジオ",
     "reservation_required": false,
     "genre": null,
     "note": null,
-    "instructor_id": "i6190"
+    "instructor_id": "i6199"
   },
   {
     "gym_id": "copan",
@@ -186,16 +132,16 @@
     "region": "近畿",
     "prefecture": "兵庫県",
     "day": "土",
-    "start": "11:00",
-    "end": "11:45",
-    "class_name": "ボディコンバット",
-    "category": "MARTIAL ARTS",
+    "start": "10:00",
+    "end": "10:45",
+    "class_name": "ボディジャム",
+    "category": "JAZZ DANCE",
     "instructor": "いけち",
     "studio": "Aスタジオ",
     "reservation_required": false,
     "genre": null,
     "note": null,
-    "instructor_id": "i6194"
+    "instructor_id": "i6203"
   },
   {
     "gym_id": "copan",
@@ -213,7 +159,7 @@
     "reservation_required": false,
     "genre": null,
     "note": null,
-    "instructor_id": "i6195"
+    "instructor_id": "i6200"
   },
   {
     "gym_id": "copan",
@@ -224,14 +170,14 @@
     "day": "月",
     "start": "11:00",
     "end": "11:45",
-    "class_name": "エアロII",
+    "class_name": "エアロIII",
     "category": "AEROBICS",
     "instructor": "中尾",
     "studio": "Aスタジオ",
     "reservation_required": false,
     "genre": null,
     "note": null,
-    "instructor_id": "i6197"
+    "instructor_id": "i6204"
   },
   {
     "gym_id": "copan",
@@ -249,7 +195,115 @@
     "reservation_required": false,
     "genre": null,
     "note": null,
-    "instructor_id": "i6196"
+    "instructor_id": "i6201"
+  },
+  {
+    "gym_id": "copan",
+    "store_id": "myodani",
+    "store": "コパンスポーツクラブ名谷",
+    "region": "近畿",
+    "prefecture": "兵庫県",
+    "day": "水",
+    "start": "11:00",
+    "end": "11:45",
+    "class_name": "エアロIII",
+    "category": "AEROBICS",
+    "instructor": "竹内勇",
+    "studio": "Aスタジオ",
+    "reservation_required": false,
+    "genre": null,
+    "note": null,
+    "instructor_id": "i6202"
+  },
+  {
+    "gym_id": "copan",
+    "store_id": "myodani",
+    "store": "コパンスポーツクラブ名谷",
+    "region": "近畿",
+    "prefecture": "兵庫県",
+    "day": "金",
+    "start": "11:45",
+    "end": "12:30",
+    "class_name": "ウェーブストレッチ",
+    "category": "STRETCH & RELAX",
+    "instructor": "江川すみれ",
+    "studio": "Aスタジオ",
+    "reservation_required": false,
+    "genre": null,
+    "note": null,
+    "instructor_id": "i6199"
+  },
+  {
+    "gym_id": "copan",
+    "store_id": "myodani",
+    "store": "コパンスポーツクラブ名谷",
+    "region": "近畿",
+    "prefecture": "兵庫県",
+    "day": "土",
+    "start": "11:00",
+    "end": "11:45",
+    "class_name": "ボディコンバット",
+    "category": "MARTIAL ARTS",
+    "instructor": "いけち",
+    "studio": "Aスタジオ",
+    "reservation_required": false,
+    "genre": null,
+    "note": null,
+    "instructor_id": "i6203"
+  },
+  {
+    "gym_id": "copan",
+    "store_id": "myodani",
+    "store": "コパンスポーツクラブ名谷",
+    "region": "近畿",
+    "prefecture": "兵庫県",
+    "day": "日",
+    "start": "12:30",
+    "end": "13:15",
+    "class_name": "ボディパンプ",
+    "category": "STRENGTH & CORE",
+    "instructor": "川井鴻佑",
+    "studio": "Aスタジオ",
+    "reservation_required": false,
+    "genre": null,
+    "note": null,
+    "instructor_id": "i6205"
+  },
+  {
+    "gym_id": "copan",
+    "store_id": "myodani",
+    "store": "コパンスポーツクラブ名谷",
+    "region": "近畿",
+    "prefecture": "兵庫県",
+    "day": "月",
+    "start": "12:00",
+    "end": "12:45",
+    "class_name": "ポルドブラ",
+    "category": "OTHER",
+    "instructor": "中尾",
+    "studio": "Aスタジオ",
+    "reservation_required": false,
+    "genre": null,
+    "note": "A",
+    "instructor_id": "i6204"
+  },
+  {
+    "gym_id": "copan",
+    "store_id": "myodani",
+    "store": "コパンスポーツクラブ名谷",
+    "region": "近畿",
+    "prefecture": "兵庫県",
+    "day": "火",
+    "start": "12:00",
+    "end": "12:45",
+    "class_name": "ダンスオリジナル",
+    "category": "JAZZ DANCE",
+    "instructor": "Kaana",
+    "studio": "Aスタジオ",
+    "reservation_required": false,
+    "genre": null,
+    "note": "A",
+    "instructor_id": "i6206"
   },
   {
     "gym_id": "copan",
@@ -285,7 +339,7 @@
     "reservation_required": false,
     "genre": null,
     "note": null,
-    "instructor_id": "i6198"
+    "instructor_id": "i6207"
   },
   {
     "gym_id": "copan",
@@ -303,115 +357,7 @@
     "reservation_required": false,
     "genre": null,
     "note": null,
-    "instructor_id": "i6194"
-  },
-  {
-    "gym_id": "copan",
-    "store_id": "myodani",
-    "store": "コパンスポーツクラブ名谷",
-    "region": "近畿",
-    "prefecture": "兵庫県",
-    "day": "日",
-    "start": "12:30",
-    "end": "13:15",
-    "class_name": "ボディパンプ",
-    "category": "STRENGTH & CORE",
-    "instructor": "川井鴻佑",
-    "studio": "Aスタジオ",
-    "reservation_required": false,
-    "genre": null,
-    "note": null,
-    "instructor_id": "i6199"
-  },
-  {
-    "gym_id": "copan",
-    "store_id": "myodani",
-    "store": "コパンスポーツクラブ名谷",
-    "region": "近畿",
-    "prefecture": "兵庫県",
-    "day": "月",
-    "start": "12:00",
-    "end": "12:45",
-    "class_name": "ポルドブラ",
-    "category": "OTHER",
-    "instructor": "中尾",
-    "studio": "Aスタジオ",
-    "reservation_required": false,
-    "genre": null,
-    "note": "A",
-    "instructor_id": "i6197"
-  },
-  {
-    "gym_id": "copan",
-    "store_id": "myodani",
-    "store": "コパンスポーツクラブ名谷",
-    "region": "近畿",
-    "prefecture": "兵庫県",
-    "day": "火",
-    "start": "12:00",
-    "end": "12:45",
-    "class_name": "ボディコンバット",
-    "category": "MARTIAL ARTS",
-    "instructor": "いけち",
-    "studio": "Aスタジオ",
-    "reservation_required": false,
-    "genre": null,
-    "note": null,
-    "instructor_id": "i6194"
-  },
-  {
-    "gym_id": "copan",
-    "store_id": "myodani",
-    "store": "コパンスポーツクラブ名谷",
-    "region": "近畿",
-    "prefecture": "兵庫県",
-    "day": "水",
-    "start": "13:00",
-    "end": "14:00",
-    "class_name": "ヨガ",
-    "category": "YOGA",
-    "instructor": "畑ゆかり",
-    "studio": "Aスタジオ",
-    "reservation_required": false,
-    "genre": null,
-    "note": "A",
-    "instructor_id": "i1147"
-  },
-  {
-    "gym_id": "copan",
-    "store_id": "myodani",
-    "store": "コパンスポーツクラブ名谷",
-    "region": "近畿",
-    "prefecture": "兵庫県",
-    "day": "金",
-    "start": "13:45",
-    "end": "14:45",
-    "class_name": "パワーヨガ",
-    "category": "YOGA",
-    "instructor": "庄野栄美",
-    "studio": "Aスタジオ",
-    "reservation_required": false,
-    "genre": null,
-    "note": null,
-    "instructor_id": "i6200"
-  },
-  {
-    "gym_id": "copan",
-    "store_id": "myodani",
-    "store": "コパンスポーツクラブ名谷",
-    "region": "近畿",
-    "prefecture": "兵庫県",
-    "day": "土",
-    "start": "13:00",
-    "end": "13:45",
-    "class_name": "ボディアタック",
-    "category": "MARTIAL ARTS",
-    "instructor": "いけち",
-    "studio": "Aスタジオ",
-    "reservation_required": false,
-    "genre": null,
-    "note": null,
-    "instructor_id": "i6194"
+    "instructor_id": "i6203"
   },
   {
     "gym_id": "copan",
@@ -429,7 +375,7 @@
     "reservation_required": false,
     "genre": null,
     "note": null,
-    "instructor_id": "i6197"
+    "instructor_id": "i6204"
   },
   {
     "gym_id": "copan",
@@ -447,7 +393,7 @@
     "reservation_required": false,
     "genre": null,
     "note": null,
-    "instructor_id": "i6201"
+    "instructor_id": "i6208"
   },
   {
     "gym_id": "copan",
@@ -465,7 +411,7 @@
     "reservation_required": false,
     "genre": null,
     "note": "A",
-    "instructor_id": "i6202"
+    "instructor_id": "i6209"
   },
   {
     "gym_id": "copan",
@@ -474,16 +420,16 @@
     "region": "近畿",
     "prefecture": "兵庫県",
     "day": "水",
-    "start": "14:15",
-    "end": "15:00",
-    "class_name": "ZUMBA",
-    "category": "ZUMBA",
-    "instructor": "Miki",
+    "start": "13:00",
+    "end": "14:00",
+    "class_name": "ヨガ",
+    "category": "YOGA",
+    "instructor": "畑ゆかり",
     "studio": "Aスタジオ",
     "reservation_required": false,
     "genre": null,
-    "note": null,
-    "instructor_id": "i1254"
+    "note": "A",
+    "instructor_id": "i1134"
   },
   {
     "gym_id": "copan",
@@ -491,8 +437,8 @@
     "store": "コパンスポーツクラブ名谷",
     "region": "近畿",
     "prefecture": "兵庫県",
-    "day": "土",
-    "start": "14:00",
+    "day": "金",
+    "start": "13:45",
     "end": "14:45",
     "class_name": "パワーヨガ",
     "category": "YOGA",
@@ -501,7 +447,25 @@
     "reservation_required": false,
     "genre": null,
     "note": null,
-    "instructor_id": "i6200"
+    "instructor_id": "i6210"
+  },
+  {
+    "gym_id": "copan",
+    "store_id": "myodani",
+    "store": "コパンスポーツクラブ名谷",
+    "region": "近畿",
+    "prefecture": "兵庫県",
+    "day": "土",
+    "start": "13:00",
+    "end": "13:45",
+    "class_name": "ボディアタック",
+    "category": "MARTIAL ARTS",
+    "instructor": "いけち",
+    "studio": "Aスタジオ",
+    "reservation_required": false,
+    "genre": null,
+    "note": null,
+    "instructor_id": "i6203"
   },
   {
     "gym_id": "copan",
@@ -512,14 +476,14 @@
     "day": "日",
     "start": "14:45",
     "end": "15:30",
-    "class_name": "エアロII",
+    "class_name": "エアロIII",
     "category": "AEROBICS",
     "instructor": "中尾",
     "studio": "Aスタジオ",
     "reservation_required": false,
     "genre": null,
     "note": null,
-    "instructor_id": "i6197"
+    "instructor_id": "i6204"
   },
   {
     "gym_id": "copan",
@@ -537,7 +501,7 @@
     "reservation_required": false,
     "genre": null,
     "note": null,
-    "instructor_id": "i6197"
+    "instructor_id": "i6204"
   },
   {
     "gym_id": "copan",
@@ -555,7 +519,43 @@
     "reservation_required": false,
     "genre": null,
     "note": null,
-    "instructor_id": "i6203"
+    "instructor_id": "i6211"
+  },
+  {
+    "gym_id": "copan",
+    "store_id": "myodani",
+    "store": "コパンスポーツクラブ名谷",
+    "region": "近畿",
+    "prefecture": "兵庫県",
+    "day": "水",
+    "start": "14:15",
+    "end": "15:00",
+    "class_name": "ZUMBA",
+    "category": "ZUMBA",
+    "instructor": "Miki",
+    "studio": "Aスタジオ",
+    "reservation_required": false,
+    "genre": null,
+    "note": null,
+    "instructor_id": "i1241"
+  },
+  {
+    "gym_id": "copan",
+    "store_id": "myodani",
+    "store": "コパンスポーツクラブ名谷",
+    "region": "近畿",
+    "prefecture": "兵庫県",
+    "day": "土",
+    "start": "14:00",
+    "end": "14:45",
+    "class_name": "パワーヨガ",
+    "category": "YOGA",
+    "instructor": "庄野栄美",
+    "studio": "Aスタジオ",
+    "reservation_required": false,
+    "genre": null,
+    "note": null,
+    "instructor_id": "i6210"
   },
   {
     "gym_id": "copan",
@@ -568,30 +568,12 @@
     "end": "15:45",
     "class_name": "エアロV",
     "category": "AEROBICS",
-    "instructor": "坂西まどか",
+    "instructor": "谷川原光彦",
     "studio": "Aスタジオ",
     "reservation_required": false,
     "genre": null,
     "note": null,
-    "instructor_id": "i6195"
-  },
-  {
-    "gym_id": "copan",
-    "store_id": "myodani",
-    "store": "コパンスポーツクラブ名谷",
-    "region": "近畿",
-    "prefecture": "兵庫県",
-    "day": "土",
-    "start": "16:00",
-    "end": "16:45",
-    "class_name": "ステップII",
-    "category": "STEP",
-    "instructor": "坂西まどか",
-    "studio": "Aスタジオ",
-    "reservation_required": false,
-    "genre": null,
-    "note": null,
-    "instructor_id": "i6195"
+    "instructor_id": "i6212"
   },
   {
     "gym_id": "copan",
@@ -609,7 +591,7 @@
     "reservation_required": false,
     "genre": null,
     "note": "A",
-    "instructor_id": "i6202"
+    "instructor_id": "i6209"
   },
   {
     "gym_id": "copan",
@@ -617,35 +599,17 @@
     "store": "コパンスポーツクラブ名谷",
     "region": "近畿",
     "prefecture": "兵庫県",
-    "day": "水",
-    "start": "19:30",
-    "end": "20:15",
+    "day": "土",
+    "start": "16:00",
+    "end": "16:45",
     "class_name": "ステップII",
     "category": "STEP",
-    "instructor": "江川すみれ",
+    "instructor": "谷川原光彦",
     "studio": "Aスタジオ",
     "reservation_required": false,
     "genre": null,
     "note": null,
-    "instructor_id": "i6190"
-  },
-  {
-    "gym_id": "copan",
-    "store_id": "myodani",
-    "store": "コパンスポーツクラブ名谷",
-    "region": "近畿",
-    "prefecture": "兵庫県",
-    "day": "金",
-    "start": "19:15",
-    "end": "20:00",
-    "class_name": "背骨コンディショニング",
-    "category": "WELLNESS",
-    "instructor": "GENKI",
-    "studio": "Aスタジオ",
-    "reservation_required": false,
-    "genre": null,
-    "note": "A",
-    "instructor_id": "i6204"
+    "instructor_id": "i6212"
   },
   {
     "gym_id": "copan",
@@ -663,7 +627,7 @@
     "reservation_required": false,
     "genre": null,
     "note": null,
-    "instructor_id": "i6190"
+    "instructor_id": "i6199"
   },
   {
     "gym_id": "copan",
@@ -681,7 +645,7 @@
     "reservation_required": false,
     "genre": null,
     "note": null,
-    "instructor_id": "i6203"
+    "instructor_id": "i6211"
   },
   {
     "gym_id": "copan",
@@ -690,8 +654,8 @@
     "region": "近畿",
     "prefecture": "兵庫県",
     "day": "水",
-    "start": "20:30",
-    "end": "21:15",
+    "start": "19:30",
+    "end": "20:15",
     "class_name": "エアロV",
     "category": "AEROBICS",
     "instructor": "江川すみれ",
@@ -699,7 +663,7 @@
     "reservation_required": false,
     "genre": null,
     "note": null,
-    "instructor_id": "i6190"
+    "instructor_id": "i6199"
   },
   {
     "gym_id": "copan",
@@ -708,16 +672,16 @@
     "region": "近畿",
     "prefecture": "兵庫県",
     "day": "金",
-    "start": "20:15",
-    "end": "21:00",
-    "class_name": "エアロII",
-    "category": "AEROBICS",
+    "start": "19:15",
+    "end": "20:00",
+    "class_name": "背骨コンディショニング",
+    "category": "WELLNESS",
     "instructor": "GENKI",
     "studio": "Aスタジオ",
     "reservation_required": false,
     "genre": null,
-    "note": null,
-    "instructor_id": "i6204"
+    "note": "A",
+    "instructor_id": "i6213"
   },
   {
     "gym_id": "copan",
@@ -735,7 +699,7 @@
     "reservation_required": false,
     "genre": null,
     "note": null,
-    "instructor_id": "i6205"
+    "instructor_id": "i6214"
   },
   {
     "gym_id": "copan",
@@ -753,6 +717,42 @@
     "reservation_required": false,
     "genre": null,
     "note": null,
-    "instructor_id": "i6191"
+    "instructor_id": "i6197"
+  },
+  {
+    "gym_id": "copan",
+    "store_id": "myodani",
+    "store": "コパンスポーツクラブ名谷",
+    "region": "近畿",
+    "prefecture": "兵庫県",
+    "day": "水",
+    "start": "20:30",
+    "end": "21:15",
+    "class_name": "ウェーブストレッチ",
+    "category": "STRETCH & RELAX",
+    "instructor": "江川すみれ",
+    "studio": "Aスタジオ",
+    "reservation_required": false,
+    "genre": null,
+    "note": null,
+    "instructor_id": "i6199"
+  },
+  {
+    "gym_id": "copan",
+    "store_id": "myodani",
+    "store": "コパンスポーツクラブ名谷",
+    "region": "近畿",
+    "prefecture": "兵庫県",
+    "day": "金",
+    "start": "20:15",
+    "end": "21:00",
+    "class_name": "エアロII",
+    "category": "AEROBICS",
+    "instructor": "GENKI",
+    "studio": "Aスタジオ",
+    "reservation_required": false,
+    "genre": null,
+    "note": null,
+    "instructor_id": "i6213"
   }
 ]

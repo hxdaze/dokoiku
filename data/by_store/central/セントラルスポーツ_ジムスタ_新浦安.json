@@ -15,7 +15,7 @@
     "reservation_required": false,
     "genre": null,
     "note": null,
-    "instructor_id": "i3786"
+    "instructor_id": "i3723"
   },
   {
     "gym_id": "central",
@@ -33,7 +33,7 @@
     "reservation_required": false,
     "genre": null,
     "note": null,
-    "instructor_id": "i3270"
+    "instructor_id": "i3199"
   },
   {
     "gym_id": "central",
@@ -51,7 +51,7 @@
     "reservation_required": false,
     "genre": null,
     "note": null,
-    "instructor_id": "i3270"
+    "instructor_id": "i3199"
   },
   {
     "gym_id": "central",
@@ -69,7 +69,7 @@
     "reservation_required": false,
     "genre": null,
     "note": null,
-    "instructor_id": "i3787"
+    "instructor_id": "i3724"
   },
   {
     "gym_id": "central",
@@ -87,7 +87,7 @@
     "reservation_required": false,
     "genre": null,
     "note": null,
-    "instructor_id": "i3786"
+    "instructor_id": "i3723"
   },
   {
     "gym_id": "central",
@@ -105,7 +105,7 @@
     "reservation_required": false,
     "genre": null,
     "note": null,
-    "instructor_id": "i3270"
+    "instructor_id": "i3199"
   },
   {
     "gym_id": "central",
@@ -123,7 +123,7 @@
     "reservation_required": false,
     "genre": null,
     "note": null,
-    "instructor_id": "i3270"
+    "instructor_id": "i3199"
   },
   {
     "gym_id": "central",
@@ -141,7 +141,7 @@
     "reservation_required": false,
     "genre": null,
     "note": null,
-    "instructor_id": "i3787"
+    "instructor_id": "i3724"
   },
   {
     "gym_id": "central",
@@ -213,7 +213,7 @@
     "reservation_required": false,
     "genre": null,
     "note": null,
-    "instructor_id": "i3787"
+    "instructor_id": "i3724"
   },
   {
     "gym_id": "central",
@@ -231,7 +231,7 @@
     "reservation_required": false,
     "genre": null,
     "note": null,
-    "instructor_id": "i3787"
+    "instructor_id": "i3724"
   },
   {
     "gym_id": "central",
@@ -249,7 +249,7 @@
     "reservation_required": false,
     "genre": null,
     "note": null,
-    "instructor_id": "i3239"
+    "instructor_id": "i3166"
   },
   {
     "gym_id": "central",
@@ -285,7 +285,7 @@
     "reservation_required": false,
     "genre": null,
     "note": null,
-    "instructor_id": "i3788"
+    "instructor_id": "i3725"
   },
   {
     "gym_id": "central",
@@ -303,7 +303,7 @@
     "reservation_required": false,
     "genre": null,
     "note": "R",
-    "instructor_id": "i3251"
+    "instructor_id": "i3180"
   },
   {
     "gym_id": "central",
@@ -321,7 +321,25 @@
     "reservation_required": false,
     "genre": null,
     "note": null,
-    "instructor_id": "i3788"
+    "instructor_id": "i3725"
+  },
+  {
+    "gym_id": "central",
+    "store_id": "gs-shinurayasu",
+    "store": "セントラルスポーツ ジムスタ 新浦安",
+    "region": "関東",
+    "prefecture": "千葉県",
+    "day": "日",
+    "start": "15:40",
+    "end": "16:20",
+    "class_name": "ファイトアタックBEAT",
+    "category": "MARTIAL ARTS",
+    "instructor": "CSLive",
+    "studio": "スタジオ",
+    "reservation_required": false,
+    "genre": null,
+    "note": "CSLive",
+    "instructor_id": "i2887"
   },
   {
     "gym_id": "central",
@@ -332,14 +350,14 @@
     "day": "土",
     "start": "16:55",
     "end": "17:25",
-    "class_name": "シェイプパンプPOWER",
+    "class_name": "Down-Up Core",
     "category": "STRENGTH & CORE",
-    "instructor": "小泉",
+    "instructor": "高橋",
     "studio": "スタジオ",
     "reservation_required": false,
     "genre": null,
     "note": null,
-    "instructor_id": "i3789"
+    "instructor_id": "i3163"
   },
   {
     "gym_id": "central",
@@ -347,53 +365,17 @@
     "store": "セントラルスポーツ ジムスタ 新浦安",
     "region": "関東",
     "prefecture": "千葉県",
-    "day": "日",
-    "start": "17:15",
-    "end": "17:55",
+    "day": "土",
+    "start": "17:40",
+    "end": "18:20",
     "class_name": "ファイトアタックBEAT",
     "category": "MARTIAL ARTS",
-    "instructor": null,
-    "studio": "スタジオ",
-    "reservation_required": false,
-    "genre": null,
-    "note": "CSLive",
-    "instructor_id": null
-  },
-  {
-    "gym_id": "central",
-    "store_id": "gs-shinurayasu",
-    "store": "セントラルスポーツ ジムスタ 新浦安",
-    "region": "関東",
-    "prefecture": "千葉県",
-    "day": "土",
-    "start": "17:40",
-    "end": "18:20",
-    "class_name": "エアサイクルフィットネス/リズムライド",
-    "category": "JAZZ DANCE",
-    "instructor": "小泉",
+    "instructor": "高橋",
     "studio": "スタジオ",
     "reservation_required": false,
     "genre": null,
     "note": null,
-    "instructor_id": "i3789"
-  },
-  {
-    "gym_id": "central",
-    "store_id": "gs-shinurayasu",
-    "store": "セントラルスポーツ ジムスタ 新浦安",
-    "region": "関東",
-    "prefecture": "千葉県",
-    "day": "土",
-    "start": "17:40",
-    "end": "18:20",
-    "class_name": "エアサイクルフィットネス/ワークアウト",
-    "category": "CYCLING",
-    "instructor": "小泉",
-    "studio": "スタジオ",
-    "reservation_required": false,
-    "genre": null,
-    "note": null,
-    "instructor_id": "i3789"
+    "instructor_id": "i3163"
   },
   {
     "gym_id": "central",
@@ -404,14 +386,14 @@
     "day": "水",
     "start": "18:30",
     "end": "19:00",
-    "class_name": "ビューティプロジェクト/レッグライン",
-    "category": "OTHER",
+    "class_name": "HOTヨガ",
+    "category": "HOT YOGA",
     "instructor": "CSLive",
     "studio": "スタジオ",
     "reservation_required": false,
     "genre": null,
     "note": "CSLive",
-    "instructor_id": "i2952"
+    "instructor_id": "i2887"
   },
   {
     "gym_id": "central",
@@ -437,35 +419,17 @@
     "store": "セントラルスポーツ ジムスタ 新浦安",
     "region": "関東",
     "prefecture": "千葉県",
-    "day": "水",
-    "start": "19:10",
-    "end": "19:50",
-    "class_name": "ファイトアタックBEAT",
-    "category": "MARTIAL ARTS",
-    "instructor": "石田",
-    "studio": "スタジオ",
-    "reservation_required": false,
-    "genre": null,
-    "note": null,
-    "instructor_id": "i3790"
-  },
-  {
-    "gym_id": "central",
-    "store_id": "gs-shinurayasu",
-    "store": "セントラルスポーツ ジムスタ 新浦安",
-    "region": "関東",
-    "prefecture": "千葉県",
     "day": "月",
     "start": "19:30",
-    "end": "20:10",
-    "class_name": "シェイプパンプ",
-    "category": "STRENGTH & CORE",
-    "instructor": "園部",
+    "end": "20:00",
+    "class_name": "ダンスWAVE",
+    "category": "JAZZ DANCE",
+    "instructor": "高橋怜",
     "studio": "スタジオ",
     "reservation_required": false,
     "genre": null,
     "note": null,
-    "instructor_id": "i3791"
+    "instructor_id": "i3163"
   },
   {
     "gym_id": "central",
@@ -475,15 +439,15 @@
     "prefecture": "千葉県",
     "day": "木",
     "start": "19:30",
-    "end": "20:00",
+    "end": "20:10",
     "class_name": "エアサイクルフィットネス/リズムライド",
     "category": "JAZZ DANCE",
-    "instructor": "石田",
+    "instructor": "杉田",
     "studio": "スタジオ",
     "reservation_required": false,
     "genre": null,
     "note": null,
-    "instructor_id": "i3790"
+    "instructor_id": "i3726"
   },
   {
     "gym_id": "central",
@@ -501,6 +465,6 @@
     "reservation_required": false,
     "genre": null,
     "note": null,
-    "instructor_id": "i3787"
+    "instructor_id": "i3724"
   }
 ]

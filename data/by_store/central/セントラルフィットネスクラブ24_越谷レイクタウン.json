@@ -8,8 +8,8 @@
     "day": "月",
     "start": "10:00",
     "end": "10:20",
-    "class_name": "メディカルフィットネス/糖尿病予防・改善",
-    "category": "OTHER",
+    "class_name": "メディカルフィットネス/ロコモ予防・改善",
+    "category": "WELLNESS",
     "instructor": null,
     "studio": "第1スタジオ",
     "reservation_required": true,
@@ -33,7 +33,7 @@
     "reservation_required": true,
     "genre": null,
     "note": null,
-    "instructor_id": "i4320"
+    "instructor_id": "i4261"
   },
   {
     "gym_id": "central",
@@ -51,7 +51,7 @@
     "reservation_required": true,
     "genre": null,
     "note": null,
-    "instructor_id": "i3761"
+    "instructor_id": "i3687"
   },
   {
     "gym_id": "central",
@@ -69,7 +69,7 @@
     "reservation_required": true,
     "genre": null,
     "note": null,
-    "instructor_id": "i4321"
+    "instructor_id": "i4262"
   },
   {
     "gym_id": "central",
@@ -87,7 +87,7 @@
     "reservation_required": false,
     "genre": null,
     "note": null,
-    "instructor_id": "i4322"
+    "instructor_id": "i4263"
   },
   {
     "gym_id": "central",
@@ -105,7 +105,7 @@
     "reservation_required": true,
     "genre": null,
     "note": "R / *ｸﾗﾌﾞ限定",
-    "instructor_id": "i4323"
+    "instructor_id": "i4264"
   },
   {
     "gym_id": "central",
@@ -123,7 +123,7 @@
     "reservation_required": true,
     "genre": null,
     "note": null,
-    "instructor_id": "i4322"
+    "instructor_id": "i4263"
   },
   {
     "gym_id": "central",
@@ -141,7 +141,7 @@
     "reservation_required": true,
     "genre": null,
     "note": null,
-    "instructor_id": "i4324"
+    "instructor_id": "i4265"
   },
   {
     "gym_id": "central",
@@ -159,7 +159,7 @@
     "reservation_required": true,
     "genre": null,
     "note": null,
-    "instructor_id": "i4320"
+    "instructor_id": "i4261"
   },
   {
     "gym_id": "central",
@@ -172,12 +172,12 @@
     "end": "11:25",
     "class_name": "初級水泳",
     "category": "SWIMMING",
-    "instructor": "大塚",
+    "instructor": "細野",
     "studio": null,
     "reservation_required": false,
     "genre": null,
     "note": null,
-    "instructor_id": "i3051"
+    "instructor_id": "i4266"
   },
   {
     "gym_id": "central",
@@ -188,14 +188,14 @@
     "day": "木",
     "start": "11:00",
     "end": "11:40",
-    "class_name": "ラテンファン",
-    "category": "LATIN",
-    "instructor": "石田",
+    "class_name": "バレトン",
+    "category": "BALLET",
+    "instructor": "橋口",
     "studio": "第1スタジオ",
     "reservation_required": true,
     "genre": null,
-    "note": null,
-    "instructor_id": "i1918"
+    "note": "*ｸﾗﾌﾞ限定",
+    "instructor_id": "i4263"
   },
   {
     "gym_id": "central",
@@ -213,7 +213,7 @@
     "reservation_required": true,
     "genre": null,
     "note": null,
-    "instructor_id": "i4321"
+    "instructor_id": "i4262"
   },
   {
     "gym_id": "central",
@@ -231,7 +231,7 @@
     "reservation_required": true,
     "genre": null,
     "note": null,
-    "instructor_id": "i4325"
+    "instructor_id": "i4267"
   },
   {
     "gym_id": "central",
@@ -249,7 +249,7 @@
     "reservation_required": true,
     "genre": null,
     "note": "R",
-    "instructor_id": "i1647"
+    "instructor_id": "i1634"
   },
   {
     "gym_id": "central",
@@ -262,12 +262,30 @@
     "end": "12:10",
     "class_name": "中級スイムトレーニング",
     "category": "SWIMMING",
-    "instructor": "大塚",
+    "instructor": "細野",
     "studio": null,
     "reservation_required": false,
     "genre": null,
     "note": null,
-    "instructor_id": "i3051"
+    "instructor_id": "i4266"
+  },
+  {
+    "gym_id": "central",
+    "store_id": "koshigaya_lt",
+    "store": "セントラルフィットネスクラブ24 越谷レイクタウン",
+    "region": "関東",
+    "prefecture": "埼玉県",
+    "day": "火",
+    "start": "11:30",
+    "end": "12:10",
+    "class_name": "ボディメイクトレーニング",
+    "category": "STRENGTH & CORE",
+    "instructor": null,
+    "studio": "第1スタジオ",
+    "reservation_required": true,
+    "genre": null,
+    "note": "CSLive",
+    "instructor_id": null
   },
   {
     "gym_id": "central",
@@ -285,25 +303,7 @@
     "reservation_required": true,
     "genre": null,
     "note": null,
-    "instructor_id": "i4322"
-  },
-  {
-    "gym_id": "central",
-    "store_id": "koshigaya_lt",
-    "store": "セントラルフィットネスクラブ24 越谷レイクタウン",
-    "region": "関東",
-    "prefecture": "埼玉県",
-    "day": "火",
-    "start": "11:35",
-    "end": "12:15",
-    "class_name": "エアサイクルフィットネス/パワーライド",
-    "category": "CYCLING",
-    "instructor": "細野",
-    "studio": "第1スタジオ",
-    "reservation_required": true,
-    "genre": null,
-    "note": null,
-    "instructor_id": "i4326"
+    "instructor_id": "i4263"
   },
   {
     "gym_id": "central",
@@ -321,7 +321,7 @@
     "reservation_required": false,
     "genre": null,
     "note": null,
-    "instructor_id": "i4327"
+    "instructor_id": "i4268"
   },
   {
     "gym_id": "central",
@@ -339,7 +339,7 @@
     "reservation_required": false,
     "genre": null,
     "note": null,
-    "instructor_id": "i4327"
+    "instructor_id": "i4268"
   },
   {
     "gym_id": "central",
@@ -357,7 +357,7 @@
     "reservation_required": true,
     "genre": null,
     "note": null,
-    "instructor_id": "i4322"
+    "instructor_id": "i4263"
   },
   {
     "gym_id": "central",
@@ -393,7 +393,7 @@
     "reservation_required": false,
     "genre": null,
     "note": null,
-    "instructor_id": "i4327"
+    "instructor_id": "i4268"
   },
   {
     "gym_id": "central",
@@ -411,7 +411,7 @@
     "reservation_required": false,
     "genre": null,
     "note": null,
-    "instructor_id": "i4327"
+    "instructor_id": "i4268"
   },
   {
     "gym_id": "central",
@@ -422,14 +422,14 @@
     "day": "水",
     "start": "12:20",
     "end": "13:00",
-    "class_name": "ピラティス",
-    "category": "PILATES",
-    "instructor": null,
+    "class_name": "骨盤エクササイズ",
+    "category": "WELLNESS",
+    "instructor": "瀬下",
     "studio": "第1スタジオ",
     "reservation_required": true,
     "genre": null,
-    "note": "CSLive",
-    "instructor_id": null
+    "note": "*ｸﾗﾌﾞ限定",
+    "instructor_id": "i4267"
   },
   {
     "gym_id": "central",
@@ -447,7 +447,7 @@
     "reservation_required": false,
     "genre": null,
     "note": null,
-    "instructor_id": "i4327"
+    "instructor_id": "i4268"
   },
   {
     "gym_id": "central",
@@ -465,7 +465,7 @@
     "reservation_required": true,
     "genre": null,
     "note": null,
-    "instructor_id": "i4324"
+    "instructor_id": "i4265"
   },
   {
     "gym_id": "central",
@@ -483,7 +483,7 @@
     "reservation_required": true,
     "genre": null,
     "note": null,
-    "instructor_id": "i4322"
+    "instructor_id": "i4263"
   },
   {
     "gym_id": "central",
@@ -501,7 +501,7 @@
     "reservation_required": false,
     "genre": null,
     "note": null,
-    "instructor_id": "i4322"
+    "instructor_id": "i4263"
   },
   {
     "gym_id": "central",
@@ -512,14 +512,14 @@
     "day": "木",
     "start": "12:40",
     "end": "13:20",
-    "class_name": "シェイプパンプ",
-    "category": "STRENGTH & CORE",
-    "instructor": "橋口",
+    "class_name": "Pilates Shape",
+    "category": "PILATES",
+    "instructor": null,
     "studio": "第1スタジオ",
     "reservation_required": true,
     "genre": null,
-    "note": null,
-    "instructor_id": "i4322"
+    "note": "CSLive",
+    "instructor_id": null
   },
   {
     "gym_id": "central",
@@ -537,7 +537,7 @@
     "reservation_required": false,
     "genre": null,
     "note": null,
-    "instructor_id": "i4327"
+    "instructor_id": "i4268"
   },
   {
     "gym_id": "central",
@@ -555,7 +555,7 @@
     "reservation_required": false,
     "genre": null,
     "note": null,
-    "instructor_id": "i4328"
+    "instructor_id": "i4269"
   },
   {
     "gym_id": "central",
@@ -573,7 +573,7 @@
     "reservation_required": false,
     "genre": null,
     "note": null,
-    "instructor_id": "i4327"
+    "instructor_id": "i4268"
   },
   {
     "gym_id": "central",
@@ -591,7 +591,7 @@
     "reservation_required": false,
     "genre": null,
     "note": null,
-    "instructor_id": "i4327"
+    "instructor_id": "i4268"
   },
   {
     "gym_id": "central",
@@ -609,7 +609,7 @@
     "reservation_required": true,
     "genre": null,
     "note": null,
-    "instructor_id": "i4329"
+    "instructor_id": "i4270"
   },
   {
     "gym_id": "central",
@@ -627,7 +627,7 @@
     "reservation_required": true,
     "genre": null,
     "note": null,
-    "instructor_id": "i4330"
+    "instructor_id": "i4271"
   },
   {
     "gym_id": "central",
@@ -645,7 +645,7 @@
     "reservation_required": true,
     "genre": null,
     "note": null,
-    "instructor_id": "i4328"
+    "instructor_id": "i4269"
   },
   {
     "gym_id": "central",
@@ -656,14 +656,14 @@
     "day": "水",
     "start": "13:20",
     "end": "13:50",
-    "class_name": "フィールヨガ",
-    "category": "YOGA",
-    "instructor": "河目",
+    "class_name": "ボディメイクトレーニング",
+    "category": "STRENGTH & CORE",
+    "instructor": null,
     "studio": "第1スタジオ",
     "reservation_required": true,
     "genre": null,
-    "note": null,
-    "instructor_id": "i4331"
+    "note": "CSLive",
+    "instructor_id": null
   },
   {
     "gym_id": "central",
@@ -681,7 +681,7 @@
     "reservation_required": true,
     "genre": null,
     "note": null,
-    "instructor_id": "i3051"
+    "instructor_id": "i2981"
   },
   {
     "gym_id": "central",
@@ -697,9 +697,9 @@
     "instructor": "雨海",
     "studio": null,
     "reservation_required": true,
-    "genre": null,
+    "genre": "有料",
     "note": null,
-    "instructor_id": "i4327"
+    "instructor_id": "i4268"
   },
   {
     "gym_id": "central",
@@ -715,9 +715,9 @@
     "instructor": "雨海",
     "studio": null,
     "reservation_required": true,
-    "genre": null,
+    "genre": "有料",
     "note": null,
-    "instructor_id": "i4327"
+    "instructor_id": "i4268"
   },
   {
     "gym_id": "central",
@@ -736,42 +736,6 @@
     "genre": null,
     "note": null,
     "instructor_id": null
-  },
-  {
-    "gym_id": "central",
-    "store_id": "koshigaya_lt",
-    "store": "セントラルフィットネスクラブ24 越谷レイクタウン",
-    "region": "関東",
-    "prefecture": "埼玉県",
-    "day": "木",
-    "start": "13:40",
-    "end": "14:20",
-    "class_name": "ピラティス",
-    "category": "PILATES",
-    "instructor": null,
-    "studio": "第1スタジオ",
-    "reservation_required": true,
-    "genre": null,
-    "note": "CSLive",
-    "instructor_id": null
-  },
-  {
-    "gym_id": "central",
-    "store_id": "koshigaya_lt",
-    "store": "セントラルフィットネスクラブ24 越谷レイクタウン",
-    "region": "関東",
-    "prefecture": "埼玉県",
-    "day": "日",
-    "start": "13:50",
-    "end": "14:30",
-    "class_name": "ファイトアタックPRO",
-    "category": "MARTIAL ARTS",
-    "instructor": "金崎",
-    "studio": "第1スタジオ",
-    "reservation_required": true,
-    "genre": null,
-    "note": null,
-    "instructor_id": "i4329"
   },
   {
     "gym_id": "central",
@@ -789,7 +753,25 @@
     "reservation_required": true,
     "genre": null,
     "note": null,
-    "instructor_id": "i4101"
+    "instructor_id": "i4044"
+  },
+  {
+    "gym_id": "central",
+    "store_id": "koshigaya_lt",
+    "store": "セントラルフィットネスクラブ24 越谷レイクタウン",
+    "region": "関東",
+    "prefecture": "埼玉県",
+    "day": "日",
+    "start": "14:00",
+    "end": "14:40",
+    "class_name": "ファイトアタックPRO",
+    "category": "MARTIAL ARTS",
+    "instructor": "金崎",
+    "studio": "第1スタジオ",
+    "reservation_required": true,
+    "genre": null,
+    "note": null,
+    "instructor_id": "i4270"
   },
   {
     "gym_id": "central",
@@ -807,7 +789,7 @@
     "reservation_required": true,
     "genre": null,
     "note": null,
-    "instructor_id": "i4330"
+    "instructor_id": "i4271"
   },
   {
     "gym_id": "central",
@@ -825,7 +807,7 @@
     "reservation_required": true,
     "genre": null,
     "note": null,
-    "instructor_id": "i3452"
+    "instructor_id": "i4272"
   },
   {
     "gym_id": "central",
@@ -834,16 +816,16 @@
     "region": "関東",
     "prefecture": "埼玉県",
     "day": "日",
-    "start": "15:00",
-    "end": "15:30",
-    "class_name": "エアサイクルフィットネス/リズムライド",
+    "start": "15:05",
+    "end": "15:35",
+    "class_name": "エアサイクルフィットネス リズムライド",
     "category": "JAZZ DANCE",
-    "instructor": "河目",
+    "instructor": null,
     "studio": "第1スタジオ",
     "reservation_required": true,
     "genre": null,
-    "note": null,
-    "instructor_id": "i4331"
+    "note": "CSLive",
+    "instructor_id": null
   },
   {
     "gym_id": "central",
@@ -861,43 +843,7 @@
     "reservation_required": true,
     "genre": null,
     "note": null,
-    "instructor_id": "i3551"
-  },
-  {
-    "gym_id": "central",
-    "store_id": "koshigaya_lt",
-    "store": "セントラルフィットネスクラブ24 越谷レイクタウン",
-    "region": "関東",
-    "prefecture": "埼玉県",
-    "day": "日",
-    "start": "16:30",
-    "end": "18:30",
-    "class_name": "プライベートレッスン",
-    "category": "OTHER",
-    "instructor": "小島",
-    "studio": null,
-    "reservation_required": true,
-    "genre": null,
-    "note": null,
-    "instructor_id": "i4108"
-  },
-  {
-    "gym_id": "central",
-    "store_id": "koshigaya_lt",
-    "store": "セントラルフィットネスクラブ24 越谷レイクタウン",
-    "region": "関東",
-    "prefecture": "埼玉県",
-    "day": "土",
-    "start": "17:30",
-    "end": "18:00",
-    "class_name": "プライベートレッスン",
-    "category": "OTHER",
-    "instructor": "大塚",
-    "studio": null,
-    "reservation_required": true,
-    "genre": null,
-    "note": null,
-    "instructor_id": "i3051"
+    "instructor_id": "i3480"
   },
   {
     "gym_id": "central",
@@ -908,8 +854,8 @@
     "day": "火",
     "start": "19:20",
     "end": "20:00",
-    "class_name": "ZenYoga",
-    "category": "YOGA",
+    "class_name": "Pilates Shape",
+    "category": "PILATES",
     "instructor": null,
     "studio": "第1スタジオ",
     "reservation_required": true,
@@ -923,53 +869,17 @@
     "store": "セントラルフィットネスクラブ24 越谷レイクタウン",
     "region": "関東",
     "prefecture": "埼玉県",
-    "day": "木",
-    "start": "19:30",
-    "end": "20:10",
+    "day": "月",
+    "start": "19:40",
+    "end": "20:20",
     "class_name": "エアサイクルフィットネス/パワーライド",
     "category": "CYCLING",
-    "instructor": "河目",
+    "instructor": "細野",
     "studio": "第1スタジオ",
     "reservation_required": true,
     "genre": null,
     "note": null,
-    "instructor_id": "i4331"
-  },
-  {
-    "gym_id": "central",
-    "store_id": "koshigaya_lt",
-    "store": "セントラルフィットネスクラブ24 越谷レイクタウン",
-    "region": "関東",
-    "prefecture": "埼玉県",
-    "day": "月",
-    "start": "19:35",
-    "end": "20:05",
-    "class_name": "エアサイクルフィットネス/リズムライド",
-    "category": "JAZZ DANCE",
-    "instructor": null,
-    "studio": "第1スタジオ",
-    "reservation_required": true,
-    "genre": null,
-    "note": "CSLive",
-    "instructor_id": null
-  },
-  {
-    "gym_id": "central",
-    "store_id": "koshigaya_lt",
-    "store": "セントラルフィットネスクラブ24 越谷レイクタウン",
-    "region": "関東",
-    "prefecture": "埼玉県",
-    "day": "月",
-    "start": "19:40",
-    "end": "20:10",
-    "class_name": "アクアウォーク&トレーニング",
-    "category": "AQUA",
-    "instructor": "吉田",
-    "studio": null,
-    "reservation_required": false,
-    "genre": null,
-    "note": null,
-    "instructor_id": "i4332"
+    "instructor_id": "i4266"
   },
   {
     "gym_id": "central",
@@ -979,15 +889,15 @@
     "prefecture": "埼玉県",
     "day": "木",
     "start": "19:40",
-    "end": "20:10",
-    "class_name": "スキンダイビングフリーコース",
-    "category": "SWIMMING",
-    "instructor": null,
-    "studio": null,
-    "reservation_required": false,
+    "end": "20:20",
+    "class_name": "シェイプパンプ",
+    "category": "STRENGTH & CORE",
+    "instructor": "大塚",
+    "studio": "第1スタジオ",
+    "reservation_required": true,
     "genre": null,
     "note": null,
-    "instructor_id": null
+    "instructor_id": "i2981"
   },
   {
     "gym_id": "central",
@@ -1034,14 +944,50 @@
     "day": "水",
     "start": "19:45",
     "end": "20:25",
-    "class_name": "ピラティス",
-    "category": "PILATES",
-    "instructor": "阿部",
+    "class_name": "ヨガ",
+    "category": "YOGA",
+    "instructor": "櫛田",
     "studio": "第1スタジオ",
     "reservation_required": true,
     "genre": null,
     "note": null,
-    "instructor_id": "i4321"
+    "instructor_id": "i4273"
+  },
+  {
+    "gym_id": "central",
+    "store_id": "koshigaya_lt",
+    "store": "セントラルフィットネスクラブ24 越谷レイクタウン",
+    "region": "関東",
+    "prefecture": "埼玉県",
+    "day": "木",
+    "start": "19:45",
+    "end": "20:15",
+    "class_name": "スキンダイビングフリーコース",
+    "category": "SWIMMING",
+    "instructor": null,
+    "studio": null,
+    "reservation_required": false,
+    "genre": null,
+    "note": null,
+    "instructor_id": null
+  },
+  {
+    "gym_id": "central",
+    "store_id": "koshigaya_lt",
+    "store": "セントラルフィットネスクラブ24 越谷レイクタウン",
+    "region": "関東",
+    "prefecture": "埼玉県",
+    "day": "月",
+    "start": "19:50",
+    "end": "20:20",
+    "class_name": "初級平泳ぎ",
+    "category": "SWIMMING",
+    "instructor": "吉田",
+    "studio": null,
+    "reservation_required": false,
+    "genre": null,
+    "note": null,
+    "instructor_id": "i4274"
   },
   {
     "gym_id": "central",
@@ -1059,7 +1005,7 @@
     "reservation_required": true,
     "genre": null,
     "note": "R",
-    "instructor_id": "i4333"
+    "instructor_id": "i4275"
   },
   {
     "gym_id": "central",
@@ -1068,42 +1014,6 @@
     "region": "関東",
     "prefecture": "埼玉県",
     "day": "月",
-    "start": "20:15",
-    "end": "20:45",
-    "class_name": "初級クロール",
-    "category": "SWIMMING",
-    "instructor": "吉田",
-    "studio": null,
-    "reservation_required": false,
-    "genre": null,
-    "note": null,
-    "instructor_id": "i4332"
-  },
-  {
-    "gym_id": "central",
-    "store_id": "koshigaya_lt",
-    "store": "セントラルフィットネスクラブ24 越谷レイクタウン",
-    "region": "関東",
-    "prefecture": "埼玉県",
-    "day": "月",
-    "start": "20:25",
-    "end": "21:05",
-    "class_name": "ファイトアタックBEAT",
-    "category": "MARTIAL ARTS",
-    "instructor": "河目",
-    "studio": "第1スタジオ",
-    "reservation_required": true,
-    "genre": null,
-    "note": null,
-    "instructor_id": "i4331"
-  },
-  {
-    "gym_id": "central",
-    "store_id": "koshigaya_lt",
-    "store": "セントラルフィットネスクラブ24 越谷レイクタウン",
-    "region": "関東",
-    "prefecture": "埼玉県",
-    "day": "木",
     "start": "20:30",
     "end": "21:00",
     "class_name": "アクアダンス",
@@ -1113,7 +1023,7 @@
     "reservation_required": false,
     "genre": null,
     "note": null,
-    "instructor_id": "i4326"
+    "instructor_id": "i4266"
   },
   {
     "gym_id": "central",
@@ -1124,8 +1034,26 @@
     "day": "木",
     "start": "20:30",
     "end": "21:00",
-    "class_name": "リズムCAMP",
-    "category": "JAZZ DANCE",
+    "class_name": "スイムトレーニング",
+    "category": "SWIMMING",
+    "instructor": "吉田",
+    "studio": null,
+    "reservation_required": false,
+    "genre": null,
+    "note": null,
+    "instructor_id": "i4274"
+  },
+  {
+    "gym_id": "central",
+    "store_id": "koshigaya_lt",
+    "store": "セントラルフィットネスクラブ24 越谷レイクタウン",
+    "region": "関東",
+    "prefecture": "埼玉県",
+    "day": "月",
+    "start": "20:40",
+    "end": "21:10",
+    "class_name": "Pilates Shape",
+    "category": "PILATES",
     "instructor": null,
     "studio": "第1スタジオ",
     "reservation_required": true,
@@ -1142,13 +1070,31 @@
     "day": "水",
     "start": "20:40",
     "end": "21:20",
-    "class_name": "シェイプパンプ",
-    "category": "STRENGTH & CORE",
-    "instructor": "大塚",
+    "class_name": "ファイトアタックBEAT",
+    "category": "MARTIAL ARTS",
+    "instructor": "細野",
     "studio": "第1スタジオ",
     "reservation_required": true,
     "genre": null,
     "note": null,
-    "instructor_id": "i3051"
+    "instructor_id": "i4266"
+  },
+  {
+    "gym_id": "central",
+    "store_id": "koshigaya_lt",
+    "store": "セントラルフィットネスクラブ24 越谷レイクタウン",
+    "region": "関東",
+    "prefecture": "埼玉県",
+    "day": "木",
+    "start": "20:40",
+    "end": "21:10",
+    "class_name": "リズムCAMP",
+    "category": "JAZZ DANCE",
+    "instructor": null,
+    "studio": "第1スタジオ",
+    "reservation_required": true,
+    "genre": null,
+    "note": "CSLive",
+    "instructor_id": null
   }
 ]

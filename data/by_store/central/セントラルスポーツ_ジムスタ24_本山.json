@@ -15,7 +15,7 @@
     "reservation_required": false,
     "genre": null,
     "note": null,
-    "instructor_id": "i3210"
+    "instructor_id": "i3141"
   },
   {
     "gym_id": "central",
@@ -33,7 +33,7 @@
     "reservation_required": false,
     "genre": null,
     "note": null,
-    "instructor_id": "i3210"
+    "instructor_id": "i3141"
   },
   {
     "gym_id": "central",
@@ -60,8 +60,8 @@
     "region": "中部・北陸",
     "prefecture": "愛知県",
     "day": "金",
-    "start": "10:45",
-    "end": "11:15",
+    "start": "10:50",
+    "end": "11:20",
     "class_name": "ピラティス",
     "category": "PILATES",
     "instructor": "岩城",
@@ -69,7 +69,7 @@
     "reservation_required": false,
     "genre": null,
     "note": null,
-    "instructor_id": "i3210"
+    "instructor_id": "i3141"
   },
   {
     "gym_id": "central",
@@ -97,14 +97,14 @@
     "prefecture": "愛知県",
     "day": "水",
     "start": "11:10",
-    "end": "11:40",
-    "class_name": "ピラティス",
+    "end": "11:50",
+    "class_name": "Pilates Shape",
     "category": "PILATES",
     "instructor": null,
     "studio": "スタジオ",
     "reservation_required": false,
     "genre": null,
-    "note": "CSLive",
+    "note": null,
     "instructor_id": null
   },
   {
@@ -123,7 +123,7 @@
     "reservation_required": false,
     "genre": null,
     "note": "*ｸﾗﾌﾞ限定",
-    "instructor_id": "i3592"
+    "instructor_id": "i3523"
   },
   {
     "gym_id": "central",
@@ -134,7 +134,7 @@
     "day": "日",
     "start": "11:50",
     "end": "12:30",
-    "class_name": "ピラティス",
+    "class_name": "Pilates Shape",
     "category": "PILATES",
     "instructor": null,
     "studio": "スタジオ",
@@ -177,7 +177,7 @@
     "reservation_required": false,
     "genre": null,
     "note": null,
-    "instructor_id": "i3587"
+    "instructor_id": "i3519"
   },
   {
     "gym_id": "central",
@@ -267,7 +267,7 @@
     "reservation_required": false,
     "genre": null,
     "note": "R",
-    "instructor_id": "i3592"
+    "instructor_id": "i3523"
   },
   {
     "gym_id": "central",
@@ -285,7 +285,7 @@
     "reservation_required": false,
     "genre": null,
     "note": null,
-    "instructor_id": "i1359"
+    "instructor_id": "i1346"
   },
   {
     "gym_id": "central",
@@ -303,7 +303,7 @@
     "reservation_required": false,
     "genre": null,
     "note": null,
-    "instructor_id": "i3210"
+    "instructor_id": "i3141"
   },
   {
     "gym_id": "central",
@@ -339,7 +339,7 @@
     "reservation_required": false,
     "genre": null,
     "note": null,
-    "instructor_id": "i3210"
+    "instructor_id": "i3141"
   },
   {
     "gym_id": "central",
@@ -375,7 +375,7 @@
     "reservation_required": false,
     "genre": null,
     "note": null,
-    "instructor_id": "i3210"
+    "instructor_id": "i3141"
   },
   {
     "gym_id": "central",
@@ -393,7 +393,7 @@
     "reservation_required": false,
     "genre": null,
     "note": null,
-    "instructor_id": "i3203"
+    "instructor_id": "i3135"
   },
   {
     "gym_id": "central",
@@ -411,7 +411,7 @@
     "reservation_required": false,
     "genre": null,
     "note": "*ｸﾗﾌﾞ限定",
-    "instructor_id": "i1849"
+    "instructor_id": "i1837"
   },
   {
     "gym_id": "central",
@@ -429,7 +429,7 @@
     "reservation_required": false,
     "genre": null,
     "note": null,
-    "instructor_id": "i3203"
+    "instructor_id": "i3135"
   },
   {
     "gym_id": "central",
@@ -458,14 +458,14 @@
     "day": "金",
     "start": "20:15",
     "end": "20:55",
-    "class_name": "ヨガ",
-    "category": "YOGA",
+    "class_name": "HOTヨガ",
+    "category": "HOT YOGA",
     "instructor": "曽根",
     "studio": "スタジオ",
     "reservation_required": false,
     "genre": null,
     "note": null,
-    "instructor_id": "i3203"
+    "instructor_id": "i3135"
   },
   {
     "gym_id": "central",
@@ -483,7 +483,7 @@
     "reservation_required": false,
     "genre": null,
     "note": null,
-    "instructor_id": "i1849"
+    "instructor_id": "i1837"
   },
   {
     "gym_id": "central",
@@ -494,14 +494,14 @@
     "day": "火",
     "start": "20:55",
     "end": "21:35",
-    "class_name": "フィールヨガ",
-    "category": "YOGA",
+    "class_name": "HOTフィールヨガ",
+    "category": "HOT YOGA",
     "instructor": "曽根",
     "studio": "スタジオ",
     "reservation_required": false,
     "genre": null,
     "note": null,
-    "instructor_id": "i3203"
+    "instructor_id": "i3135"
   },
   {
     "gym_id": "central",
@@ -519,6 +519,6 @@
     "reservation_required": false,
     "genre": null,
     "note": null,
-    "instructor_id": "i3767"
+    "instructor_id": "i3705"
   }
 ]

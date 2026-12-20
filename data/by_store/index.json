@@ -18,8 +18,8 @@
     "note",
     "instructor_id"
   ],
-  "gym_count": 270,
-  "store_count": 2252,
+  "gym_count": 271,
+  "store_count": 2259,
   "gyms": [
     {
       "gym_id": "lava",
@@ -42,7 +42,7 @@
         {
           "store_id": "aichi_ichinomiyabisai",
           "store": "一宮尾西店",
-          "region": "中部・北陸",
+          "region": "その他",
           "lesson_count": 165,
           "path": "by_store/lava/一宮尾西店.json"
         },
@@ -616,7 +616,7 @@
         {
           "store_id": "hyogo_amagasaki",
           "store": "JR尼崎店",
-          "region": "近畿",
+          "region": "その他",
           "lesson_count": 291,
           "path": "by_store/lava/JR尼崎店.json"
         },
@@ -1141,7 +1141,7 @@
         {
           "store_id": "kumamoto_aeon_kumamoto",
           "store": "イオンモール熊本店",
-          "region": "九州・沖縄",
+          "region": "その他",
           "lesson_count": 282,
           "path": "by_store/lava/イオンモール熊本店.json"
         },
@@ -2667,21 +2667,21 @@
           "store_id": "akita",
           "store": "セントラルフィットネスクラブ24 秋田広面",
           "region": "北海道・東北",
-          "lesson_count": 81,
+          "lesson_count": 82,
           "path": "by_store/central/セントラルフィットネスクラブ24_秋田広面.json"
         },
         {
           "store_id": "alpark",
           "store": "セントラルフィットネスクラブ アルパーク（広島）",
           "region": "中国・四国",
-          "lesson_count": 103,
+          "lesson_count": 128,
           "path": "by_store/central/セントラルフィットネスクラブ_アルパーク（広島）.json"
         },
         {
           "store_id": "aoto",
           "store": "セントラルフィットネスクラブ 青砥",
           "region": "関東",
-          "lesson_count": 142,
+          "lesson_count": 143,
           "path": "by_store/central/セントラルフィットネスクラブ_青砥.json"
         },
         {
@@ -2695,7 +2695,7 @@
           "store_id": "ashiya",
           "store": "セントラルウェルネスクラブ 芦屋",
           "region": "近畿",
-          "lesson_count": 150,
+          "lesson_count": 149,
           "path": "by_store/central/セントラルウェルネスクラブ_芦屋.json"
         },
         {
@@ -2709,28 +2709,28 @@
           "store_id": "cf-fukui",
           "store": "セントラルフィットネスクラブ24福井駅前",
           "region": "中部・北陸",
-          "lesson_count": 142,
+          "lesson_count": 126,
           "path": "by_store/central/セントラルフィットネスクラブ24福井駅前.json"
         },
         {
           "store_id": "cf-higashimatsuyama",
           "store": "セントラルフィットネスクラブ24 東松山高坂",
           "region": "関東",
-          "lesson_count": 70,
+          "lesson_count": 74,
           "path": "by_store/central/セントラルフィットネスクラブ24_東松山高坂.json"
         },
         {
           "store_id": "cf-iidabashi",
           "store": "セントラルスポーツ ジムスタ 飯田橋サクラテラス",
           "region": "関東",
-          "lesson_count": 56,
+          "lesson_count": 57,
           "path": "by_store/central/セントラルスポーツ_ジムスタ_飯田橋サクラテラス.json"
         },
         {
           "store_id": "cf-kiyosu",
           "store": "セントラルフィットネスクラブ 清洲",
           "region": "中部・北陸",
-          "lesson_count": 136,
+          "lesson_count": 120,
           "path": "by_store/central/セントラルフィットネスクラブ_清洲.json"
         },
         {
@@ -2744,7 +2744,7 @@
           "store_id": "cf-kotesashi",
           "store": "セントラルフィットネスクラブ24 小手指",
           "region": "関東",
-          "lesson_count": 123,
+          "lesson_count": 95,
           "path": "by_store/central/セントラルフィットネスクラブ24_小手指.json"
         },
         {
@@ -2758,28 +2758,28 @@
           "store_id": "cf-mobara",
           "store": "セントラルフィットネスクラブ24 茂原",
           "region": "関東",
-          "lesson_count": 74,
+          "lesson_count": 76,
           "path": "by_store/central/セントラルフィットネスクラブ24_茂原.json"
         },
         {
           "store_id": "cf-motoyawata",
           "store": "セントラルフィットネスクラブ24 本八幡",
           "region": "関東",
-          "lesson_count": 97,
+          "lesson_count": 100,
           "path": "by_store/central/セントラルフィットネスクラブ24_本八幡.json"
         },
         {
           "store_id": "cf-ozone",
           "store": "セントラルフィットネスクラブ 大曽根",
           "region": "中部・北陸",
-          "lesson_count": 136,
+          "lesson_count": 135,
           "path": "by_store/central/セントラルフィットネスクラブ_大曽根.json"
         },
         {
           "store_id": "cf-sodegaura",
           "store": "セントラルフィットネスクラブ24 袖ケ浦駅前",
           "region": "関東",
-          "lesson_count": 68,
+          "lesson_count": 67,
           "path": "by_store/central/セントラルフィットネスクラブ24_袖ケ浦駅前.json"
         },
         {
@@ -2793,63 +2793,63 @@
           "store_id": "chiba-f",
           "store": "セントラルフィットネスクラブ 千葉",
           "region": "関東",
-          "lesson_count": 107,
+          "lesson_count": 108,
           "path": "by_store/central/セントラルフィットネスクラブ_千葉.json"
         },
         {
           "store_id": "chiba_newtown",
           "store": "セントラルフィットネスクラブ24千葉ニュータウン",
           "region": "関東",
-          "lesson_count": 82,
+          "lesson_count": 93,
           "path": "by_store/central/セントラルフィットネスクラブ24千葉ニュータウン.json"
         },
         {
           "store_id": "csp-delta",
           "store": "ザバススポーツクラブ　デルタ 高槻",
           "region": "近畿",
-          "lesson_count": 197,
+          "lesson_count": 183,
           "path": "by_store/central/ザバススポーツクラブ_デルタ_高槻.json"
         },
         {
           "store_id": "csp-fujigaoka",
           "store": "ザバススポーツクラブ／藤が丘",
           "region": "関東",
-          "lesson_count": 160,
+          "lesson_count": 156,
           "path": "by_store/central/ザバススポーツクラブ／藤が丘.json"
         },
         {
           "store_id": "csp-hakkei",
           "store": "ザバススポーツクラブ／金沢八景",
           "region": "関東",
-          "lesson_count": 159,
+          "lesson_count": 158,
           "path": "by_store/central/ザバススポーツクラブ／金沢八景.json"
         },
         {
           "store_id": "csp-shinmatsudo",
           "store": "ザバススポーツクラブ／新松戸",
           "region": "関東",
-          "lesson_count": 129,
+          "lesson_count": 124,
           "path": "by_store/central/ザバススポーツクラブ／新松戸.json"
         },
         {
           "store_id": "csp-tsurumi",
           "store": "ザバススポーツクラブ／鶴見",
           "region": "関東",
-          "lesson_count": 136,
+          "lesson_count": 138,
           "path": "by_store/central/ザバススポーツクラブ／鶴見.json"
         },
         {
           "store_id": "csp-wako",
           "store": "ザバススポーツクラブ／和光",
           "region": "関東",
-          "lesson_count": 159,
+          "lesson_count": 157,
           "path": "by_store/central/ザバススポーツクラブ／和光.json"
         },
         {
           "store_id": "cw-hiyoshi",
           "store": "セントラルウェルネスクラブ 慶應日吉",
           "region": "関東",
-          "lesson_count": 163,
+          "lesson_count": 158,
           "path": "by_store/central/セントラルウェルネスクラブ_慶應日吉.json"
         },
         {
@@ -2863,77 +2863,77 @@
           "store_id": "cw-keiseikoiwa",
           "store": "セントラルウェルネスクラブ24 京成小岩",
           "region": "関東",
-          "lesson_count": 117,
+          "lesson_count": 131,
           "path": "by_store/central/セントラルウェルネスクラブ24_京成小岩.json"
         },
         {
           "store_id": "cw-kuki",
           "store": "セントラルウェルネスクラブ24久喜",
           "region": "関東",
-          "lesson_count": 165,
+          "lesson_count": 163,
           "path": "by_store/central/セントラルウェルネスクラブ24久喜.json"
         },
         {
           "store_id": "fuchu",
           "store": "セントラルフィットネスクラブ 府中",
           "region": "関東",
-          "lesson_count": 91,
+          "lesson_count": 89,
           "path": "by_store/central/セントラルフィットネスクラブ_府中.json"
         },
         {
           "store_id": "fujigaoka",
           "store": "セントラルフィットネスクラブ24 藤が丘",
           "region": "中部・北陸",
-          "lesson_count": 123,
+          "lesson_count": 115,
           "path": "by_store/central/セントラルフィットネスクラブ24_藤が丘.json"
         },
         {
           "store_id": "fujisawa",
           "store": "セントラルフィットネスクラブ24 藤沢",
           "region": "関東",
-          "lesson_count": 134,
+          "lesson_count": 135,
           "path": "by_store/central/セントラルフィットネスクラブ24_藤沢.json"
         },
         {
           "store_id": "fukushima",
           "store": "セントラルウェルネスクラブ24 福島",
           "region": "北海道・東北",
-          "lesson_count": 129,
+          "lesson_count": 128,
           "path": "by_store/central/セントラルウェルネスクラブ24_福島.json"
         },
         {
           "store_id": "fukuyama",
           "store": "セントラルフィットネスクラブ 福山",
           "region": "中国・四国",
-          "lesson_count": 131,
+          "lesson_count": 122,
           "path": "by_store/central/セントラルフィットネスクラブ_福山.json"
         },
         {
           "store_id": "fussa",
           "store": "セントラルフィットネスクラブ24 福生",
           "region": "関東",
-          "lesson_count": 135,
+          "lesson_count": 131,
           "path": "by_store/central/セントラルフィットネスクラブ24_福生.json"
         },
         {
           "store_id": "futamatagawa",
           "store": "セントラルフィットネスクラブ24 二俣川",
           "region": "関東",
-          "lesson_count": 177,
+          "lesson_count": 176,
           "path": "by_store/central/セントラルフィットネスクラブ24_二俣川.json"
         },
         {
           "store_id": "gamo",
           "store": "セントラルウェルネスクラブ 蒲生",
           "region": "近畿",
-          "lesson_count": 129,
+          "lesson_count": 126,
           "path": "by_store/central/セントラルウェルネスクラブ_蒲生.json"
         },
         {
           "store_id": "gatetower",
           "store": "セントラルフィットネスクラブ りんくうタワー",
           "region": "近畿",
-          "lesson_count": 78,
+          "lesson_count": 61,
           "path": "by_store/central/セントラルフィットネスクラブ_りんくうタワー.json"
         },
         {
@@ -2958,6 +2958,13 @@
           "path": "by_store/central/セントラルスポーツ_ジムスタ24_泉大津.json"
         },
         {
+          "store_id": "gs-kumamoto",
+          "store": "セントラルスポーツ ジムスタ サクラマチ熊本",
+          "region": "九州・沖縄",
+          "lesson_count": 65,
+          "path": "by_store/central/セントラルスポーツ_ジムスタ_サクラマチ熊本.json"
+        },
+        {
           "store_id": "gs-motoyama",
           "store": "セントラルスポーツ ジムスタ24 本山",
           "region": "中部・北陸",
@@ -2968,7 +2975,7 @@
           "store_id": "gs-musashishinjo",
           "store": "セントラルスポーツ ジムスタ24 武蔵新城",
           "region": "関東",
-          "lesson_count": 19,
+          "lesson_count": 18,
           "path": "by_store/central/セントラルスポーツ_ジムスタ24_武蔵新城.json"
         },
         {
@@ -2982,13 +2989,20 @@
           "store_id": "gs-shinurayasu",
           "store": "セントラルスポーツ ジムスタ 新浦安",
           "region": "関東",
-          "lesson_count": 28,
+          "lesson_count": 26,
           "path": "by_store/central/セントラルスポーツ_ジムスタ_新浦安.json"
+        },
+        {
+          "store_id": "gs-wakayama",
+          "store": "セントラルスポーツ ジムスタ24 和歌山市駅",
+          "region": "近畿",
+          "lesson_count": 30,
+          "path": "by_store/central/セントラルスポーツ_ジムスタ24_和歌山市駅.json"
         },
         {
           "store_id": "gs_isehara",
           "store": "セントラルスポーツ ジムスタ 伊勢原駅前",
-          "region": "関東",
+          "region": "その他",
           "lesson_count": 51,
           "path": "by_store/central/セントラルスポーツ_ジムスタ_伊勢原駅前.json"
         },
@@ -2996,42 +3010,42 @@
           "store_id": "hachinohe",
           "store": "セントラルフィットネスクラブ24 八戸",
           "region": "北海道・東北",
-          "lesson_count": 101,
+          "lesson_count": 96,
           "path": "by_store/central/セントラルフィットネスクラブ24_八戸.json"
         },
         {
           "store_id": "hachioji",
           "store": "セントラルフィットネスクラブ 八王子",
           "region": "関東",
-          "lesson_count": 165,
+          "lesson_count": 155,
           "path": "by_store/central/セントラルフィットネスクラブ_八王子.json"
         },
         {
           "store_id": "higashijujo",
           "store": "セントラルウェルネスクラブ24 東十条",
           "region": "関東",
-          "lesson_count": 97,
+          "lesson_count": 96,
           "path": "by_store/central/セントラルウェルネスクラブ24_東十条.json"
         },
         {
           "store_id": "higashinaebo",
           "store": "セントラルフィットネスクラブ24 東苗穂",
           "region": "北海道・東北",
-          "lesson_count": 86,
+          "lesson_count": 84,
           "path": "by_store/central/セントラルフィットネスクラブ24_東苗穂.json"
         },
         {
           "store_id": "higashine",
           "store": "セントラルフィットネスクラブ 東根",
           "region": "北海道・東北",
-          "lesson_count": 61,
+          "lesson_count": 59,
           "path": "by_store/central/セントラルフィットネスクラブ_東根.json"
         },
         {
           "store_id": "higashitotsuka-f",
           "store": "セントラルフィットネスクラブ 東戸塚駅前",
           "region": "関東",
-          "lesson_count": 184,
+          "lesson_count": 167,
           "path": "by_store/central/セントラルフィットネスクラブ_東戸塚駅前.json"
         },
         {
@@ -3045,14 +3059,14 @@
           "store_id": "himeji-csp",
           "store": "セントラルスポーツプラザ24姫路",
           "region": "近畿",
-          "lesson_count": 120,
+          "lesson_count": 110,
           "path": "by_store/central/セントラルスポーツプラザ24姫路.json"
         },
         {
           "store_id": "hirano",
           "store": "セントラルウェルネスクラブ24 平野",
           "region": "近畿",
-          "lesson_count": 108,
+          "lesson_count": 110,
           "path": "by_store/central/セントラルウェルネスクラブ24_平野.json"
         },
         {
@@ -3066,49 +3080,49 @@
           "store_id": "hirosaki",
           "store": "セントラルフィットネスクラブ 弘前",
           "region": "北海道・東北",
-          "lesson_count": 74,
+          "lesson_count": 71,
           "path": "by_store/central/セントラルフィットネスクラブ_弘前.json"
         },
         {
           "store_id": "hitachi",
           "store": "セントラルフィットネスクラブ 日立",
           "region": "関東",
-          "lesson_count": 78,
+          "lesson_count": 77,
           "path": "by_store/central/セントラルフィットネスクラブ_日立.json"
         },
         {
           "store_id": "hongodai",
           "store": "セントラルスイムクラブ 本郷台",
           "region": "関東",
-          "lesson_count": 40,
+          "lesson_count": 37,
           "path": "by_store/central/セントラルスイムクラブ_本郷台.json"
         },
         {
           "store_id": "ichigao",
           "store": "セントラルフィットネスクラブ24 市ヶ尾",
           "region": "関東",
-          "lesson_count": 122,
+          "lesson_count": 120,
           "path": "by_store/central/セントラルフィットネスクラブ24_市ヶ尾.json"
         },
         {
           "store_id": "ichikawa",
           "store": "セントラルフィットネスクラブ 市川",
           "region": "関東",
-          "lesson_count": 112,
+          "lesson_count": 114,
           "path": "by_store/central/セントラルフィットネスクラブ_市川.json"
         },
         {
           "store_id": "inagekaigan",
           "store": "セントラルフィットネスクラブ 稲毛海岸",
           "region": "関東",
-          "lesson_count": 118,
+          "lesson_count": 115,
           "path": "by_store/central/セントラルフィットネスクラブ_稲毛海岸.json"
         },
         {
           "store_id": "issha",
           "store": "セントラルフィットネスクラブ24 一社",
           "region": "中部・北陸",
-          "lesson_count": 95,
+          "lesson_count": 84,
           "path": "by_store/central/セントラルフィットネスクラブ24_一社.json"
         },
         {
@@ -3121,7 +3135,7 @@
         {
           "store_id": "izumi",
           "store": "セントラルフィットネスクラブ 仙台泉中央",
-          "region": "北海道・東北",
+          "region": "その他",
           "lesson_count": 65,
           "path": "by_store/central/セントラルフィットネスクラブ_仙台泉中央.json"
         },
@@ -3129,21 +3143,21 @@
           "store_id": "jiyugaoka",
           "store": "セントラルフィットネスクラブ24自由が丘",
           "region": "関東",
-          "lesson_count": 169,
+          "lesson_count": 166,
           "path": "by_store/central/セントラルフィットネスクラブ24自由が丘.json"
         },
         {
           "store_id": "kameari",
           "store": "セントラルフィットネスクラブ 亀有",
           "region": "関東",
-          "lesson_count": 125,
+          "lesson_count": 117,
           "path": "by_store/central/セントラルフィットネスクラブ_亀有.json"
         },
         {
           "store_id": "kanazawa",
           "store": "セントラルフィットネスクラブ 金沢",
           "region": "中部・北陸",
-          "lesson_count": 116,
+          "lesson_count": 107,
           "path": "by_store/central/セントラルフィットネスクラブ_金沢.json"
         },
         {
@@ -3157,7 +3171,7 @@
           "store_id": "kawagoe",
           "store": "セントラルスイムクラブ 川越",
           "region": "関東",
-          "lesson_count": 19,
+          "lesson_count": 17,
           "path": "by_store/central/セントラルスイムクラブ_川越.json"
         },
         {
@@ -3171,13 +3185,13 @@
           "store_id": "kitamoto",
           "store": "セントラルウェルネスクラブ24 桶川北本",
           "region": "関東",
-          "lesson_count": 129,
+          "lesson_count": 167,
           "path": "by_store/central/セントラルウェルネスクラブ24_桶川北本.json"
         },
         {
           "store_id": "kitasendai",
           "store": "セントラルウェルネスクラブ 北仙台",
-          "region": "北海道・東北",
+          "region": "その他",
           "lesson_count": 121,
           "path": "by_store/central/セントラルウェルネスクラブ_北仙台.json"
         },
@@ -3185,28 +3199,35 @@
           "store_id": "kiyose",
           "store": "セントラルウェルネスクラブ24 清瀬",
           "region": "関東",
-          "lesson_count": 123,
+          "lesson_count": 122,
           "path": "by_store/central/セントラルウェルネスクラブ24_清瀬.json"
         },
         {
           "store_id": "koshigaya_lt",
           "store": "セントラルフィットネスクラブ24 越谷レイクタウン",
           "region": "関東",
-          "lesson_count": 64,
+          "lesson_count": 61,
           "path": "by_store/central/セントラルフィットネスクラブ24_越谷レイクタウン.json"
         },
         {
           "store_id": "kotoni",
           "store": "セントラルウェルネスクラブ 琴似",
           "region": "北海道・東北",
-          "lesson_count": 150,
+          "lesson_count": 149,
           "path": "by_store/central/セントラルウェルネスクラブ_琴似.json"
+        },
+        {
+          "store_id": "kumamoto-csp",
+          "store": "セントラルスポーツプラザ24くまなん店",
+          "region": "九州・沖縄",
+          "lesson_count": 64,
+          "path": "by_store/central/セントラルスポーツプラザ24くまなん店.json"
         },
         {
           "store_id": "kunitachi",
           "store": "セントラルフィットネスクラブ24国立",
           "region": "関東",
-          "lesson_count": 84,
+          "lesson_count": 79,
           "path": "by_store/central/セントラルフィットネスクラブ24国立.json"
         },
         {
@@ -3220,34 +3241,34 @@
           "store_id": "maebashi",
           "store": "セントラルウェルネスクラブ24 前橋",
           "region": "関東",
-          "lesson_count": 158,
+          "lesson_count": 156,
           "path": "by_store/central/セントラルウェルネスクラブ24_前橋.json"
         },
         {
           "store_id": "matsumoto",
           "store": "セントラルフィットネスクラブ24 松本",
           "region": "中部・北陸",
-          "lesson_count": 74,
+          "lesson_count": 71,
           "path": "by_store/central/セントラルフィットネスクラブ24_松本.json"
         },
         {
           "store_id": "meguro",
           "store": "セントラルフィットネスクラブ24 目黒",
           "region": "関東",
-          "lesson_count": 106,
+          "lesson_count": 110,
           "path": "by_store/central/セントラルフィットネスクラブ24_目黒.json"
         },
         {
           "store_id": "minamiaoyama",
           "store": "セントラルフィットネスクラブ24 南青山",
           "region": "関東",
-          "lesson_count": 147,
+          "lesson_count": 139,
           "path": "by_store/central/セントラルフィットネスクラブ24_南青山.json"
         },
         {
           "store_id": "minamikoizumi",
           "store": "セントラルウェルネスクラブ24 仙台南小泉",
-          "region": "北海道・東北",
+          "region": "その他",
           "lesson_count": 177,
           "path": "by_store/central/セントラルウェルネスクラブ24_仙台南小泉.json"
         },
@@ -3262,7 +3283,7 @@
           "store_id": "minamisenjyu",
           "store": "セントラルウェルネスクラブ24 南千住",
           "region": "関東",
-          "lesson_count": 182,
+          "lesson_count": 186,
           "path": "by_store/central/セントラルウェルネスクラブ24_南千住.json"
         },
         {
@@ -3276,7 +3297,7 @@
           "store_id": "misato",
           "store": "セントラルフィットネスクラブ 24 新三郷",
           "region": "関東",
-          "lesson_count": 140,
+          "lesson_count": 143,
           "path": "by_store/central/セントラルフィットネスクラブ_24_新三郷.json"
         },
         {
@@ -3290,13 +3311,13 @@
           "store_id": "mizonokuchi",
           "store": "セントラルフィットネスクラブ24 溝ノ口",
           "region": "関東",
-          "lesson_count": 196,
+          "lesson_count": 195,
           "path": "by_store/central/セントラルフィットネスクラブ24_溝ノ口.json"
         },
         {
           "store_id": "morioka",
           "store": "セントラルフィットネスクラブ24 盛岡",
-          "region": "北海道・東北",
+          "region": "その他",
           "lesson_count": 118,
           "path": "by_store/central/セントラルフィットネスクラブ24_盛岡.json"
         },
@@ -3304,14 +3325,14 @@
           "store_id": "musashikosugi",
           "store": "セントラルフィットネスクラブ24 武蔵小杉",
           "region": "関東",
-          "lesson_count": 161,
+          "lesson_count": 162,
           "path": "by_store/central/セントラルフィットネスクラブ24_武蔵小杉.json"
         },
         {
           "store_id": "naganuma",
           "store": "セントラルウェルネスクラブ ワンズモール長沼",
           "region": "関東",
-          "lesson_count": 124,
+          "lesson_count": 122,
           "path": "by_store/central/セントラルウェルネスクラブ_ワンズモール長沼.json"
         },
         {
@@ -3324,21 +3345,21 @@
         {
           "store_id": "natoriminamisendai",
           "store": "セントラルフィットネスクラブ24 名取南仙台",
-          "region": "北海道・東北",
+          "region": "その他",
           "lesson_count": 77,
           "path": "by_store/central/セントラルフィットネスクラブ24_名取南仙台.json"
         },
         {
           "store_id": "next21",
           "store": "セントラルフィットネスクラブ NEXT21（新潟）",
-          "region": "中部・北陸",
+          "region": "その他",
           "lesson_count": 94,
           "path": "by_store/central/セントラルフィットネスクラブ_NEXT21（新潟）.json"
         },
         {
           "store_id": "nishidai",
           "store": "セントラルフィットネスクラブ 西台",
-          "region": "関東",
+          "region": "その他",
           "lesson_count": 160,
           "path": "by_store/central/セントラルフィットネスクラブ_西台.json"
         },
@@ -3346,56 +3367,56 @@
           "store_id": "nissay-matsudo",
           "store": "ニッセイセントラルフィットネスクラブ 松戸",
           "region": "関東",
-          "lesson_count": 131,
+          "lesson_count": 132,
           "path": "by_store/central/ニッセイセントラルフィットネスクラブ_松戸.json"
         },
         {
           "store_id": "nonoichi",
           "store": "セントラルフィットネスクラブ24 野々市",
           "region": "中部・北陸",
-          "lesson_count": 74,
+          "lesson_count": 72,
           "path": "by_store/central/セントラルフィットネスクラブ24_野々市.json"
         },
         {
           "store_id": "noukendai",
           "store": "セントラルウェルネスクラブ24 能見台",
           "region": "関東",
-          "lesson_count": 179,
+          "lesson_count": 178,
           "path": "by_store/central/セントラルウェルネスクラブ24_能見台.json"
         },
         {
           "store_id": "oita-csp",
           "store": "セントラルスポーツプラザ24大分",
           "region": "九州・沖縄",
-          "lesson_count": 70,
+          "lesson_count": 71,
           "path": "by_store/central/セントラルスポーツプラザ24大分.json"
         },
         {
           "store_id": "okayama-csp",
           "store": "セントラルスポーツプラザ24岡山",
           "region": "中国・四国",
-          "lesson_count": 98,
+          "lesson_count": 96,
           "path": "by_store/central/セントラルスポーツプラザ24岡山.json"
         },
         {
           "store_id": "ome",
           "store": "セントラルフィットネスクラブ24青梅",
           "region": "関東",
-          "lesson_count": 52,
+          "lesson_count": 53,
           "path": "by_store/central/セントラルフィットネスクラブ24青梅.json"
         },
         {
           "store_id": "omiyamiyahara",
           "store": "セントラルウェルネスクラブ 大宮宮原",
           "region": "関東",
-          "lesson_count": 177,
+          "lesson_count": 181,
           "path": "by_store/central/セントラルウェルネスクラブ_大宮宮原.json"
         },
         {
           "store_id": "omori",
           "store": "セントラルウェルネスクラブ24 大森",
           "region": "関東",
-          "lesson_count": 160,
+          "lesson_count": 158,
           "path": "by_store/central/セントラルウェルネスクラブ24_大森.json"
         },
         {
@@ -3409,7 +3430,7 @@
           "store_id": "p-yachiyo",
           "store": "セントラルスポーツ生涯学習プラザ",
           "region": "関東",
-          "lesson_count": 46,
+          "lesson_count": 47,
           "path": "by_store/central/セントラルスポーツ生涯学習プラザ.json"
         },
         {
@@ -3423,41 +3444,41 @@
           "store_id": "rokkomichi",
           "store": "セントラルウェルネスクラブ24 六甲道",
           "region": "近畿",
-          "lesson_count": 105,
+          "lesson_count": 106,
           "path": "by_store/central/セントラルウェルネスクラブ24_六甲道.json"
         },
         {
           "store_id": "ryokuentoshi",
           "store": "セントラルフィットネスクラブ24 緑園都市",
           "region": "関東",
-          "lesson_count": 177,
+          "lesson_count": 171,
           "path": "by_store/central/セントラルフィットネスクラブ24_緑園都市.json"
         },
         {
           "store_id": "sano",
           "store": "セントラルスポーツクラブ 佐野",
           "region": "関東",
-          "lesson_count": 55,
+          "lesson_count": 54,
           "path": "by_store/central/セントラルスポーツクラブ_佐野.json"
         },
         {
           "store_id": "sapporo",
           "store": "セントラルウェルネスクラブ24 札幌",
           "region": "北海道・東北",
-          "lesson_count": 139,
+          "lesson_count": 144,
           "path": "by_store/central/セントラルウェルネスクラブ24_札幌.json"
         },
         {
           "store_id": "seijo",
           "store": "セントラルウェルネスクラブ 成城",
           "region": "関東",
-          "lesson_count": 163,
+          "lesson_count": 164,
           "path": "by_store/central/セントラルウェルネスクラブ_成城.json"
         },
         {
           "store_id": "sendai",
           "store": "セントラルフィットネスクラブ24 仙台",
-          "region": "北海道・東北",
+          "region": "その他",
           "lesson_count": 160,
           "path": "by_store/central/セントラルフィットネスクラブ24_仙台.json"
         },
@@ -3465,21 +3486,21 @@
           "store_id": "shiki",
           "store": "セントラルウェルネスクラブ 志木",
           "region": "関東",
-          "lesson_count": 133,
+          "lesson_count": 116,
           "path": "by_store/central/セントラルウェルネスクラブ_志木.json"
         },
         {
           "store_id": "shimokitazawa",
           "store": "セントラルフィットネスクラブ24 下北沢",
           "region": "関東",
-          "lesson_count": 121,
+          "lesson_count": 122,
           "path": "by_store/central/セントラルフィットネスクラブ24_下北沢.json"
         },
         {
           "store_id": "shinkawasaki",
           "store": "セントラルフィットネスクラブ 新川崎",
           "region": "関東",
-          "lesson_count": 93,
+          "lesson_count": 87,
           "path": "by_store/central/セントラルフィットネスクラブ_新川崎.json"
         },
         {
@@ -3493,35 +3514,35 @@
           "store_id": "shintoshin-saitama",
           "store": "セントラルウェルネスクラブさいたま新都心 THE MARK GRAND HOTEL",
           "region": "関東",
-          "lesson_count": 146,
+          "lesson_count": 128,
           "path": "by_store/central/セントラルウェルネスクラブさいたま新都心_THE_MARK_GRAND_HOTEL.json"
         },
         {
           "store_id": "shinurayasu",
           "store": "セントラルウェルネスクラブ 新浦安",
           "region": "関東",
-          "lesson_count": 149,
+          "lesson_count": 130,
           "path": "by_store/central/セントラルウェルネスクラブ_新浦安.json"
         },
         {
           "store_id": "shonanlt",
           "store": "セントラルフィットネスクラブ 湘南ライフタウン",
           "region": "関東",
-          "lesson_count": 109,
+          "lesson_count": 101,
           "path": "by_store/central/セントラルフィットネスクラブ_湘南ライフタウン.json"
         },
         {
           "store_id": "soga",
           "store": "セントラルフィットネスクラブ24 蘇我",
           "region": "関東",
-          "lesson_count": 95,
+          "lesson_count": 94,
           "path": "by_store/central/セントラルフィットネスクラブ24_蘇我.json"
         },
         {
           "store_id": "solaria",
           "store": "セントラルウェルネスクラブ 天神ソラリア",
           "region": "九州・沖縄",
-          "lesson_count": 136,
+          "lesson_count": 139,
           "path": "by_store/central/セントラルウェルネスクラブ_天神ソラリア.json"
         },
         {
@@ -3535,35 +3556,35 @@
           "store_id": "suminoe",
           "store": "セントラルウェルネスクラブ24 住ノ江",
           "region": "近畿",
-          "lesson_count": 113,
+          "lesson_count": 114,
           "path": "by_store/central/セントラルウェルネスクラブ24_住ノ江.json"
         },
         {
           "store_id": "takamatsu-csp",
           "store": "セントラルスポーツプラザ24高松",
           "region": "中国・四国",
-          "lesson_count": 109,
+          "lesson_count": 107,
           "path": "by_store/central/セントラルスポーツプラザ24高松.json"
         },
         {
           "store_id": "takasaki",
           "store": "セントラルウェルネスクラブ24 高崎",
           "region": "関東",
-          "lesson_count": 156,
+          "lesson_count": 153,
           "path": "by_store/central/セントラルウェルネスクラブ24_高崎.json"
         },
         {
           "store_id": "takenotsuka",
           "store": "セントラルフィットネスクラブ 竹の塚",
           "region": "関東",
-          "lesson_count": 77,
+          "lesson_count": 78,
           "path": "by_store/central/セントラルフィットネスクラブ_竹の塚.json"
         },
         {
           "store_id": "tateyama",
           "store": "セントラルフィットネスクラブ24 館山",
           "region": "関東",
-          "lesson_count": 67,
+          "lesson_count": 55,
           "path": "by_store/central/セントラルフィットネスクラブ24_館山.json"
         },
         {
@@ -3577,35 +3598,35 @@
           "store_id": "tokiwadai",
           "store": "セントラルウェルネスクラブ24 ときわ台",
           "region": "関東",
-          "lesson_count": 157,
+          "lesson_count": 169,
           "path": "by_store/central/セントラルウェルネスクラブ24_ときわ台.json"
         },
         {
           "store_id": "totsuka",
           "store": "セントラルスポーツクラブ 戸塚",
           "region": "関東",
-          "lesson_count": 75,
+          "lesson_count": 76,
           "path": "by_store/central/セントラルスポーツクラブ_戸塚.json"
         },
         {
           "store_id": "tsuchizaki",
           "store": "セントラルスポーツクラブ24 秋田土崎",
           "region": "北海道・東北",
-          "lesson_count": 68,
+          "lesson_count": 71,
           "path": "by_store/central/セントラルスポーツクラブ24_秋田土崎.json"
         },
         {
           "store_id": "tsukuda",
           "store": "セントラルフィットネスクラブ24月島・佃",
           "region": "関東",
-          "lesson_count": 61,
+          "lesson_count": 62,
           "path": "by_store/central/セントラルフィットネスクラブ24月島・佃.json"
         },
         {
           "store_id": "utsunomiya-f",
           "store": "セントラルフィットネスクラブ 宇都宮",
           "region": "関東",
-          "lesson_count": 173,
+          "lesson_count": 164,
           "path": "by_store/central/セントラルフィットネスクラブ_宇都宮.json"
         },
         {
@@ -3619,63 +3640,63 @@
           "store_id": "w-naruse",
           "store": "セントラルウェルネスクラブ 成瀬",
           "region": "関東",
-          "lesson_count": 107,
+          "lesson_count": 108,
           "path": "by_store/central/セントラルウェルネスクラブ_成瀬.json"
         },
         {
           "store_id": "w_abiko",
           "store": "セントラルウェルネスクラブ 我孫子",
           "region": "関東",
-          "lesson_count": 185,
+          "lesson_count": 187,
           "path": "by_store/central/セントラルウェルネスクラブ_我孫子.json"
         },
         {
           "store_id": "w_amagasaki",
-          "store": "セントラルウェルネスクラブ あまがさき",
+          "store": "セントラルウェルネスクラブ24 あまがさき",
           "region": "近畿",
-          "lesson_count": 171,
-          "path": "by_store/central/セントラルウェルネスクラブ_あまがさき.json"
+          "lesson_count": 175,
+          "path": "by_store/central/セントラルウェルネスクラブ24_あまがさき.json"
         },
         {
           "store_id": "w_kamiikebukuro",
           "store": "セントラルウェルネスクラブ24 上池袋",
           "region": "関東",
-          "lesson_count": 207,
+          "lesson_count": 208,
           "path": "by_store/central/セントラルウェルネスクラブ24_上池袋.json"
         },
         {
           "store_id": "w_koshigaya",
           "store": "セントラルウェルネスクラブ24 越谷",
           "region": "関東",
-          "lesson_count": 199,
+          "lesson_count": 191,
           "path": "by_store/central/セントラルウェルネスクラブ24_越谷.json"
         },
         {
           "store_id": "w_nagatsuta",
           "store": "セントラルウェルネスクラブ24 長津田みなみ台",
           "region": "関東",
-          "lesson_count": 104,
+          "lesson_count": 103,
           "path": "by_store/central/セントラルウェルネスクラブ24_長津田みなみ台.json"
         },
         {
           "store_id": "w_nishiarai",
           "store": "セントラルウェルネスクラブ24 西新井",
           "region": "関東",
-          "lesson_count": 180,
+          "lesson_count": 182,
           "path": "by_store/central/セントラルウェルネスクラブ24_西新井.json"
         },
         {
           "store_id": "w_nomaoike",
           "store": "セントラルウェルネスクラブ24 野間大池",
           "region": "九州・沖縄",
-          "lesson_count": 135,
+          "lesson_count": 129,
           "path": "by_store/central/セントラルウェルネスクラブ24_野間大池.json"
         },
         {
           "store_id": "w_ookurayama",
           "store": "セントラルウェルネスクラブ トレッサ（大倉山）",
           "region": "関東",
-          "lesson_count": 125,
+          "lesson_count": 121,
           "path": "by_store/central/セントラルウェルネスクラブ_トレッサ（大倉山）.json"
         },
         {
@@ -3689,14 +3710,14 @@
           "store_id": "yamahana",
           "store": "セントラルフィットネスクラブ 山鼻",
           "region": "北海道・東北",
-          "lesson_count": 151,
+          "lesson_count": 142,
           "path": "by_store/central/セントラルフィットネスクラブ_山鼻.json"
         },
         {
           "store_id": "yoga",
           "store": "セントラルフィットネスクラブ24 用賀",
           "region": "関東",
-          "lesson_count": 154,
+          "lesson_count": 142,
           "path": "by_store/central/セントラルフィットネスクラブ24_用賀.json"
         },
         {
@@ -3710,7 +3731,7 @@
           "store_id": "yogapis_inagekaigan",
           "store": "スタジオ ヨガピス 稲毛海岸",
           "region": "関東",
-          "lesson_count": 21,
+          "lesson_count": 20,
           "path": "by_store/central/スタジオ_ヨガピス_稲毛海岸.json"
         },
         {
@@ -4499,14 +4520,14 @@
           "store_id": "000361",
           "store": "コナミスポーツクラブ 加古川",
           "region": "近畿",
-          "lesson_count": 87,
+          "lesson_count": 106,
           "path": "by_store/konami/コナミスポーツクラブ_加古川.json"
         },
         {
           "store_id": "000401",
           "store": "コナミスポーツクラブ 市川",
           "region": "関東",
-          "lesson_count": 84,
+          "lesson_count": 90,
           "path": "by_store/konami/コナミスポーツクラブ_市川.json"
         },
         {
@@ -4520,21 +4541,21 @@
           "store_id": "000589",
           "store": "コナミスポーツクラブ 東大島",
           "region": "関東",
-          "lesson_count": 65,
+          "lesson_count": 66,
           "path": "by_store/konami/コナミスポーツクラブ_東大島.json"
         },
         {
           "store_id": "000643",
           "store": "コナミスポーツクラブ 厚木",
           "region": "関東",
-          "lesson_count": 79,
+          "lesson_count": 82,
           "path": "by_store/konami/コナミスポーツクラブ_厚木.json"
         },
         {
           "store_id": "003929",
           "store": "コナミスポーツクラブ 南千里",
           "region": "近畿",
-          "lesson_count": 57,
+          "lesson_count": 54,
           "path": "by_store/konami/コナミスポーツクラブ_南千里.json"
         },
         {
@@ -4555,14 +4576,14 @@
           "store_id": "003937",
           "store": "コナミスポーツクラブ 神戸",
           "region": "近畿",
-          "lesson_count": 124,
+          "lesson_count": 120,
           "path": "by_store/konami/コナミスポーツクラブ_神戸.json"
         },
         {
           "store_id": "003964",
           "store": "コナミスポーツクラブ 船堀",
           "region": "関東",
-          "lesson_count": 92,
+          "lesson_count": 90,
           "path": "by_store/konami/コナミスポーツクラブ_船堀.json"
         },
         {
@@ -4576,7 +4597,7 @@
           "store_id": "003967",
           "store": "コナミスポーツクラブ 北上",
           "region": "北海道・東北",
-          "lesson_count": 84,
+          "lesson_count": 83,
           "path": "by_store/konami/コナミスポーツクラブ_北上.json"
         },
         {
@@ -4590,49 +4611,49 @@
           "store_id": "004021",
           "store": "コナミスポーツクラブ 本店西宮",
           "region": "近畿",
-          "lesson_count": 196,
+          "lesson_count": 201,
           "path": "by_store/konami/コナミスポーツクラブ_本店西宮.json"
         },
         {
           "store_id": "004023",
           "store": "コナミスポーツクラブ 伏見",
           "region": "近畿",
-          "lesson_count": 76,
+          "lesson_count": 94,
           "path": "by_store/konami/コナミスポーツクラブ_伏見.json"
         },
         {
           "store_id": "004025",
           "store": "コナミスポーツクラブ 生駒",
           "region": "近畿",
-          "lesson_count": 105,
+          "lesson_count": 103,
           "path": "by_store/konami/コナミスポーツクラブ_生駒.json"
         },
         {
           "store_id": "004028",
           "store": "コナミスポーツクラブ 岡山",
           "region": "中国・四国",
-          "lesson_count": 93,
+          "lesson_count": 92,
           "path": "by_store/konami/コナミスポーツクラブ_岡山.json"
         },
         {
           "store_id": "004032",
           "store": "コナミスポーツクラブ 東岸和田",
           "region": "近畿",
-          "lesson_count": 73,
+          "lesson_count": 75,
           "path": "by_store/konami/コナミスポーツクラブ_東岸和田.json"
         },
         {
           "store_id": "004036",
           "store": "コナミスポーツクラブ 明石",
           "region": "近畿",
-          "lesson_count": 54,
+          "lesson_count": 50,
           "path": "by_store/konami/コナミスポーツクラブ_明石.json"
         },
         {
           "store_id": "004038",
           "store": "コナミスポーツクラブ 光明池",
           "region": "近畿",
-          "lesson_count": 73,
+          "lesson_count": 82,
           "path": "by_store/konami/コナミスポーツクラブ_光明池.json"
         },
         {
@@ -4653,56 +4674,56 @@
           "store_id": "004044",
           "store": "コナミスポーツクラブ 東加古川",
           "region": "近畿",
-          "lesson_count": 85,
+          "lesson_count": 84,
           "path": "by_store/konami/コナミスポーツクラブ_東加古川.json"
         },
         {
           "store_id": "004047",
           "store": "コナミスポーツクラブ いりなか",
           "region": "中部・北陸",
-          "lesson_count": 55,
+          "lesson_count": 58,
           "path": "by_store/konami/コナミスポーツクラブ_いりなか.json"
         },
         {
           "store_id": "004048",
           "store": "コナミスポーツクラブ 洋光台",
           "region": "関東",
-          "lesson_count": 87,
+          "lesson_count": 88,
           "path": "by_store/konami/コナミスポーツクラブ_洋光台.json"
         },
         {
           "store_id": "004050",
           "store": "コナミスポーツクラブ 鳴海山下",
           "region": "中部・北陸",
-          "lesson_count": 79,
+          "lesson_count": 91,
           "path": "by_store/konami/コナミスポーツクラブ_鳴海山下.json"
         },
         {
           "store_id": "004052",
           "store": "コナミスポーツクラブ 大垣",
           "region": "中部・北陸",
-          "lesson_count": 82,
+          "lesson_count": 84,
           "path": "by_store/konami/コナミスポーツクラブ_大垣.json"
         },
         {
           "store_id": "004053",
           "store": "コナミスポーツクラブ 所沢",
           "region": "関東",
-          "lesson_count": 81,
+          "lesson_count": 80,
           "path": "by_store/konami/コナミスポーツクラブ_所沢.json"
         },
         {
           "store_id": "004054",
           "store": "コナミスポーツクラブ 一橋学園",
           "region": "関東",
-          "lesson_count": 105,
+          "lesson_count": 103,
           "path": "by_store/konami/コナミスポーツクラブ_一橋学園.json"
         },
         {
           "store_id": "004055",
           "store": "コナミスポーツクラブ 茨木",
           "region": "近畿",
-          "lesson_count": 98,
+          "lesson_count": 93,
           "path": "by_store/konami/コナミスポーツクラブ_茨木.json"
         },
         {
@@ -4716,7 +4737,7 @@
           "store_id": "004060",
           "store": "コナミスポーツクラブ 川口",
           "region": "関東",
-          "lesson_count": 100,
+          "lesson_count": 94,
           "path": "by_store/konami/コナミスポーツクラブ_川口.json"
         },
         {
@@ -4730,14 +4751,14 @@
           "store_id": "004065",
           "store": "コナミスポーツクラブ 沖縄",
           "region": "九州・沖縄",
-          "lesson_count": 92,
+          "lesson_count": 96,
           "path": "by_store/konami/コナミスポーツクラブ_沖縄.json"
         },
         {
           "store_id": "004067",
           "store": "コナミスポーツクラブ 妙典",
           "region": "関東",
-          "lesson_count": 87,
+          "lesson_count": 89,
           "path": "by_store/konami/コナミスポーツクラブ_妙典.json"
         },
         {
@@ -4751,104 +4772,104 @@
           "store_id": "004071",
           "store": "コナミスポーツクラブ 三ツ境",
           "region": "関東",
-          "lesson_count": 58,
+          "lesson_count": 67,
           "path": "by_store/konami/コナミスポーツクラブ_三ツ境.json"
         },
         {
           "store_id": "004072",
           "store": "コナミスポーツクラブ 和泉中央",
           "region": "近畿",
-          "lesson_count": 72,
+          "lesson_count": 85,
           "path": "by_store/konami/コナミスポーツクラブ_和泉中央.json"
         },
         {
           "store_id": "004074",
           "store": "コナミスポーツクラブ 三田",
           "region": "近畿",
-          "lesson_count": 86,
+          "lesson_count": 88,
           "path": "by_store/konami/コナミスポーツクラブ_三田.json"
         },
         {
           "store_id": "004075",
           "store": "コナミスポーツクラブ はりまや橋",
           "region": "中国・四国",
-          "lesson_count": 76,
+          "lesson_count": 73,
           "path": "by_store/konami/コナミスポーツクラブ_はりまや橋.json"
         },
         {
           "store_id": "004076",
           "store": "コナミスポーツクラブ 守口",
           "region": "近畿",
-          "lesson_count": 89,
+          "lesson_count": 93,
           "path": "by_store/konami/コナミスポーツクラブ_守口.json"
         },
         {
           "store_id": "004079",
           "store": "コナミスポーツクラブ 横浜",
           "region": "関東",
-          "lesson_count": 134,
+          "lesson_count": 137,
           "path": "by_store/konami/コナミスポーツクラブ_横浜.json"
         },
         {
           "store_id": "004081",
           "store": "コナミスポーツクラブ 武蔵浦和",
           "region": "関東",
-          "lesson_count": 83,
+          "lesson_count": 89,
           "path": "by_store/konami/コナミスポーツクラブ_武蔵浦和.json"
         },
         {
           "store_id": "004084",
           "store": "コナミスポーツクラブ 福岡城南",
           "region": "九州・沖縄",
-          "lesson_count": 130,
+          "lesson_count": 129,
           "path": "by_store/konami/コナミスポーツクラブ_福岡城南.json"
         },
         {
           "store_id": "004085",
           "store": "コナミスポーツクラブ 稲城",
           "region": "関東",
-          "lesson_count": 104,
+          "lesson_count": 117,
           "path": "by_store/konami/コナミスポーツクラブ_稲城.json"
         },
         {
           "store_id": "004087",
           "store": "コナミスポーツクラブ 香里ケ丘",
           "region": "近畿",
-          "lesson_count": 111,
+          "lesson_count": 108,
           "path": "by_store/konami/コナミスポーツクラブ_香里ケ丘.json"
         },
         {
           "store_id": "004089",
           "store": "コナミスポーツクラブ 五香",
           "region": "関東",
-          "lesson_count": 86,
+          "lesson_count": 87,
           "path": "by_store/konami/コナミスポーツクラブ_五香.json"
         },
         {
           "store_id": "004090",
           "store": "コナミスポーツクラブ 三宮",
           "region": "近畿",
-          "lesson_count": 87,
+          "lesson_count": 86,
           "path": "by_store/konami/コナミスポーツクラブ_三宮.json"
         },
         {
           "store_id": "004091",
           "store": "コナミスポーツクラブ 新石切",
           "region": "近畿",
-          "lesson_count": 115,
+          "lesson_count": 116,
           "path": "by_store/konami/コナミスポーツクラブ_新石切.json"
         },
         {
           "store_id": "004092",
           "store": "コナミスポーツクラブ 星ヶ丘",
           "region": "中部・北陸",
-          "lesson_count": 92,
+          "lesson_count": 96,
           "path": "by_store/konami/コナミスポーツクラブ_星ヶ丘.json"
         },
         {
           "store_id": "004096",
           "store": "コナミスポーツクラブ 高槻",
-          "region": "近畿",
+          "region": "その他",
           "lesson_count": 61,
           "path": "by_store/konami/コナミスポーツクラブ_高槻.json"
         },
@@ -4856,7 +4877,7 @@
           "store_id": "004097",
           "store": "コナミスポーツクラブ 川西",
           "region": "近畿",
-          "lesson_count": 71,
+          "lesson_count": 66,
           "path": "by_store/konami/コナミスポーツクラブ_川西.json"
         },
         {
@@ -4870,84 +4891,84 @@
           "store_id": "004101",
           "store": "コナミスポーツクラブ 仙台長町",
           "region": "北海道・東北",
-          "lesson_count": 68,
+          "lesson_count": 72,
           "path": "by_store/konami/コナミスポーツクラブ_仙台長町.json"
         },
         {
           "store_id": "004103",
           "store": "グランサイズ 恵比寿ガーデン",
           "region": "関東",
-          "lesson_count": 69,
+          "lesson_count": 73,
           "path": "by_store/konami/グランサイズ_恵比寿ガーデン.json"
         },
         {
           "store_id": "004105",
           "store": "コナミスポーツクラブ 大阪ステーションシティ",
           "region": "近畿",
-          "lesson_count": 77,
+          "lesson_count": 85,
           "path": "by_store/konami/コナミスポーツクラブ_大阪ステーションシティ.json"
         },
         {
           "store_id": "004112",
-          "store": "エグザス 奏の杜",
+          "store": "コナミスポーツクラブ 奏の杜",
           "region": "関東",
           "lesson_count": 93,
-          "path": "by_store/konami/エグザス_奏の杜.json"
+          "path": "by_store/konami/コナミスポーツクラブ_奏の杜.json"
         },
         {
           "store_id": "004401",
           "store": "コナミスポーツクラブ 京都丸太町",
           "region": "近畿",
-          "lesson_count": 91,
+          "lesson_count": 97,
           "path": "by_store/konami/コナミスポーツクラブ_京都丸太町.json"
         },
         {
           "store_id": "004404",
           "store": "コナミスポーツクラブ 船橋",
           "region": "関東",
-          "lesson_count": 95,
+          "lesson_count": 97,
           "path": "by_store/konami/コナミスポーツクラブ_船橋.json"
         },
         {
           "store_id": "004407",
           "store": "コナミスポーツクラブ 札幌円山",
           "region": "北海道・東北",
-          "lesson_count": 81,
+          "lesson_count": 78,
           "path": "by_store/konami/コナミスポーツクラブ_札幌円山.json"
         },
         {
           "store_id": "004409",
           "store": "コナミスポーツクラブ 上大岡",
           "region": "関東",
-          "lesson_count": 147,
+          "lesson_count": 145,
           "path": "by_store/konami/コナミスポーツクラブ_上大岡.json"
         },
         {
           "store_id": "004411",
           "store": "コナミスポーツクラブ 津田沼",
           "region": "関東",
-          "lesson_count": 89,
+          "lesson_count": 86,
           "path": "by_store/konami/コナミスポーツクラブ_津田沼.json"
         },
         {
           "store_id": "004414",
           "store": "コナミスポーツクラブ 飯田橋",
           "region": "関東",
-          "lesson_count": 55,
+          "lesson_count": 54,
           "path": "by_store/konami/コナミスポーツクラブ_飯田橋.json"
         },
         {
           "store_id": "004415",
           "store": "コナミスポーツクラブ 北浜",
           "region": "近畿",
-          "lesson_count": 94,
+          "lesson_count": 97,
           "path": "by_store/konami/コナミスポーツクラブ_北浜.json"
         },
         {
           "store_id": "004416",
           "store": "コナミスポーツクラブ 札幌",
           "region": "北海道・東北",
-          "lesson_count": 114,
+          "lesson_count": 110,
           "path": "by_store/konami/コナミスポーツクラブ_札幌.json"
         },
         {
@@ -4961,21 +4982,21 @@
           "store_id": "004423",
           "store": "コナミスポーツクラブ 西船橋",
           "region": "関東",
-          "lesson_count": 120,
+          "lesson_count": 124,
           "path": "by_store/konami/コナミスポーツクラブ_西船橋.json"
         },
         {
           "store_id": "004425",
           "store": "コナミスポーツクラブ 大和八木",
           "region": "近畿",
-          "lesson_count": 94,
+          "lesson_count": 96,
           "path": "by_store/konami/コナミスポーツクラブ_大和八木.json"
         },
         {
           "store_id": "004427",
           "store": "コナミスポーツクラブ 西大路御池",
           "region": "近畿",
-          "lesson_count": 103,
+          "lesson_count": 106,
           "path": "by_store/konami/コナミスポーツクラブ_西大路御池.json"
         },
         {
@@ -4989,42 +5010,42 @@
           "store_id": "004445",
           "store": "コナミスポーツクラブ 心斎橋",
           "region": "近畿",
-          "lesson_count": 112,
+          "lesson_count": 111,
           "path": "by_store/konami/コナミスポーツクラブ_心斎橋.json"
         },
         {
           "store_id": "004446",
           "store": "コナミスポーツクラブ 目黒青葉台",
           "region": "関東",
-          "lesson_count": 133,
+          "lesson_count": 132,
           "path": "by_store/konami/コナミスポーツクラブ_目黒青葉台.json"
         },
         {
           "store_id": "004447",
           "store": "コナミスポーツクラブ 川越",
           "region": "関東",
-          "lesson_count": 111,
+          "lesson_count": 110,
           "path": "by_store/konami/コナミスポーツクラブ_川越.json"
         },
         {
           "store_id": "004452",
           "store": "コナミスポーツクラブ 長崎",
           "region": "九州・沖縄",
-          "lesson_count": 89,
+          "lesson_count": 87,
           "path": "by_store/konami/コナミスポーツクラブ_長崎.json"
         },
         {
           "store_id": "004456",
           "store": "コナミスポーツクラブ 岐阜",
           "region": "中部・北陸",
-          "lesson_count": 104,
+          "lesson_count": 103,
           "path": "by_store/konami/コナミスポーツクラブ_岐阜.json"
         },
         {
           "store_id": "004457",
           "store": "コナミスポーツクラブ 大野城",
           "region": "九州・沖縄",
-          "lesson_count": 74,
+          "lesson_count": 77,
           "path": "by_store/konami/コナミスポーツクラブ_大野城.json"
         },
         {
@@ -5038,28 +5059,28 @@
           "store_id": "004462",
           "store": "コナミスポーツクラブ 稲毛",
           "region": "関東",
-          "lesson_count": 63,
+          "lesson_count": 67,
           "path": "by_store/konami/コナミスポーツクラブ_稲毛.json"
         },
         {
           "store_id": "004464",
           "store": "コナミスポーツクラブ 中央林間",
           "region": "関東",
-          "lesson_count": 104,
+          "lesson_count": 105,
           "path": "by_store/konami/コナミスポーツクラブ_中央林間.json"
         },
         {
           "store_id": "004469",
           "store": "コナミスポーツクラブ 府中",
           "region": "関東",
-          "lesson_count": 124,
+          "lesson_count": 128,
           "path": "by_store/konami/コナミスポーツクラブ_府中.json"
         },
         {
           "store_id": "004471",
           "store": "コナミスポーツクラブ 本山南",
           "region": "近畿",
-          "lesson_count": 121,
+          "lesson_count": 123,
           "path": "by_store/konami/コナミスポーツクラブ_本山南.json"
         },
         {
@@ -5087,77 +5108,77 @@
           "store_id": "004479",
           "store": "コナミスポーツクラブ 川崎",
           "region": "関東",
-          "lesson_count": 128,
+          "lesson_count": 129,
           "path": "by_store/konami/コナミスポーツクラブ_川崎.json"
         },
         {
           "store_id": "004483",
           "store": "コナミスポーツクラブ 都賀",
           "region": "関東",
-          "lesson_count": 78,
+          "lesson_count": 81,
           "path": "by_store/konami/コナミスポーツクラブ_都賀.json"
         },
         {
           "store_id": "004484",
           "store": "コナミスポーツクラブ 寝屋川",
           "region": "近畿",
-          "lesson_count": 93,
+          "lesson_count": 97,
           "path": "by_store/konami/コナミスポーツクラブ_寝屋川.json"
         },
         {
           "store_id": "004485",
           "store": "コナミスポーツクラブ 明石大久保",
           "region": "近畿",
-          "lesson_count": 142,
+          "lesson_count": 140,
           "path": "by_store/konami/コナミスポーツクラブ_明石大久保.json"
         },
         {
           "store_id": "004486",
           "store": "コナミスポーツクラブ 池袋",
           "region": "関東",
-          "lesson_count": 60,
+          "lesson_count": 66,
           "path": "by_store/konami/コナミスポーツクラブ_池袋.json"
         },
         {
           "store_id": "004489",
           "store": "コナミスポーツクラブ ジェームス山",
           "region": "近畿",
-          "lesson_count": 103,
+          "lesson_count": 105,
           "path": "by_store/konami/コナミスポーツクラブ_ジェームス山.json"
         },
         {
           "store_id": "004498",
           "store": "コナミスポーツクラブ 入間",
           "region": "関東",
-          "lesson_count": 108,
+          "lesson_count": 110,
           "path": "by_store/konami/コナミスポーツクラブ_入間.json"
         },
         {
           "store_id": "004501",
           "store": "コナミスポーツクラブ 本店",
           "region": "関東",
-          "lesson_count": 155,
+          "lesson_count": 151,
           "path": "by_store/konami/コナミスポーツクラブ_本店.json"
         },
         {
           "store_id": "006022",
           "store": "コナミスポーツクラブ 目黒",
           "region": "関東",
-          "lesson_count": 87,
+          "lesson_count": 88,
           "path": "by_store/konami/コナミスポーツクラブ_目黒.json"
         },
         {
           "store_id": "006023",
           "store": "コナミスポーツクラブ 恵比寿",
           "region": "関東",
-          "lesson_count": 102,
+          "lesson_count": 106,
           "path": "by_store/konami/コナミスポーツクラブ_恵比寿.json"
         },
         {
           "store_id": "006024",
           "store": "コナミスポーツクラブ 荻窪南口",
           "region": "関東",
-          "lesson_count": 113,
+          "lesson_count": 115,
           "path": "by_store/konami/コナミスポーツクラブ_荻窪南口.json"
         },
         {
@@ -5171,41 +5192,41 @@
           "store_id": "006027",
           "store": "コナミスポーツクラブ 希望が丘",
           "region": "関東",
-          "lesson_count": 93,
+          "lesson_count": 89,
           "path": "by_store/konami/コナミスポーツクラブ_希望が丘.json"
         },
         {
           "store_id": "006028",
           "store": "コナミスポーツクラブ 武蔵境",
           "region": "関東",
-          "lesson_count": 85,
+          "lesson_count": 87,
           "path": "by_store/konami/コナミスポーツクラブ_武蔵境.json"
         },
         {
           "store_id": "006029",
           "store": "コナミスポーツクラブ 自由が丘駅前",
           "region": "関東",
-          "lesson_count": 157,
+          "lesson_count": 162,
           "path": "by_store/konami/コナミスポーツクラブ_自由が丘駅前.json"
         },
         {
           "store_id": "006033",
           "store": "コナミスポーツクラブ 磯子",
           "region": "関東",
-          "lesson_count": 117,
+          "lesson_count": 114,
           "path": "by_store/konami/コナミスポーツクラブ_磯子.json"
         },
         {
           "store_id": "006034",
           "store": "コナミスポーツクラブ 碑文谷",
           "region": "関東",
-          "lesson_count": 101,
+          "lesson_count": 103,
           "path": "by_store/konami/コナミスポーツクラブ_碑文谷.json"
         },
         {
           "store_id": "007802",
           "store": "コナミスポーツクラブ 八幡",
-          "region": "近畿",
+          "region": "その他",
           "lesson_count": 63,
           "path": "by_store/konami/コナミスポーツクラブ_八幡.json"
         },
@@ -5220,7 +5241,7 @@
           "store_id": "007851",
           "store": "コナミスポーツクラブ 和光",
           "region": "関東",
-          "lesson_count": 77,
+          "lesson_count": 71,
           "path": "by_store/konami/コナミスポーツクラブ_和光.json"
         },
         {
@@ -5241,27 +5262,27 @@
           "store_id": "007856",
           "store": "コナミスポーツクラブ 豊田南",
           "region": "中部・北陸",
-          "lesson_count": 53,
+          "lesson_count": 49,
           "path": "by_store/konami/コナミスポーツクラブ_豊田南.json"
         },
         {
           "store_id": "007857",
           "store": "コナミスポーツクラブ 鈴鹿",
           "region": "近畿",
-          "lesson_count": 88,
+          "lesson_count": 93,
           "path": "by_store/konami/コナミスポーツクラブ_鈴鹿.json"
         },
         {
           "store_id": "007858",
           "store": "コナミスポーツクラブ 岡崎",
           "region": "中部・北陸",
-          "lesson_count": 75,
+          "lesson_count": 43,
           "path": "by_store/konami/コナミスポーツクラブ_岡崎.json"
         },
         {
           "store_id": "007859",
           "store": "コナミスポーツクラブ 植田",
-          "region": "中部・北陸",
+          "region": "その他",
           "lesson_count": 84,
           "path": "by_store/konami/コナミスポーツクラブ_植田.json"
         },
@@ -5269,28 +5290,28 @@
           "store_id": "007863",
           "store": "コナミスポーツクラブ 瀬戸",
           "region": "中部・北陸",
-          "lesson_count": 99,
+          "lesson_count": 96,
           "path": "by_store/konami/コナミスポーツクラブ_瀬戸.json"
         },
         {
           "store_id": "007866",
           "store": "コナミスポーツクラブ 豊橋",
           "region": "中部・北陸",
-          "lesson_count": 81,
+          "lesson_count": 62,
           "path": "by_store/konami/コナミスポーツクラブ_豊橋.json"
         },
         {
           "store_id": "007867",
           "store": "コナミスポーツクラブ 豊明",
           "region": "中部・北陸",
-          "lesson_count": 75,
+          "lesson_count": 74,
           "path": "by_store/konami/コナミスポーツクラブ_豊明.json"
         },
         {
           "store_id": "007871",
           "store": "コナミスポーツクラブ 渋谷",
           "region": "関東",
-          "lesson_count": 86,
+          "lesson_count": 95,
           "path": "by_store/konami/コナミスポーツクラブ_渋谷.json"
         },
         {
@@ -5304,14 +5325,14 @@
           "store_id": "007877",
           "store": "コナミスポーツクラブ 大森町",
           "region": "関東",
-          "lesson_count": 104,
+          "lesson_count": 108,
           "path": "by_store/konami/コナミスポーツクラブ_大森町.json"
         },
         {
           "store_id": "007879",
           "store": "コナミスポーツクラブ 北上尾",
           "region": "関東",
-          "lesson_count": 104,
+          "lesson_count": 109,
           "path": "by_store/konami/コナミスポーツクラブ_北上尾.json"
         }
       ]
@@ -6043,7 +6064,7 @@
         {
           "store_id": "azabujuban_reflet",
           "store": "メガロス ルフレ 麻布十番 ー女性専用ジム＆スタジオー",
-          "region": "関東",
+          "region": "その他",
           "lesson_count": 23,
           "path": "by_store/megalos/メガロス_ルフレ_麻布十番_ー女性専用ジム＆スタジオー.json"
         },
@@ -6063,10 +6084,10 @@
         },
         {
           "store_id": "ebisu_reflet",
-          "store": "メガロス ルフレ 恵比寿 ー女性専用ジム＆スタジオー",
+          "store": "メガロス ルフレ 恵比寿 ー女性専用ジム＆スタジオー ルフレ",
           "region": "関東",
           "lesson_count": 193,
-          "path": "by_store/megalos/メガロス_ルフレ_恵比寿_ー女性専用ジム＆スタジオー.json"
+          "path": "by_store/megalos/メガロス_ルフレ_恵比寿_ー女性専用ジム＆スタジオー_ルフレ.json"
         },
         {
           "store_id": "hachiouji",
@@ -6141,7 +6162,7 @@
         {
           "store_id": "kuzuha",
           "store": "メガロス くずはモール",
-          "region": "近畿",
+          "region": "その他",
           "lesson_count": 90,
           "path": "by_store/megalos/メガロス_くずはモール.json"
         },
@@ -6155,7 +6176,7 @@
         {
           "store_id": "minatomirai_reflet",
           "store": "メガロス ルフレ みなとみらい ー女性専用スタジオー",
-          "region": "関東",
+          "region": "その他",
           "lesson_count": 106,
           "path": "by_store/megalos/メガロス_ルフレ_みなとみらい_ー女性専用スタジオー.json"
         },
@@ -6197,7 +6218,7 @@
         {
           "store_id": "shinsaibashi_reflet",
           "store": "メガロス ルフレ 心斎橋 ー女性専用ジム＆スタジオー",
-          "region": "近畿",
+          "region": "その他",
           "lesson_count": 82,
           "path": "by_store/megalos/メガロス_ルフレ_心斎橋_ー女性専用ジム＆スタジオー.json"
         },
@@ -6370,16 +6391,16 @@
         },
         {
           "store_id": "SHP029",
-          "store": "ティップネス下井草",
+          "store": "ティップネス下井草24hours",
           "region": "関東",
           "lesson_count": 106,
-          "path": "by_store/tipness/ティップネス下井草.json"
+          "path": "by_store/tipness/ティップネス下井草24hours.json"
         },
         {
           "store_id": "SHP030",
           "store": "ティップネス塚口24hours",
           "region": "近畿",
-          "lesson_count": 218,
+          "lesson_count": 116,
           "path": "by_store/tipness/ティップネス塚口24hours.json"
         },
         {
@@ -6539,7 +6560,7 @@
         {
           "store_id": "SHP064",
           "store": "ティップネス高槻24hours",
-          "region": "近畿",
+          "region": "その他",
           "lesson_count": 69,
           "path": "by_store/tipness/ティップネス高槻24hours.json"
         },
@@ -6649,10 +6670,10 @@
         },
         {
           "store_id": "11105",
-          "store": "東浦和さいたま （フランチャイズ店）",
+          "store": "東浦和さいたま（フランチャイズ店）",
           "region": "関東",
           "lesson_count": 65,
-          "path": "by_store/goldsgym/東浦和さいたま_（フランチャイズ店）.json"
+          "path": "by_store/goldsgym/東浦和さいたま（フランチャイズ店）.json"
         },
         {
           "store_id": "11110",
@@ -6663,10 +6684,10 @@
         },
         {
           "store_id": "1112",
-          "store": "大宮さいたま (OPEN 24 HOURS)",
+          "store": "大宮さいたま",
           "region": "関東",
           "lesson_count": 161,
-          "path": "by_store/goldsgym/大宮さいたま_(OPEN_24_HOURS).json"
+          "path": "by_store/goldsgym/大宮さいたま.json"
         },
         {
           "store_id": "11130",
@@ -6684,10 +6705,10 @@
         },
         {
           "store_id": "12110",
-          "store": "柏千葉 （豊四季）",
+          "store": "柏千葉",
           "region": "関東",
           "lesson_count": 23,
-          "path": "by_store/goldsgym/柏千葉_（豊四季）.json"
+          "path": "by_store/goldsgym/柏千葉.json"
         },
         {
           "store_id": "12120",
@@ -6719,10 +6740,10 @@
         },
         {
           "store_id": "12140",
-          "store": "行徳千葉フィットネスセンター (OPEN 24 HOURS)",
+          "store": "行徳千葉フィットネスセンター",
           "region": "関東",
           "lesson_count": 76,
-          "path": "by_store/goldsgym/行徳千葉フィットネスセンター_(OPEN_24_HOURS).json"
+          "path": "by_store/goldsgym/行徳千葉フィットネスセンター.json"
         },
         {
           "store_id": "12160",
@@ -6789,10 +6810,10 @@
         },
         {
           "store_id": "13150",
-          "store": "原宿東京 (OPEN 24 HOURS)",
+          "store": "原宿東京",
           "region": "関東",
           "lesson_count": 80,
-          "path": "by_store/goldsgym/原宿東京_(OPEN_24_HOURS).json"
+          "path": "by_store/goldsgym/原宿東京.json"
         },
         {
           "store_id": "13160",
@@ -6831,10 +6852,10 @@
         },
         {
           "store_id": "13200",
-          "store": "銀座東京 (OPEN 24 HOURS)",
+          "store": "銀座東京",
           "region": "関東",
           "lesson_count": 54,
-          "path": "by_store/goldsgym/銀座東京_(OPEN_24_HOURS).json"
+          "path": "by_store/goldsgym/銀座東京.json"
         },
         {
           "store_id": "13205",
@@ -6859,17 +6880,17 @@
         },
         {
           "store_id": "13230",
-          "store": "サウス東京 (OPEN 24 HOURS)",
+          "store": "サウス東京",
           "region": "関東",
           "lesson_count": 53,
-          "path": "by_store/goldsgym/サウス東京_(OPEN_24_HOURS).json"
+          "path": "by_store/goldsgym/サウス東京.json"
         },
         {
           "store_id": "13240",
-          "store": "府中東京 (OPEN 24 HOURS)",
+          "store": "府中東京",
           "region": "関東",
           "lesson_count": 56,
-          "path": "by_store/goldsgym/府中東京_(OPEN_24_HOURS).json"
+          "path": "by_store/goldsgym/府中東京.json"
         },
         {
           "store_id": "13250",
@@ -6901,31 +6922,31 @@
         },
         {
           "store_id": "14140",
-          "store": "横浜上星川 ※フランチャイズ店  (OPEN 24 HOURS)",
+          "store": "横浜上星川（フランチャイズ店）",
           "region": "関東",
           "lesson_count": 51,
-          "path": "by_store/goldsgym/横浜上星川_※フランチャイズ店_(OPEN_24_HOURS).json"
+          "path": "by_store/goldsgym/横浜上星川（フランチャイズ店）.json"
         },
         {
           "store_id": "14150",
-          "store": "横須賀神奈川  (OPEN 24 HOURS)",
+          "store": "横須賀神奈川",
           "region": "関東",
           "lesson_count": 44,
-          "path": "by_store/goldsgym/横須賀神奈川_(OPEN_24_HOURS).json"
+          "path": "by_store/goldsgym/横須賀神奈川.json"
         },
         {
           "store_id": "14160",
-          "store": "厚木神奈川  (OPEN 24 HOURS)",
+          "store": "厚木神奈川",
           "region": "関東",
           "lesson_count": 66,
-          "path": "by_store/goldsgym/厚木神奈川_(OPEN_24_HOURS).json"
+          "path": "by_store/goldsgym/厚木神奈川.json"
         },
         {
           "store_id": "14170",
-          "store": "湘南神奈川 (OPEN 24 HOURS)",
+          "store": "湘南神奈川",
           "region": "関東",
           "lesson_count": 78,
-          "path": "by_store/goldsgym/湘南神奈川_(OPEN_24_HOURS).json"
+          "path": "by_store/goldsgym/湘南神奈川.json"
         },
         {
           "store_id": "180717",
@@ -6943,24 +6964,24 @@
         },
         {
           "store_id": "18083",
-          "store": "浜松静岡 (OPEN 24 HOURS)",
+          "store": "浜松静岡",
           "region": "中部・北陸",
           "lesson_count": 36,
-          "path": "by_store/goldsgym/浜松静岡_(OPEN_24_HOURS).json"
+          "path": "by_store/goldsgym/浜松静岡.json"
         },
         {
           "store_id": "180914",
-          "store": "西葛西東京 (OPEN 24 HOURS)",
+          "store": "西葛西東京",
           "region": "関東",
           "lesson_count": 67,
-          "path": "by_store/goldsgym/西葛西東京_(OPEN_24_HOURS).json"
+          "path": "by_store/goldsgym/西葛西東京.json"
         },
         {
           "store_id": "180925",
-          "store": "シーモール下関（フランチャイズ店）",
+          "store": "下関（フランチャイズ店）",
           "region": "中国・四国",
           "lesson_count": 1,
-          "path": "by_store/goldsgym/シーモール下関（フランチャイズ店）.json"
+          "path": "by_store/goldsgym/下関（フランチャイズ店）.json"
         },
         {
           "store_id": "180926",
@@ -6978,31 +6999,31 @@
         },
         {
           "store_id": "181106",
-          "store": "飯塚福岡店［のがみサテライト、馬場山サテライト］（フランチャイズ店）",
+          "store": "飯塚福岡（フランチャイズ店）",
           "region": "九州・沖縄",
           "lesson_count": 38,
-          "path": "by_store/goldsgym/飯塚福岡店［のがみサテライト、馬場山サテライト］（フランチャイズ店）.json"
+          "path": "by_store/goldsgym/飯塚福岡（フランチャイズ店）.json"
         },
         {
           "store_id": "181128",
-          "store": "熊本East店※フランチャイズ店",
+          "store": "熊本East\r\n（フランチャイズ店）",
           "region": "九州・沖縄",
           "lesson_count": 43,
-          "path": "by_store/goldsgym/熊本East店※フランチャイズ店.json"
+          "path": "by_store/goldsgym/熊本East_（フランチャイズ店）.json"
         },
         {
           "store_id": "18115",
-          "store": "別府杉乃井ホテル（フランチャイズ店）",
+          "store": "別府杉乃井（フランチャイズ店）",
           "region": "九州・沖縄",
           "lesson_count": 26,
-          "path": "by_store/goldsgym/別府杉乃井ホテル（フランチャイズ店）.json"
+          "path": "by_store/goldsgym/別府杉乃井（フランチャイズ店）.json"
         },
         {
           "store_id": "18116",
-          "store": "曳舟東京 (OPEN 24 HOURS)",
+          "store": "曳舟東京",
           "region": "関東",
           "lesson_count": 72,
-          "path": "by_store/goldsgym/曳舟東京_(OPEN_24_HOURS).json"
+          "path": "by_store/goldsgym/曳舟東京.json"
         },
         {
           "store_id": "190913",
@@ -7027,10 +7048,10 @@
         },
         {
           "store_id": "191119",
-          "store": "富士静岡（フランチャイズ店　OPEN 24 HOUR）",
+          "store": "富士静岡（フランチャイズ店）",
           "region": "中部・北陸",
           "lesson_count": 35,
-          "path": "by_store/goldsgym/富士静岡（フランチャイズ店_OPEN_24_HOUR）.json"
+          "path": "by_store/goldsgym/富士静岡（フランチャイズ店）.json"
         },
         {
           "store_id": "200106",
@@ -7063,16 +7084,16 @@
         {
           "store_id": "20210628",
           "store": "宇城熊本",
-          "region": "九州・沖縄",
+          "region": "その他",
           "lesson_count": 28,
           "path": "by_store/goldsgym/宇城熊本.json"
         },
         {
           "store_id": "20210924",
-          "store": "横浜馬車道 （フランチャイズ店） ※OPEN 24 HOURS",
+          "store": "横浜馬車道（フランチャイズ店）",
           "region": "関東",
           "lesson_count": 56,
-          "path": "by_store/goldsgym/横浜馬車道_（フランチャイズ店）_※OPEN_24_HOURS.json"
+          "path": "by_store/goldsgym/横浜馬車道（フランチャイズ店）.json"
         },
         {
           "store_id": "20211014",
@@ -7139,10 +7160,10 @@
         },
         {
           "store_id": "20251027",
-          "store": "ヴィテン福井※フランチャイズ店",
+          "store": "ヴィテン福井（フランチャイズ店）",
           "region": "中部・北陸",
           "lesson_count": 39,
-          "path": "by_store/goldsgym/ヴィテン福井※フランチャイズ店.json"
+          "path": "by_store/goldsgym/ヴィテン福井（フランチャイズ店）.json"
         },
         {
           "store_id": "20260122",
@@ -7167,31 +7188,31 @@
         },
         {
           "store_id": "22100",
-          "store": "御殿場静岡 （フランチャイズ店）",
+          "store": "御殿場静岡\r\n（フランチャイズ店）",
           "region": "中部・北陸",
           "lesson_count": 31,
           "path": "by_store/goldsgym/御殿場静岡_（フランチャイズ店）.json"
         },
         {
           "store_id": "2222",
-          "store": "笹塚東京 (OPEN 24 HOURS)",
+          "store": "笹塚東京",
           "region": "関東",
           "lesson_count": 73,
-          "path": "by_store/goldsgym/笹塚東京_(OPEN_24_HOURS).json"
+          "path": "by_store/goldsgym/笹塚東京.json"
         },
         {
           "store_id": "23100",
-          "store": "安城コロナワールド(OPEN 24 HOURS)",
+          "store": "安城コロナワールド",
           "region": "中部・北陸",
           "lesson_count": 79,
-          "path": "by_store/goldsgym/安城コロナワールド(OPEN_24_HOURS).json"
+          "path": "by_store/goldsgym/安城コロナワールド.json"
         },
         {
           "store_id": "23120",
-          "store": "イオンモール熱田アネックス  (OPEN 24 HOURS)",
+          "store": "イオンモール熱田アネックス",
           "region": "中部・北陸",
           "lesson_count": 53,
-          "path": "by_store/goldsgym/イオンモール熱田アネックス_(OPEN_24_HOURS).json"
+          "path": "by_store/goldsgym/イオンモール熱田アネックス.json"
         },
         {
           "store_id": "25100",
@@ -7202,10 +7223,10 @@
         },
         {
           "store_id": "26100",
-          "store": "京都二条 (OPEN 24 HOURS)",
+          "store": "京都二条",
           "region": "近畿",
           "lesson_count": 45,
-          "path": "by_store/goldsgym/京都二条_(OPEN_24_HOURS).json"
+          "path": "by_store/goldsgym/京都二条.json"
         },
         {
           "store_id": "26110",
@@ -7216,10 +7237,10 @@
         },
         {
           "store_id": "27100",
-          "store": "高槻大阪 (OPEN 24 HOURS)",
+          "store": "高槻大阪",
           "region": "近畿",
           "lesson_count": 98,
-          "path": "by_store/goldsgym/高槻大阪_(OPEN_24_HOURS).json"
+          "path": "by_store/goldsgym/高槻大阪.json"
         },
         {
           "store_id": "27110",
@@ -7230,17 +7251,17 @@
         },
         {
           "store_id": "27120",
-          "store": "梅田大阪  (OPEN 24 HOURS)",
+          "store": "梅田大阪",
           "region": "近畿",
           "lesson_count": 52,
-          "path": "by_store/goldsgym/梅田大阪_(OPEN_24_HOURS).json"
+          "path": "by_store/goldsgym/梅田大阪.json"
         },
         {
           "store_id": "27130",
-          "store": "十三 in プラザオーサカ",
+          "store": "十三プラザオーサカ",
           "region": "近畿",
           "lesson_count": 68,
-          "path": "by_store/goldsgym/十三_in_プラザオーサカ.json"
+          "path": "by_store/goldsgym/十三プラザオーサカ.json"
         },
         {
           "store_id": "28100",
@@ -7265,24 +7286,24 @@
         },
         {
           "store_id": "38100",
-          "store": "新居浜愛媛 （フランチャイズ店）",
+          "store": "新居浜愛媛（フランチャイズ店）",
           "region": "中国・四国",
           "lesson_count": 62,
-          "path": "by_store/goldsgym/新居浜愛媛_（フランチャイズ店）.json"
+          "path": "by_store/goldsgym/新居浜愛媛（フランチャイズ店）.json"
         },
         {
           "store_id": "40100",
-          "store": "博多リバレイン(OPEN 24 HOURS)",
+          "store": "博多リバレイン",
           "region": "九州・沖縄",
           "lesson_count": 55,
-          "path": "by_store/goldsgym/博多リバレイン(OPEN_24_HOURS).json"
+          "path": "by_store/goldsgym/博多リバレイン.json"
         },
         {
           "store_id": "40110",
-          "store": "コマーシャルモール博多 (OPEN 24 HOURS)",
+          "store": "コマーシャルモール博多",
           "region": "九州・沖縄",
           "lesson_count": 55,
-          "path": "by_store/goldsgym/コマーシャルモール博多_(OPEN_24_HOURS).json"
+          "path": "by_store/goldsgym/コマーシャルモール博多.json"
         },
         {
           "store_id": "40120",
@@ -7294,15 +7315,15 @@
         {
           "store_id": "4100",
           "store": "仙台宮城 (OPEN 24 HOURS)",
-          "region": "北海道・東北",
-          "lesson_count": 54,
+          "region": "その他",
+          "lesson_count": 31,
           "path": "by_store/goldsgym/仙台宮城_(OPEN_24_HOURS).json"
         },
         {
           "store_id": "4110",
           "store": "仙台サンプラザ",
           "region": "北海道・東北",
-          "lesson_count": 68,
+          "lesson_count": 99,
           "path": "by_store/goldsgym/仙台サンプラザ.json"
         },
         {
@@ -7328,24 +7349,24 @@
         },
         {
           "store_id": "80308",
-          "store": "札幌大通※フランチャイズ店 (OPEN 24 HOURS)",
+          "store": "札幌大通（フランチャイズ店）",
           "region": "北海道・東北",
           "lesson_count": 45,
-          "path": "by_store/goldsgym/札幌大通※フランチャイズ店_(OPEN_24_HOURS).json"
+          "path": "by_store/goldsgym/札幌大通（フランチャイズ店）.json"
         },
         {
           "store_id": "9100",
-          "store": "スパレア宇都宮 ※フランチャイズ店  (OPEN 24 HOURS)",
+          "store": "スパレア宇都宮（フランチャイズ店）",
           "region": "関東",
           "lesson_count": 40,
-          "path": "by_store/goldsgym/スパレア宇都宮_※フランチャイズ店_(OPEN_24_HOURS).json"
+          "path": "by_store/goldsgym/スパレア宇都宮（フランチャイズ店）.json"
         },
         {
           "store_id": "9110",
-          "store": "スパレア足利 ※フランチャイズ店  (OPEN 24 HOURS)",
+          "store": "スパレア足利（フランチャイズ店）",
           "region": "関東",
           "lesson_count": 80,
-          "path": "by_store/goldsgym/スパレア足利_※フランチャイズ店_(OPEN_24_HOURS).json"
+          "path": "by_store/goldsgym/スパレア足利（フランチャイズ店）.json"
         },
         {
           "store_id": "9999",
@@ -8298,24 +8319,24 @@
         },
         {
           "store_id": "aizu",
-          "store": "JOYFIT 西若松",
+          "store": "JOYFIT LITE 西若松",
           "region": "北海道・東北",
           "lesson_count": 122,
-          "path": "by_store/joyfit/JOYFIT_西若松.json"
+          "path": "by_store/joyfit/JOYFIT_LITE_西若松.json"
         },
         {
           "store_id": "aizuapio",
-          "store": "JOYFIT24 会津インター",
+          "store": "JOYFIT24 LITE 会津インター",
           "region": "北海道・東北",
           "lesson_count": 84,
-          "path": "by_store/joyfit/JOYFIT24_会津インター.json"
+          "path": "by_store/joyfit/JOYFIT24_LITE_会津インター.json"
         },
         {
           "store_id": "akitakomachi",
-          "store": "JOYFIT24 あきた・こまち温泉",
+          "store": "JOYFIT24 LITE あきた・こまち温泉",
           "region": "北海道・東北",
           "lesson_count": 90,
-          "path": "by_store/joyfit/JOYFIT24_あきた・こまち温泉.json"
+          "path": "by_store/joyfit/JOYFIT24_LITE_あきた・こまち温泉.json"
         },
         {
           "store_id": "aomori",
@@ -8326,10 +8347,10 @@
         },
         {
           "store_id": "asahikawa",
-          "store": "JOYFIT24 旭川",
+          "store": "JOYFIT24 LITE 旭川",
           "region": "北海道・東北",
           "lesson_count": 134,
-          "path": "by_store/joyfit/JOYFIT24_旭川.json"
+          "path": "by_store/joyfit/JOYFIT24_LITE_旭川.json"
         },
         {
           "store_id": "fujimino",
@@ -8340,45 +8361,45 @@
         },
         {
           "store_id": "fukaya",
-          "store": "JOYFIT24 深谷",
+          "store": "JOYFIT24 LITE 深谷",
           "region": "関東",
           "lesson_count": 150,
-          "path": "by_store/joyfit/JOYFIT24_深谷.json"
+          "path": "by_store/joyfit/JOYFIT24_LITE_深谷.json"
         },
         {
           "store_id": "furukawa",
-          "store": "JOYFIT24 古川",
+          "store": "JOYFIT24 LITE 古川",
           "region": "北海道・東北",
           "lesson_count": 51,
-          "path": "by_store/joyfit/JOYFIT24_古川.json"
+          "path": "by_store/joyfit/JOYFIT24_LITE_古川.json"
         },
         {
           "store_id": "hachinohe",
-          "store": "JOYFIT24 八戸",
+          "store": "JOYFIT24 LITE 八戸",
           "region": "北海道・東北",
           "lesson_count": 59,
-          "path": "by_store/joyfit/JOYFIT24_八戸.json"
+          "path": "by_store/joyfit/JOYFIT24_LITE_八戸.json"
         },
         {
           "store_id": "hakodatekaigan",
-          "store": "JOYFIT24 函館海岸町",
+          "store": "JOYFIT24 LITE 函館海岸町",
           "region": "北海道・東北",
           "lesson_count": 53,
-          "path": "by_store/joyfit/JOYFIT24_函館海岸町.json"
+          "path": "by_store/joyfit/JOYFIT24_LITE_函館海岸町.json"
         },
         {
           "store_id": "hanamaki",
-          "store": "JOYFIT24 花巻",
+          "store": "JOYFIT24 LITE 花巻",
           "region": "北海道・東北",
           "lesson_count": 55,
-          "path": "by_store/joyfit/JOYFIT24_花巻.json"
+          "path": "by_store/joyfit/JOYFIT24_LITE_花巻.json"
         },
         {
           "store_id": "hankyu-itami",
-          "store": "JOYFIT 阪急伊丹",
+          "store": "JOYFIT LITE 阪急伊丹",
           "region": "近畿",
           "lesson_count": 71,
-          "path": "by_store/joyfit/JOYFIT_阪急伊丹.json"
+          "path": "by_store/joyfit/JOYFIT_LITE_阪急伊丹.json"
         },
         {
           "store_id": "hibarigaoka-yoga",
@@ -8403,10 +8424,10 @@
         },
         {
           "store_id": "ikkyu",
-          "store": "JOYFIT24 01(ゼロワン)",
+          "store": "JOYFIT24 LITE 01(ゼロワン)",
           "region": "北海道・東北",
           "lesson_count": 283,
-          "path": "by_store/joyfit/JOYFIT24_01(ゼロワン).json"
+          "path": "by_store/joyfit/JOYFIT24_LITE_01(ゼロワン).json"
         },
         {
           "store_id": "ishinomaki",
@@ -8417,17 +8438,17 @@
         },
         {
           "store_id": "iwakinishiki",
-          "store": "JOYFIT24 いわき錦",
+          "store": "JOYFIT24 LITE いわき錦",
           "region": "北海道・東北",
           "lesson_count": 102,
-          "path": "by_store/joyfit/JOYFIT24_いわき錦.json"
+          "path": "by_store/joyfit/JOYFIT24_LITE_いわき錦.json"
         },
         {
           "store_id": "jyoetsu",
-          "store": "JOYFIT24 上越",
+          "store": "JOYFIT24 LITE 上越",
           "region": "中部・北陸",
           "lesson_count": 100,
-          "path": "by_store/joyfit/JOYFIT24_上越.json"
+          "path": "by_store/joyfit/JOYFIT24_LITE_上越.json"
         },
         {
           "store_id": "kasukabe",
@@ -8438,24 +8459,24 @@
         },
         {
           "store_id": "koriyama",
-          "store": "JOYFIT24 郡山",
+          "store": "JOYFIT24 LITE 郡山",
           "region": "北海道・東北",
           "lesson_count": 73,
-          "path": "by_store/joyfit/JOYFIT24_郡山.json"
+          "path": "by_store/joyfit/JOYFIT24_LITE_郡山.json"
         },
         {
           "store_id": "kumagaya",
-          "store": "JOYFIT24 熊谷",
+          "store": "JOYFIT24 LITE 熊谷",
           "region": "関東",
           "lesson_count": 123,
-          "path": "by_store/joyfit/JOYFIT24_熊谷.json"
+          "path": "by_store/joyfit/JOYFIT24_LITE_熊谷.json"
         },
         {
           "store_id": "marugame",
-          "store": "JOYFIT24 丸亀",
+          "store": "JOYFIT24 LITE 丸亀",
           "region": "中国・四国",
           "lesson_count": 78,
-          "path": "by_store/joyfit/JOYFIT24_丸亀.json"
+          "path": "by_store/joyfit/JOYFIT24_LITE_丸亀.json"
         },
         {
           "store_id": "masagohonmachi",
@@ -8466,24 +8487,24 @@
         },
         {
           "store_id": "matsumotoshounai",
-          "store": "JOYFIT24 松本庄内",
+          "store": "JOYFIT24 LITE 松本庄内",
           "region": "中部・北陸",
           "lesson_count": 84,
-          "path": "by_store/joyfit/JOYFIT24_松本庄内.json"
+          "path": "by_store/joyfit/JOYFIT24_LITE_松本庄内.json"
         },
         {
           "store_id": "matsusaka",
-          "store": "JOYFIT24 松阪",
+          "store": "JOYFIT24 LITE 松阪",
           "region": "近畿",
           "lesson_count": 83,
-          "path": "by_store/joyfit/JOYFIT24_松阪.json"
+          "path": "by_store/joyfit/JOYFIT24_LITE_松阪.json"
         },
         {
           "store_id": "miyanosawa",
-          "store": "JOYFIT24 札幌宮の沢",
+          "store": "JOYFIT24 LITE 札幌宮の沢",
           "region": "北海道・東北",
           "lesson_count": 55,
-          "path": "by_store/joyfit/JOYFIT24_札幌宮の沢.json"
+          "path": "by_store/joyfit/JOYFIT24_LITE_札幌宮の沢.json"
         },
         {
           "store_id": "miyazakiotsuka",
@@ -8494,17 +8515,17 @@
         },
         {
           "store_id": "moriokaaoyamaekimae",
-          "store": "JOYFIT24 盛岡青山駅前",
+          "store": "JOYFIT24 LITE 盛岡青山駅前",
           "region": "北海道・東北",
           "lesson_count": 106,
-          "path": "by_store/joyfit/JOYFIT24_盛岡青山駅前.json"
+          "path": "by_store/joyfit/JOYFIT24_LITE_盛岡青山駅前.json"
         },
         {
           "store_id": "mozuhachiman",
-          "store": "JOYFIT24 百舌鳥八幡",
+          "store": "JOYFIT24 LITE 百舌鳥八幡",
           "region": "近畿",
           "lesson_count": 34,
-          "path": "by_store/joyfit/JOYFIT24_百舌鳥八幡.json"
+          "path": "by_store/joyfit/JOYFIT24_LITE_百舌鳥八幡.json"
         },
         {
           "store_id": "muroran",
@@ -8543,31 +8564,31 @@
         },
         {
           "store_id": "okayamatakaya",
-          "store": "JOYFIT24 岡山高屋",
+          "store": "JOYFIT24 LITE 岡山高屋",
           "region": "中国・四国",
           "lesson_count": 135,
-          "path": "by_store/joyfit/JOYFIT24_岡山高屋.json"
+          "path": "by_store/joyfit/JOYFIT24_LITE_岡山高屋.json"
         },
         {
           "store_id": "okuda",
-          "store": "JOYFIT24 奥田",
+          "store": "JOYFIT24 LITE 奥田",
           "region": "中国・四国",
           "lesson_count": 105,
-          "path": "by_store/joyfit/JOYFIT24_奥田.json"
+          "path": "by_store/joyfit/JOYFIT24_LITE_奥田.json"
         },
         {
           "store_id": "rokko",
-          "store": "JOYFIT24 サザンモール六甲",
+          "store": "JOYFIT24 LITE サザンモール六甲",
           "region": "近畿",
           "lesson_count": 71,
-          "path": "by_store/joyfit/JOYFIT24_サザンモール六甲.json"
+          "path": "by_store/joyfit/JOYFIT24_LITE_サザンモール六甲.json"
         },
         {
           "store_id": "sapporokita",
-          "store": "JOYFIT 札幌北",
+          "store": "JOYFIT LITE 札幌北",
           "region": "北海道・東北",
           "lesson_count": 76,
-          "path": "by_store/joyfit/JOYFIT_札幌北.json"
+          "path": "by_store/joyfit/JOYFIT_LITE_札幌北.json"
         },
         {
           "store_id": "sapporokousei",
@@ -8592,10 +8613,10 @@
         },
         {
           "store_id": "shibata",
-          "store": "JOYFIT24 新発田",
+          "store": "JOYFIT24 LITE 新発田",
           "region": "中部・北陸",
           "lesson_count": 222,
-          "path": "by_store/joyfit/JOYFIT24_新発田.json"
+          "path": "by_store/joyfit/JOYFIT24_LITE_新発田.json"
         },
         {
           "store_id": "shintokorozawa",
@@ -8606,24 +8627,24 @@
         },
         {
           "store_id": "sukagawa",
-          "store": "JOYFIT24 須賀川",
+          "store": "JOYFIT24 LITE 須賀川",
           "region": "北海道・東北",
           "lesson_count": 89,
-          "path": "by_store/joyfit/JOYFIT24_須賀川.json"
+          "path": "by_store/joyfit/JOYFIT24_LITE_須賀川.json"
         },
         {
           "store_id": "suzuka",
-          "store": "JOYFIT24 鈴鹿",
+          "store": "JOYFIT24 LITE 鈴鹿",
           "region": "近畿",
           "lesson_count": 63,
-          "path": "by_store/joyfit/JOYFIT24_鈴鹿.json"
+          "path": "by_store/joyfit/JOYFIT24_LITE_鈴鹿.json"
         },
         {
           "store_id": "takahagi",
-          "store": "JOYFIT24 高萩",
+          "store": "JOYFIT24 LITE 高萩",
           "region": "関東",
           "lesson_count": 125,
-          "path": "by_store/joyfit/JOYFIT24_高萩.json"
+          "path": "by_store/joyfit/JOYFIT24_LITE_高萩.json"
         },
         {
           "store_id": "takamatsu",
@@ -8641,17 +8662,17 @@
         },
         {
           "store_id": "teinemaeda",
-          "store": "JOYFIT24 札幌手稲前田",
+          "store": "JOYFIT24 LITE 札幌手稲前田",
           "region": "北海道・東北",
           "lesson_count": 78,
-          "path": "by_store/joyfit/JOYFIT24_札幌手稲前田.json"
+          "path": "by_store/joyfit/JOYFIT24_LITE_札幌手稲前田.json"
         },
         {
           "store_id": "tomakomaiyanagimachi",
-          "store": "JOYFIT24 苫小牧柳町",
+          "store": "JOYFIT24 LITE 苫小牧柳町",
           "region": "北海道・東北",
           "lesson_count": 56,
-          "path": "by_store/joyfit/JOYFIT24_苫小牧柳町.json"
+          "path": "by_store/joyfit/JOYFIT24_LITE_苫小牧柳町.json"
         },
         {
           "store_id": "tsukubatakezono",
@@ -8662,10 +8683,10 @@
         },
         {
           "store_id": "tsusakurabashi",
-          "store": "JOYFIT24 津桜橋",
+          "store": "JOYFIT24 LITE 津桜橋",
           "region": "近畿",
           "lesson_count": 55,
-          "path": "by_store/joyfit/JOYFIT24_津桜橋.json"
+          "path": "by_store/joyfit/JOYFIT24_LITE_津桜橋.json"
         },
         {
           "store_id": "urawaharayama",
@@ -8676,10 +8697,10 @@
         },
         {
           "store_id": "yamagata-akanegaoka",
-          "store": "JOYFIT24 山形あかねヶ丘",
+          "store": "JOYFIT24 LITE 山形あかねヶ丘",
           "region": "北海道・東北",
           "lesson_count": 88,
-          "path": "by_store/joyfit/JOYFIT24_山形あかねヶ丘.json"
+          "path": "by_store/joyfit/JOYFIT24_LITE_山形あかねヶ丘.json"
         }
       ]
     },
@@ -10115,84 +10136,84 @@
           "store_id": "fitness_17",
           "store": "ジェクサー・フィットネス＆スパ 東神奈川",
           "region": "関東",
-          "lesson_count": 196,
+          "lesson_count": 198,
           "path": "by_store/jexer/ジェクサー・フィットネス＆スパ_東神奈川.json"
         },
         {
           "store_id": "fitness_24",
           "store": "ジェクサー・フィットネス＆スパ24 亀戸",
           "region": "関東",
-          "lesson_count": 146,
+          "lesson_count": 141,
           "path": "by_store/jexer/ジェクサー・フィットネス＆スパ24_亀戸.json"
         },
         {
           "store_id": "fitness_25",
           "store": "ジェクサー・フィットネス＆スパ24 新宿",
           "region": "関東",
-          "lesson_count": 235,
+          "lesson_count": 243,
           "path": "by_store/jexer/ジェクサー・フィットネス＆スパ24_新宿.json"
         },
         {
           "store_id": "fitness_32",
           "store": "ジェクサー・フィットネス＆スパ 大塚",
           "region": "関東",
-          "lesson_count": 116,
+          "lesson_count": 119,
           "path": "by_store/jexer/ジェクサー・フィットネス＆スパ_大塚.json"
         },
         {
           "store_id": "fitness_37",
           "store": "ジェクサー・フィットネス＆スパ 新川崎",
           "region": "関東",
-          "lesson_count": 176,
+          "lesson_count": 175,
           "path": "by_store/jexer/ジェクサー・フィットネス＆スパ_新川崎.json"
         },
         {
           "store_id": "fitness_3",
           "store": "ジェクサー・フィットネスクラブ 四谷",
           "region": "関東",
-          "lesson_count": 82,
+          "lesson_count": 84,
           "path": "by_store/jexer/ジェクサー・フィットネスクラブ_四谷.json"
         },
         {
           "store_id": "fitness_45",
           "store": "ジェクサー・フィットネス＆スパ24 浦和",
           "region": "関東",
-          "lesson_count": 218,
+          "lesson_count": 219,
           "path": "by_store/jexer/ジェクサー・フィットネス＆スパ24_浦和.json"
         },
         {
           "store_id": "fitness_4",
           "store": "ジェクサー・フィットネス＆スパ 大井町",
           "region": "関東",
-          "lesson_count": 203,
+          "lesson_count": 200,
           "path": "by_store/jexer/ジェクサー・フィットネス＆スパ_大井町.json"
         },
         {
           "store_id": "fitness_5",
           "store": "ジェクサー・フィットネス＆スパ 赤羽",
           "region": "関東",
-          "lesson_count": 250,
+          "lesson_count": 251,
           "path": "by_store/jexer/ジェクサー・フィットネス＆スパ_赤羽.json"
         },
         {
           "store_id": "fitness_66",
           "store": "ジェクサー・フィットネス＆スパ24 横浜",
           "region": "関東",
-          "lesson_count": 153,
+          "lesson_count": 155,
           "path": "by_store/jexer/ジェクサー・フィットネス＆スパ24_横浜.json"
         },
         {
           "store_id": "fitness_67",
           "store": "ジェクサー・フィットネス＆スパ 板橋",
           "region": "関東",
-          "lesson_count": 143,
+          "lesson_count": 132,
           "path": "by_store/jexer/ジェクサー・フィットネス＆スパ_板橋.json"
         },
         {
           "store_id": "fitness_6",
           "store": "ジェクサー・フィットネス＆スパ 大宮",
           "region": "関東",
-          "lesson_count": 268,
+          "lesson_count": 290,
           "path": "by_store/jexer/ジェクサー・フィットネス＆スパ_大宮.json"
         },
         {
@@ -10206,35 +10227,35 @@
           "store_id": "fitness_76",
           "store": "ジェクサー・フィットネス＆スパ24 川崎",
           "region": "関東",
-          "lesson_count": 269,
+          "lesson_count": 271,
           "path": "by_store/jexer/ジェクサー・フィットネス＆スパ24_川崎.json"
         },
         {
           "store_id": "fitness_7",
           "store": "ジェクサー・フィットネス＆スパ 戸田公園",
           "region": "関東",
-          "lesson_count": 173,
+          "lesson_count": 170,
           "path": "by_store/jexer/ジェクサー・フィットネス＆スパ_戸田公園.json"
         },
         {
           "store_id": "fitness_82",
           "store": "ジェクサー・フィットネス＆スパ24 新潟",
           "region": "中部・北陸",
-          "lesson_count": 195,
+          "lesson_count": 238,
           "path": "by_store/jexer/ジェクサー・フィットネス＆スパ24_新潟.json"
         },
         {
           "store_id": "fitness_86",
           "store": "ジェクサー・フィットネス＆スパ 新小岩",
           "region": "関東",
-          "lesson_count": 159,
+          "lesson_count": 163,
           "path": "by_store/jexer/ジェクサー・フィットネス＆スパ_新小岩.json"
         },
         {
           "store_id": "fitness_8",
           "store": "ジェクサー・フィットネス＆スパ 上野",
           "region": "関東",
-          "lesson_count": 252,
+          "lesson_count": 251,
           "path": "by_store/jexer/ジェクサー・フィットネス＆スパ_上野.json"
         },
         {
@@ -10243,509 +10264,6 @@
           "region": "関東",
           "lesson_count": 122,
           "path": "by_store/jexer/ジェクサー・フィットネスクラブ_メトロポリタン池袋.json"
-        }
-      ]
-    },
-    {
-      "gym_id": "caldo",
-      "gym": "ホットヨガスタジオ カルド",
-      "stores": [
-        {
-          "store_id": "chibachuo",
-          "store": "CALDO千葉中央",
-          "region": "関東",
-          "lesson_count": 37,
-          "path": "by_store/caldo/CALDO千葉中央.json"
-        },
-        {
-          "store_id": "esaka",
-          "store": "CALDO江坂",
-          "region": "近畿",
-          "lesson_count": 35,
-          "path": "by_store/caldo/CALDO江坂.json"
-        },
-        {
-          "store_id": "fuchu",
-          "store": "CALDO府中",
-          "region": "関東",
-          "lesson_count": 42,
-          "path": "by_store/caldo/CALDO府中.json"
-        },
-        {
-          "store_id": "funabori",
-          "store": "CALDO船堀",
-          "region": "関東",
-          "lesson_count": 49,
-          "path": "by_store/caldo/CALDO船堀.json"
-        },
-        {
-          "store_id": "gamo-4chome",
-          "store": "CALDO蒲生四丁目",
-          "region": "近畿",
-          "lesson_count": 37,
-          "path": "by_store/caldo/CALDO蒲生四丁目.json"
-        },
-        {
-          "store_id": "ginza9",
-          "store": "CALDOGINZA9",
-          "region": "関東",
-          "lesson_count": 44,
-          "path": "by_store/caldo/CALDOGINZA9.json"
-        },
-        {
-          "store_id": "granshinyokohama",
-          "store": "CALDOGRAN新横浜",
-          "region": "関東",
-          "lesson_count": 49,
-          "path": "by_store/caldo/CALDOGRAN新横浜.json"
-        },
-        {
-          "store_id": "hamamatsucho",
-          "store": "CALDO浜松町",
-          "region": "関東",
-          "lesson_count": 31,
-          "path": "by_store/caldo/CALDO浜松町.json"
-        },
-        {
-          "store_id": "higashikoenji",
-          "store": "CALDO東高円寺",
-          "region": "関東",
-          "lesson_count": 40,
-          "path": "by_store/caldo/CALDO東高円寺.json"
-        },
-        {
-          "store_id": "higashikoganei",
-          "store": "CALDO東小金井",
-          "region": "関東",
-          "lesson_count": 40,
-          "path": "by_store/caldo/CALDO東小金井.json"
-        },
-        {
-          "store_id": "hiratsuka",
-          "store": "CALDO平塚",
-          "region": "関東",
-          "lesson_count": 41,
-          "path": "by_store/caldo/CALDO平塚.json"
-        },
-        {
-          "store_id": "horie",
-          "store": "CALDO堀江",
-          "region": "近畿",
-          "lesson_count": 44,
-          "path": "by_store/caldo/CALDO堀江.json"
-        },
-        {
-          "store_id": "ikebukuro",
-          "store": "CALDO池袋",
-          "region": "関東",
-          "lesson_count": 39,
-          "path": "by_store/caldo/CALDO池袋.json"
-        },
-        {
-          "store_id": "itabashihoncho",
-          "store": "CALDO板橋本町",
-          "region": "関東",
-          "lesson_count": 42,
-          "path": "by_store/caldo/CALDO板橋本町.json"
-        },
-        {
-          "store_id": "itami",
-          "store": "CALDO伊丹",
-          "region": "近畿",
-          "lesson_count": 40,
-          "path": "by_store/caldo/CALDO伊丹.json"
-        },
-        {
-          "store_id": "kagurazaka",
-          "store": "CALDO神楽坂",
-          "region": "関東",
-          "lesson_count": 42,
-          "path": "by_store/caldo/CALDO神楽坂.json"
-        },
-        {
-          "store_id": "kamata",
-          "store": "CALDO蒲田",
-          "region": "関東",
-          "lesson_count": 41,
-          "path": "by_store/caldo/CALDO蒲田.json"
-        },
-        {
-          "store_id": "kameari",
-          "store": "CALDO亀有",
-          "region": "関東",
-          "lesson_count": 45,
-          "path": "by_store/caldo/CALDO亀有.json"
-        },
-        {
-          "store_id": "kameido",
-          "store": "CALDO亀戸",
-          "region": "関東",
-          "lesson_count": 38,
-          "path": "by_store/caldo/CALDO亀戸.json"
-        },
-        {
-          "store_id": "kanayama",
-          "store": "CALDO金山",
-          "region": "中部・北陸",
-          "lesson_count": 44,
-          "path": "by_store/caldo/CALDO金山.json"
-        },
-        {
-          "store_id": "kawagoe",
-          "store": "CALDO川越",
-          "region": "関東",
-          "lesson_count": 40,
-          "path": "by_store/caldo/CALDO川越.json"
-        },
-        {
-          "store_id": "kawaguchi",
-          "store": "CALDO川口",
-          "region": "関東",
-          "lesson_count": 39,
-          "path": "by_store/caldo/CALDO川口.json"
-        },
-        {
-          "store_id": "kichijoji",
-          "store": "CALDO吉祥寺",
-          "region": "関東",
-          "lesson_count": 39,
-          "path": "by_store/caldo/CALDO吉祥寺.json"
-        },
-        {
-          "store_id": "kinshicho",
-          "store": "CALDO錦糸町",
-          "region": "関東",
-          "lesson_count": 36,
-          "path": "by_store/caldo/CALDO錦糸町.json"
-        },
-        {
-          "store_id": "kiyose",
-          "store": "CALDO清瀬",
-          "region": "関東",
-          "lesson_count": 40,
-          "path": "by_store/caldo/CALDO清瀬.json"
-        },
-        {
-          "store_id": "kotoni",
-          "store": "CALDO琴似",
-          "region": "北海道・東北",
-          "lesson_count": 47,
-          "path": "by_store/caldo/CALDO琴似.json"
-        },
-        {
-          "store_id": "kumegawa",
-          "store": "CALDO久米川",
-          "region": "関東",
-          "lesson_count": 33,
-          "path": "by_store/caldo/CALDO久米川.json"
-        },
-        {
-          "store_id": "minamigyotoku",
-          "store": "CALDO南行徳",
-          "region": "関東",
-          "lesson_count": 47,
-          "path": "by_store/caldo/CALDO南行徳.json"
-        },
-        {
-          "store_id": "minamikashiwa",
-          "store": "CALDO南柏",
-          "region": "関東",
-          "lesson_count": 43,
-          "path": "by_store/caldo/CALDO南柏.json"
-        },
-        {
-          "store_id": "minamiosawa",
-          "store": "CALDO南大沢",
-          "region": "関東",
-          "lesson_count": 42,
-          "path": "by_store/caldo/CALDO南大沢.json"
-        },
-        {
-          "store_id": "minamiurawa",
-          "store": "CALDOまるひろ南浦和",
-          "region": "関東",
-          "lesson_count": 48,
-          "path": "by_store/caldo/CALDOまるひろ南浦和.json"
-        },
-        {
-          "store_id": "minatogawa",
-          "store": "CALDO湊川",
-          "region": "近畿",
-          "lesson_count": 33,
-          "path": "by_store/caldo/CALDO湊川.json"
-        },
-        {
-          "store_id": "mitsukyo",
-          "store": "CALDO三ツ境",
-          "region": "関東",
-          "lesson_count": 42,
-          "path": "by_store/caldo/CALDO三ツ境.json"
-        },
-        {
-          "store_id": "miyazaki",
-          "store": "CALDO宮崎",
-          "region": "九州・沖縄",
-          "lesson_count": 28,
-          "path": "by_store/caldo/CALDO宮崎.json"
-        },
-        {
-          "store_id": "mizonokuchi",
-          "store": "CALDO溝の口",
-          "region": "関東",
-          "lesson_count": 51,
-          "path": "by_store/caldo/CALDO溝の口.json"
-        },
-        {
-          "store_id": "moriyama",
-          "store": "CALDO守山",
-          "region": "近畿",
-          "lesson_count": 30,
-          "path": "by_store/caldo/CALDO守山.json"
-        },
-        {
-          "store_id": "motosumiyoshi",
-          "store": "CALDO元住吉",
-          "region": "関東",
-          "lesson_count": 48,
-          "path": "by_store/caldo/CALDO元住吉.json"
-        },
-        {
-          "store_id": "myogadani",
-          "store": "CALDO茗荷谷",
-          "region": "関東",
-          "lesson_count": 42,
-          "path": "by_store/caldo/CALDO茗荷谷.json"
-        },
-        {
-          "store_id": "narimasu",
-          "store": "CALDO成増",
-          "region": "関東",
-          "lesson_count": 47,
-          "path": "by_store/caldo/CALDO成増.json"
-        },
-        {
-          "store_id": "narita",
-          "store": "CALDO成田",
-          "region": "関東",
-          "lesson_count": 44,
-          "path": "by_store/caldo/CALDO成田.json"
-        },
-        {
-          "store_id": "niigata",
-          "store": "CALDO新潟万代",
-          "region": "中部・北陸",
-          "lesson_count": 38,
-          "path": "by_store/caldo/CALDO新潟万代.json"
-        },
-        {
-          "store_id": "nishikasai",
-          "store": "CALDO西葛西",
-          "region": "関東",
-          "lesson_count": 36,
-          "path": "by_store/caldo/CALDO西葛西.json"
-        },
-        {
-          "store_id": "ohashi",
-          "store": "CALDO大橋",
-          "region": "九州・沖縄",
-          "lesson_count": 44,
-          "path": "by_store/caldo/CALDO大橋.json"
-        },
-        {
-          "store_id": "oizumigakuen",
-          "store": "CALDO大泉学園",
-          "region": "関東",
-          "lesson_count": 44,
-          "path": "by_store/caldo/CALDO大泉学園.json"
-        },
-        {
-          "store_id": "omori",
-          "store": "CALDO大森",
-          "region": "関東",
-          "lesson_count": 37,
-          "path": "by_store/caldo/CALDO大森.json"
-        },
-        {
-          "store_id": "sagamiono",
-          "store": "CALDO相模大野",
-          "region": "関東",
-          "lesson_count": 44,
-          "path": "by_store/caldo/CALDO相模大野.json"
-        },
-        {
-          "store_id": "saidaiji",
-          "store": "CALDO西大寺",
-          "region": "近畿",
-          "lesson_count": 34,
-          "path": "by_store/caldo/CALDO西大寺.json"
-        },
-        {
-          "store_id": "sangenjaya",
-          "store": "CALDO三軒茶屋",
-          "region": "関東",
-          "lesson_count": 46,
-          "path": "by_store/caldo/CALDO三軒茶屋.json"
-        },
-        {
-          "store_id": "sapporo",
-          "store": "CALDO札幌",
-          "region": "北海道・東北",
-          "lesson_count": 41,
-          "path": "by_store/caldo/CALDO札幌.json"
-        },
-        {
-          "store_id": "sendaiichibannchou",
-          "store": "CALDO仙台一番町",
-          "region": "北海道・東北",
-          "lesson_count": 46,
-          "path": "by_store/caldo/CALDO仙台一番町.json"
-        },
-        {
-          "store_id": "shakujiikoen",
-          "store": "CALDO石神井公園",
-          "region": "関東",
-          "lesson_count": 41,
-          "path": "by_store/caldo/CALDO石神井公園.json"
-        },
-        {
-          "store_id": "shiga",
-          "store": "CALDO草津滋賀",
-          "region": "近畿",
-          "lesson_count": 36,
-          "path": "by_store/caldo/CALDO草津滋賀.json"
-        },
-        {
-          "store_id": "shijoomiya",
-          "store": "CALDO四条大宮",
-          "region": "近畿",
-          "lesson_count": 37,
-          "path": "by_store/caldo/CALDO四条大宮.json"
-        },
-        {
-          "store_id": "shiki",
-          "store": "CALDO志木",
-          "region": "関東",
-          "lesson_count": 39,
-          "path": "by_store/caldo/CALDO志木.json"
-        },
-        {
-          "store_id": "shinjuku",
-          "store": "CALDO新宿",
-          "region": "関東",
-          "lesson_count": 44,
-          "path": "by_store/caldo/CALDO新宿.json"
-        },
-        {
-          "store_id": "shintoshin",
-          "store": "CALDO那覇新都心あっぷるタウン",
-          "region": "九州・沖縄",
-          "lesson_count": 42,
-          "path": "by_store/caldo/CALDO那覇新都心あっぷるタウン.json"
-        },
-        {
-          "store_id": "shizuoka",
-          "store": "CALDO静岡",
-          "region": "中部・北陸",
-          "lesson_count": 35,
-          "path": "by_store/caldo/CALDO静岡.json"
-        },
-        {
-          "store_id": "sugamo",
-          "store": "CALDO巣鴨",
-          "region": "関東",
-          "lesson_count": 39,
-          "path": "by_store/caldo/CALDO巣鴨.json"
-        },
-        {
-          "store_id": "takatsuki",
-          "store": "CALDO高槻",
-          "region": "近畿",
-          "lesson_count": 33,
-          "path": "by_store/caldo/CALDO高槻.json"
-        },
-        {
-          "store_id": "tamaplaza",
-          "store": "CALDOたまプラーザ",
-          "region": "関東",
-          "lesson_count": 47,
-          "path": "by_store/caldo/CALDOたまプラーザ.json"
-        },
-        {
-          "store_id": "tenroku",
-          "store": "CALDO天六",
-          "region": "近畿",
-          "lesson_count": 37,
-          "path": "by_store/caldo/CALDO天六.json"
-        },
-        {
-          "store_id": "tokushima",
-          "store": "CALDO徳島",
-          "region": "中国・四国",
-          "lesson_count": 27,
-          "path": "by_store/caldo/CALDO徳島.json"
-        },
-        {
-          "store_id": "tomishiro",
-          "store": "CALDO豊見城TOMITON",
-          "region": "九州・沖縄",
-          "lesson_count": 35,
-          "path": "by_store/caldo/CALDO豊見城TOMITON.json"
-        },
-        {
-          "store_id": "totsuka",
-          "store": "CALDO戸塚",
-          "region": "関東",
-          "lesson_count": 47,
-          "path": "by_store/caldo/CALDO戸塚.json"
-        },
-        {
-          "store_id": "tsudanuma",
-          "store": "CALDO津田沼",
-          "region": "関東",
-          "lesson_count": 47,
-          "path": "by_store/caldo/CALDO津田沼.json"
-        },
-        {
-          "store_id": "tsunashima",
-          "store": "CALDO綱島",
-          "region": "関東",
-          "lesson_count": 40,
-          "path": "by_store/caldo/CALDO綱島.json"
-        },
-        {
-          "store_id": "tsurumi",
-          "store": "CALDO鶴見",
-          "region": "関東",
-          "lesson_count": 38,
-          "path": "by_store/caldo/CALDO鶴見.json"
-        },
-        {
-          "store_id": "tsutsujigaoka",
-          "store": "CALDOつつじヶ丘",
-          "region": "関東",
-          "lesson_count": 43,
-          "path": "by_store/caldo/CALDOつつじヶ丘.json"
-        },
-        {
-          "store_id": "tsuzuki",
-          "store": "CALDO都筑横浜",
-          "region": "関東",
-          "lesson_count": 43,
-          "path": "by_store/caldo/CALDO都筑横浜.json"
-        },
-        {
-          "store_id": "ueno",
-          "store": "CALDO上野",
-          "region": "関東",
-          "lesson_count": 42,
-          "path": "by_store/caldo/CALDO上野.json"
-        },
-        {
-          "store_id": "urawa",
-          "store": "CALDO浦和",
-          "region": "関東",
-          "lesson_count": 45,
-          "path": "by_store/caldo/CALDO浦和.json"
         }
       ]
     },
@@ -11332,6 +10850,509 @@
           "region": "近畿",
           "lesson_count": 124,
           "path": "by_store/nas/NASウッディタウン.json"
+        }
+      ]
+    },
+    {
+      "gym_id": "caldo",
+      "gym": "ホットヨガスタジオ カルド",
+      "stores": [
+        {
+          "store_id": "chibachuo",
+          "store": "CALDO千葉中央",
+          "region": "その他",
+          "lesson_count": 37,
+          "path": "by_store/caldo/CALDO千葉中央.json"
+        },
+        {
+          "store_id": "esaka",
+          "store": "CALDO江坂",
+          "region": "近畿",
+          "lesson_count": 34,
+          "path": "by_store/caldo/CALDO江坂.json"
+        },
+        {
+          "store_id": "fuchu",
+          "store": "CALDO府中",
+          "region": "関東",
+          "lesson_count": 39,
+          "path": "by_store/caldo/CALDO府中.json"
+        },
+        {
+          "store_id": "funabori",
+          "store": "CALDO船堀",
+          "region": "関東",
+          "lesson_count": 40,
+          "path": "by_store/caldo/CALDO船堀.json"
+        },
+        {
+          "store_id": "gamo-4chome",
+          "store": "CALDO蒲生四丁目",
+          "region": "近畿",
+          "lesson_count": 37,
+          "path": "by_store/caldo/CALDO蒲生四丁目.json"
+        },
+        {
+          "store_id": "ginza9",
+          "store": "CALDOGINZA9",
+          "region": "関東",
+          "lesson_count": 38,
+          "path": "by_store/caldo/CALDOGINZA9.json"
+        },
+        {
+          "store_id": "granshinyokohama",
+          "store": "CALDOGRAN新横浜",
+          "region": "関東",
+          "lesson_count": 26,
+          "path": "by_store/caldo/CALDOGRAN新横浜.json"
+        },
+        {
+          "store_id": "hamamatsucho",
+          "store": "CALDO浜松町",
+          "region": "関東",
+          "lesson_count": 28,
+          "path": "by_store/caldo/CALDO浜松町.json"
+        },
+        {
+          "store_id": "higashikoenji",
+          "store": "CALDO東高円寺",
+          "region": "関東",
+          "lesson_count": 33,
+          "path": "by_store/caldo/CALDO東高円寺.json"
+        },
+        {
+          "store_id": "higashikoganei",
+          "store": "CALDO東小金井",
+          "region": "関東",
+          "lesson_count": 32,
+          "path": "by_store/caldo/CALDO東小金井.json"
+        },
+        {
+          "store_id": "hiratsuka",
+          "store": "CALDO平塚",
+          "region": "関東",
+          "lesson_count": 34,
+          "path": "by_store/caldo/CALDO平塚.json"
+        },
+        {
+          "store_id": "horie",
+          "store": "CALDO堀江",
+          "region": "近畿",
+          "lesson_count": 39,
+          "path": "by_store/caldo/CALDO堀江.json"
+        },
+        {
+          "store_id": "ikebukuro",
+          "store": "CALDO池袋",
+          "region": "関東",
+          "lesson_count": 39,
+          "path": "by_store/caldo/CALDO池袋.json"
+        },
+        {
+          "store_id": "itabashihoncho",
+          "store": "CALDO板橋本町",
+          "region": "関東",
+          "lesson_count": 37,
+          "path": "by_store/caldo/CALDO板橋本町.json"
+        },
+        {
+          "store_id": "itami",
+          "store": "CALDO伊丹",
+          "region": "近畿",
+          "lesson_count": 31,
+          "path": "by_store/caldo/CALDO伊丹.json"
+        },
+        {
+          "store_id": "kagurazaka",
+          "store": "CALDO神楽坂",
+          "region": "関東",
+          "lesson_count": 34,
+          "path": "by_store/caldo/CALDO神楽坂.json"
+        },
+        {
+          "store_id": "kamata",
+          "store": "CALDO蒲田",
+          "region": "関東",
+          "lesson_count": 40,
+          "path": "by_store/caldo/CALDO蒲田.json"
+        },
+        {
+          "store_id": "kameari",
+          "store": "CALDO亀有",
+          "region": "関東",
+          "lesson_count": 39,
+          "path": "by_store/caldo/CALDO亀有.json"
+        },
+        {
+          "store_id": "kameido",
+          "store": "CALDO亀戸",
+          "region": "関東",
+          "lesson_count": 38,
+          "path": "by_store/caldo/CALDO亀戸.json"
+        },
+        {
+          "store_id": "kanayama",
+          "store": "CALDO金山",
+          "region": "中部・北陸",
+          "lesson_count": 35,
+          "path": "by_store/caldo/CALDO金山.json"
+        },
+        {
+          "store_id": "kawagoe",
+          "store": "CALDO川越",
+          "region": "関東",
+          "lesson_count": 34,
+          "path": "by_store/caldo/CALDO川越.json"
+        },
+        {
+          "store_id": "kawaguchi",
+          "store": "CALDO川口",
+          "region": "関東",
+          "lesson_count": 38,
+          "path": "by_store/caldo/CALDO川口.json"
+        },
+        {
+          "store_id": "kichijoji",
+          "store": "CALDO吉祥寺",
+          "region": "関東",
+          "lesson_count": 39,
+          "path": "by_store/caldo/CALDO吉祥寺.json"
+        },
+        {
+          "store_id": "kinshicho",
+          "store": "CALDO錦糸町",
+          "region": "関東",
+          "lesson_count": 36,
+          "path": "by_store/caldo/CALDO錦糸町.json"
+        },
+        {
+          "store_id": "kiyose",
+          "store": "CALDO清瀬",
+          "region": "関東",
+          "lesson_count": 35,
+          "path": "by_store/caldo/CALDO清瀬.json"
+        },
+        {
+          "store_id": "kotoni",
+          "store": "CALDO琴似",
+          "region": "北海道・東北",
+          "lesson_count": 40,
+          "path": "by_store/caldo/CALDO琴似.json"
+        },
+        {
+          "store_id": "kumegawa",
+          "store": "CALDO久米川",
+          "region": "関東",
+          "lesson_count": 30,
+          "path": "by_store/caldo/CALDO久米川.json"
+        },
+        {
+          "store_id": "minamigyotoku",
+          "store": "CALDO南行徳",
+          "region": "関東",
+          "lesson_count": 37,
+          "path": "by_store/caldo/CALDO南行徳.json"
+        },
+        {
+          "store_id": "minamikashiwa",
+          "store": "CALDO南柏",
+          "region": "関東",
+          "lesson_count": 43,
+          "path": "by_store/caldo/CALDO南柏.json"
+        },
+        {
+          "store_id": "minamiosawa",
+          "store": "CALDO南大沢",
+          "region": "関東",
+          "lesson_count": 36,
+          "path": "by_store/caldo/CALDO南大沢.json"
+        },
+        {
+          "store_id": "minamiurawa",
+          "store": "CALDOまるひろ南浦和",
+          "region": "関東",
+          "lesson_count": 41,
+          "path": "by_store/caldo/CALDOまるひろ南浦和.json"
+        },
+        {
+          "store_id": "minatogawa",
+          "store": "CALDO湊川",
+          "region": "近畿",
+          "lesson_count": 32,
+          "path": "by_store/caldo/CALDO湊川.json"
+        },
+        {
+          "store_id": "mitsukyo",
+          "store": "CALDO三ツ境",
+          "region": "関東",
+          "lesson_count": 37,
+          "path": "by_store/caldo/CALDO三ツ境.json"
+        },
+        {
+          "store_id": "miyazaki",
+          "store": "CALDO宮崎",
+          "region": "その他",
+          "lesson_count": 28,
+          "path": "by_store/caldo/CALDO宮崎.json"
+        },
+        {
+          "store_id": "mizonokuchi",
+          "store": "CALDO溝の口",
+          "region": "関東",
+          "lesson_count": 44,
+          "path": "by_store/caldo/CALDO溝の口.json"
+        },
+        {
+          "store_id": "moriyama",
+          "store": "CALDO守山",
+          "region": "近畿",
+          "lesson_count": 28,
+          "path": "by_store/caldo/CALDO守山.json"
+        },
+        {
+          "store_id": "motosumiyoshi",
+          "store": "CALDO元住吉",
+          "region": "関東",
+          "lesson_count": 40,
+          "path": "by_store/caldo/CALDO元住吉.json"
+        },
+        {
+          "store_id": "myogadani",
+          "store": "CALDO茗荷谷",
+          "region": "関東",
+          "lesson_count": 36,
+          "path": "by_store/caldo/CALDO茗荷谷.json"
+        },
+        {
+          "store_id": "narimasu",
+          "store": "CALDO成増",
+          "region": "関東",
+          "lesson_count": 37,
+          "path": "by_store/caldo/CALDO成増.json"
+        },
+        {
+          "store_id": "narita",
+          "store": "CALDO成田",
+          "region": "関東",
+          "lesson_count": 37,
+          "path": "by_store/caldo/CALDO成田.json"
+        },
+        {
+          "store_id": "niigata",
+          "store": "CALDO新潟万代",
+          "region": "中部・北陸",
+          "lesson_count": 35,
+          "path": "by_store/caldo/CALDO新潟万代.json"
+        },
+        {
+          "store_id": "nishikasai",
+          "store": "CALDO西葛西",
+          "region": "関東",
+          "lesson_count": 36,
+          "path": "by_store/caldo/CALDO西葛西.json"
+        },
+        {
+          "store_id": "ohashi",
+          "store": "CALDO大橋",
+          "region": "九州・沖縄",
+          "lesson_count": 32,
+          "path": "by_store/caldo/CALDO大橋.json"
+        },
+        {
+          "store_id": "oizumigakuen",
+          "store": "CALDO大泉学園",
+          "region": "関東",
+          "lesson_count": 35,
+          "path": "by_store/caldo/CALDO大泉学園.json"
+        },
+        {
+          "store_id": "omori",
+          "store": "CALDO大森",
+          "region": "関東",
+          "lesson_count": 13,
+          "path": "by_store/caldo/CALDO大森.json"
+        },
+        {
+          "store_id": "sagamiono",
+          "store": "CALDO相模大野",
+          "region": "関東",
+          "lesson_count": 38,
+          "path": "by_store/caldo/CALDO相模大野.json"
+        },
+        {
+          "store_id": "saidaiji",
+          "store": "CALDO西大寺",
+          "region": "近畿",
+          "lesson_count": 34,
+          "path": "by_store/caldo/CALDO西大寺.json"
+        },
+        {
+          "store_id": "sangenjaya",
+          "store": "CALDO三軒茶屋",
+          "region": "関東",
+          "lesson_count": 37,
+          "path": "by_store/caldo/CALDO三軒茶屋.json"
+        },
+        {
+          "store_id": "sapporo",
+          "store": "CALDO札幌",
+          "region": "北海道・東北",
+          "lesson_count": 33,
+          "path": "by_store/caldo/CALDO札幌.json"
+        },
+        {
+          "store_id": "sendaiichibannchou",
+          "store": "CALDO仙台一番町",
+          "region": "北海道・東北",
+          "lesson_count": 40,
+          "path": "by_store/caldo/CALDO仙台一番町.json"
+        },
+        {
+          "store_id": "shakujiikoen",
+          "store": "CALDO石神井公園",
+          "region": "関東",
+          "lesson_count": 35,
+          "path": "by_store/caldo/CALDO石神井公園.json"
+        },
+        {
+          "store_id": "shiga",
+          "store": "CALDO草津滋賀",
+          "region": "近畿",
+          "lesson_count": 16,
+          "path": "by_store/caldo/CALDO草津滋賀.json"
+        },
+        {
+          "store_id": "shijoomiya",
+          "store": "CALDO四条大宮",
+          "region": "近畿",
+          "lesson_count": 38,
+          "path": "by_store/caldo/CALDO四条大宮.json"
+        },
+        {
+          "store_id": "shiki",
+          "store": "CALDO志木",
+          "region": "関東",
+          "lesson_count": 35,
+          "path": "by_store/caldo/CALDO志木.json"
+        },
+        {
+          "store_id": "shinjuku",
+          "store": "CALDO新宿",
+          "region": "関東",
+          "lesson_count": 38,
+          "path": "by_store/caldo/CALDO新宿.json"
+        },
+        {
+          "store_id": "shintoshin",
+          "store": "CALDO那覇新都心あっぷるタウン",
+          "region": "九州・沖縄",
+          "lesson_count": 37,
+          "path": "by_store/caldo/CALDO那覇新都心あっぷるタウン.json"
+        },
+        {
+          "store_id": "shizuoka",
+          "store": "CALDO静岡",
+          "region": "その他",
+          "lesson_count": 35,
+          "path": "by_store/caldo/CALDO静岡.json"
+        },
+        {
+          "store_id": "sugamo",
+          "store": "CALDO巣鴨",
+          "region": "関東",
+          "lesson_count": 34,
+          "path": "by_store/caldo/CALDO巣鴨.json"
+        },
+        {
+          "store_id": "takatsuki",
+          "store": "CALDO高槻",
+          "region": "近畿",
+          "lesson_count": 32,
+          "path": "by_store/caldo/CALDO高槻.json"
+        },
+        {
+          "store_id": "tamaplaza",
+          "store": "CALDOたまプラーザ",
+          "region": "関東",
+          "lesson_count": 42,
+          "path": "by_store/caldo/CALDOたまプラーザ.json"
+        },
+        {
+          "store_id": "tenroku",
+          "store": "CALDO天六",
+          "region": "近畿",
+          "lesson_count": 37,
+          "path": "by_store/caldo/CALDO天六.json"
+        },
+        {
+          "store_id": "tokushima",
+          "store": "CALDO徳島",
+          "region": "その他",
+          "lesson_count": 27,
+          "path": "by_store/caldo/CALDO徳島.json"
+        },
+        {
+          "store_id": "tomishiro",
+          "store": "CALDO豊見城TOMITON",
+          "region": "九州・沖縄",
+          "lesson_count": 28,
+          "path": "by_store/caldo/CALDO豊見城TOMITON.json"
+        },
+        {
+          "store_id": "totsuka",
+          "store": "CALDO戸塚",
+          "region": "関東",
+          "lesson_count": 40,
+          "path": "by_store/caldo/CALDO戸塚.json"
+        },
+        {
+          "store_id": "tsudanuma",
+          "store": "CALDO津田沼",
+          "region": "関東",
+          "lesson_count": 40,
+          "path": "by_store/caldo/CALDO津田沼.json"
+        },
+        {
+          "store_id": "tsunashima",
+          "store": "CALDO綱島",
+          "region": "関東",
+          "lesson_count": 37,
+          "path": "by_store/caldo/CALDO綱島.json"
+        },
+        {
+          "store_id": "tsurumi",
+          "store": "CALDO鶴見",
+          "region": "関東",
+          "lesson_count": 37,
+          "path": "by_store/caldo/CALDO鶴見.json"
+        },
+        {
+          "store_id": "tsutsujigaoka",
+          "store": "CALDOつつじヶ丘",
+          "region": "関東",
+          "lesson_count": 35,
+          "path": "by_store/caldo/CALDOつつじヶ丘.json"
+        },
+        {
+          "store_id": "tsuzuki",
+          "store": "CALDO都筑横浜",
+          "region": "関東",
+          "lesson_count": 36,
+          "path": "by_store/caldo/CALDO都筑横浜.json"
+        },
+        {
+          "store_id": "ueno",
+          "store": "CALDO上野",
+          "region": "関東",
+          "lesson_count": 36,
+          "path": "by_store/caldo/CALDO上野.json"
+        },
+        {
+          "store_id": "urawa",
+          "store": "CALDO浦和",
+          "region": "その他",
+          "lesson_count": 45,
+          "path": "by_store/caldo/CALDO浦和.json"
         }
       ]
     },
@@ -12301,82 +12322,6 @@
       ]
     },
     {
-      "gym_id": "asurie",
-      "gym": "スポーツスパ アスリエ",
-      "stores": [
-        {
-          "store_id": "hatanodai",
-          "store": "スポーツスパ アスリエ旗の台",
-          "region": "関東",
-          "lesson_count": 172,
-          "path": "by_store/asurie/スポーツスパ_アスリエ旗の台.json"
-        },
-        {
-          "store_id": "ichinoe",
-          "store": "スポーツスパ アスリエ一之江",
-          "region": "関東",
-          "lesson_count": 217,
-          "path": "by_store/asurie/スポーツスパ_アスリエ一之江.json"
-        },
-        {
-          "store_id": "ikuta",
-          "store": "スポーツスパ アスリエ生田",
-          "region": "関東",
-          "lesson_count": 148,
-          "path": "by_store/asurie/スポーツスパ_アスリエ生田.json"
-        },
-        {
-          "store_id": "kounosu",
-          "store": "スポーツスパ アスリエ鴻巣",
-          "region": "関東",
-          "lesson_count": 310,
-          "path": "by_store/asurie/スポーツスパ_アスリエ鴻巣.json"
-        },
-        {
-          "store_id": "kumagaya",
-          "store": "スポーツスパ アスリエ熊谷",
-          "region": "関東",
-          "lesson_count": 186,
-          "path": "by_store/asurie/スポーツスパ_アスリエ熊谷.json"
-        },
-        {
-          "store_id": "okurayama",
-          "store": "スポーツスパ アスリエ大倉山",
-          "region": "関東",
-          "lesson_count": 158,
-          "path": "by_store/asurie/スポーツスパ_アスリエ大倉山.json"
-        },
-        {
-          "store_id": "saginuma",
-          "store": "スポーツスパ アスリエ鷺沼",
-          "region": "関東",
-          "lesson_count": 106,
-          "path": "by_store/asurie/スポーツスパ_アスリエ鷺沼.json"
-        },
-        {
-          "store_id": "tokorozawa",
-          "store": "スポーツスパ アスリエ所沢",
-          "region": "関東",
-          "lesson_count": 107,
-          "path": "by_store/asurie/スポーツスパ_アスリエ所沢.json"
-        },
-        {
-          "store_id": "tsuruse",
-          "store": "スポーツスパ アスリエ鶴瀬",
-          "region": "関東",
-          "lesson_count": 126,
-          "path": "by_store/asurie/スポーツスパ_アスリエ鶴瀬.json"
-        },
-        {
-          "store_id": "yono",
-          "store": "スポーツスパ アスリエ与野",
-          "region": "関東",
-          "lesson_count": 224,
-          "path": "by_store/asurie/スポーツスパ_アスリエ与野.json"
-        }
-      ]
-    },
-    {
       "gym_id": "copan",
       "gym": "コパンスポーツクラブ",
       "stores": [
@@ -12440,22 +12385,29 @@
           "store_id": "hanaten",
           "store": "コパンスポーツクラブ放出",
           "region": "近畿",
-          "lesson_count": 35,
+          "lesson_count": 34,
           "path": "by_store/copan/コパンスポーツクラブ放出.json"
         },
         {
           "store_id": "hashima",
           "store": "コパンスイミングスクール羽島",
           "region": "中部・北陸",
-          "lesson_count": 20,
+          "lesson_count": 18,
           "path": "by_store/copan/コパンスイミングスクール羽島.json"
         },
         {
           "store_id": "hashimoto",
           "store": "コパンスポーツクラブ橋本",
           "region": "近畿",
-          "lesson_count": 29,
+          "lesson_count": 31,
           "path": "by_store/copan/コパンスポーツクラブ橋本.json"
+        },
+        {
+          "store_id": "imazato",
+          "store": "コパンスポーツクラブ今里",
+          "region": "近畿",
+          "lesson_count": 55,
+          "path": "by_store/copan/コパンスポーツクラブ今里.json"
         },
         {
           "store_id": "imure",
@@ -12467,8 +12419,8 @@
         {
           "store_id": "izumisano",
           "store": "コパンスポーツクラブ泉佐野",
-          "region": "近畿",
-          "lesson_count": 43,
+          "region": "その他",
+          "lesson_count": 44,
           "path": "by_store/copan/コパンスポーツクラブ泉佐野.json"
         },
         {
@@ -12482,14 +12434,14 @@
           "store_id": "kaguyama",
           "store": "コパンスポーツクラブ香久山",
           "region": "中部・北陸",
-          "lesson_count": 19,
+          "lesson_count": 27,
           "path": "by_store/copan/コパンスポーツクラブ香久山.json"
         },
         {
           "store_id": "kakamigahara",
           "store": "コパンスポーツクラブ各務原",
           "region": "中部・北陸",
-          "lesson_count": 40,
+          "lesson_count": 39,
           "path": "by_store/copan/コパンスポーツクラブ各務原.json"
         },
         {
@@ -12517,7 +12469,7 @@
           "store_id": "kitagata",
           "store": "コパンスポーツクラブ北方",
           "region": "中部・北陸",
-          "lesson_count": 22,
+          "lesson_count": 21,
           "path": "by_store/copan/コパンスポーツクラブ北方.json"
         },
         {
@@ -12545,14 +12497,14 @@
           "store_id": "kyoto",
           "store": "コパンスポーツクラブ京都醍醐",
           "region": "近畿",
-          "lesson_count": 45,
+          "lesson_count": 43,
           "path": "by_store/copan/コパンスポーツクラブ京都醍醐.json"
         },
         {
           "store_id": "midori",
           "store": "コパンスポーツクラブ緑",
           "region": "中部・北陸",
-          "lesson_count": 21,
+          "lesson_count": 22,
           "path": "by_store/copan/コパンスポーツクラブ緑.json"
         },
         {
@@ -12580,7 +12532,7 @@
           "store_id": "nakamura",
           "store": "コパンスポーツクラブ中村",
           "region": "中部・北陸",
-          "lesson_count": 20,
+          "lesson_count": 19,
           "path": "by_store/copan/コパンスポーツクラブ中村.json"
         },
         {
@@ -12650,7 +12602,7 @@
           "store_id": "sannomiya",
           "store": "コパンスポーツクラブ三宮",
           "region": "近畿",
-          "lesson_count": 50,
+          "lesson_count": 49,
           "path": "by_store/copan/コパンスポーツクラブ三宮.json"
         },
         {
@@ -12659,6 +12611,13 @@
           "region": "中部・北陸",
           "lesson_count": 28,
           "path": "by_store/copan/コパンスポーツクラブ関.json"
+        },
+        {
+          "store_id": "shimizu",
+          "store": "コパンスポーツクラブ清水",
+          "region": "中部・北陸",
+          "lesson_count": 23,
+          "path": "by_store/copan/コパンスポーツクラブ清水.json"
         },
         {
           "store_id": "shinnagata",
@@ -12671,7 +12630,7 @@
           "store_id": "shinshiro",
           "store": "コパンスポーツクラブ新城",
           "region": "中部・北陸",
-          "lesson_count": 24,
+          "lesson_count": 23,
           "path": "by_store/copan/コパンスポーツクラブ新城.json"
         },
         {
@@ -12685,7 +12644,7 @@
           "store_id": "tadaoka",
           "store": "コパンスポーツセンター忠岡",
           "region": "近畿",
-          "lesson_count": 31,
+          "lesson_count": 30,
           "path": "by_store/copan/コパンスポーツセンター忠岡.json"
         },
         {
@@ -12706,7 +12665,7 @@
           "store_id": "takahama",
           "store": "コパンスポーツクラブ高浜",
           "region": "中部・北陸",
-          "lesson_count": 30,
+          "lesson_count": 27,
           "path": "by_store/copan/コパンスポーツクラブ高浜.json"
         },
         {
@@ -12720,7 +12679,7 @@
           "store_id": "tokai",
           "store": "コパンスポーツクラブ東海",
           "region": "中部・北陸",
-          "lesson_count": 35,
+          "lesson_count": 34,
           "path": "by_store/copan/コパンスポーツクラブ東海.json"
         },
         {
@@ -12748,7 +12707,7 @@
           "store_id": "toyoyama",
           "store": "コパンスポーツクラブ豊山",
           "region": "中部・北陸",
-          "lesson_count": 39,
+          "lesson_count": 41,
           "path": "by_store/copan/コパンスポーツクラブ豊山.json"
         },
         {
@@ -12771,6 +12730,89 @@
           "region": "近畿",
           "lesson_count": 40,
           "path": "by_store/copan/コパンスポーツクラブ_ビバシティ.json"
+        },
+        {
+          "store_id": "yawata",
+          "store": "コパンスポーツクラブ八幡",
+          "region": "近畿",
+          "lesson_count": 43,
+          "path": "by_store/copan/コパンスポーツクラブ八幡.json"
+        }
+      ]
+    },
+    {
+      "gym_id": "asurie",
+      "gym": "スポーツスパ アスリエ",
+      "stores": [
+        {
+          "store_id": "hatanodai",
+          "store": "スポーツスパ アスリエ旗の台",
+          "region": "関東",
+          "lesson_count": 172,
+          "path": "by_store/asurie/スポーツスパ_アスリエ旗の台.json"
+        },
+        {
+          "store_id": "ichinoe",
+          "store": "スポーツスパ アスリエ一之江",
+          "region": "関東",
+          "lesson_count": 163,
+          "path": "by_store/asurie/スポーツスパ_アスリエ一之江.json"
+        },
+        {
+          "store_id": "ikuta",
+          "store": "スポーツスパ アスリエ生田",
+          "region": "関東",
+          "lesson_count": 148,
+          "path": "by_store/asurie/スポーツスパ_アスリエ生田.json"
+        },
+        {
+          "store_id": "kounosu",
+          "store": "スポーツスパ アスリエ鴻巣",
+          "region": "関東",
+          "lesson_count": 256,
+          "path": "by_store/asurie/スポーツスパ_アスリエ鴻巣.json"
+        },
+        {
+          "store_id": "kumagaya",
+          "store": "スポーツスパ アスリエ熊谷",
+          "region": "関東",
+          "lesson_count": 170,
+          "path": "by_store/asurie/スポーツスパ_アスリエ熊谷.json"
+        },
+        {
+          "store_id": "okurayama",
+          "store": "スポーツスパ アスリエ大倉山",
+          "region": "関東",
+          "lesson_count": 131,
+          "path": "by_store/asurie/スポーツスパ_アスリエ大倉山.json"
+        },
+        {
+          "store_id": "saginuma",
+          "store": "スポーツスパ アスリエ鷺沼",
+          "region": "関東",
+          "lesson_count": 106,
+          "path": "by_store/asurie/スポーツスパ_アスリエ鷺沼.json"
+        },
+        {
+          "store_id": "tokorozawa",
+          "store": "スポーツスパ アスリエ所沢",
+          "region": "関東",
+          "lesson_count": 107,
+          "path": "by_store/asurie/スポーツスパ_アスリエ所沢.json"
+        },
+        {
+          "store_id": "tsuruse",
+          "store": "スポーツスパ アスリエ鶴瀬",
+          "region": "関東",
+          "lesson_count": 126,
+          "path": "by_store/asurie/スポーツスパ_アスリエ鶴瀬.json"
+        },
+        {
+          "store_id": "yono",
+          "store": "スポーツスパ アスリエ与野",
+          "region": "関東",
+          "lesson_count": 224,
+          "path": "by_store/asurie/スポーツスパ_アスリエ与野.json"
         }
       ]
     },
@@ -13975,14 +14017,14 @@
     },
     {
       "gym_id": "muni_matsumoto_sc_co_jp",
-      "gym": "スポーツネットワークSAM",
+      "gym": "長野県内最大級のスポーツクラブ",
       "stores": [
         {
           "store_id": "main",
-          "store": "長野県内最大級のスポーツクラブ",
+          "store": "スポーツネットワークSAM",
           "region": "中部・北陸",
           "lesson_count": 344,
-          "path": "by_store/muni_matsumoto_sc_co_jp/長野県内最大級のスポーツクラブ.json"
+          "path": "by_store/muni_matsumoto_sc_co_jp/スポーツネットワークSAM.json"
         }
       ]
     },
@@ -14467,14 +14509,14 @@
     },
     {
       "gym_id": "muni_sports_info_jp",
-      "gym": "スポーツインフォメーションみしま",
+      "gym": "体育館教室",
       "stores": [
         {
           "store_id": "main",
-          "store": "体育館教室",
+          "store": "スポーツインフォメーションみしま",
           "region": "中部・北陸",
           "lesson_count": 163,
-          "path": "by_store/muni_sports_info_jp/体育館教室.json"
+          "path": "by_store/muni_sports_info_jp/スポーツインフォメーションみしま.json"
         }
       ]
     },
@@ -14726,7 +14768,7 @@
     },
     {
       "gym_id": "muni_nissin_sc",
-      "gym": "日進市スポーツセンター",
+      "gym": "レッスン教室一覧",
       "stores": [
         {
           "store_id": "main",
@@ -14804,6 +14846,19 @@
       ]
     },
     {
+      "gym_id": "muni_kenko_plaza_net",
+      "gym": "健幸プラザ西大寺",
+      "stores": [
+        {
+          "store_id": "main",
+          "store": "健幸プラザ西大寺",
+          "region": "中国・四国",
+          "lesson_count": 134,
+          "path": "by_store/muni_kenko_plaza_net/健幸プラザ西大寺.json"
+        }
+      ]
+    },
+    {
       "gym_id": "zamrud",
       "gym": "アーバンフィットネスクラブ ザムロッド",
       "stores": [
@@ -14818,7 +14873,7 @@
     },
     {
       "gym_id": "muni_sportsfield",
-      "gym": "フィットネス&クア スポーツフィールド",
+      "gym": "プログラム表│フィットネス&クア",
       "stores": [
         {
           "store_id": "main",
@@ -14981,7 +15036,7 @@
     },
     {
       "gym_id": "muni_kotohira_ikoinosato",
-      "gym": "ヴィスポこんぴら",
+      "gym": "レッスンスケジュール",
       "stores": [
         {
           "store_id": "main",
@@ -15865,7 +15920,7 @@
     },
     {
       "gym_id": "muni_tokushimacity_sports",
-      "gym": "徳島市体育振興公社",
+      "gym": "教室案内",
       "stores": [
         {
           "store_id": "main",
@@ -15956,7 +16011,7 @@
     },
     {
       "gym_id": "muni_tama_sports",
-      "gym": "多摩市立総合体育館",
+      "gym": "総合体育館",
       "stores": [
         {
           "store_id": "main",
@@ -16177,14 +16232,14 @@
     },
     {
       "gym_id": "muni_ssh_lp_com",
-      "gym": "神戸市立体育館",
+      "gym": "神戸体育館6施設のご紹介",
       "stores": [
         {
           "store_id": "main",
-          "store": "神戸体育館6施設のご紹介",
+          "store": "神戸市立体育館",
           "region": "近畿",
           "lesson_count": 28,
-          "path": "by_store/muni_ssh_lp_com/神戸体育館6施設のご紹介.json"
+          "path": "by_store/muni_ssh_lp_com/神戸市立体育館.json"
         }
       ]
     },
@@ -16827,7 +16882,7 @@
     },
     {
       "gym_id": "muni_sports_kodaira",
-      "gym": "小平市体育施設",
+      "gym": "教室案内",
       "stores": [
         {
           "store_id": "main",
@@ -16918,14 +16973,14 @@
     },
     {
       "gym_id": "muni_tsc_7_com",
-      "gym": "たかはまスポーツクラブ",
+      "gym": "総合型地域スポーツクラブNPO法人たか...",
       "stores": [
         {
           "store_id": "main",
-          "store": "総合型地域スポーツクラブNPO法人たか...",
+          "store": "たかはまスポーツクラブ",
           "region": "中部・北陸",
           "lesson_count": 8,
-          "path": "by_store/muni_tsc_7_com/総合型地域スポーツクラブNPO法人たか.json"
+          "path": "by_store/muni_tsc_7_com/たかはまスポーツクラブ.json"
         }
       ]
     },
@@ -16970,27 +17025,27 @@
     },
     {
       "gym_id": "muni_kameyamasports_jp",
-      "gym": "亀山市運動施設",
+      "gym": "施設空き状況",
       "stores": [
         {
           "store_id": "main",
-          "store": "施設空き状況",
+          "store": "亀山市運動施設",
           "region": "近畿",
           "lesson_count": 7,
-          "path": "by_store/muni_kameyamasports_jp/施設空き状況.json"
+          "path": "by_store/muni_kameyamasports_jp/亀山市運動施設.json"
         }
       ]
     },
     {
       "gym_id": "muni_mocca_dance_com",
-      "gym": "京都市上京区ダンス＆ピラティス教室mocca（モッカ）",
+      "gym": "京都市上京区ダンス＆ピラティス教室mocca（モッカ）にっしんでんきアリーナ京都",
       "stores": [
         {
           "store_id": "main",
-          "store": "京都市上京区ダンス＆ピラティス教室mocca（モッカ）にっしんでんきアリーナ京都",
+          "store": "京都市上京区ダンス＆ピラティス教室mocca（モッカ）",
           "region": "近畿",
           "lesson_count": 7,
-          "path": "by_store/muni_mocca_dance_com/京都市上京区ダンス＆ピラティス教室mocca（モッカ）にっしんでんきアリーナ京都.json"
+          "path": "by_store/muni_mocca_dance_com/京都市上京区ダンス＆ピラティス教室mocca（モッカ）.json"
         }
       ]
     },
@@ -17061,14 +17116,14 @@
     },
     {
       "gym_id": "muni_toyokawa_sports_net",
-      "gym": "豊川市スポーツ施設",
+      "gym": "豊川市スポーツ施設ガイド",
       "stores": [
         {
           "store_id": "main",
-          "store": "豊川市スポーツ施設ガイド",
+          "store": "豊川市スポーツ施設",
           "region": "中部・北陸",
           "lesson_count": 7,
-          "path": "by_store/muni_toyokawa_sports_net/豊川市スポーツ施設ガイド.json"
+          "path": "by_store/muni_toyokawa_sports_net/豊川市スポーツ施設.json"
         }
       ]
     },
@@ -17165,14 +17220,14 @@
     },
     {
       "gym_id": "muni_onojo_sports_or_jp",
-      "gym": "大野城市スポーツ協会",
+      "gym": "イベント情報",
       "stores": [
         {
           "store_id": "main",
-          "store": "イベント情報",
+          "store": "大野城市スポーツ協会",
           "region": "九州・沖縄",
           "lesson_count": 5,
-          "path": "by_store/muni_onojo_sports_or_jp/イベント情報.json"
+          "path": "by_store/muni_onojo_sports_or_jp/大野城市スポーツ協会.json"
         }
       ]
     },

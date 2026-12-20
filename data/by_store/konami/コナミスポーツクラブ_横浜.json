@@ -11,11 +11,11 @@
     "class_name": "ヨガ",
     "category": "YOGA",
     "instructor": "星亜紀",
-    "studio": "スタジオ",
+    "studio": "スタジオ1",
     "reservation_required": false,
     "genre": null,
     "note": "心",
-    "instructor_id": "i13068"
+    "instructor_id": "i13130"
   },
   {
     "gym_id": "konami",
@@ -29,11 +29,11 @@
     "class_name": "ボディパンプ60",
     "category": "STRENGTH & CORE",
     "instructor": "池田賢司",
-    "studio": "スタジオ",
+    "studio": "スタジオ1",
     "reservation_required": false,
     "genre": null,
     "note": null,
-    "instructor_id": "i13069"
+    "instructor_id": "i13131"
   },
   {
     "gym_id": "konami",
@@ -47,11 +47,11 @@
     "class_name": "ボディコンバット",
     "category": "MARTIAL ARTS",
     "instructor": "池田賢司",
-    "studio": "スタジオ",
+    "studio": "スタジオ1",
     "reservation_required": false,
     "genre": null,
     "note": null,
-    "instructor_id": "i13069"
+    "instructor_id": "i13131"
   },
   {
     "gym_id": "konami",
@@ -65,11 +65,11 @@
     "class_name": "シェイプエアロ",
     "category": "STRENGTH & CORE",
     "instructor": "山川美紀",
-    "studio": "スタジオ",
+    "studio": "スタジオ1",
     "reservation_required": false,
     "genre": null,
     "note": null,
-    "instructor_id": "i12957"
+    "instructor_id": "i13011"
   },
   {
     "gym_id": "konami",
@@ -83,11 +83,11 @@
     "class_name": "テクニカルエアロ",
     "category": "AEROBICS",
     "instructor": "緑川五月",
-    "studio": "スタジオ",
+    "studio": "スタジオ1",
     "reservation_required": false,
     "genre": null,
     "note": null,
-    "instructor_id": "i13070"
+    "instructor_id": "i13132"
   },
   {
     "gym_id": "konami",
@@ -101,11 +101,11 @@
     "class_name": "レズミルズダンス",
     "category": "JAZZ DANCE",
     "instructor": "増田優子",
-    "studio": "スタジオ",
+    "studio": "スタジオ1",
     "reservation_required": false,
     "genre": null,
     "note": null,
-    "instructor_id": "i13071"
+    "instructor_id": "i13133"
   },
   {
     "gym_id": "konami",
@@ -119,11 +119,11 @@
     "class_name": "ボディコンバット",
     "category": "MARTIAL ARTS",
     "instructor": "石田和巳",
-    "studio": "スタジオ",
+    "studio": "スタジオ1",
     "reservation_required": false,
     "genre": null,
     "note": null,
-    "instructor_id": "i10823"
+    "instructor_id": "i13040"
   },
   {
     "gym_id": "konami",
@@ -136,12 +136,12 @@
     "end": "21:45",
     "class_name": "ボディパンプ45TB",
     "category": "STRENGTH & CORE",
-    "instructor": "鈴木夏海",
-    "studio": "スタジオ",
+    "instructor": "石綿一由希",
+    "studio": "スタジオ1",
     "reservation_required": false,
     "genre": null,
     "note": null,
-    "instructor_id": "i13072"
+    "instructor_id": "i13134"
   },
   {
     "gym_id": "konami",
@@ -159,7 +159,7 @@
     "reservation_required": false,
     "genre": null,
     "note": null,
-    "instructor_id": "i12697"
+    "instructor_id": "i12754"
   },
   {
     "gym_id": "konami",
@@ -177,7 +177,7 @@
     "reservation_required": false,
     "genre": null,
     "note": null,
-    "instructor_id": "i13073"
+    "instructor_id": "i13135"
   },
   {
     "gym_id": "konami",
@@ -213,7 +213,7 @@
     "reservation_required": false,
     "genre": null,
     "note": null,
-    "instructor_id": "i12957"
+    "instructor_id": "i13011"
   },
   {
     "gym_id": "konami",
@@ -224,14 +224,14 @@
     "day": "月",
     "start": "14:00",
     "end": "14:45",
-    "class_name": "レズミルズシェイプス",
-    "category": "STRENGTH & CORE",
+    "class_name": "ボディアタック45",
+    "category": "MARTIAL ARTS",
     "instructor": "神戸未希",
     "studio": "スタジオ2",
     "reservation_required": false,
     "genre": null,
     "note": null,
-    "instructor_id": "i13074"
+    "instructor_id": "i13136"
   },
   {
     "gym_id": "konami",
@@ -241,15 +241,15 @@
     "prefecture": "神奈川県",
     "day": "月",
     "start": "15:00",
-    "end": "15:45",
-    "class_name": "レズミルズピラティス",
+    "end": "15:30",
+    "class_name": "レズミルズピラティス30",
     "category": "PILATES",
-    "instructor": "鈴木夏海",
+    "instructor": "前坂翔",
     "studio": "スタジオ2",
     "reservation_required": false,
     "genre": null,
     "note": null,
-    "instructor_id": "i13072"
+    "instructor_id": "i13137"
   },
   {
     "gym_id": "konami",
@@ -267,7 +267,7 @@
     "reservation_required": false,
     "genre": null,
     "note": null,
-    "instructor_id": "i13071"
+    "instructor_id": "i13133"
   },
   {
     "gym_id": "konami",
@@ -285,7 +285,7 @@
     "reservation_required": false,
     "genre": null,
     "note": null,
-    "instructor_id": "i2550"
+    "instructor_id": "i2510"
   },
   {
     "gym_id": "konami",
@@ -303,7 +303,7 @@
     "reservation_required": false,
     "genre": null,
     "note": null,
-    "instructor_id": "i12697"
+    "instructor_id": "i12754"
   },
   {
     "gym_id": "konami",
@@ -321,7 +321,7 @@
     "reservation_required": false,
     "genre": null,
     "note": null,
-    "instructor_id": "i13075"
+    "instructor_id": "i13138"
   },
   {
     "gym_id": "konami",
@@ -339,7 +339,7 @@
     "reservation_required": false,
     "genre": null,
     "note": "初級",
-    "instructor_id": "i12972"
+    "instructor_id": "i13026"
   },
   {
     "gym_id": "konami",
@@ -357,7 +357,7 @@
     "reservation_required": false,
     "genre": null,
     "note": "初級",
-    "instructor_id": "i12972"
+    "instructor_id": "i13026"
   },
   {
     "gym_id": "konami",
@@ -368,14 +368,14 @@
     "day": "月",
     "start": "11:30",
     "end": "12:00",
-    "class_name": "背泳ぎ",
-    "category": "SWIMMING",
+    "class_name": "バタフライ",
+    "category": "HULA",
     "instructor": "金井元気",
     "studio": "プール",
     "reservation_required": false,
     "genre": null,
     "note": "中級",
-    "instructor_id": "i12972"
+    "instructor_id": "i13026"
   },
   {
     "gym_id": "konami",
@@ -393,7 +393,7 @@
     "reservation_required": true,
     "genre": null,
     "note": null,
-    "instructor_id": "i12972"
+    "instructor_id": "i13026"
   },
   {
     "gym_id": "konami",
@@ -411,7 +411,7 @@
     "reservation_required": false,
     "genre": null,
     "note": "初級",
-    "instructor_id": "i13076"
+    "instructor_id": "i13139"
   },
   {
     "gym_id": "konami",
@@ -429,7 +429,7 @@
     "reservation_required": true,
     "genre": null,
     "note": null,
-    "instructor_id": "i12972"
+    "instructor_id": "i13026"
   },
   {
     "gym_id": "konami",
@@ -447,7 +447,7 @@
     "reservation_required": false,
     "genre": null,
     "note": "エンジョイ",
-    "instructor_id": "i13070"
+    "instructor_id": "i13132"
   },
   {
     "gym_id": "konami",
@@ -465,7 +465,7 @@
     "reservation_required": false,
     "genre": null,
     "note": null,
-    "instructor_id": "i12283"
+    "instructor_id": "i12339"
   },
   {
     "gym_id": "konami",
@@ -483,7 +483,7 @@
     "reservation_required": true,
     "genre": null,
     "note": null,
-    "instructor_id": "i13077"
+    "instructor_id": "i13140"
   },
   {
     "gym_id": "konami",
@@ -498,10 +498,10 @@
     "category": "OTHER",
     "instructor": "西村美女子",
     "studio": "プール",
-    "reservation_required": false,
+    "reservation_required": true,
     "genre": null,
     "note": null,
-    "instructor_id": "i13077"
+    "instructor_id": "i13140"
   },
   {
     "gym_id": "konami",
@@ -519,7 +519,7 @@
     "reservation_required": false,
     "genre": null,
     "note": "シェイプ",
-    "instructor_id": "i12695"
+    "instructor_id": "i12751"
   },
   {
     "gym_id": "konami",
@@ -533,11 +533,11 @@
     "class_name": "ヨガ",
     "category": "YOGA",
     "instructor": "阿部多香子",
-    "studio": "スタジオ",
+    "studio": "スタジオ1",
     "reservation_required": false,
     "genre": null,
     "note": "心",
-    "instructor_id": "i8290"
+    "instructor_id": "i8326"
   },
   {
     "gym_id": "konami",
@@ -548,14 +548,14 @@
     "day": "火",
     "start": "11:30",
     "end": "12:15",
-    "class_name": "ボディアタック45",
-    "category": "MARTIAL ARTS",
+    "class_name": "レズミルズシェイプス",
+    "category": "STRENGTH & CORE",
     "instructor": "金田大治郎",
-    "studio": "スタジオ",
+    "studio": "スタジオ1",
     "reservation_required": false,
     "genre": null,
     "note": null,
-    "instructor_id": "i13078"
+    "instructor_id": "i13022"
   },
   {
     "gym_id": "konami",
@@ -569,11 +569,11 @@
     "class_name": "ボディコンバット",
     "category": "MARTIAL ARTS",
     "instructor": "金田大治郎",
-    "studio": "スタジオ",
+    "studio": "スタジオ1",
     "reservation_required": false,
     "genre": null,
     "note": null,
-    "instructor_id": "i13078"
+    "instructor_id": "i13022"
   },
   {
     "gym_id": "konami",
@@ -587,11 +587,11 @@
     "class_name": "ボディパンプ60",
     "category": "STRENGTH & CORE",
     "instructor": "神戸未希",
-    "studio": "スタジオ",
+    "studio": "スタジオ1",
     "reservation_required": false,
     "genre": null,
     "note": null,
-    "instructor_id": "i13074"
+    "instructor_id": "i13136"
   },
   {
     "gym_id": "konami",
@@ -605,11 +605,11 @@
     "class_name": "ボディバランス45 ST",
     "category": "RUNNING",
     "instructor": "奥山妙子",
-    "studio": "スタジオ",
+    "studio": "スタジオ1",
     "reservation_required": false,
     "genre": null,
     "note": null,
-    "instructor_id": "i11101"
+    "instructor_id": "i11128"
   },
   {
     "gym_id": "konami",
@@ -623,11 +623,11 @@
     "class_name": "レズミルズシェイプス35",
     "category": "STRENGTH & CORE",
     "instructor": "神戸未希",
-    "studio": "スタジオ",
+    "studio": "スタジオ1",
     "reservation_required": false,
     "genre": null,
     "note": null,
-    "instructor_id": "i13074"
+    "instructor_id": "i13136"
   },
   {
     "gym_id": "konami",
@@ -641,11 +641,11 @@
     "class_name": "シェイプエアロ",
     "category": "STRENGTH & CORE",
     "instructor": "山川美紀",
-    "studio": "スタジオ",
+    "studio": "スタジオ1",
     "reservation_required": false,
     "genre": null,
     "note": null,
-    "instructor_id": "i12957"
+    "instructor_id": "i13011"
   },
   {
     "gym_id": "konami",
@@ -659,11 +659,11 @@
     "class_name": "ボディアタック",
     "category": "MARTIAL ARTS",
     "instructor": "渡邉俊祐",
-    "studio": "スタジオ",
+    "studio": "スタジオ1",
     "reservation_required": false,
     "genre": null,
     "note": null,
-    "instructor_id": "i13079"
+    "instructor_id": "i13141"
   },
   {
     "gym_id": "konami",
@@ -681,7 +681,25 @@
     "reservation_required": false,
     "genre": null,
     "note": null,
-    "instructor_id": "i13080"
+    "instructor_id": "i13142"
+  },
+  {
+    "gym_id": "konami",
+    "store_id": "004079",
+    "store": "コナミスポーツクラブ 横浜",
+    "region": "関東",
+    "prefecture": "神奈川県",
+    "day": "火",
+    "start": "11:45",
+    "end": "12:45",
+    "class_name": "オリジナルダンス",
+    "category": "JAZZ DANCE",
+    "instructor": "久保寺智美",
+    "studio": "スタジオ2",
+    "reservation_required": false,
+    "genre": null,
+    "note": null,
+    "instructor_id": "i13143"
   },
   {
     "gym_id": "konami",
@@ -699,7 +717,7 @@
     "reservation_required": false,
     "genre": null,
     "note": null,
-    "instructor_id": "i13073"
+    "instructor_id": "i13135"
   },
   {
     "gym_id": "konami",
@@ -726,24 +744,6 @@
     "region": "関東",
     "prefecture": "神奈川県",
     "day": "火",
-    "start": "19:10",
-    "end": "19:25",
-    "class_name": "だれでもストレッチ15",
-    "category": "STRETCH & RELAX",
-    "instructor": null,
-    "studio": "スタジオ2",
-    "reservation_required": false,
-    "genre": null,
-    "note": null,
-    "instructor_id": null
-  },
-  {
-    "gym_id": "konami",
-    "store_id": "004079",
-    "store": "コナミスポーツクラブ 横浜",
-    "region": "関東",
-    "prefecture": "神奈川県",
-    "day": "火",
     "start": "19:45",
     "end": "21:00",
     "class_name": "少人数制スタジオレッスン",
@@ -771,7 +771,7 @@
     "reservation_required": false,
     "genre": null,
     "note": null,
-    "instructor_id": "i12213"
+    "instructor_id": "i12274"
   },
   {
     "gym_id": "konami",
@@ -780,16 +780,16 @@
     "region": "関東",
     "prefecture": "神奈川県",
     "day": "火",
-    "start": "11:45",
-    "end": "12:45",
-    "class_name": "オリジナルダンス",
-    "category": "JAZZ DANCE",
-    "instructor": "久保寺智美",
+    "start": "11:40",
+    "end": "12:40",
+    "class_name": "少人数制スタジオレッスン",
+    "category": "OTHER",
+    "instructor": "前坂翔",
     "studio": "スタジオ3",
     "reservation_required": false,
     "genre": null,
     "note": null,
-    "instructor_id": "i13081"
+    "instructor_id": "i13137"
   },
   {
     "gym_id": "konami",
@@ -807,7 +807,7 @@
     "reservation_required": false,
     "genre": null,
     "note": null,
-    "instructor_id": "i13082"
+    "instructor_id": "i13144"
   },
   {
     "gym_id": "konami",
@@ -825,7 +825,25 @@
     "reservation_required": false,
     "genre": null,
     "note": null,
-    "instructor_id": "i12957"
+    "instructor_id": "i13011"
+  },
+  {
+    "gym_id": "konami",
+    "store_id": "004079",
+    "store": "コナミスポーツクラブ 横浜",
+    "region": "関東",
+    "prefecture": "神奈川県",
+    "day": "火",
+    "start": "19:45",
+    "end": "20:45",
+    "class_name": "少人数制スタジオレッスン",
+    "category": "OTHER",
+    "instructor": "中野雄佑",
+    "studio": "スタジオ4",
+    "reservation_required": false,
+    "genre": null,
+    "note": null,
+    "instructor_id": "i13145"
   },
   {
     "gym_id": "konami",
@@ -843,7 +861,7 @@
     "reservation_required": false,
     "genre": null,
     "note": "中級",
-    "instructor_id": "i13083"
+    "instructor_id": "i13146"
   },
   {
     "gym_id": "konami",
@@ -861,7 +879,7 @@
     "reservation_required": false,
     "genre": null,
     "note": "フォーム",
-    "instructor_id": "i13083"
+    "instructor_id": "i13146"
   },
   {
     "gym_id": "konami",
@@ -879,7 +897,7 @@
     "reservation_required": true,
     "genre": null,
     "note": null,
-    "instructor_id": "i13083"
+    "instructor_id": "i13146"
   },
   {
     "gym_id": "konami",
@@ -897,7 +915,7 @@
     "reservation_required": false,
     "genre": null,
     "note": "初級",
-    "instructor_id": "i13084"
+    "instructor_id": "i13147"
   },
   {
     "gym_id": "konami",
@@ -915,7 +933,7 @@
     "reservation_required": false,
     "genre": null,
     "note": "中級",
-    "instructor_id": "i13084"
+    "instructor_id": "i13147"
   },
   {
     "gym_id": "konami",
@@ -933,7 +951,7 @@
     "reservation_required": true,
     "genre": null,
     "note": null,
-    "instructor_id": "i13075"
+    "instructor_id": "i13138"
   },
   {
     "gym_id": "konami",
@@ -951,7 +969,7 @@
     "reservation_required": true,
     "genre": null,
     "note": null,
-    "instructor_id": "i13075"
+    "instructor_id": "i13138"
   },
   {
     "gym_id": "konami",
@@ -969,7 +987,7 @@
     "reservation_required": false,
     "genre": null,
     "note": null,
-    "instructor_id": "i12283"
+    "instructor_id": "i12339"
   },
   {
     "gym_id": "konami",
@@ -987,7 +1005,7 @@
     "reservation_required": true,
     "genre": null,
     "note": null,
-    "instructor_id": "i13084"
+    "instructor_id": "i13147"
   },
   {
     "gym_id": "konami",
@@ -1005,133 +1023,7 @@
     "reservation_required": false,
     "genre": null,
     "note": "上級",
-    "instructor_id": "i13085"
-  },
-  {
-    "gym_id": "konami",
-    "store_id": "004079",
-    "store": "コナミスポーツクラブ 横浜",
-    "region": "関東",
-    "prefecture": "神奈川県",
-    "day": "水",
-    "start": "11:00",
-    "end": "12:00",
-    "class_name": "ストリートダンス",
-    "category": "STREET DANCE",
-    "instructor": "中野雄佑",
-    "studio": "スタジオ",
-    "reservation_required": false,
-    "genre": null,
-    "note": null,
-    "instructor_id": "i13086"
-  },
-  {
-    "gym_id": "konami",
-    "store_id": "004079",
-    "store": "コナミスポーツクラブ 横浜",
-    "region": "関東",
-    "prefecture": "神奈川県",
-    "day": "水",
-    "start": "12:25",
-    "end": "13:25",
-    "class_name": "ボディコンバット",
-    "category": "MARTIAL ARTS",
-    "instructor": "吉田永司",
-    "studio": "スタジオ",
-    "reservation_required": false,
-    "genre": null,
-    "note": null,
-    "instructor_id": "i13087"
-  },
-  {
-    "gym_id": "konami",
-    "store_id": "004079",
-    "store": "コナミスポーツクラブ 横浜",
-    "region": "関東",
-    "prefecture": "神奈川県",
-    "day": "水",
-    "start": "13:55",
-    "end": "14:40",
-    "class_name": "ボディアタック45",
-    "category": "MARTIAL ARTS",
-    "instructor": "吉田永司",
-    "studio": "スタジオ",
-    "reservation_required": false,
-    "genre": null,
-    "note": null,
-    "instructor_id": "i13087"
-  },
-  {
-    "gym_id": "konami",
-    "store_id": "004079",
-    "store": "コナミスポーツクラブ 横浜",
-    "region": "関東",
-    "prefecture": "神奈川県",
-    "day": "水",
-    "start": "15:00",
-    "end": "15:45",
-    "class_name": "ヨガ",
-    "category": "YOGA",
-    "instructor": "星亜紀",
-    "studio": "スタジオ",
-    "reservation_required": false,
-    "genre": null,
-    "note": "心",
-    "instructor_id": "i13068"
-  },
-  {
-    "gym_id": "konami",
-    "store_id": "004079",
-    "store": "コナミスポーツクラブ 横浜",
-    "region": "関東",
-    "prefecture": "神奈川県",
-    "day": "水",
-    "start": "19:00",
-    "end": "19:45",
-    "class_name": "ボディバランス45 FX",
-    "category": "RUNNING",
-    "instructor": "前坂翔",
-    "studio": "スタジオ",
-    "reservation_required": false,
-    "genre": null,
-    "note": null,
-    "instructor_id": "i13088"
-  },
-  {
-    "gym_id": "konami",
-    "store_id": "004079",
-    "store": "コナミスポーツクラブ 横浜",
-    "region": "関東",
-    "prefecture": "神奈川県",
-    "day": "水",
-    "start": "20:00",
-    "end": "21:00",
-    "class_name": "ボディジャム",
-    "category": "JAZZ DANCE",
-    "instructor": "増田優子",
-    "studio": "スタジオ",
-    "reservation_required": false,
-    "genre": null,
-    "note": null,
-    "instructor_id": "i13071"
-  },
-  {
-    "gym_id": "konami",
-    "store_id": "004079",
-    "store": "コナミスポーツクラブ 横浜",
-    "region": "関東",
-    "prefecture": "神奈川県",
-    "day": "水",
-    "start": "21:15",
-    "end": "22:00",
-    "class_name": "ボディコンバット45",
-    "category": "MARTIAL ARTS",
-    "instructor": "増田優子",
-    "studio": "スタジオ",
-    "reservation_required": false,
-    "genre": null,
-    "note": null,
-    "instructor_id": "i13071"
+    "instructor_id": "i13148"
   },
   {
     "gym_id": "konami",
@@ -1145,11 +1037,11 @@
     "class_name": "レズミルズピラティス30",
     "category": "PILATES",
     "instructor": "前坂翔",
-    "studio": "スタジオ2",
+    "studio": "スタジオ1",
     "reservation_required": false,
     "genre": null,
     "note": null,
-    "instructor_id": "i13088"
+    "instructor_id": "i13137"
   },
   {
     "gym_id": "konami",
@@ -1163,11 +1055,137 @@
     "class_name": "ボディパンプ45TB",
     "category": "STRENGTH & CORE",
     "instructor": "神戸未希",
+    "studio": "スタジオ1",
+    "reservation_required": false,
+    "genre": null,
+    "note": null,
+    "instructor_id": "i13136"
+  },
+  {
+    "gym_id": "konami",
+    "store_id": "004079",
+    "store": "コナミスポーツクラブ 横浜",
+    "region": "関東",
+    "prefecture": "神奈川県",
+    "day": "水",
+    "start": "12:25",
+    "end": "13:25",
+    "class_name": "ボディコンバット",
+    "category": "MARTIAL ARTS",
+    "instructor": "吉田永司",
+    "studio": "スタジオ1",
+    "reservation_required": false,
+    "genre": null,
+    "note": null,
+    "instructor_id": "i13149"
+  },
+  {
+    "gym_id": "konami",
+    "store_id": "004079",
+    "store": "コナミスポーツクラブ 横浜",
+    "region": "関東",
+    "prefecture": "神奈川県",
+    "day": "水",
+    "start": "13:55",
+    "end": "14:40",
+    "class_name": "ボディアタック45",
+    "category": "MARTIAL ARTS",
+    "instructor": "吉田永司",
+    "studio": "スタジオ1",
+    "reservation_required": false,
+    "genre": null,
+    "note": null,
+    "instructor_id": "i13149"
+  },
+  {
+    "gym_id": "konami",
+    "store_id": "004079",
+    "store": "コナミスポーツクラブ 横浜",
+    "region": "関東",
+    "prefecture": "神奈川県",
+    "day": "水",
+    "start": "15:00",
+    "end": "15:45",
+    "class_name": "ヨガ",
+    "category": "YOGA",
+    "instructor": "星亜紀",
+    "studio": "スタジオ1",
+    "reservation_required": false,
+    "genre": null,
+    "note": "心",
+    "instructor_id": "i13130"
+  },
+  {
+    "gym_id": "konami",
+    "store_id": "004079",
+    "store": "コナミスポーツクラブ 横浜",
+    "region": "関東",
+    "prefecture": "神奈川県",
+    "day": "水",
+    "start": "19:00",
+    "end": "19:45",
+    "class_name": "ボディバランス45 ST",
+    "category": "RUNNING",
+    "instructor": "前坂翔",
+    "studio": "スタジオ1",
+    "reservation_required": false,
+    "genre": null,
+    "note": null,
+    "instructor_id": "i13137"
+  },
+  {
+    "gym_id": "konami",
+    "store_id": "004079",
+    "store": "コナミスポーツクラブ 横浜",
+    "region": "関東",
+    "prefecture": "神奈川県",
+    "day": "水",
+    "start": "20:00",
+    "end": "21:00",
+    "class_name": "ボディジャム",
+    "category": "JAZZ DANCE",
+    "instructor": "増田優子",
+    "studio": "スタジオ1",
+    "reservation_required": false,
+    "genre": null,
+    "note": null,
+    "instructor_id": "i13133"
+  },
+  {
+    "gym_id": "konami",
+    "store_id": "004079",
+    "store": "コナミスポーツクラブ 横浜",
+    "region": "関東",
+    "prefecture": "神奈川県",
+    "day": "水",
+    "start": "21:15",
+    "end": "22:00",
+    "class_name": "ボディコンバット45",
+    "category": "MARTIAL ARTS",
+    "instructor": "増田優子",
+    "studio": "スタジオ1",
+    "reservation_required": false,
+    "genre": null,
+    "note": null,
+    "instructor_id": "i13133"
+  },
+  {
+    "gym_id": "konami",
+    "store_id": "004079",
+    "store": "コナミスポーツクラブ 横浜",
+    "region": "関東",
+    "prefecture": "神奈川県",
+    "day": "水",
+    "start": "11:00",
+    "end": "12:00",
+    "class_name": "ストリートダンス",
+    "category": "STREET DANCE",
+    "instructor": "中野雄佑",
     "studio": "スタジオ2",
     "reservation_required": false,
     "genre": null,
     "note": null,
-    "instructor_id": "i13074"
+    "instructor_id": "i13145"
   },
   {
     "gym_id": "konami",
@@ -1185,7 +1203,7 @@
     "reservation_required": false,
     "genre": null,
     "note": null,
-    "instructor_id": "i13071"
+    "instructor_id": "i13133"
   },
   {
     "gym_id": "konami",
@@ -1203,7 +1221,7 @@
     "reservation_required": false,
     "genre": null,
     "note": null,
-    "instructor_id": "i12957"
+    "instructor_id": "i13011"
   },
   {
     "gym_id": "konami",
@@ -1221,7 +1239,7 @@
     "reservation_required": false,
     "genre": null,
     "note": null,
-    "instructor_id": "i13074"
+    "instructor_id": "i13136"
   },
   {
     "gym_id": "konami",
@@ -1239,7 +1257,7 @@
     "reservation_required": false,
     "genre": null,
     "note": null,
-    "instructor_id": "i13072"
+    "instructor_id": "i13150"
   },
   {
     "gym_id": "konami",
@@ -1257,7 +1275,7 @@
     "reservation_required": false,
     "genre": null,
     "note": null,
-    "instructor_id": "i12213"
+    "instructor_id": "i12274"
   },
   {
     "gym_id": "konami",
@@ -1275,7 +1293,7 @@
     "reservation_required": false,
     "genre": null,
     "note": null,
-    "instructor_id": "i12213"
+    "instructor_id": "i12274"
   },
   {
     "gym_id": "konami",
@@ -1311,7 +1329,7 @@
     "reservation_required": false,
     "genre": null,
     "note": null,
-    "instructor_id": "i12957"
+    "instructor_id": "i13011"
   },
   {
     "gym_id": "konami",
@@ -1329,7 +1347,7 @@
     "reservation_required": false,
     "genre": null,
     "note": null,
-    "instructor_id": "i12957"
+    "instructor_id": "i13011"
   },
   {
     "gym_id": "konami",
@@ -1347,25 +1365,7 @@
     "reservation_required": false,
     "genre": null,
     "note": null,
-    "instructor_id": "i12957"
-  },
-  {
-    "gym_id": "konami",
-    "store_id": "004079",
-    "store": "コナミスポーツクラブ 横浜",
-    "region": "関東",
-    "prefecture": "神奈川県",
-    "day": "水",
-    "start": "19:00",
-    "end": "20:00",
-    "class_name": "少人数制スタジオレッスン",
-    "category": "OTHER",
-    "instructor": "中野雄佑",
-    "studio": "スタジオ4",
-    "reservation_required": false,
-    "genre": null,
-    "note": null,
-    "instructor_id": "i13086"
+    "instructor_id": "i13011"
   },
   {
     "gym_id": "konami",
@@ -1383,7 +1383,7 @@
     "reservation_required": false,
     "genre": null,
     "note": null,
-    "instructor_id": "i12917"
+    "instructor_id": "i12218"
   },
   {
     "gym_id": "konami",
@@ -1401,7 +1401,7 @@
     "reservation_required": false,
     "genre": null,
     "note": "初級",
-    "instructor_id": "i12994"
+    "instructor_id": "i13052"
   },
   {
     "gym_id": "konami",
@@ -1419,7 +1419,7 @@
     "reservation_required": false,
     "genre": null,
     "note": "エンジョイ",
-    "instructor_id": "i12994"
+    "instructor_id": "i13052"
   },
   {
     "gym_id": "konami",
@@ -1437,7 +1437,7 @@
     "reservation_required": false,
     "genre": null,
     "note": null,
-    "instructor_id": "i13089"
+    "instructor_id": "i13151"
   },
   {
     "gym_id": "konami",
@@ -1455,7 +1455,7 @@
     "reservation_required": false,
     "genre": null,
     "note": "フォーム",
-    "instructor_id": "i13076"
+    "instructor_id": "i13139"
   },
   {
     "gym_id": "konami",
@@ -1473,7 +1473,7 @@
     "reservation_required": false,
     "genre": null,
     "note": null,
-    "instructor_id": "i12283"
+    "instructor_id": "i12339"
   },
   {
     "gym_id": "konami",
@@ -1491,7 +1491,7 @@
     "reservation_required": true,
     "genre": null,
     "note": null,
-    "instructor_id": "i13077"
+    "instructor_id": "i13140"
   },
   {
     "gym_id": "konami",
@@ -1509,7 +1509,7 @@
     "reservation_required": false,
     "genre": null,
     "note": null,
-    "instructor_id": "i13090"
+    "instructor_id": "i13152"
   },
   {
     "gym_id": "konami",
@@ -1523,11 +1523,11 @@
     "class_name": "オリジナル健康体操",
     "category": "WELLNESS",
     "instructor": "星亜紀",
-    "studio": "スタジオ",
+    "studio": "スタジオ1",
     "reservation_required": false,
     "genre": null,
     "note": null,
-    "instructor_id": "i13068"
+    "instructor_id": "i13130"
   },
   {
     "gym_id": "konami",
@@ -1541,11 +1541,11 @@
     "class_name": "ヨガ",
     "category": "YOGA",
     "instructor": "阿部多香子",
-    "studio": "スタジオ",
+    "studio": "スタジオ1",
     "reservation_required": false,
     "genre": null,
     "note": "心",
-    "instructor_id": "i8290"
+    "instructor_id": "i8326"
   },
   {
     "gym_id": "konami",
@@ -1559,11 +1559,11 @@
     "class_name": "シンプリーエアロ",
     "category": "AEROBICS",
     "instructor": "岸川英美",
-    "studio": "スタジオ",
+    "studio": "スタジオ1",
     "reservation_required": false,
     "genre": null,
     "note": null,
-    "instructor_id": "i13091"
+    "instructor_id": "i13153"
   },
   {
     "gym_id": "konami",
@@ -1573,15 +1573,15 @@
     "prefecture": "神奈川県",
     "day": "金",
     "start": "13:30",
-    "end": "14:30",
-    "class_name": "ボディパンプ60",
+    "end": "14:05",
+    "class_name": "レズミルズシェイプス35",
     "category": "STRENGTH & CORE",
     "instructor": "神戸未希",
-    "studio": "スタジオ",
+    "studio": "スタジオ1",
     "reservation_required": false,
     "genre": null,
     "note": null,
-    "instructor_id": "i13074"
+    "instructor_id": "i13136"
   },
   {
     "gym_id": "konami",
@@ -1590,16 +1590,34 @@
     "region": "関東",
     "prefecture": "神奈川県",
     "day": "金",
-    "start": "14:45",
-    "end": "15:45",
-    "class_name": "ボディコンバット",
-    "category": "MARTIAL ARTS",
-    "instructor": "鈴木夏海",
-    "studio": "スタジオ",
+    "start": "14:20",
+    "end": "14:50",
+    "class_name": "ボディパンプ30",
+    "category": "STRENGTH & CORE",
+    "instructor": "神戸未希",
+    "studio": "スタジオ1",
     "reservation_required": false,
     "genre": null,
     "note": null,
-    "instructor_id": "i13072"
+    "instructor_id": "i13136"
+  },
+  {
+    "gym_id": "konami",
+    "store_id": "004079",
+    "store": "コナミスポーツクラブ 横浜",
+    "region": "関東",
+    "prefecture": "神奈川県",
+    "day": "金",
+    "start": "15:05",
+    "end": "16:05",
+    "class_name": "ボディコンバット",
+    "category": "MARTIAL ARTS",
+    "instructor": "石井貴志",
+    "studio": "スタジオ1",
+    "reservation_required": false,
+    "genre": null,
+    "note": null,
+    "instructor_id": "i13014"
   },
   {
     "gym_id": "konami",
@@ -1613,11 +1631,11 @@
     "class_name": "シェイプエアロ",
     "category": "STRENGTH & CORE",
     "instructor": "山川美紀",
-    "studio": "スタジオ",
+    "studio": "スタジオ1",
     "reservation_required": false,
     "genre": null,
     "note": null,
-    "instructor_id": "i12957"
+    "instructor_id": "i13011"
   },
   {
     "gym_id": "konami",
@@ -1631,11 +1649,11 @@
     "class_name": "ボディパンプ60",
     "category": "STRENGTH & CORE",
     "instructor": "池田賢司",
-    "studio": "スタジオ",
+    "studio": "スタジオ1",
     "reservation_required": false,
     "genre": null,
     "note": null,
-    "instructor_id": "i13069"
+    "instructor_id": "i13131"
   },
   {
     "gym_id": "konami",
@@ -1649,11 +1667,11 @@
     "class_name": "ボディステップ45",
     "category": "STEP",
     "instructor": "神戸未希",
-    "studio": "スタジオ",
+    "studio": "スタジオ1",
     "reservation_required": false,
     "genre": null,
     "note": null,
-    "instructor_id": "i13074"
+    "instructor_id": "i13136"
   },
   {
     "gym_id": "konami",
@@ -1662,8 +1680,8 @@
     "region": "関東",
     "prefecture": "神奈川県",
     "day": "金",
-    "start": "11:00",
-    "end": "11:45",
+    "start": "10:30",
+    "end": "11:15",
     "class_name": "ボディコンバット45",
     "category": "MARTIAL ARTS",
     "instructor": "赤神剛",
@@ -1671,7 +1689,7 @@
     "reservation_required": false,
     "genre": null,
     "note": null,
-    "instructor_id": "i13092"
+    "instructor_id": "i13154"
   },
   {
     "gym_id": "konami",
@@ -1680,16 +1698,16 @@
     "region": "関東",
     "prefecture": "神奈川県",
     "day": "金",
-    "start": "12:00",
+    "start": "11:30",
     "end": "12:15",
-    "class_name": "だれでもストレッチ15",
-    "category": "STRETCH & RELAX",
-    "instructor": null,
+    "class_name": "ボディバランス45 ST",
+    "category": "RUNNING",
+    "instructor": "前坂翔",
     "studio": "スタジオ2",
     "reservation_required": false,
     "genre": null,
     "note": null,
-    "instructor_id": null
+    "instructor_id": "i13137"
   },
   {
     "gym_id": "konami",
@@ -1707,7 +1725,7 @@
     "reservation_required": false,
     "genre": null,
     "note": null,
-    "instructor_id": "i2422"
+    "instructor_id": "i2434"
   },
   {
     "gym_id": "konami",
@@ -1725,7 +1743,7 @@
     "reservation_required": false,
     "genre": null,
     "note": null,
-    "instructor_id": "i2422"
+    "instructor_id": "i2434"
   },
   {
     "gym_id": "konami",
@@ -1734,34 +1752,16 @@
     "region": "関東",
     "prefecture": "神奈川県",
     "day": "金",
-    "start": "19:15",
-    "end": "19:45",
-    "class_name": "レズミルズピラティス30",
-    "category": "PILATES",
-    "instructor": "鈴木夏海",
-    "studio": "スタジオ2",
-    "reservation_required": false,
-    "genre": null,
-    "note": null,
-    "instructor_id": "i13072"
-  },
-  {
-    "gym_id": "konami",
-    "store_id": "004079",
-    "store": "コナミスポーツクラブ 横浜",
-    "region": "関東",
-    "prefecture": "神奈川県",
-    "day": "金",
-    "start": "12:25",
-    "end": "13:10",
-    "class_name": "ボディバランス45 ST",
-    "category": "RUNNING",
-    "instructor": "前坂翔",
+    "start": "12:20",
+    "end": "13:20",
+    "class_name": "少人数制スタジオレッスン",
+    "category": "OTHER",
+    "instructor": "星亜紀",
     "studio": "スタジオ3",
     "reservation_required": false,
     "genre": null,
     "note": null,
-    "instructor_id": "i13088"
+    "instructor_id": "i13130"
   },
   {
     "gym_id": "konami",
@@ -1779,7 +1779,7 @@
     "reservation_required": false,
     "genre": null,
     "note": null,
-    "instructor_id": "i12917"
+    "instructor_id": "i12218"
   },
   {
     "gym_id": "konami",
@@ -1797,7 +1797,7 @@
     "reservation_required": false,
     "genre": null,
     "note": "シェイプ",
-    "instructor_id": "i13093"
+    "instructor_id": "i13155"
   },
   {
     "gym_id": "konami",
@@ -1808,14 +1808,14 @@
     "day": "金",
     "start": "12:20",
     "end": "12:50",
-    "class_name": "平泳ぎ",
+    "class_name": "クロール",
     "category": "SWIMMING",
     "instructor": "中里貴美子",
     "studio": "プール",
     "reservation_required": false,
     "genre": null,
     "note": "初級",
-    "instructor_id": "i13084"
+    "instructor_id": "i13147"
   },
   {
     "gym_id": "konami",
@@ -1833,7 +1833,7 @@
     "reservation_required": false,
     "genre": null,
     "note": null,
-    "instructor_id": "i13089"
+    "instructor_id": "i13151"
   },
   {
     "gym_id": "konami",
@@ -1851,7 +1851,7 @@
     "reservation_required": false,
     "genre": null,
     "note": null,
-    "instructor_id": "i13077"
+    "instructor_id": "i13140"
   },
   {
     "gym_id": "konami",
@@ -1869,7 +1869,7 @@
     "reservation_required": false,
     "genre": null,
     "note": null,
-    "instructor_id": "i12283"
+    "instructor_id": "i12339"
   },
   {
     "gym_id": "konami",
@@ -1887,7 +1887,25 @@
     "reservation_required": true,
     "genre": null,
     "note": null,
-    "instructor_id": "i13084"
+    "instructor_id": "i13147"
+  },
+  {
+    "gym_id": "konami",
+    "store_id": "004079",
+    "store": "コナミスポーツクラブ 横浜",
+    "region": "関東",
+    "prefecture": "神奈川県",
+    "day": "金",
+    "start": "18:30",
+    "end": "19:00",
+    "class_name": "プライベートレッスン",
+    "category": "OTHER",
+    "instructor": "西村美女子",
+    "studio": "プール",
+    "reservation_required": true,
+    "genre": null,
+    "note": null,
+    "instructor_id": "i13140"
   },
   {
     "gym_id": "konami",
@@ -1905,7 +1923,7 @@
     "reservation_required": false,
     "genre": null,
     "note": "シェイプ",
-    "instructor_id": "i12695"
+    "instructor_id": "i12751"
   },
   {
     "gym_id": "konami",
@@ -1919,11 +1937,11 @@
     "class_name": "ヨガ",
     "category": "YOGA",
     "instructor": "山川美紀",
-    "studio": "スタジオ",
+    "studio": "スタジオ1",
     "reservation_required": false,
     "genre": null,
     "note": "体",
-    "instructor_id": "i12957"
+    "instructor_id": "i13011"
   },
   {
     "gym_id": "konami",
@@ -1937,11 +1955,11 @@
     "class_name": "シェイプエアロ",
     "category": "STRENGTH & CORE",
     "instructor": "山川美紀",
-    "studio": "スタジオ",
+    "studio": "スタジオ1",
     "reservation_required": false,
     "genre": null,
     "note": null,
-    "instructor_id": "i12957"
+    "instructor_id": "i13011"
   },
   {
     "gym_id": "konami",
@@ -1955,11 +1973,11 @@
     "class_name": "ボディコンバット",
     "category": "MARTIAL ARTS",
     "instructor": "石川考法",
-    "studio": "スタジオ",
+    "studio": "スタジオ1",
     "reservation_required": false,
     "genre": null,
     "note": null,
-    "instructor_id": "i13094"
+    "instructor_id": "i13156"
   },
   {
     "gym_id": "konami",
@@ -1973,11 +1991,11 @@
     "class_name": "ボディパンプ45",
     "category": "STRENGTH & CORE",
     "instructor": "石川考法",
-    "studio": "スタジオ",
+    "studio": "スタジオ1",
     "reservation_required": false,
     "genre": null,
     "note": null,
-    "instructor_id": "i13094"
+    "instructor_id": "i13156"
   },
   {
     "gym_id": "konami",
@@ -1991,11 +2009,11 @@
     "class_name": "ZUMBA",
     "category": "ZUMBA",
     "instructor": "番場久美子",
-    "studio": "スタジオ",
+    "studio": "スタジオ1",
     "reservation_required": false,
     "genre": null,
     "note": null,
-    "instructor_id": "i12285"
+    "instructor_id": "i12341"
   },
   {
     "gym_id": "konami",
@@ -2009,11 +2027,11 @@
     "class_name": "シェイプエアロ",
     "category": "STRENGTH & CORE",
     "instructor": "増田優子",
-    "studio": "スタジオ",
+    "studio": "スタジオ1",
     "reservation_required": false,
     "genre": null,
     "note": null,
-    "instructor_id": "i13071"
+    "instructor_id": "i13133"
   },
   {
     "gym_id": "konami",
@@ -2027,11 +2045,11 @@
     "class_name": "ボディジャム",
     "category": "JAZZ DANCE",
     "instructor": "増田優子",
-    "studio": "スタジオ",
+    "studio": "スタジオ1",
     "reservation_required": false,
     "genre": null,
     "note": null,
-    "instructor_id": "i13071"
+    "instructor_id": "i13133"
   },
   {
     "gym_id": "konami",
@@ -2045,11 +2063,11 @@
     "class_name": "ボディアタック",
     "category": "MARTIAL ARTS",
     "instructor": "鈴木夏海",
-    "studio": "スタジオ",
+    "studio": "スタジオ1",
     "reservation_required": false,
     "genre": null,
     "note": null,
-    "instructor_id": "i13072"
+    "instructor_id": "i13150"
   },
   {
     "gym_id": "konami",
@@ -2085,25 +2103,7 @@
     "reservation_required": false,
     "genre": null,
     "note": null,
-    "instructor_id": "i13095"
-  },
-  {
-    "gym_id": "konami",
-    "store_id": "004079",
-    "store": "コナミスポーツクラブ 横浜",
-    "region": "関東",
-    "prefecture": "神奈川県",
-    "day": "土",
-    "start": "12:30",
-    "end": "13:45",
-    "class_name": "少人数制スタジオレッスン",
-    "category": "OTHER",
-    "instructor": null,
-    "studio": "スタジオ2",
-    "reservation_required": false,
-    "genre": null,
-    "note": null,
-    "instructor_id": null
+    "instructor_id": "i13157"
   },
   {
     "gym_id": "konami",
@@ -2117,11 +2117,11 @@
     "class_name": "少人数制スタジオレッスン",
     "category": "OTHER",
     "instructor": "番場久美子",
-    "studio": "スタジオ3",
+    "studio": "スタジオ2",
     "reservation_required": false,
     "genre": null,
     "note": null,
-    "instructor_id": "i12285"
+    "instructor_id": "i12341"
   },
   {
     "gym_id": "konami",
@@ -2139,7 +2139,25 @@
     "reservation_required": false,
     "genre": null,
     "note": null,
-    "instructor_id": "i13072"
+    "instructor_id": "i13150"
+  },
+  {
+    "gym_id": "konami",
+    "store_id": "004079",
+    "store": "コナミスポーツクラブ 横浜",
+    "region": "関東",
+    "prefecture": "神奈川県",
+    "day": "土",
+    "start": "12:40",
+    "end": "13:40",
+    "class_name": "少人数制スタジオレッスン",
+    "category": "OTHER",
+    "instructor": "前坂翔",
+    "studio": "スタジオ3",
+    "reservation_required": false,
+    "genre": null,
+    "note": null,
+    "instructor_id": "i13137"
   },
   {
     "gym_id": "konami",
@@ -2157,7 +2175,7 @@
     "reservation_required": false,
     "genre": null,
     "note": null,
-    "instructor_id": "i13071"
+    "instructor_id": "i13133"
   },
   {
     "gym_id": "konami",
@@ -2175,7 +2193,7 @@
     "reservation_required": false,
     "genre": null,
     "note": null,
-    "instructor_id": "i12283"
+    "instructor_id": "i12339"
   },
   {
     "gym_id": "konami",
@@ -2193,7 +2211,7 @@
     "reservation_required": false,
     "genre": null,
     "note": null,
-    "instructor_id": "i12283"
+    "instructor_id": "i12339"
   },
   {
     "gym_id": "konami",
@@ -2211,7 +2229,25 @@
     "reservation_required": false,
     "genre": null,
     "note": "シェイプ",
-    "instructor_id": "i12695"
+    "instructor_id": "i12751"
+  },
+  {
+    "gym_id": "konami",
+    "store_id": "004079",
+    "store": "コナミスポーツクラブ 横浜",
+    "region": "関東",
+    "prefecture": "神奈川県",
+    "day": "日",
+    "start": "9:45",
+    "end": "10:30",
+    "class_name": "レズミルズシェイプス",
+    "category": "STRENGTH & CORE",
+    "instructor": "神戸未希",
+    "studio": "スタジオ1",
+    "reservation_required": false,
+    "genre": null,
+    "note": null,
+    "instructor_id": "i13136"
   },
   {
     "gym_id": "konami",
@@ -2225,11 +2261,11 @@
     "class_name": "ボディコンバット",
     "category": "MARTIAL ARTS",
     "instructor": "KATSUYA",
-    "studio": "スタジオ",
+    "studio": "スタジオ1",
     "reservation_required": false,
     "genre": null,
     "note": null,
-    "instructor_id": "i13096"
+    "instructor_id": "i13158"
   },
   {
     "gym_id": "konami",
@@ -2243,11 +2279,11 @@
     "class_name": "ボディバランス",
     "category": "RUNNING",
     "instructor": "大内かおり",
-    "studio": "スタジオ",
+    "studio": "スタジオ1",
     "reservation_required": false,
     "genre": null,
     "note": null,
-    "instructor_id": "i13097"
+    "instructor_id": "i13159"
   },
   {
     "gym_id": "konami",
@@ -2261,11 +2297,11 @@
     "class_name": "テクニカルエアロ",
     "category": "AEROBICS",
     "instructor": "岸川英美",
-    "studio": "スタジオ",
+    "studio": "スタジオ1",
     "reservation_required": false,
     "genre": null,
     "note": null,
-    "instructor_id": "i13091"
+    "instructor_id": "i13153"
   },
   {
     "gym_id": "konami",
@@ -2279,11 +2315,11 @@
     "class_name": "ボディアタック",
     "category": "MARTIAL ARTS",
     "instructor": "神戸未希",
-    "studio": "スタジオ",
+    "studio": "スタジオ1",
     "reservation_required": false,
     "genre": null,
     "note": null,
-    "instructor_id": "i13074"
+    "instructor_id": "i13136"
   },
   {
     "gym_id": "konami",
@@ -2297,11 +2333,11 @@
     "class_name": "ボディパンプ60",
     "category": "STRENGTH & CORE",
     "instructor": "神戸未希",
-    "studio": "スタジオ",
+    "studio": "スタジオ1",
     "reservation_required": false,
     "genre": null,
     "note": null,
-    "instructor_id": "i13074"
+    "instructor_id": "i13136"
   },
   {
     "gym_id": "konami",
@@ -2315,11 +2351,11 @@
     "class_name": "ヨガ",
     "category": "YOGA",
     "instructor": "三井恵子",
-    "studio": "スタジオ",
+    "studio": "スタジオ1",
     "reservation_required": false,
     "genre": null,
     "note": "心",
-    "instructor_id": "i13098"
+    "instructor_id": "i13160"
   },
   {
     "gym_id": "konami",
@@ -2337,7 +2373,7 @@
     "reservation_required": false,
     "genre": null,
     "note": null,
-    "instructor_id": "i13081"
+    "instructor_id": "i13143"
   },
   {
     "gym_id": "konami",
@@ -2355,7 +2391,7 @@
     "reservation_required": false,
     "genre": null,
     "note": null,
-    "instructor_id": "i12283"
+    "instructor_id": "i12339"
   },
   {
     "gym_id": "konami",
@@ -2373,7 +2409,7 @@
     "reservation_required": false,
     "genre": null,
     "note": null,
-    "instructor_id": "i12283"
+    "instructor_id": "i12339"
   },
   {
     "gym_id": "konami",
@@ -2391,7 +2427,7 @@
     "reservation_required": false,
     "genre": null,
     "note": "エンジョイ",
-    "instructor_id": "i13070"
+    "instructor_id": "i13132"
   },
   {
     "gym_id": "konami",
@@ -2404,11 +2440,29 @@
     "end": "16:30",
     "class_name": "マスターズスイミング",
     "category": "SWIMMING",
-    "instructor": "西村美女子",
+    "instructor": "尾関千洋",
     "studio": "プール",
     "reservation_required": false,
     "genre": null,
     "note": null,
-    "instructor_id": "i13077"
+    "instructor_id": "i13152"
+  },
+  {
+    "gym_id": "konami",
+    "store_id": "004079",
+    "store": "コナミスポーツクラブ 横浜",
+    "region": "関東",
+    "prefecture": "神奈川県",
+    "day": "日",
+    "start": "16:45",
+    "end": "17:45",
+    "class_name": "成人水泳教室",
+    "category": "SWIMMING",
+    "instructor": "菅原裕介",
+    "studio": "プール",
+    "reservation_required": false,
+    "genre": null,
+    "note": "中級",
+    "instructor_id": "i13161"
   }
 ]

@@ -7,7 +7,7 @@
     "prefecture": "東京都",
     "day": "火",
     "start": "09:00",
-    "end": "12:00",
+    "end": null,
     "class_name": "学校水泳指導",
     "category": "SWIMMING",
     "instructor": null,
@@ -25,7 +25,7 @@
     "prefecture": "東京都",
     "day": "金",
     "start": "09:00",
-    "end": "12:00",
+    "end": null,
     "class_name": "学校水泳指導",
     "category": "SWIMMING",
     "instructor": null,
@@ -230,7 +230,7 @@
     "studio": "スタジオA",
     "reservation_required": false,
     "genre": null,
-    "note": "ｼﾞﾑｽﾓ",
+    "note": "ジムスモ",
     "instructor_id": null
   },
   {
@@ -248,7 +248,7 @@
     "studio": "スタジオA",
     "reservation_required": false,
     "genre": null,
-    "note": "ｼﾞﾑｽﾓ",
+    "note": "ジムスモ",
     "instructor_id": null
   },
   {
@@ -266,7 +266,7 @@
     "studio": "スタジオA",
     "reservation_required": false,
     "genre": null,
-    "note": "ｼﾞﾑｽﾓ",
+    "note": "ジムスモ",
     "instructor_id": null
   },
   {
@@ -284,7 +284,7 @@
     "studio": "スタジオA",
     "reservation_required": false,
     "genre": null,
-    "note": "ｼﾞﾑｽﾓ",
+    "note": "ジムスモ",
     "instructor_id": null
   },
   {
@@ -303,7 +303,7 @@
     "reservation_required": false,
     "genre": null,
     "note": null,
-    "instructor_id": "i3657"
+    "instructor_id": "i3586"
   },
   {
     "gym_id": "central",
@@ -321,7 +321,7 @@
     "reservation_required": false,
     "genre": null,
     "note": null,
-    "instructor_id": "i3582"
+    "instructor_id": "i3514"
   },
   {
     "gym_id": "central",
@@ -339,7 +339,7 @@
     "reservation_required": false,
     "genre": null,
     "note": null,
-    "instructor_id": "i2307"
+    "instructor_id": "i2293"
   },
   {
     "gym_id": "central",
@@ -357,7 +357,7 @@
     "reservation_required": false,
     "genre": null,
     "note": null,
-    "instructor_id": "i3582"
+    "instructor_id": "i3514"
   },
   {
     "gym_id": "central",
@@ -375,7 +375,7 @@
     "reservation_required": false,
     "genre": null,
     "note": null,
-    "instructor_id": "i3658"
+    "instructor_id": "i3587"
   },
   {
     "gym_id": "central",
@@ -411,7 +411,7 @@
     "reservation_required": false,
     "genre": null,
     "note": "*ｸﾗﾌﾞ限定",
-    "instructor_id": "i3659"
+    "instructor_id": "i3588"
   },
   {
     "gym_id": "central",
@@ -465,7 +465,7 @@
     "reservation_required": false,
     "genre": null,
     "note": "*ｸﾗﾌﾞ限定",
-    "instructor_id": "i3659"
+    "instructor_id": "i3588"
   },
   {
     "gym_id": "central",
@@ -501,7 +501,7 @@
     "reservation_required": false,
     "genre": null,
     "note": null,
-    "instructor_id": "i3660"
+    "instructor_id": "i3589"
   },
   {
     "gym_id": "central",
@@ -518,7 +518,7 @@
     "studio": "ジム",
     "reservation_required": false,
     "genre": null,
-    "note": "ｼﾞﾑｽﾓ",
+    "note": "ジムスモ",
     "instructor_id": null
   },
   {
@@ -536,7 +536,7 @@
     "studio": "ジム",
     "reservation_required": false,
     "genre": null,
-    "note": "ｼﾞﾑｽﾓ",
+    "note": "ジムスモ",
     "instructor_id": null
   },
   {
@@ -555,7 +555,7 @@
     "reservation_required": false,
     "genre": null,
     "note": null,
-    "instructor_id": "i2307"
+    "instructor_id": "i2293"
   },
   {
     "gym_id": "central",
@@ -573,7 +573,7 @@
     "reservation_required": false,
     "genre": null,
     "note": null,
-    "instructor_id": "i3661"
+    "instructor_id": "i3590"
   },
   {
     "gym_id": "central",
@@ -626,7 +626,7 @@
     "studio": "ジム",
     "reservation_required": false,
     "genre": null,
-    "note": "ｼﾞﾑｽﾓ",
+    "note": "ジムスモ",
     "instructor_id": null
   },
   {
@@ -653,16 +653,16 @@
     "store": "セントラルフィットネスクラブ24 福生",
     "region": "関東",
     "prefecture": "東京都",
-    "day": "火",
+    "day": "金",
     "start": "11:00",
-    "end": "11:40",
-    "class_name": "カラダデトックス",
-    "category": "STRETCH & RELAX",
+    "end": "11:10",
+    "class_name": "みんなで筋トレ",
+    "category": "STRENGTH & CORE",
     "instructor": null,
-    "studio": "スタジオB",
+    "studio": "ジム",
     "reservation_required": false,
     "genre": null,
-    "note": "CSLive",
+    "note": "ジムスモ",
     "instructor_id": null
   },
   {
@@ -681,7 +681,25 @@
     "reservation_required": false,
     "genre": null,
     "note": null,
-    "instructor_id": "i3582"
+    "instructor_id": "i3514"
+  },
+  {
+    "gym_id": "central",
+    "store_id": "fussa",
+    "store": "セントラルフィットネスクラブ24 福生",
+    "region": "関東",
+    "prefecture": "東京都",
+    "day": "火",
+    "start": "11:00",
+    "end": "11:40",
+    "class_name": "カラダデトックス",
+    "category": "STRETCH & RELAX",
+    "instructor": null,
+    "studio": "スタジオB",
+    "reservation_required": false,
+    "genre": null,
+    "note": "CSLive",
+    "instructor_id": null
   },
   {
     "gym_id": "central",
@@ -699,7 +717,7 @@
     "reservation_required": false,
     "genre": null,
     "note": null,
-    "instructor_id": "i3657"
+    "instructor_id": "i3586"
   },
   {
     "gym_id": "central",
@@ -717,7 +735,7 @@
     "reservation_required": false,
     "genre": null,
     "note": null,
-    "instructor_id": "i3660"
+    "instructor_id": "i3589"
   },
   {
     "gym_id": "central",
@@ -753,25 +771,7 @@
     "reservation_required": false,
     "genre": null,
     "note": null,
-    "instructor_id": "i3662"
-  },
-  {
-    "gym_id": "central",
-    "store_id": "fussa",
-    "store": "セントラルフィットネスクラブ24 福生",
-    "region": "関東",
-    "prefecture": "東京都",
-    "day": "火",
-    "start": "11:10",
-    "end": "11:20",
-    "class_name": "みんなで筋トレ",
-    "category": "STRENGTH & CORE",
-    "instructor": null,
-    "studio": "ジム",
-    "reservation_required": false,
-    "genre": null,
-    "note": "ｼﾞﾑｽﾓ",
-    "instructor_id": null
+    "instructor_id": "i3591"
   },
   {
     "gym_id": "central",
@@ -789,7 +789,7 @@
     "reservation_required": false,
     "genre": null,
     "note": null,
-    "instructor_id": "i3662"
+    "instructor_id": "i3591"
   },
   {
     "gym_id": "central",
@@ -807,43 +807,7 @@
     "reservation_required": false,
     "genre": null,
     "note": null,
-    "instructor_id": "i2307"
-  },
-  {
-    "gym_id": "central",
-    "store_id": "fussa",
-    "store": "セントラルフィットネスクラブ24 福生",
-    "region": "関東",
-    "prefecture": "東京都",
-    "day": "金",
-    "start": "11:15",
-    "end": "11:25",
-    "class_name": "みんなで筋トレ",
-    "category": "STRENGTH & CORE",
-    "instructor": null,
-    "studio": "ジム",
-    "reservation_required": false,
-    "genre": null,
-    "note": "ｼﾞﾑｽﾓ",
-    "instructor_id": null
-  },
-  {
-    "gym_id": "central",
-    "store_id": "fussa",
-    "store": "セントラルフィットネスクラブ24 福生",
-    "region": "関東",
-    "prefecture": "東京都",
-    "day": "木",
-    "start": "11:20",
-    "end": "11:30",
-    "class_name": "みんなで筋トレ",
-    "category": "STRENGTH & CORE",
-    "instructor": null,
-    "studio": "ジム",
-    "reservation_required": false,
-    "genre": null,
-    "note": "ｼﾞﾑｽﾓ",
-    "instructor_id": null
+    "instructor_id": "i2293"
   },
   {
     "gym_id": "central",
@@ -861,7 +825,7 @@
     "reservation_required": false,
     "genre": null,
     "note": null,
-    "instructor_id": "i3663"
+    "instructor_id": "i3592"
   },
   {
     "gym_id": "central",
@@ -878,7 +842,7 @@
     "studio": "ジム",
     "reservation_required": false,
     "genre": null,
-    "note": "ｼﾞﾑｽﾓ",
+    "note": "ジムスモ",
     "instructor_id": null
   },
   {
@@ -897,7 +861,7 @@
     "reservation_required": false,
     "genre": null,
     "note": null,
-    "instructor_id": "i3582"
+    "instructor_id": "i3514"
   },
   {
     "gym_id": "central",
@@ -923,17 +887,35 @@
     "store": "セントラルフィットネスクラブ24 福生",
     "region": "関東",
     "prefecture": "東京都",
-    "day": "土",
-    "start": "11:45",
-    "end": "11:55",
-    "class_name": "みんなでストレッチ",
-    "category": "STRETCH & RELAX",
+    "day": "木",
+    "start": "11:40",
+    "end": "11:50",
+    "class_name": "みんなで筋トレ",
+    "category": "STRENGTH & CORE",
     "instructor": null,
     "studio": "ジム",
     "reservation_required": false,
     "genre": null,
-    "note": "ｼﾞﾑｽﾓ",
+    "note": "ジムスモ",
     "instructor_id": null
+  },
+  {
+    "gym_id": "central",
+    "store_id": "fussa",
+    "store": "セントラルフィットネスクラブ24 福生",
+    "region": "関東",
+    "prefecture": "東京都",
+    "day": "火",
+    "start": "12:00",
+    "end": "12:40",
+    "class_name": "フィールピラティス",
+    "category": "PILATES",
+    "instructor": "本田",
+    "studio": "スタジオA",
+    "reservation_required": false,
+    "genre": null,
+    "note": null,
+    "instructor_id": "i3592"
   },
   {
     "gym_id": "central",
@@ -959,24 +941,6 @@
     "store": "セントラルフィットネスクラブ24 福生",
     "region": "関東",
     "prefecture": "東京都",
-    "day": "火",
-    "start": "12:00",
-    "end": "12:40",
-    "class_name": "フィールピラティス",
-    "category": "PILATES",
-    "instructor": "本田",
-    "studio": "スタジオA",
-    "reservation_required": false,
-    "genre": null,
-    "note": null,
-    "instructor_id": "i3663"
-  },
-  {
-    "gym_id": "central",
-    "store_id": "fussa",
-    "store": "セントラルフィットネスクラブ24 福生",
-    "region": "関東",
-    "prefecture": "東京都",
     "day": "木",
     "start": "12:00",
     "end": "12:40",
@@ -987,25 +951,7 @@
     "reservation_required": false,
     "genre": null,
     "note": null,
-    "instructor_id": "i3664"
-  },
-  {
-    "gym_id": "central",
-    "store_id": "fussa",
-    "store": "セントラルフィットネスクラブ24 福生",
-    "region": "関東",
-    "prefecture": "東京都",
-    "day": "金",
-    "start": "12:00",
-    "end": "13:00",
-    "class_name": "成人スイミングスクール",
-    "category": "SWIMMING",
-    "instructor": null,
-    "studio": null,
-    "reservation_required": false,
-    "genre": "有料",
-    "note": "初中級",
-    "instructor_id": null
+    "instructor_id": "i3593"
   },
   {
     "gym_id": "central",
@@ -1015,9 +961,9 @@
     "prefecture": "東京都",
     "day": "月",
     "start": "12:10",
-    "end": "12:50",
-    "class_name": "フィールピラティス",
-    "category": "PILATES",
+    "end": "12:40",
+    "class_name": "リズムCAMP",
+    "category": "JAZZ DANCE",
     "instructor": null,
     "studio": "スタジオB",
     "reservation_required": false,
@@ -1041,7 +987,7 @@
     "reservation_required": false,
     "genre": null,
     "note": null,
-    "instructor_id": "i3582"
+    "instructor_id": "i3514"
   },
   {
     "gym_id": "central",
@@ -1059,7 +1005,7 @@
     "reservation_required": false,
     "genre": null,
     "note": null,
-    "instructor_id": "i3663"
+    "instructor_id": "i3592"
   },
   {
     "gym_id": "central",
@@ -1070,8 +1016,8 @@
     "day": "金",
     "start": "12:10",
     "end": "12:50",
-    "class_name": "カラダデトックス",
-    "category": "STRETCH & RELAX",
+    "class_name": "ヨガ",
+    "category": "YOGA",
     "instructor": null,
     "studio": "スタジオB",
     "reservation_required": false,
@@ -1095,7 +1041,7 @@
     "reservation_required": false,
     "genre": null,
     "note": null,
-    "instructor_id": "i3582"
+    "instructor_id": "i3514"
   },
   {
     "gym_id": "central",
@@ -1113,7 +1059,7 @@
     "reservation_required": false,
     "genre": null,
     "note": null,
-    "instructor_id": "i3664"
+    "instructor_id": "i3593"
   },
   {
     "gym_id": "central",
@@ -1121,16 +1067,16 @@
     "store": "セントラルフィットネスクラブ24 福生",
     "region": "関東",
     "prefecture": "東京都",
-    "day": "土",
+    "day": "金",
     "start": "12:30",
-    "end": "12:40",
-    "class_name": "みんなで筋トレ",
-    "category": "STRENGTH & CORE",
+    "end": "13:30",
+    "class_name": "成人スイミングスクール",
+    "category": "SWIMMING",
     "instructor": null,
-    "studio": "ジム",
+    "studio": null,
     "reservation_required": false,
-    "genre": null,
-    "note": "ｼﾞﾑｽﾓ",
+    "genre": "有料",
+    "note": "初中級",
     "instructor_id": null
   },
   {
@@ -1149,7 +1095,7 @@
     "reservation_required": false,
     "genre": null,
     "note": null,
-    "instructor_id": "i3661"
+    "instructor_id": "i3590"
   },
   {
     "gym_id": "central",
@@ -1166,7 +1112,7 @@
     "studio": "ジム",
     "reservation_required": false,
     "genre": null,
-    "note": "ｼﾞﾑｽﾓ",
+    "note": "ジムスモ",
     "instructor_id": null
   },
   {
@@ -1203,7 +1149,25 @@
     "reservation_required": false,
     "genre": null,
     "note": null,
-    "instructor_id": "i3665"
+    "instructor_id": "i3594"
+  },
+  {
+    "gym_id": "central",
+    "store_id": "fussa",
+    "store": "セントラルフィットネスクラブ24 福生",
+    "region": "関東",
+    "prefecture": "東京都",
+    "day": "月",
+    "start": "13:00",
+    "end": "13:40",
+    "class_name": "Pilates Shape",
+    "category": "PILATES",
+    "instructor": "本田",
+    "studio": "スタジオB",
+    "reservation_required": false,
+    "genre": null,
+    "note": null,
+    "instructor_id": "i3592"
   },
   {
     "gym_id": "central",
@@ -1216,12 +1180,30 @@
     "end": "13:30",
     "class_name": "初級水泳",
     "category": "SWIMMING",
-    "instructor": "藤岡",
+    "instructor": "斎藤",
     "studio": null,
     "reservation_required": false,
     "genre": null,
     "note": null,
-    "instructor_id": "i3666"
+    "instructor_id": "i3595"
+  },
+  {
+    "gym_id": "central",
+    "store_id": "fussa",
+    "store": "セントラルフィットネスクラブ24 福生",
+    "region": "関東",
+    "prefecture": "東京都",
+    "day": "火",
+    "start": "13:00",
+    "end": "13:40",
+    "class_name": "フィールヨガ",
+    "category": "YOGA",
+    "instructor": "山田",
+    "studio": "スタジオA",
+    "reservation_required": false,
+    "genre": null,
+    "note": null,
+    "instructor_id": "i3514"
   },
   {
     "gym_id": "central",
@@ -1240,24 +1222,6 @@
     "genre": null,
     "note": "CSLive",
     "instructor_id": null
-  },
-  {
-    "gym_id": "central",
-    "store_id": "fussa",
-    "store": "セントラルフィットネスクラブ24 福生",
-    "region": "関東",
-    "prefecture": "東京都",
-    "day": "火",
-    "start": "13:00",
-    "end": "13:40",
-    "class_name": "フィールヨガ",
-    "category": "YOGA",
-    "instructor": "山田",
-    "studio": "スタジオA",
-    "reservation_required": false,
-    "genre": null,
-    "note": null,
-    "instructor_id": "i3582"
   },
   {
     "gym_id": "central",
@@ -1293,7 +1257,7 @@
     "reservation_required": false,
     "genre": null,
     "note": null,
-    "instructor_id": "i3666"
+    "instructor_id": "i3596"
   },
   {
     "gym_id": "central",
@@ -1311,25 +1275,7 @@
     "reservation_required": false,
     "genre": null,
     "note": null,
-    "instructor_id": "i3667"
-  },
-  {
-    "gym_id": "central",
-    "store_id": "fussa",
-    "store": "セントラルフィットネスクラブ24 福生",
-    "region": "関東",
-    "prefecture": "東京都",
-    "day": "金",
-    "start": "13:00",
-    "end": "13:30",
-    "class_name": "目指せマスターズ",
-    "category": "OTHER",
-    "instructor": "花岡 藤岡",
-    "studio": null,
-    "reservation_required": false,
-    "genre": null,
-    "note": null,
-    "instructor_id": "i3668"
+    "instructor_id": "i3597"
   },
   {
     "gym_id": "central",
@@ -1383,25 +1329,7 @@
     "reservation_required": false,
     "genre": null,
     "note": null,
-    "instructor_id": "i3664"
-  },
-  {
-    "gym_id": "central",
-    "store_id": "fussa",
-    "store": "セントラルフィットネスクラブ24 福生",
-    "region": "関東",
-    "prefecture": "東京都",
-    "day": "月",
-    "start": "13:05",
-    "end": "13:35",
-    "class_name": "Down-Up Core",
-    "category": "STRENGTH & CORE",
-    "instructor": null,
-    "studio": "スタジオA",
-    "reservation_required": false,
-    "genre": null,
-    "note": null,
-    "instructor_id": null
+    "instructor_id": "i3593"
   },
   {
     "gym_id": "central",
@@ -1419,7 +1347,7 @@
     "reservation_required": false,
     "genre": null,
     "note": null,
-    "instructor_id": "i3669"
+    "instructor_id": "i3598"
   },
   {
     "gym_id": "central",
@@ -1428,8 +1356,8 @@
     "region": "関東",
     "prefecture": "東京都",
     "day": "日",
-    "start": "13:10",
-    "end": "13:50",
+    "start": "13:20",
+    "end": "14:00",
     "class_name": "バレエエクササイズ",
     "category": "BALLET",
     "instructor": "与倉",
@@ -1437,7 +1365,25 @@
     "reservation_required": false,
     "genre": null,
     "note": null,
-    "instructor_id": "i3670"
+    "instructor_id": "i3599"
+  },
+  {
+    "gym_id": "central",
+    "store_id": "fussa",
+    "store": "セントラルフィットネスクラブ24 福生",
+    "region": "関東",
+    "prefecture": "東京都",
+    "day": "金",
+    "start": "13:30",
+    "end": "14:00",
+    "class_name": "目指せマスターズ",
+    "category": "OTHER",
+    "instructor": "斎藤",
+    "studio": null,
+    "reservation_required": false,
+    "genre": null,
+    "note": null,
+    "instructor_id": "i3595"
   },
   {
     "gym_id": "central",
@@ -1473,7 +1419,7 @@
     "reservation_required": false,
     "genre": null,
     "note": "R",
-    "instructor_id": "i2376"
+    "instructor_id": "i2351"
   },
   {
     "gym_id": "central",
@@ -1490,7 +1436,7 @@
     "studio": "ジム",
     "reservation_required": false,
     "genre": null,
-    "note": "ｼﾞﾑｽﾓ",
+    "note": "ジムスモ",
     "instructor_id": null
   },
   {
@@ -1509,7 +1455,7 @@
     "reservation_required": false,
     "genre": null,
     "note": null,
-    "instructor_id": "i3671"
+    "instructor_id": "i3600"
   },
   {
     "gym_id": "central",
@@ -1554,6 +1500,24 @@
     "region": "関東",
     "prefecture": "東京都",
     "day": "日",
+    "start": "14:00",
+    "end": "15:00",
+    "class_name": "コース開放",
+    "category": "OTHER",
+    "instructor": null,
+    "studio": null,
+    "reservation_required": false,
+    "genre": "有料",
+    "note": null,
+    "instructor_id": null
+  },
+  {
+    "gym_id": "central",
+    "store_id": "fussa",
+    "store": "セントラルフィットネスクラブ24 福生",
+    "region": "関東",
+    "prefecture": "東京都",
+    "day": "日",
     "start": "14:10",
     "end": "14:50",
     "class_name": "ファイトアタックBEAT",
@@ -1564,6 +1528,24 @@
     "genre": null,
     "note": "CSLive",
     "instructor_id": null
+  },
+  {
+    "gym_id": "central",
+    "store_id": "fussa",
+    "store": "セントラルフィットネスクラブ24 福生",
+    "region": "関東",
+    "prefecture": "東京都",
+    "day": "日",
+    "start": "14:25",
+    "end": "15:05",
+    "class_name": "ZUMBA",
+    "category": "ZUMBA",
+    "instructor": "比気",
+    "studio": "スタジオA",
+    "reservation_required": false,
+    "genre": null,
+    "note": "R",
+    "instructor_id": "i3601"
   },
   {
     "gym_id": "central",
@@ -1598,7 +1580,7 @@
     "studio": "ジム",
     "reservation_required": false,
     "genre": null,
-    "note": "ｼﾞﾑｽﾓ",
+    "note": "ジムスモ",
     "instructor_id": null
   },
   {
@@ -1617,25 +1599,7 @@
     "reservation_required": false,
     "genre": null,
     "note": null,
-    "instructor_id": "i3665"
-  },
-  {
-    "gym_id": "central",
-    "store_id": "fussa",
-    "store": "セントラルフィットネスクラブ24 福生",
-    "region": "関東",
-    "prefecture": "東京都",
-    "day": "日",
-    "start": "15:00",
-    "end": "15:40",
-    "class_name": "ZUMBA",
-    "category": "ZUMBA",
-    "instructor": "比気",
-    "studio": "スタジオA",
-    "reservation_required": false,
-    "genre": null,
-    "note": "R",
-    "instructor_id": "i3672"
+    "instructor_id": "i3594"
   },
   {
     "gym_id": "central",
@@ -1653,7 +1617,7 @@
     "reservation_required": false,
     "genre": null,
     "note": null,
-    "instructor_id": "i3673"
+    "instructor_id": "i3602"
   },
   {
     "gym_id": "central",
@@ -1760,7 +1724,7 @@
     "studio": "ジム",
     "reservation_required": false,
     "genre": null,
-    "note": "ｼﾞﾑｽﾓ",
+    "note": "ジムスモ",
     "instructor_id": null
   },
   {
@@ -1779,7 +1743,25 @@
     "reservation_required": false,
     "genre": null,
     "note": null,
-    "instructor_id": "i3670"
+    "instructor_id": "i3599"
+  },
+  {
+    "gym_id": "central",
+    "store_id": "fussa",
+    "store": "セントラルフィットネスクラブ24 福生",
+    "region": "関東",
+    "prefecture": "東京都",
+    "day": "月",
+    "start": "19:00",
+    "end": "19:40",
+    "class_name": "シンプルエアロ",
+    "category": "AEROBICS",
+    "instructor": "吉田",
+    "studio": "スタジオA",
+    "reservation_required": false,
+    "genre": null,
+    "note": null,
+    "instructor_id": "i3593"
   },
   {
     "gym_id": "central",
@@ -1805,24 +1787,6 @@
     "store": "セントラルフィットネスクラブ24 福生",
     "region": "関東",
     "prefecture": "東京都",
-    "day": "月",
-    "start": "19:00",
-    "end": "19:40",
-    "class_name": "シンプルエアロ",
-    "category": "AEROBICS",
-    "instructor": "吉田",
-    "studio": "スタジオA",
-    "reservation_required": false,
-    "genre": null,
-    "note": null,
-    "instructor_id": "i3664"
-  },
-  {
-    "gym_id": "central",
-    "store_id": "fussa",
-    "store": "セントラルフィットネスクラブ24 福生",
-    "region": "関東",
-    "prefecture": "東京都",
     "day": "火",
     "start": "19:00",
     "end": "19:40",
@@ -1833,7 +1797,7 @@
     "reservation_required": false,
     "genre": null,
     "note": null,
-    "instructor_id": "i3660"
+    "instructor_id": "i3589"
   },
   {
     "gym_id": "central",
@@ -1851,7 +1815,7 @@
     "reservation_required": false,
     "genre": null,
     "note": "*ｸﾗﾌﾞ限定",
-    "instructor_id": "i3664"
+    "instructor_id": "i3593"
   },
   {
     "gym_id": "central",
@@ -1869,7 +1833,7 @@
     "reservation_required": false,
     "genre": null,
     "note": "R",
-    "instructor_id": "i3672"
+    "instructor_id": "i3601"
   },
   {
     "gym_id": "central",
@@ -1887,25 +1851,7 @@
     "reservation_required": false,
     "genre": null,
     "note": null,
-    "instructor_id": "i3667"
-  },
-  {
-    "gym_id": "central",
-    "store_id": "fussa",
-    "store": "セントラルフィットネスクラブ24 福生",
-    "region": "関東",
-    "prefecture": "東京都",
-    "day": "火",
-    "start": "19:10",
-    "end": "19:20",
-    "class_name": "お腹シェイプ",
-    "category": "STRENGTH & CORE",
-    "instructor": null,
-    "studio": "ジム",
-    "reservation_required": false,
-    "genre": null,
-    "note": "ｼﾞﾑｽﾓ",
-    "instructor_id": null
+    "instructor_id": "i3597"
   },
   {
     "gym_id": "central",
@@ -1922,7 +1868,7 @@
     "studio": "ジム",
     "reservation_required": false,
     "genre": null,
-    "note": "ｼﾞﾑｽﾓ",
+    "note": "ジムスモ",
     "instructor_id": null
   },
   {
@@ -1949,7 +1895,7 @@
     "store": "セントラルフィットネスクラブ24 福生",
     "region": "関東",
     "prefecture": "東京都",
-    "day": "金",
+    "day": "火",
     "start": "19:30",
     "end": "19:40",
     "class_name": "お腹シェイプ",
@@ -1958,7 +1904,7 @@
     "studio": "ジム",
     "reservation_required": false,
     "genre": null,
-    "note": "ｼﾞﾑｽﾓ",
+    "note": "ジムスモ",
     "instructor_id": null
   },
   {
@@ -1976,7 +1922,25 @@
     "studio": "ジム",
     "reservation_required": false,
     "genre": null,
-    "note": "ｼﾞﾑｽﾓ",
+    "note": "ジムスモ",
+    "instructor_id": null
+  },
+  {
+    "gym_id": "central",
+    "store_id": "fussa",
+    "store": "セントラルフィットネスクラブ24 福生",
+    "region": "関東",
+    "prefecture": "東京都",
+    "day": "金",
+    "start": "19:40",
+    "end": "19:50",
+    "class_name": "お腹シェイプ",
+    "category": "STRENGTH & CORE",
+    "instructor": null,
+    "studio": "ジム",
+    "reservation_required": false,
+    "genre": null,
+    "note": "ジムスモ",
     "instructor_id": null
   },
   {
@@ -1994,7 +1958,7 @@
     "studio": "ジム",
     "reservation_required": false,
     "genre": null,
-    "note": "ｼﾞﾑｽﾓ",
+    "note": "ジムスモ",
     "instructor_id": null
   },
   {
@@ -2013,7 +1977,25 @@
     "reservation_required": false,
     "genre": null,
     "note": null,
-    "instructor_id": "i3669"
+    "instructor_id": "i3598"
+  },
+  {
+    "gym_id": "central",
+    "store_id": "fussa",
+    "store": "セントラルフィットネスクラブ24 福生",
+    "region": "関東",
+    "prefecture": "東京都",
+    "day": "月",
+    "start": "20:00",
+    "end": "20:40",
+    "class_name": "ZUMBA",
+    "category": "ZUMBA",
+    "instructor": "小林",
+    "studio": "スタジオA",
+    "reservation_required": false,
+    "genre": null,
+    "note": "R",
+    "instructor_id": "i2351"
   },
   {
     "gym_id": "central",
@@ -2039,24 +2021,6 @@
     "store": "セントラルフィットネスクラブ24 福生",
     "region": "関東",
     "prefecture": "東京都",
-    "day": "月",
-    "start": "20:00",
-    "end": "20:40",
-    "class_name": "ZUMBA",
-    "category": "ZUMBA",
-    "instructor": "小林",
-    "studio": "スタジオA",
-    "reservation_required": false,
-    "genre": null,
-    "note": "R",
-    "instructor_id": "i2376"
-  },
-  {
-    "gym_id": "central",
-    "store_id": "fussa",
-    "store": "セントラルフィットネスクラブ24 福生",
-    "region": "関東",
-    "prefecture": "東京都",
     "day": "火",
     "start": "20:00",
     "end": "20:40",
@@ -2067,7 +2031,7 @@
     "reservation_required": false,
     "genre": null,
     "note": null,
-    "instructor_id": "i3670"
+    "instructor_id": "i3599"
   },
   {
     "gym_id": "central",
@@ -2103,7 +2067,7 @@
     "reservation_required": false,
     "genre": null,
     "note": null,
-    "instructor_id": "i3671"
+    "instructor_id": "i3600"
   },
   {
     "gym_id": "central",
@@ -2121,43 +2085,7 @@
     "reservation_required": false,
     "genre": null,
     "note": null,
-    "instructor_id": "i3674"
-  },
-  {
-    "gym_id": "central",
-    "store_id": "fussa",
-    "store": "セントラルフィットネスクラブ24 福生",
-    "region": "関東",
-    "prefecture": "東京都",
-    "day": "月",
-    "start": "20:10",
-    "end": "20:20",
-    "class_name": "みんなでストレッチ",
-    "category": "STRETCH & RELAX",
-    "instructor": null,
-    "studio": "ジム",
-    "reservation_required": false,
-    "genre": null,
-    "note": "ｼﾞﾑｽﾓ",
-    "instructor_id": null
-  },
-  {
-    "gym_id": "central",
-    "store_id": "fussa",
-    "store": "セントラルフィットネスクラブ24 福生",
-    "region": "関東",
-    "prefecture": "東京都",
-    "day": "火",
-    "start": "20:10",
-    "end": "20:20",
-    "class_name": "みんなで筋トレ",
-    "category": "STRENGTH & CORE",
-    "instructor": null,
-    "studio": "ジム",
-    "reservation_required": false,
-    "genre": null,
-    "note": "ｼﾞﾑｽﾓ",
-    "instructor_id": null
+    "instructor_id": "i3603"
   },
   {
     "gym_id": "central",
@@ -2175,7 +2103,7 @@
     "reservation_required": false,
     "genre": null,
     "note": null,
-    "instructor_id": "i3674"
+    "instructor_id": "i3603"
   },
   {
     "gym_id": "central",
@@ -2193,7 +2121,7 @@
     "reservation_required": false,
     "genre": null,
     "note": null,
-    "instructor_id": "i3664"
+    "instructor_id": "i3593"
   },
   {
     "gym_id": "central",
@@ -2210,7 +2138,7 @@
     "studio": "ジム",
     "reservation_required": false,
     "genre": null,
-    "note": "ｼﾞﾑｽﾓ",
+    "note": "ジムスモ",
     "instructor_id": null
   },
   {
@@ -2229,7 +2157,7 @@
     "reservation_required": false,
     "genre": null,
     "note": null,
-    "instructor_id": "i3669"
+    "instructor_id": "i3598"
   },
   {
     "gym_id": "central",
@@ -2246,7 +2174,7 @@
     "studio": "ジム",
     "reservation_required": false,
     "genre": null,
-    "note": "ｼﾞﾑｽﾓ",
+    "note": "ジムスモ",
     "instructor_id": null
   },
   {
@@ -2283,7 +2211,7 @@
     "reservation_required": false,
     "genre": null,
     "note": null,
-    "instructor_id": "i3669"
+    "instructor_id": "i3598"
   },
   {
     "gym_id": "central",
@@ -2319,7 +2247,7 @@
     "reservation_required": false,
     "genre": null,
     "note": null,
-    "instructor_id": "i3669"
+    "instructor_id": "i3598"
   },
   {
     "gym_id": "central",
@@ -2336,7 +2264,7 @@
     "studio": "スタジオA",
     "reservation_required": false,
     "genre": null,
-    "note": "ｼﾞﾑｽﾓ",
+    "note": "ジムスモ",
     "instructor_id": null
   },
   {
@@ -2350,12 +2278,12 @@
     "end": "21:30",
     "class_name": "マスターズ練習会",
     "category": "OTHER",
-    "instructor": "田村",
+    "instructor": "樫村",
     "studio": null,
     "reservation_required": false,
     "genre": null,
     "note": null,
-    "instructor_id": "i3665"
+    "instructor_id": "i3604"
   },
   {
     "gym_id": "central",
@@ -2366,13 +2294,13 @@
     "day": "木",
     "start": "21:00",
     "end": "21:15",
-    "class_name": "みんなで筋トレ",
-    "category": "STRENGTH & CORE",
+    "class_name": "かんたんストレッチ",
+    "category": "STRETCH & RELAX",
     "instructor": null,
     "studio": "スタジオA",
     "reservation_required": false,
     "genre": null,
-    "note": "ｼﾞﾑｽﾓ",
+    "note": "ジムスモ",
     "instructor_id": null
   },
   {
@@ -2409,7 +2337,7 @@
     "reservation_required": false,
     "genre": null,
     "note": null,
-    "instructor_id": "i3669"
+    "instructor_id": "i3598"
   },
   {
     "gym_id": "central",
@@ -2426,7 +2354,7 @@
     "studio": "スタジオA",
     "reservation_required": false,
     "genre": null,
-    "note": "ｼﾞﾑｽﾓ",
+    "note": "ジムスモ",
     "instructor_id": null
   }
 ]

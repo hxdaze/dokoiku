@@ -51,7 +51,7 @@
     "reservation_required": false,
     "genre": null,
     "note": "*ｸﾗﾌﾞ限定",
-    "instructor_id": "i2307"
+    "instructor_id": "i2293"
   },
   {
     "gym_id": "central",
@@ -80,14 +80,14 @@
     "day": "金",
     "start": "10:15",
     "end": "10:55",
-    "class_name": "ZUMBA",
-    "category": "ZUMBA",
+    "class_name": "ラテンファン",
+    "category": "LATIN",
     "instructor": "北井",
     "studio": "スタジオB",
     "reservation_required": false,
     "genre": null,
-    "note": "R",
-    "instructor_id": "i3499"
+    "note": null,
+    "instructor_id": "i3429"
   },
   {
     "gym_id": "central",
@@ -105,7 +105,7 @@
     "reservation_required": false,
     "genre": null,
     "note": null,
-    "instructor_id": "i3077"
+    "instructor_id": "i3008"
   },
   {
     "gym_id": "central",
@@ -123,7 +123,7 @@
     "reservation_required": false,
     "genre": null,
     "note": null,
-    "instructor_id": "i2902"
+    "instructor_id": "i4098"
   },
   {
     "gym_id": "central",
@@ -141,7 +141,7 @@
     "reservation_required": false,
     "genre": null,
     "note": null,
-    "instructor_id": "i4159"
+    "instructor_id": "i4099"
   },
   {
     "gym_id": "central",
@@ -159,7 +159,7 @@
     "reservation_required": false,
     "genre": null,
     "note": null,
-    "instructor_id": "i3526"
+    "instructor_id": "i3455"
   },
   {
     "gym_id": "central",
@@ -249,7 +249,7 @@
     "reservation_required": false,
     "genre": null,
     "note": null,
-    "instructor_id": "i2307"
+    "instructor_id": "i2293"
   },
   {
     "gym_id": "central",
@@ -260,14 +260,32 @@
     "day": "水",
     "start": "11:20",
     "end": "12:00",
-    "class_name": "スムース&ヒーリング",
-    "category": "OTHER",
+    "class_name": "Pilates Shape",
+    "category": "PILATES",
     "instructor": null,
     "studio": "スタジオB",
     "reservation_required": false,
     "genre": null,
     "note": "CSLive",
     "instructor_id": null
+  },
+  {
+    "gym_id": "central",
+    "store_id": "kameari",
+    "store": "セントラルフィットネスクラブ 亀有",
+    "region": "関東",
+    "prefecture": "東京都",
+    "day": "金",
+    "start": "11:20",
+    "end": "12:00",
+    "class_name": "シェイプパンプ",
+    "category": "STRENGTH & CORE",
+    "instructor": "石田",
+    "studio": "スタジオB",
+    "reservation_required": false,
+    "genre": null,
+    "note": null,
+    "instructor_id": "i4100"
   },
   {
     "gym_id": "central",
@@ -285,7 +303,7 @@
     "reservation_required": false,
     "genre": null,
     "note": null,
-    "instructor_id": "i3852"
+    "instructor_id": "i4069"
   },
   {
     "gym_id": "central",
@@ -303,7 +321,7 @@
     "reservation_required": false,
     "genre": null,
     "note": null,
-    "instructor_id": "i2902"
+    "instructor_id": "i4098"
   },
   {
     "gym_id": "central",
@@ -321,7 +339,7 @@
     "reservation_required": false,
     "genre": null,
     "note": null,
-    "instructor_id": "i2930"
+    "instructor_id": "i2866"
   },
   {
     "gym_id": "central",
@@ -339,7 +357,7 @@
     "reservation_required": false,
     "genre": null,
     "note": null,
-    "instructor_id": "i4160"
+    "instructor_id": "i4101"
   },
   {
     "gym_id": "central",
@@ -357,7 +375,7 @@
     "reservation_required": false,
     "genre": null,
     "note": null,
-    "instructor_id": "i4161"
+    "instructor_id": "i4102"
   },
   {
     "gym_id": "central",
@@ -375,7 +393,7 @@
     "reservation_required": false,
     "genre": null,
     "note": null,
-    "instructor_id": "i4162"
+    "instructor_id": "i4103"
   },
   {
     "gym_id": "central",
@@ -393,7 +411,7 @@
     "reservation_required": false,
     "genre": null,
     "note": "R",
-    "instructor_id": "i2307"
+    "instructor_id": "i2293"
   },
   {
     "gym_id": "central",
@@ -411,7 +429,7 @@
     "reservation_required": false,
     "genre": "有料",
     "note": null,
-    "instructor_id": "i3852"
+    "instructor_id": "i4069"
   },
   {
     "gym_id": "central",
@@ -429,25 +447,7 @@
     "reservation_required": false,
     "genre": null,
     "note": "R",
-    "instructor_id": "i3530"
-  },
-  {
-    "gym_id": "central",
-    "store_id": "kameari",
-    "store": "セントラルフィットネスクラブ 亀有",
-    "region": "関東",
-    "prefecture": "東京都",
-    "day": "金",
-    "start": "11:30",
-    "end": "12:10",
-    "class_name": "シェイプパンプ",
-    "category": "STRENGTH & CORE",
-    "instructor": "半田",
-    "studio": "スタジオB",
-    "reservation_required": false,
-    "genre": null,
-    "note": null,
-    "instructor_id": "i4163"
+    "instructor_id": "i3458"
   },
   {
     "gym_id": "central",
@@ -465,7 +465,7 @@
     "reservation_required": false,
     "genre": null,
     "note": null,
-    "instructor_id": "i4164"
+    "instructor_id": "i4104"
   },
   {
     "gym_id": "central",
@@ -483,7 +483,7 @@
     "reservation_required": false,
     "genre": null,
     "note": null,
-    "instructor_id": "i3852"
+    "instructor_id": "i4069"
   },
   {
     "gym_id": "central",
@@ -493,15 +493,15 @@
     "prefecture": "東京都",
     "day": "火",
     "start": "12:00",
-    "end": "12:30",
-    "class_name": "ビューティプロジェクト/アームス&バックライン",
+    "end": "12:40",
+    "class_name": "シェイプパンプ",
     "category": "STRENGTH & CORE",
-    "instructor": null,
+    "instructor": "越川",
     "studio": "スタジオB",
     "reservation_required": false,
     "genre": null,
-    "note": "CSLive",
-    "instructor_id": null
+    "note": null,
+    "instructor_id": "i4105"
   },
   {
     "gym_id": "central",
@@ -519,7 +519,7 @@
     "reservation_required": false,
     "genre": null,
     "note": null,
-    "instructor_id": "i4165"
+    "instructor_id": "i4106"
   },
   {
     "gym_id": "central",
@@ -537,7 +537,7 @@
     "reservation_required": false,
     "genre": null,
     "note": null,
-    "instructor_id": "i4160"
+    "instructor_id": "i4101"
   },
   {
     "gym_id": "central",
@@ -555,7 +555,7 @@
     "reservation_required": false,
     "genre": null,
     "note": null,
-    "instructor_id": "i3077"
+    "instructor_id": "i3008"
   },
   {
     "gym_id": "central",
@@ -573,7 +573,7 @@
     "reservation_required": false,
     "genre": null,
     "note": null,
-    "instructor_id": "i4160"
+    "instructor_id": "i4101"
   },
   {
     "gym_id": "central",
@@ -591,7 +591,25 @@
     "reservation_required": false,
     "genre": null,
     "note": null,
-    "instructor_id": "i2930"
+    "instructor_id": "i2866"
+  },
+  {
+    "gym_id": "central",
+    "store_id": "kameari",
+    "store": "セントラルフィットネスクラブ 亀有",
+    "region": "関東",
+    "prefecture": "東京都",
+    "day": "水",
+    "start": "12:20",
+    "end": "13:00",
+    "class_name": "エアサイクルフィットネス/リズムライド",
+    "category": "JAZZ DANCE",
+    "instructor": "石田",
+    "studio": "スタジオB",
+    "reservation_required": false,
+    "genre": null,
+    "note": null,
+    "instructor_id": "i4100"
   },
   {
     "gym_id": "central",
@@ -609,7 +627,7 @@
     "reservation_required": false,
     "genre": null,
     "note": null,
-    "instructor_id": "i2910"
+    "instructor_id": "i2846"
   },
   {
     "gym_id": "central",
@@ -645,25 +663,7 @@
     "reservation_required": false,
     "genre": null,
     "note": null,
-    "instructor_id": "i4166"
-  },
-  {
-    "gym_id": "central",
-    "store_id": "kameari",
-    "store": "セントラルフィットネスクラブ 亀有",
-    "region": "関東",
-    "prefecture": "東京都",
-    "day": "水",
-    "start": "12:25",
-    "end": "12:55",
-    "class_name": "ボディコアバランス",
-    "category": "RUNNING",
-    "instructor": "半田",
-    "studio": "スタジオB",
-    "reservation_required": false,
-    "genre": null,
-    "note": null,
-    "instructor_id": "i4163"
+    "instructor_id": "i4107"
   },
   {
     "gym_id": "central",
@@ -679,9 +679,9 @@
     "instructor": "青木",
     "studio": "25Mプール",
     "reservation_required": true,
-    "genre": null,
+    "genre": "有料",
     "note": null,
-    "instructor_id": "i3852"
+    "instructor_id": "i4069"
   },
   {
     "gym_id": "central",
@@ -699,7 +699,7 @@
     "reservation_required": false,
     "genre": null,
     "note": null,
-    "instructor_id": "i4165"
+    "instructor_id": "i4106"
   },
   {
     "gym_id": "central",
@@ -709,15 +709,15 @@
     "prefecture": "東京都",
     "day": "水",
     "start": "12:30",
-    "end": "13:10",
-    "class_name": "ファイトアタックBEAT",
-    "category": "MARTIAL ARTS",
+    "end": "13:00",
+    "class_name": "STEP jam",
+    "category": "STEP",
     "instructor": "越川",
     "studio": "スタジオA",
     "reservation_required": false,
     "genre": null,
     "note": null,
-    "instructor_id": "i4167"
+    "instructor_id": "i4105"
   },
   {
     "gym_id": "central",
@@ -735,25 +735,7 @@
     "reservation_required": false,
     "genre": null,
     "note": null,
-    "instructor_id": "i4168"
-  },
-  {
-    "gym_id": "central",
-    "store_id": "kameari",
-    "store": "セントラルフィットネスクラブ 亀有",
-    "region": "関東",
-    "prefecture": "東京都",
-    "day": "金",
-    "start": "12:30",
-    "end": "13:30",
-    "class_name": "スイムトレーニング",
-    "category": "SWIMMING",
-    "instructor": "服部",
-    "studio": "25Mプール",
-    "reservation_required": false,
-    "genre": null,
-    "note": null,
-    "instructor_id": "i4165"
+    "instructor_id": "i4108"
   },
   {
     "gym_id": "central",
@@ -771,7 +753,25 @@
     "reservation_required": false,
     "genre": null,
     "note": null,
-    "instructor_id": "i4164"
+    "instructor_id": "i4104"
+  },
+  {
+    "gym_id": "central",
+    "store_id": "kameari",
+    "store": "セントラルフィットネスクラブ 亀有",
+    "region": "関東",
+    "prefecture": "東京都",
+    "day": "金",
+    "start": "12:30",
+    "end": "13:30",
+    "class_name": "スイムトレーニング",
+    "category": "SWIMMING",
+    "instructor": "服部",
+    "studio": "25Mプール",
+    "reservation_required": false,
+    "genre": null,
+    "note": null,
+    "instructor_id": "i4106"
   },
   {
     "gym_id": "central",
@@ -789,7 +789,7 @@
     "reservation_required": false,
     "genre": null,
     "note": "R",
-    "instructor_id": "i4162"
+    "instructor_id": "i4103"
   },
   {
     "gym_id": "central",
@@ -800,14 +800,14 @@
     "day": "水",
     "start": "12:35",
     "end": "13:05",
-    "class_name": "初級・中級水泳",
+    "class_name": "スイムトレーニング",
     "category": "SWIMMING",
     "instructor": "服部",
     "studio": "25Mプール",
     "reservation_required": false,
     "genre": null,
     "note": null,
-    "instructor_id": "i4165"
+    "instructor_id": "i4106"
   },
   {
     "gym_id": "central",
@@ -825,7 +825,7 @@
     "reservation_required": false,
     "genre": null,
     "note": null,
-    "instructor_id": "i4164"
+    "instructor_id": "i4104"
   },
   {
     "gym_id": "central",
@@ -838,12 +838,12 @@
     "end": "13:15",
     "class_name": "ポールde健康体操",
     "category": "WELLNESS",
-    "instructor": "半田",
+    "instructor": "坂井",
     "studio": "スタジオB",
     "reservation_required": false,
     "genre": null,
     "note": null,
-    "instructor_id": "i4163"
+    "instructor_id": "i4109"
   },
   {
     "gym_id": "central",
@@ -854,14 +854,14 @@
     "day": "土",
     "start": "12:45",
     "end": "13:15",
-    "class_name": "アクアダンス",
-    "category": "JAZZ DANCE",
-    "instructor": "越川",
+    "class_name": "AQUA SPLASH",
+    "category": "AQUA",
+    "instructor": "寺内",
     "studio": "25Mプール",
     "reservation_required": false,
     "genre": null,
     "note": null,
-    "instructor_id": "i4167"
+    "instructor_id": "i4104"
   },
   {
     "gym_id": "central",
@@ -879,7 +879,7 @@
     "reservation_required": false,
     "genre": null,
     "note": "R / *ｸﾗﾌﾞ限定",
-    "instructor_id": "i2929"
+    "instructor_id": "i2865"
   },
   {
     "gym_id": "central",
@@ -890,14 +890,14 @@
     "day": "火",
     "start": "13:10",
     "end": "13:50",
-    "class_name": "シェイプパンプ",
-    "category": "STRENGTH & CORE",
-    "instructor": "山本",
+    "class_name": "ファイトアタックBEAT",
+    "category": "MARTIAL ARTS",
+    "instructor": "寺内",
     "studio": "スタジオA",
     "reservation_required": false,
     "genre": null,
     "note": null,
-    "instructor_id": "i159"
+    "instructor_id": "i4104"
   },
   {
     "gym_id": "central",
@@ -915,7 +915,25 @@
     "reservation_required": false,
     "genre": "有料",
     "note": null,
-    "instructor_id": "i4161"
+    "instructor_id": "i4102"
+  },
+  {
+    "gym_id": "central",
+    "store_id": "kameari",
+    "store": "セントラルフィットネスクラブ 亀有",
+    "region": "関東",
+    "prefecture": "東京都",
+    "day": "金",
+    "start": "13:10",
+    "end": "13:50",
+    "class_name": "ヨガ",
+    "category": "YOGA",
+    "instructor": "前田",
+    "studio": "スタジオA",
+    "reservation_required": false,
+    "genre": null,
+    "note": null,
+    "instructor_id": "i2866"
   },
   {
     "gym_id": "central",
@@ -926,7 +944,7 @@
     "day": "日",
     "start": "13:15",
     "end": "13:55",
-    "class_name": "フィールピラティス",
+    "class_name": "Pilates Shape",
     "category": "PILATES",
     "instructor": null,
     "studio": "スタジオB",
@@ -951,7 +969,7 @@
     "reservation_required": false,
     "genre": null,
     "note": null,
-    "instructor_id": "i3504"
+    "instructor_id": "i3434"
   },
   {
     "gym_id": "central",
@@ -969,25 +987,7 @@
     "reservation_required": false,
     "genre": "有料",
     "note": null,
-    "instructor_id": "i4165"
-  },
-  {
-    "gym_id": "central",
-    "store_id": "kameari",
-    "store": "セントラルフィットネスクラブ 亀有",
-    "region": "関東",
-    "prefecture": "東京都",
-    "day": "金",
-    "start": "13:20",
-    "end": "14:00",
-    "class_name": "ヨガ",
-    "category": "YOGA",
-    "instructor": "米倉",
-    "studio": "スタジオA",
-    "reservation_required": false,
-    "genre": null,
-    "note": null,
-    "instructor_id": "i4169"
+    "instructor_id": "i4106"
   },
   {
     "gym_id": "central",
@@ -1005,7 +1005,7 @@
     "reservation_required": false,
     "genre": null,
     "note": null,
-    "instructor_id": "i4170"
+    "instructor_id": "i4110"
   },
   {
     "gym_id": "central",
@@ -1015,7 +1015,7 @@
     "prefecture": "東京都",
     "day": "水",
     "start": "13:30",
-    "end": "14:10",
+    "end": "14:00",
     "class_name": "コンビネーションステップ",
     "category": "STEP",
     "instructor": "渡辺",
@@ -1023,7 +1023,7 @@
     "reservation_required": false,
     "genre": null,
     "note": null,
-    "instructor_id": "i4171"
+    "instructor_id": "i4111"
   },
   {
     "gym_id": "central",
@@ -1072,12 +1072,12 @@
     "end": "14:10",
     "class_name": "シェイプパンプ",
     "category": "STRENGTH & CORE",
-    "instructor": "山本",
+    "instructor": "石田",
     "studio": "スタジオA",
     "reservation_required": false,
     "genre": null,
     "note": null,
-    "instructor_id": "i159"
+    "instructor_id": "i4100"
   },
   {
     "gym_id": "central",
@@ -1095,7 +1095,7 @@
     "reservation_required": false,
     "genre": null,
     "note": null,
-    "instructor_id": "i4167"
+    "instructor_id": "i4105"
   },
   {
     "gym_id": "central",
@@ -1113,7 +1113,7 @@
     "reservation_required": false,
     "genre": null,
     "note": null,
-    "instructor_id": "i4172"
+    "instructor_id": "i4112"
   },
   {
     "gym_id": "central",
@@ -1131,7 +1131,7 @@
     "reservation_required": false,
     "genre": null,
     "note": null,
-    "instructor_id": "i4168"
+    "instructor_id": "i4108"
   },
   {
     "gym_id": "central",
@@ -1149,7 +1149,7 @@
     "reservation_required": false,
     "genre": "有料",
     "note": null,
-    "instructor_id": "i4165"
+    "instructor_id": "i4106"
   },
   {
     "gym_id": "central",
@@ -1167,7 +1167,7 @@
     "reservation_required": false,
     "genre": "有料",
     "note": null,
-    "instructor_id": "i4165"
+    "instructor_id": "i4106"
   },
   {
     "gym_id": "central",
@@ -1185,7 +1185,7 @@
     "reservation_required": false,
     "genre": "有料",
     "note": "ｸﾗﾌﾞ限定",
-    "instructor_id": "i4170"
+    "instructor_id": "i4110"
   },
   {
     "gym_id": "central",
@@ -1203,25 +1203,7 @@
     "reservation_required": false,
     "genre": null,
     "note": null,
-    "instructor_id": "i3499"
-  },
-  {
-    "gym_id": "central",
-    "store_id": "kameari",
-    "store": "セントラルフィットネスクラブ 亀有",
-    "region": "関東",
-    "prefecture": "東京都",
-    "day": "日",
-    "start": "14:15",
-    "end": "14:45",
-    "class_name": "リズムCAMP",
-    "category": "JAZZ DANCE",
-    "instructor": null,
-    "studio": "スタジオB",
-    "reservation_required": false,
-    "genre": null,
-    "note": "CSLive",
-    "instructor_id": null
+    "instructor_id": "i3429"
   },
   {
     "gym_id": "central",
@@ -1250,13 +1232,13 @@
     "day": "金",
     "start": "14:20",
     "end": "14:40",
-    "class_name": "メディカルF/骨盤底筋群トレーニング",
-    "category": "STRENGTH & CORE",
+    "class_name": "メディカルフィットネス/ロコモ予防・改善",
+    "category": "WELLNESS",
     "instructor": null,
     "studio": "スタジオB",
     "reservation_required": false,
     "genre": null,
-    "note": null,
+    "note": "CSLive",
     "instructor_id": null
   },
   {
@@ -1275,7 +1257,7 @@
     "reservation_required": false,
     "genre": null,
     "note": null,
-    "instructor_id": "i4170"
+    "instructor_id": "i4110"
   },
   {
     "gym_id": "central",
@@ -1286,14 +1268,14 @@
     "day": "日",
     "start": "14:25",
     "end": "14:55",
-    "class_name": "EXCITE-BODY",
-    "category": "OTHER",
+    "class_name": "シェイプパンプPOWER",
+    "category": "STRENGTH & CORE",
     "instructor": "寺内",
     "studio": "スタジオA",
     "reservation_required": false,
     "genre": null,
     "note": null,
-    "instructor_id": "i4164"
+    "instructor_id": "i4104"
   },
   {
     "gym_id": "central",
@@ -1304,14 +1286,14 @@
     "day": "火",
     "start": "14:30",
     "end": "15:10",
-    "class_name": "コンビネーションエアロLow",
+    "class_name": "コンビネーションエアロ",
     "category": "AEROBICS",
     "instructor": "普神",
     "studio": "スタジオA",
     "reservation_required": false,
     "genre": null,
     "note": null,
-    "instructor_id": "i4159"
+    "instructor_id": "i4099"
   },
   {
     "gym_id": "central",
@@ -1327,9 +1309,9 @@
     "instructor": "服部",
     "studio": "25Mプール",
     "reservation_required": true,
-    "genre": null,
+    "genre": "有料",
     "note": null,
-    "instructor_id": "i4165"
+    "instructor_id": "i4106"
   },
   {
     "gym_id": "central",
@@ -1363,9 +1345,27 @@
     "instructor": "青木",
     "studio": "25Mプール",
     "reservation_required": true,
+    "genre": "有料",
+    "note": null,
+    "instructor_id": "i4069"
+  },
+  {
+    "gym_id": "central",
+    "store_id": "kameari",
+    "store": "セントラルフィットネスクラブ 亀有",
+    "region": "関東",
+    "prefecture": "東京都",
+    "day": "日",
+    "start": "14:35",
+    "end": "15:05",
+    "class_name": "エアサイクルフィットネス/リズムライド",
+    "category": "JAZZ DANCE",
+    "instructor": null,
+    "studio": "スタジオB",
+    "reservation_required": false,
     "genre": null,
     "note": null,
-    "instructor_id": "i3852"
+    "instructor_id": null
   },
   {
     "gym_id": "central",
@@ -1383,7 +1383,7 @@
     "reservation_required": false,
     "genre": null,
     "note": null,
-    "instructor_id": "i2910"
+    "instructor_id": "i2846"
   },
   {
     "gym_id": "central",
@@ -1399,9 +1399,9 @@
     "instructor": "服部",
     "studio": "25Mプール",
     "reservation_required": true,
-    "genre": null,
+    "genre": "有料",
     "note": null,
-    "instructor_id": "i4165"
+    "instructor_id": "i4106"
   },
   {
     "gym_id": "central",
@@ -1417,27 +1417,9 @@
     "instructor": "青木",
     "studio": "25Mプール",
     "reservation_required": true,
-    "genre": null,
+    "genre": "有料",
     "note": null,
-    "instructor_id": "i3852"
-  },
-  {
-    "gym_id": "central",
-    "store_id": "kameari",
-    "store": "セントラルフィットネスクラブ 亀有",
-    "region": "関東",
-    "prefecture": "東京都",
-    "day": "日",
-    "start": "15:00",
-    "end": "15:40",
-    "class_name": "ZenYoga",
-    "category": "YOGA",
-    "instructor": null,
-    "studio": "スタジオB",
-    "reservation_required": false,
-    "genre": null,
-    "note": "CSLive",
-    "instructor_id": null
+    "instructor_id": "i4069"
   },
   {
     "gym_id": "central",
@@ -1448,8 +1430,8 @@
     "day": "木",
     "start": "15:10",
     "end": "15:30",
-    "class_name": "メディカルフィットネス/腰痛予防・改善",
-    "category": "STRETCH & RELAX",
+    "class_name": "メディカルフィットネス/ロコモ予防・改善",
+    "category": "WELLNESS",
     "instructor": null,
     "studio": "スタジオB",
     "reservation_required": false,
@@ -1473,7 +1455,7 @@
     "reservation_required": false,
     "genre": null,
     "note": null,
-    "instructor_id": "i4173"
+    "instructor_id": "i4113"
   },
   {
     "gym_id": "central",
@@ -1491,7 +1473,7 @@
     "reservation_required": false,
     "genre": null,
     "note": null,
-    "instructor_id": "i4168"
+    "instructor_id": "i4108"
   },
   {
     "gym_id": "central",
@@ -1527,7 +1509,7 @@
     "reservation_required": false,
     "genre": null,
     "note": null,
-    "instructor_id": "i3076"
+    "instructor_id": "i3007"
   },
   {
     "gym_id": "central",
@@ -1545,24 +1527,6 @@
     "reservation_required": false,
     "genre": null,
     "note": null,
-    "instructor_id": null
-  },
-  {
-    "gym_id": "central",
-    "store_id": "kameari",
-    "store": "セントラルフィットネスクラブ 亀有",
-    "region": "関東",
-    "prefecture": "東京都",
-    "day": "火",
-    "start": "18:20",
-    "end": "19:00",
-    "class_name": "ピラティス",
-    "category": "PILATES",
-    "instructor": null,
-    "studio": "スタジオB",
-    "reservation_required": false,
-    "genre": null,
-    "note": "CSLive",
     "instructor_id": null
   },
   {
@@ -1635,7 +1599,7 @@
     "reservation_required": false,
     "genre": null,
     "note": "*ｸﾗﾌﾞ限定",
-    "instructor_id": "i2926"
+    "instructor_id": "i2862"
   },
   {
     "gym_id": "central",
@@ -1653,7 +1617,25 @@
     "reservation_required": false,
     "genre": null,
     "note": null,
-    "instructor_id": "i4174"
+    "instructor_id": "i4114"
+  },
+  {
+    "gym_id": "central",
+    "store_id": "kameari",
+    "store": "セントラルフィットネスクラブ 亀有",
+    "region": "関東",
+    "prefecture": "東京都",
+    "day": "火",
+    "start": "19:00",
+    "end": "19:40",
+    "class_name": "ファイトアタック",
+    "category": "MARTIAL ARTS",
+    "instructor": null,
+    "studio": "スタジオB",
+    "reservation_required": false,
+    "genre": null,
+    "note": null,
+    "instructor_id": null
   },
   {
     "gym_id": "central",
@@ -1671,25 +1653,7 @@
     "reservation_required": false,
     "genre": null,
     "note": "R",
-    "instructor_id": "i2917"
-  },
-  {
-    "gym_id": "central",
-    "store_id": "kameari",
-    "store": "セントラルフィットネスクラブ 亀有",
-    "region": "関東",
-    "prefecture": "東京都",
-    "day": "金",
-    "start": "19:00",
-    "end": "19:30",
-    "class_name": "HOTヨガ",
-    "category": "HOT YOGA",
-    "instructor": null,
-    "studio": "スタジオB",
-    "reservation_required": false,
-    "genre": null,
-    "note": "CSLive",
-    "instructor_id": null
+    "instructor_id": "i2852"
   },
   {
     "gym_id": "central",
@@ -1725,25 +1689,7 @@
     "reservation_required": false,
     "genre": null,
     "note": "R",
-    "instructor_id": "i2929"
-  },
-  {
-    "gym_id": "central",
-    "store_id": "kameari",
-    "store": "セントラルフィットネスクラブ 亀有",
-    "region": "関東",
-    "prefecture": "東京都",
-    "day": "火",
-    "start": "19:10",
-    "end": "19:50",
-    "class_name": "X-CORE TRAINING",
-    "category": "STRENGTH & CORE",
-    "instructor": null,
-    "studio": "スタジオB",
-    "reservation_required": false,
-    "genre": null,
-    "note": "CSLive",
-    "instructor_id": null
+    "instructor_id": "i2865"
   },
   {
     "gym_id": "central",
@@ -1761,7 +1707,25 @@
     "reservation_required": false,
     "genre": null,
     "note": null,
-    "instructor_id": "i2917"
+    "instructor_id": "i2852"
+  },
+  {
+    "gym_id": "central",
+    "store_id": "kameari",
+    "store": "セントラルフィットネスクラブ 亀有",
+    "region": "関東",
+    "prefecture": "東京都",
+    "day": "金",
+    "start": "19:10",
+    "end": "19:50",
+    "class_name": "シェイプパンプ",
+    "category": "STRENGTH & CORE",
+    "instructor": "寺内",
+    "studio": "スタジオB",
+    "reservation_required": false,
+    "genre": null,
+    "note": null,
+    "instructor_id": "i4104"
   },
   {
     "gym_id": "central",
@@ -1787,24 +1751,6 @@
     "store": "セントラルフィットネスクラブ 亀有",
     "region": "関東",
     "prefecture": "東京都",
-    "day": "土",
-    "start": "19:20",
-    "end": "19:50",
-    "class_name": "HOTヨガ",
-    "category": "HOT YOGA",
-    "instructor": null,
-    "studio": "スタジオB",
-    "reservation_required": false,
-    "genre": null,
-    "note": "CSLive",
-    "instructor_id": null
-  },
-  {
-    "gym_id": "central",
-    "store_id": "kameari",
-    "store": "セントラルフィットネスクラブ 亀有",
-    "region": "関東",
-    "prefecture": "東京都",
     "day": "木",
     "start": "19:25",
     "end": "20:05",
@@ -1815,7 +1761,7 @@
     "reservation_required": false,
     "genre": null,
     "note": null,
-    "instructor_id": "i3503"
+    "instructor_id": "i3433"
   },
   {
     "gym_id": "central",
@@ -1833,25 +1779,7 @@
     "reservation_required": false,
     "genre": null,
     "note": null,
-    "instructor_id": "i4175"
-  },
-  {
-    "gym_id": "central",
-    "store_id": "kameari",
-    "store": "セントラルフィットネスクラブ 亀有",
-    "region": "関東",
-    "prefecture": "東京都",
-    "day": "金",
-    "start": "19:45",
-    "end": "20:15",
-    "class_name": "EXCITE-BODY",
-    "category": "OTHER",
-    "instructor": "星谷",
-    "studio": "スタジオB",
-    "reservation_required": false,
-    "genre": null,
-    "note": null,
-    "instructor_id": "i4168"
+    "instructor_id": "i4115"
   },
   {
     "gym_id": "central",
@@ -1869,7 +1797,7 @@
     "reservation_required": false,
     "genre": null,
     "note": null,
-    "instructor_id": "i4174"
+    "instructor_id": "i4114"
   },
   {
     "gym_id": "central",
@@ -1880,14 +1808,14 @@
     "day": "火",
     "start": "20:00",
     "end": "20:30",
-    "class_name": "初級・中級水泳",
+    "class_name": "スイムトレーニング",
     "category": "SWIMMING",
     "instructor": "人見",
     "studio": "25Mプール",
     "reservation_required": false,
     "genre": null,
     "note": null,
-    "instructor_id": "i4175"
+    "instructor_id": "i4115"
   },
   {
     "gym_id": "central",
@@ -1916,7 +1844,7 @@
     "day": "金",
     "start": "20:00",
     "end": "20:40",
-    "class_name": "エアサイクルフィットネス/パワーライド",
+    "class_name": "エアサイクルフィットネス パワーライド",
     "category": "CYCLING",
     "instructor": null,
     "studio": "スタジオA",
@@ -1924,24 +1852,6 @@
     "genre": null,
     "note": "CSLive",
     "instructor_id": null
-  },
-  {
-    "gym_id": "central",
-    "store_id": "kameari",
-    "store": "セントラルフィットネスクラブ 亀有",
-    "region": "関東",
-    "prefecture": "東京都",
-    "day": "金",
-    "start": "20:00",
-    "end": "20:30",
-    "class_name": "AQUA SPLASH",
-    "category": "AQUA",
-    "instructor": "星谷",
-    "studio": "25Mプール",
-    "reservation_required": false,
-    "genre": null,
-    "note": null,
-    "instructor_id": "i4168"
   },
   {
     "gym_id": "central",
@@ -1959,7 +1869,7 @@
     "reservation_required": false,
     "genre": null,
     "note": null,
-    "instructor_id": "i2917"
+    "instructor_id": "i2852"
   },
   {
     "gym_id": "central",
@@ -1977,7 +1887,7 @@
     "reservation_required": false,
     "genre": null,
     "note": null,
-    "instructor_id": "i3076"
+    "instructor_id": "i3007"
   },
   {
     "gym_id": "central",
@@ -1995,7 +1905,25 @@
     "reservation_required": false,
     "genre": null,
     "note": "R",
-    "instructor_id": "i4176"
+    "instructor_id": "i4116"
+  },
+  {
+    "gym_id": "central",
+    "store_id": "kameari",
+    "store": "セントラルフィットネスクラブ 亀有",
+    "region": "関東",
+    "prefecture": "東京都",
+    "day": "金",
+    "start": "20:15",
+    "end": "20:45",
+    "class_name": "AQUA SPLASH",
+    "category": "AQUA",
+    "instructor": "星谷",
+    "studio": "25Mプール",
+    "reservation_required": false,
+    "genre": null,
+    "note": null,
+    "instructor_id": "i4108"
   },
   {
     "gym_id": "central",
@@ -2013,7 +1941,7 @@
     "reservation_required": false,
     "genre": null,
     "note": null,
-    "instructor_id": "i3507"
+    "instructor_id": "i3426"
   },
   {
     "gym_id": "central",
@@ -2065,9 +1993,9 @@
     "instructor": "江村",
     "studio": "スタジオB",
     "reservation_required": false,
-    "genre": null,
+    "genre": "有料",
     "note": null,
-    "instructor_id": "i2917"
+    "instructor_id": "i2852"
   },
   {
     "gym_id": "central",
@@ -2077,15 +2005,15 @@
     "prefecture": "東京都",
     "day": "火",
     "start": "20:35",
-    "end": "21:15",
-    "class_name": "インストラクターと泳ごう",
-    "category": "OTHER",
+    "end": "21:05",
+    "class_name": "中級水泳",
+    "category": "SWIMMING",
     "instructor": "人見",
     "studio": "25Mプール",
     "reservation_required": false,
     "genre": null,
     "note": null,
-    "instructor_id": "i4175"
+    "instructor_id": "i4115"
   },
   {
     "gym_id": "central",
@@ -2103,43 +2031,7 @@
     "reservation_required": false,
     "genre": null,
     "note": null,
-    "instructor_id": "i4177"
-  },
-  {
-    "gym_id": "central",
-    "store_id": "kameari",
-    "store": "セントラルフィットネスクラブ 亀有",
-    "region": "関東",
-    "prefecture": "東京都",
-    "day": "水",
-    "start": "21:00",
-    "end": "21:40",
-    "class_name": "ヨガ",
-    "category": "YOGA",
-    "instructor": null,
-    "studio": "スタジオA",
-    "reservation_required": false,
-    "genre": null,
-    "note": "CSLive",
-    "instructor_id": null
-  },
-  {
-    "gym_id": "central",
-    "store_id": "kameari",
-    "store": "セントラルフィットネスクラブ 亀有",
-    "region": "関東",
-    "prefecture": "東京都",
-    "day": "金",
-    "start": "21:00",
-    "end": "21:40",
-    "class_name": "ピラティス",
-    "category": "PILATES",
-    "instructor": null,
-    "studio": "スタジオA",
-    "reservation_required": false,
-    "genre": null,
-    "note": "CSLive",
-    "instructor_id": null
+    "instructor_id": "i4117"
   },
   {
     "gym_id": "central",
@@ -2155,27 +2047,9 @@
     "instructor": "長野",
     "studio": "25Mプール",
     "reservation_required": false,
-    "genre": null,
+    "genre": "有料",
     "note": null,
-    "instructor_id": "i4166"
-  },
-  {
-    "gym_id": "central",
-    "store_id": "kameari",
-    "store": "セントラルフィットネスクラブ 亀有",
-    "region": "関東",
-    "prefecture": "東京都",
-    "day": "火",
-    "start": "21:10",
-    "end": "21:40",
-    "class_name": "HOTヨガ",
-    "category": "HOT YOGA",
-    "instructor": null,
-    "studio": "スタジオB",
-    "reservation_required": false,
-    "genre": null,
-    "note": null,
-    "instructor_id": null
+    "instructor_id": "i4107"
   },
   {
     "gym_id": "central",
@@ -2193,24 +2067,6 @@
     "reservation_required": false,
     "genre": null,
     "note": null,
-    "instructor_id": null
-  },
-  {
-    "gym_id": "central",
-    "store_id": "kameari",
-    "store": "セントラルフィットネスクラブ 亀有",
-    "region": "関東",
-    "prefecture": "東京都",
-    "day": "木",
-    "start": "21:10",
-    "end": "21:40",
-    "class_name": "ZenYoga",
-    "category": "YOGA",
-    "instructor": null,
-    "studio": "スタジオB",
-    "reservation_required": false,
-    "genre": null,
-    "note": "CSLive",
     "instructor_id": null
   },
   {
@@ -2245,8 +2101,8 @@
     "instructor": "長野",
     "studio": "25Mプール",
     "reservation_required": false,
-    "genre": null,
+    "genre": "有料",
     "note": null,
-    "instructor_id": "i4166"
+    "instructor_id": "i4107"
   }
 ]

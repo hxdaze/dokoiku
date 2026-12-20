@@ -15,7 +15,7 @@
     "reservation_required": false,
     "genre": null,
     "note": null,
-    "instructor_id": "i6009"
+    "instructor_id": "i5991"
   },
   {
     "gym_id": "copan",
@@ -33,7 +33,7 @@
     "reservation_required": false,
     "genre": null,
     "note": null,
-    "instructor_id": "i6010"
+    "instructor_id": "i5992"
   },
   {
     "gym_id": "copan",
@@ -46,12 +46,12 @@
     "end": "11:40",
     "class_name": "中・上級",
     "category": "OTHER",
-    "instructor": "谷口",
+    "instructor": "山田",
     "studio": "プール",
     "reservation_required": false,
     "genre": null,
     "note": null,
-    "instructor_id": "i6011"
+    "instructor_id": "i5993"
   },
   {
     "gym_id": "copan",
@@ -64,12 +64,12 @@
     "end": "11:30",
     "class_name": "初級",
     "category": "OTHER",
-    "instructor": "山田",
+    "instructor": null,
     "studio": "プール",
     "reservation_required": false,
     "genre": null,
-    "note": null,
-    "instructor_id": "i6012"
+    "note": "水谷",
+    "instructor_id": null
   },
   {
     "gym_id": "copan",
@@ -87,7 +87,7 @@
     "reservation_required": false,
     "genre": null,
     "note": null,
-    "instructor_id": "i6009"
+    "instructor_id": "i5991"
   },
   {
     "gym_id": "copan",
@@ -105,7 +105,7 @@
     "reservation_required": false,
     "genre": null,
     "note": null,
-    "instructor_id": "i6010"
+    "instructor_id": "i5992"
   },
   {
     "gym_id": "copan",
@@ -123,7 +123,7 @@
     "reservation_required": false,
     "genre": null,
     "note": null,
-    "instructor_id": "i3048"
+    "instructor_id": "i2976"
   },
   {
     "gym_id": "copan",
@@ -141,7 +141,7 @@
     "reservation_required": false,
     "genre": null,
     "note": "※変更あり",
-    "instructor_id": "i6011"
+    "instructor_id": "i5994"
   },
   {
     "gym_id": "copan",
@@ -154,12 +154,12 @@
     "end": "15:50",
     "class_name": "泳ぎます?",
     "category": "OTHER",
-    "instructor": "小野",
+    "instructor": null,
     "studio": "プール",
     "reservation_required": false,
     "genre": null,
-    "note": null,
-    "instructor_id": "i6013"
+    "note": "水谷",
+    "instructor_id": null
   },
   {
     "gym_id": "copan",
@@ -177,6 +177,6 @@
     "reservation_required": false,
     "genre": null,
     "note": null,
-    "instructor_id": "i3048"
+    "instructor_id": "i2976"
   }
 ]

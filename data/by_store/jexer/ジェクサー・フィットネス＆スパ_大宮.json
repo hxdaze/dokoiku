@@ -15,7 +15,7 @@
     "reservation_required": true,
     "genre": null,
     "note": null,
-    "instructor_id": "i10981"
+    "instructor_id": "i11011"
   },
   {
     "gym_id": "jexer",
@@ -24,16 +24,16 @@
     "region": "関東",
     "prefecture": "埼玉県",
     "day": "月",
-    "start": "09:50",
-    "end": "10:35",
-    "class_name": "BODYSTEP",
-    "category": "STEP",
-    "instructor": "松井由美子",
+    "start": "10:00",
+    "end": "10:30",
+    "class_name": "BODY PUMP",
+    "category": "STRENGTH & CORE",
+    "instructor": "nanako",
     "studio": "スタジオA",
     "reservation_required": true,
     "genre": null,
-    "note": "備品制限あり",
-    "instructor_id": "i11115"
+    "note": "初心者向け・備品制限あり / 予約不要",
+    "instructor_id": "i11146"
   },
   {
     "gym_id": "jexer",
@@ -51,7 +51,7 @@
     "reservation_required": true,
     "genre": null,
     "note": "初心者向け",
-    "instructor_id": "i11116"
+    "instructor_id": "i11147"
   },
   {
     "gym_id": "jexer",
@@ -69,7 +69,7 @@
     "reservation_required": true,
     "genre": null,
     "note": "備品制限あり",
-    "instructor_id": "i11117"
+    "instructor_id": "i11148"
   },
   {
     "gym_id": "jexer",
@@ -86,8 +86,8 @@
     "studio": "スタジオA",
     "reservation_required": true,
     "genre": null,
-    "note": null,
-    "instructor_id": "i2586"
+    "note": "予約不要",
+    "instructor_id": "i2534"
   },
   {
     "gym_id": "jexer",
@@ -105,7 +105,7 @@
     "reservation_required": true,
     "genre": null,
     "note": null,
-    "instructor_id": "i2586"
+    "instructor_id": "i2534"
   },
   {
     "gym_id": "jexer",
@@ -123,7 +123,7 @@
     "reservation_required": true,
     "genre": null,
     "note": null,
-    "instructor_id": "i11012"
+    "instructor_id": "i11042"
   },
   {
     "gym_id": "jexer",
@@ -141,7 +141,7 @@
     "reservation_required": true,
     "genre": null,
     "note": null,
-    "instructor_id": "i883"
+    "instructor_id": "i870"
   },
   {
     "gym_id": "jexer",
@@ -159,7 +159,7 @@
     "reservation_required": true,
     "genre": null,
     "note": "初心者向け・備品制限あり",
-    "instructor_id": "i11118"
+    "instructor_id": "i11149"
   },
   {
     "gym_id": "jexer",
@@ -177,7 +177,7 @@
     "reservation_required": true,
     "genre": null,
     "note": null,
-    "instructor_id": "i10887"
+    "instructor_id": "i10911"
   },
   {
     "gym_id": "jexer",
@@ -190,12 +190,12 @@
     "end": "21:20",
     "class_name": "BODYCOMBAT",
     "category": "MARTIAL ARTS",
-    "instructor": "長谷川未空",
+    "instructor": "小野花音",
     "studio": "スタジオA",
     "reservation_required": true,
     "genre": null,
     "note": null,
-    "instructor_id": "i11119"
+    "instructor_id": "i11150"
   },
   {
     "gym_id": "jexer",
@@ -213,7 +213,7 @@
     "reservation_required": true,
     "genre": null,
     "note": "ホット・備品制限あり",
-    "instructor_id": "i10871"
+    "instructor_id": "i10895"
   },
   {
     "gym_id": "jexer",
@@ -231,7 +231,7 @@
     "reservation_required": true,
     "genre": null,
     "note": "ホット・備品制限あり",
-    "instructor_id": "i4794"
+    "instructor_id": "i11038"
   },
   {
     "gym_id": "jexer",
@@ -249,7 +249,7 @@
     "reservation_required": true,
     "genre": null,
     "note": "初心者向け・備品制限あり",
-    "instructor_id": "i11120"
+    "instructor_id": "i11151"
   },
   {
     "gym_id": "jexer",
@@ -267,7 +267,7 @@
     "reservation_required": true,
     "genre": null,
     "note": "初心者向け・備品制限あり",
-    "instructor_id": "i883"
+    "instructor_id": "i870"
   },
   {
     "gym_id": "jexer",
@@ -285,7 +285,7 @@
     "reservation_required": true,
     "genre": null,
     "note": "初心者向け・備品制限あり",
-    "instructor_id": "i11121"
+    "instructor_id": "i11152"
   },
   {
     "gym_id": "jexer",
@@ -303,7 +303,7 @@
     "reservation_required": true,
     "genre": null,
     "note": "ホット・備品制限あり",
-    "instructor_id": "i10868"
+    "instructor_id": "i10891"
   },
   {
     "gym_id": "jexer",
@@ -321,7 +321,7 @@
     "reservation_required": true,
     "genre": null,
     "note": "ホット・備品制限あり",
-    "instructor_id": "i4794"
+    "instructor_id": "i11038"
   },
   {
     "gym_id": "jexer",
@@ -375,7 +375,43 @@
     "reservation_required": true,
     "genre": null,
     "note": "初心者向け・備品制限あり",
-    "instructor_id": "i11120"
+    "instructor_id": "i11151"
+  },
+  {
+    "gym_id": "jexer",
+    "store_id": "fitness_6",
+    "store": "ジェクサー・フィットネス＆スパ 大宮",
+    "region": "関東",
+    "prefecture": "埼玉県",
+    "day": "月",
+    "start": "15:30",
+    "end": "16:30",
+    "class_name": "レンタル",
+    "category": "OTHER",
+    "instructor": null,
+    "studio": "スタジオC",
+    "reservation_required": false,
+    "genre": null,
+    "note": null,
+    "instructor_id": null
+  },
+  {
+    "gym_id": "jexer",
+    "store_id": "fitness_6",
+    "store": "ジェクサー・フィットネス＆スパ 大宮",
+    "region": "関東",
+    "prefecture": "埼玉県",
+    "day": "月",
+    "start": "16:45",
+    "end": "17:45",
+    "class_name": "レンタル",
+    "category": "OTHER",
+    "instructor": null,
+    "studio": "スタジオC",
+    "reservation_required": false,
+    "genre": null,
+    "note": null,
+    "instructor_id": null
   },
   {
     "gym_id": "jexer",
@@ -492,6 +528,24 @@
     "region": "関東",
     "prefecture": "埼玉県",
     "day": "月",
+    "start": "18:15",
+    "end": "18:45",
+    "class_name": "マンツーマン サポート",
+    "category": "WELLNESS",
+    "instructor": null,
+    "studio": "ジム",
+    "reservation_required": true,
+    "genre": null,
+    "note": null,
+    "instructor_id": null
+  },
+  {
+    "gym_id": "jexer",
+    "store_id": "fitness_6",
+    "store": "ジェクサー・フィットネス＆スパ 大宮",
+    "region": "関東",
+    "prefecture": "埼玉県",
+    "day": "月",
     "start": "19:15",
     "end": "19:45",
     "class_name": "マンツーマン サポート",
@@ -537,7 +591,7 @@
     "reservation_required": true,
     "genre": null,
     "note": "初心者向け",
-    "instructor_id": "i11117"
+    "instructor_id": "i11148"
   },
   {
     "gym_id": "jexer",
@@ -555,7 +609,7 @@
     "reservation_required": true,
     "genre": null,
     "note": null,
-    "instructor_id": "i11117"
+    "instructor_id": "i11148"
   },
   {
     "gym_id": "jexer",
@@ -699,7 +753,7 @@
     "reservation_required": true,
     "genre": null,
     "note": null,
-    "instructor_id": "i11122"
+    "instructor_id": "i11153"
   },
   {
     "gym_id": "jexer",
@@ -753,7 +807,7 @@
     "reservation_required": true,
     "genre": null,
     "note": null,
-    "instructor_id": "i10995"
+    "instructor_id": "i11024"
   },
   {
     "gym_id": "jexer",
@@ -816,28 +870,10 @@
     "region": "関東",
     "prefecture": "埼玉県",
     "day": "月",
-    "start": "20:30",
-    "end": "21:00",
-    "class_name": "クロールブレス",
-    "category": "SWIMMING",
-    "instructor": null,
-    "studio": "スポーツプール",
-    "reservation_required": true,
-    "genre": null,
-    "note": null,
-    "instructor_id": null
-  },
-  {
-    "gym_id": "jexer",
-    "store_id": "fitness_6",
-    "store": "ジェクサー・フィットネス＆スパ 大宮",
-    "region": "関東",
-    "prefecture": "埼玉県",
-    "day": "月",
     "start": "14:10",
     "end": "14:40",
-    "class_name": "背泳ぎベーシック",
-    "category": "SWIMMING",
+    "class_name": "バタフライ ベーシック",
+    "category": "HULA",
     "instructor": null,
     "studio": "リラックスプール",
     "reservation_required": true,
@@ -861,7 +897,7 @@
     "reservation_required": true,
     "genre": null,
     "note": null,
-    "instructor_id": "i11123"
+    "instructor_id": "i11154"
   },
   {
     "gym_id": "jexer",
@@ -879,7 +915,7 @@
     "reservation_required": true,
     "genre": null,
     "note": null,
-    "instructor_id": "i11124"
+    "instructor_id": "i11155"
   },
   {
     "gym_id": "jexer",
@@ -897,7 +933,7 @@
     "reservation_required": true,
     "genre": null,
     "note": "備品制限あり",
-    "instructor_id": "i11118"
+    "instructor_id": "i11149"
   },
   {
     "gym_id": "jexer",
@@ -915,7 +951,7 @@
     "reservation_required": true,
     "genre": null,
     "note": "備品制限あり",
-    "instructor_id": "i11118"
+    "instructor_id": "i11149"
   },
   {
     "gym_id": "jexer",
@@ -933,7 +969,7 @@
     "reservation_required": true,
     "genre": null,
     "note": null,
-    "instructor_id": "i10894"
+    "instructor_id": "i10918"
   },
   {
     "gym_id": "jexer",
@@ -951,7 +987,7 @@
     "reservation_required": true,
     "genre": null,
     "note": "備品制限あり",
-    "instructor_id": "i7606"
+    "instructor_id": "i7641"
   },
   {
     "gym_id": "jexer",
@@ -969,7 +1005,7 @@
     "reservation_required": true,
     "genre": null,
     "note": null,
-    "instructor_id": "i11125"
+    "instructor_id": "i11156"
   },
   {
     "gym_id": "jexer",
@@ -987,7 +1023,7 @@
     "reservation_required": true,
     "genre": null,
     "note": null,
-    "instructor_id": "i11125"
+    "instructor_id": "i11156"
   },
   {
     "gym_id": "jexer",
@@ -1005,7 +1041,7 @@
     "reservation_required": true,
     "genre": null,
     "note": null,
-    "instructor_id": "i11126"
+    "instructor_id": "i11157"
   },
   {
     "gym_id": "jexer",
@@ -1023,7 +1059,7 @@
     "reservation_required": true,
     "genre": null,
     "note": "初心者向け・備品制限あり",
-    "instructor_id": "i10929"
+    "instructor_id": "i10955"
   },
   {
     "gym_id": "jexer",
@@ -1041,7 +1077,7 @@
     "reservation_required": true,
     "genre": null,
     "note": "初心者向け・備品制限あり",
-    "instructor_id": "i11127"
+    "instructor_id": "i11158"
   },
   {
     "gym_id": "jexer",
@@ -1059,7 +1095,7 @@
     "reservation_required": true,
     "genre": null,
     "note": "備品制限あり",
-    "instructor_id": "i11127"
+    "instructor_id": "i11158"
   },
   {
     "gym_id": "jexer",
@@ -1077,7 +1113,7 @@
     "reservation_required": true,
     "genre": null,
     "note": "初心者向け・備品制限あり",
-    "instructor_id": "i11128"
+    "instructor_id": "i11159"
   },
   {
     "gym_id": "jexer",
@@ -1095,7 +1131,7 @@
     "reservation_required": true,
     "genre": null,
     "note": "初心者向け・備品制限あり",
-    "instructor_id": "i754"
+    "instructor_id": "i767"
   },
   {
     "gym_id": "jexer",
@@ -1113,7 +1149,7 @@
     "reservation_required": true,
     "genre": null,
     "note": "初心者向け・備品制限あり",
-    "instructor_id": "i11129"
+    "instructor_id": "i11160"
   },
   {
     "gym_id": "jexer",
@@ -1131,7 +1167,7 @@
     "reservation_required": true,
     "genre": null,
     "note": "初心者向け・備品制限あり",
-    "instructor_id": "i11130"
+    "instructor_id": "i11161"
   },
   {
     "gym_id": "jexer",
@@ -1149,7 +1185,7 @@
     "reservation_required": true,
     "genre": null,
     "note": "初心者向け・備品制限あり",
-    "instructor_id": "i2586"
+    "instructor_id": "i2534"
   },
   {
     "gym_id": "jexer",
@@ -1158,8 +1194,8 @@
     "region": "関東",
     "prefecture": "埼玉県",
     "day": "火",
-    "start": "20:25",
-    "end": "21:10",
+    "start": "20:30",
+    "end": "21:15",
     "class_name": "スリムフローヨガ",
     "category": "YOGA",
     "instructor": "松成広子",
@@ -1167,7 +1203,7 @@
     "reservation_required": true,
     "genre": null,
     "note": "初心者向け・備品制限あり",
-    "instructor_id": "i10868"
+    "instructor_id": "i10891"
   },
   {
     "gym_id": "jexer",
@@ -1221,7 +1257,43 @@
     "reservation_required": true,
     "genre": null,
     "note": "備品制限あり",
-    "instructor_id": "i10894"
+    "instructor_id": "i10918"
+  },
+  {
+    "gym_id": "jexer",
+    "store_id": "fitness_6",
+    "store": "ジェクサー・フィットネス＆スパ 大宮",
+    "region": "関東",
+    "prefecture": "埼玉県",
+    "day": "火",
+    "start": "13:30",
+    "end": "14:20",
+    "class_name": "マシンピラティス スクール",
+    "category": "PILATES",
+    "instructor": "田中あすか",
+    "studio": "スタジオC",
+    "reservation_required": false,
+    "genre": null,
+    "note": null,
+    "instructor_id": "i11162"
+  },
+  {
+    "gym_id": "jexer",
+    "store_id": "fitness_6",
+    "store": "ジェクサー・フィットネス＆スパ 大宮",
+    "region": "関東",
+    "prefecture": "埼玉県",
+    "day": "火",
+    "start": "14:45",
+    "end": "15:45",
+    "class_name": "レンタル",
+    "category": "OTHER",
+    "instructor": null,
+    "studio": "スタジオC",
+    "reservation_required": false,
+    "genre": null,
+    "note": null,
+    "instructor_id": null
   },
   {
     "gym_id": "jexer",
@@ -1266,8 +1338,8 @@
     "region": "関東",
     "prefecture": "埼玉県",
     "day": "火",
-    "start": "20:15",
-    "end": "21:00",
+    "start": "19:45",
+    "end": "20:30",
     "class_name": "バレエ",
     "category": "BALLET",
     "instructor": "門野莉奈",
@@ -1275,7 +1347,25 @@
     "reservation_required": true,
     "genre": null,
     "note": "備品制限あり",
-    "instructor_id": "i11120"
+    "instructor_id": "i11151"
+  },
+  {
+    "gym_id": "jexer",
+    "store_id": "fitness_6",
+    "store": "ジェクサー・フィットネス＆スパ 大宮",
+    "region": "関東",
+    "prefecture": "埼玉県",
+    "day": "火",
+    "start": "20:45",
+    "end": "21:35",
+    "class_name": "マシンピラティス スクール",
+    "category": "PILATES",
+    "instructor": "門野莉奈",
+    "studio": "スタジオC",
+    "reservation_required": false,
+    "genre": null,
+    "note": null,
+    "instructor_id": "i11151"
   },
   {
     "gym_id": "jexer",
@@ -1581,7 +1671,7 @@
     "reservation_required": true,
     "genre": null,
     "note": "初心者向け",
-    "instructor_id": "i2490"
+    "instructor_id": "i2455"
   },
   {
     "gym_id": "jexer",
@@ -1599,7 +1689,7 @@
     "reservation_required": true,
     "genre": null,
     "note": null,
-    "instructor_id": "i2490"
+    "instructor_id": "i2455"
   },
   {
     "gym_id": "jexer",
@@ -1610,7 +1700,7 @@
     "day": "火",
     "start": "12:50",
     "end": "13:20",
-    "class_name": "平泳ぎインター",
+    "class_name": "クロールインター",
     "category": "SWIMMING",
     "instructor": null,
     "studio": "スポーツプール",
@@ -1707,7 +1797,7 @@
     "reservation_required": true,
     "genre": null,
     "note": null,
-    "instructor_id": "i11024"
+    "instructor_id": "i11053"
   },
   {
     "gym_id": "jexer",
@@ -1743,7 +1833,7 @@
     "reservation_required": true,
     "genre": null,
     "note": "備品制限あり",
-    "instructor_id": "i11123"
+    "instructor_id": "i11154"
   },
   {
     "gym_id": "jexer",
@@ -1761,7 +1851,7 @@
     "reservation_required": true,
     "genre": null,
     "note": "備品制限あり",
-    "instructor_id": "i11120"
+    "instructor_id": "i11151"
   },
   {
     "gym_id": "jexer",
@@ -1779,7 +1869,7 @@
     "reservation_required": true,
     "genre": null,
     "note": null,
-    "instructor_id": "i11131"
+    "instructor_id": "i11163"
   },
   {
     "gym_id": "jexer",
@@ -1797,7 +1887,7 @@
     "reservation_required": true,
     "genre": null,
     "note": "備品制限あり",
-    "instructor_id": "i10800"
+    "instructor_id": "i10819"
   },
   {
     "gym_id": "jexer",
@@ -1815,7 +1905,7 @@
     "reservation_required": true,
     "genre": null,
     "note": null,
-    "instructor_id": "i10828"
+    "instructor_id": "i10850"
   },
   {
     "gym_id": "jexer",
@@ -1833,7 +1923,7 @@
     "reservation_required": true,
     "genre": null,
     "note": null,
-    "instructor_id": "i7632"
+    "instructor_id": "i7667"
   },
   {
     "gym_id": "jexer",
@@ -1851,7 +1941,7 @@
     "reservation_required": true,
     "genre": null,
     "note": "備品制限あり",
-    "instructor_id": "i7632"
+    "instructor_id": "i7667"
   },
   {
     "gym_id": "jexer",
@@ -1869,7 +1959,7 @@
     "reservation_required": true,
     "genre": null,
     "note": null,
-    "instructor_id": "i11056"
+    "instructor_id": "i11084"
   },
   {
     "gym_id": "jexer",
@@ -1887,7 +1977,7 @@
     "reservation_required": true,
     "genre": null,
     "note": null,
-    "instructor_id": "i2586"
+    "instructor_id": "i2534"
   },
   {
     "gym_id": "jexer",
@@ -1900,12 +1990,12 @@
     "end": "21:00",
     "class_name": "BODYCOMBAT",
     "category": "MARTIAL ARTS",
-    "instructor": "青柳紀映",
+    "instructor": "長谷川未空",
     "studio": "スタジオA",
     "reservation_required": true,
     "genre": null,
     "note": null,
-    "instructor_id": "i10816"
+    "instructor_id": "i11164"
   },
   {
     "gym_id": "jexer",
@@ -1923,7 +2013,7 @@
     "reservation_required": true,
     "genre": null,
     "note": null,
-    "instructor_id": "i11132"
+    "instructor_id": "i11165"
   },
   {
     "gym_id": "jexer",
@@ -1941,7 +2031,7 @@
     "reservation_required": true,
     "genre": null,
     "note": "ホット・備品制限あり",
-    "instructor_id": "i10929"
+    "instructor_id": "i10955"
   },
   {
     "gym_id": "jexer",
@@ -1959,7 +2049,7 @@
     "reservation_required": true,
     "genre": null,
     "note": "ホット・備品制限あり",
-    "instructor_id": "i11120"
+    "instructor_id": "i11151"
   },
   {
     "gym_id": "jexer",
@@ -1977,7 +2067,7 @@
     "reservation_required": true,
     "genre": null,
     "note": "初心者向け・備品制限あり",
-    "instructor_id": "i11133"
+    "instructor_id": "i11146"
   },
   {
     "gym_id": "jexer",
@@ -1995,7 +2085,7 @@
     "reservation_required": true,
     "genre": null,
     "note": "初心者向け・備品制限あり",
-    "instructor_id": "i10967"
+    "instructor_id": "i10995"
   },
   {
     "gym_id": "jexer",
@@ -2013,7 +2103,7 @@
     "reservation_required": true,
     "genre": null,
     "note": "初心者向け・備品制限あり",
-    "instructor_id": "i10967"
+    "instructor_id": "i10995"
   },
   {
     "gym_id": "jexer",
@@ -2031,7 +2121,7 @@
     "reservation_required": true,
     "genre": null,
     "note": "備品制限あり",
-    "instructor_id": "i2583"
+    "instructor_id": "i2541"
   },
   {
     "gym_id": "jexer",
@@ -2049,7 +2139,7 @@
     "reservation_required": true,
     "genre": null,
     "note": "備品制限あり",
-    "instructor_id": "i11119"
+    "instructor_id": "i11164"
   },
   {
     "gym_id": "jexer",
@@ -2067,7 +2157,25 @@
     "reservation_required": true,
     "genre": null,
     "note": null,
-    "instructor_id": "i2571"
+    "instructor_id": "i2525"
+  },
+  {
+    "gym_id": "jexer",
+    "store_id": "fitness_6",
+    "store": "ジェクサー・フィットネス＆スパ 大宮",
+    "region": "関東",
+    "prefecture": "埼玉県",
+    "day": "水",
+    "start": "21:10",
+    "end": "22:10",
+    "class_name": "ジャズダンス AJDF短期教室",
+    "category": "JAZZ DANCE",
+    "instructor": null,
+    "studio": "スタジオB",
+    "reservation_required": false,
+    "genre": null,
+    "note": null,
+    "instructor_id": null
   },
   {
     "gym_id": "jexer",
@@ -2104,6 +2212,24 @@
     "genre": null,
     "note": "初心者向け・備品制限あり",
     "instructor_id": null
+  },
+  {
+    "gym_id": "jexer",
+    "store_id": "fitness_6",
+    "store": "ジェクサー・フィットネス＆スパ 大宮",
+    "region": "関東",
+    "prefecture": "埼玉県",
+    "day": "水",
+    "start": "11:50",
+    "end": "12:40",
+    "class_name": "マシンピラティス スクール",
+    "category": "PILATES",
+    "instructor": "高柳綾",
+    "studio": "スタジオC",
+    "reservation_required": false,
+    "genre": null,
+    "note": null,
+    "instructor_id": "i11159"
   },
   {
     "gym_id": "jexer",
@@ -2173,6 +2299,24 @@
     "instructor": null,
     "studio": "スタジオC",
     "reservation_required": false,
+    "genre": null,
+    "note": null,
+    "instructor_id": null
+  },
+  {
+    "gym_id": "jexer",
+    "store_id": "fitness_6",
+    "store": "ジェクサー・フィットネス＆スパ 大宮",
+    "region": "関東",
+    "prefecture": "埼玉県",
+    "day": "水",
+    "start": "10:15",
+    "end": "10:45",
+    "class_name": "マンツーマン サポート",
+    "category": "WELLNESS",
+    "instructor": null,
+    "studio": "ジム",
+    "reservation_required": true,
     "genre": null,
     "note": null,
     "instructor_id": null
@@ -2256,6 +2400,24 @@
     "region": "関東",
     "prefecture": "埼玉県",
     "day": "水",
+    "start": "18:15",
+    "end": "18:45",
+    "class_name": "マンツーマン サポート",
+    "category": "WELLNESS",
+    "instructor": null,
+    "studio": "ジム",
+    "reservation_required": true,
+    "genre": null,
+    "note": null,
+    "instructor_id": null
+  },
+  {
+    "gym_id": "jexer",
+    "store_id": "fitness_6",
+    "store": "ジェクサー・フィットネス＆スパ 大宮",
+    "region": "関東",
+    "prefecture": "埼玉県",
+    "day": "水",
     "start": "19:15",
     "end": "19:45",
     "class_name": "マンツーマン サポート",
@@ -2301,7 +2463,7 @@
     "reservation_required": true,
     "genre": null,
     "note": null,
-    "instructor_id": "i10800"
+    "instructor_id": "i10819"
   },
   {
     "gym_id": "jexer",
@@ -2319,7 +2481,7 @@
     "reservation_required": true,
     "genre": null,
     "note": null,
-    "instructor_id": "i10800"
+    "instructor_id": "i10819"
   },
   {
     "gym_id": "jexer",
@@ -2337,7 +2499,7 @@
     "reservation_required": true,
     "genre": null,
     "note": "初心者向け・備品制限あり",
-    "instructor_id": "i10929"
+    "instructor_id": "i10955"
   },
   {
     "gym_id": "jexer",
@@ -2436,24 +2598,6 @@
     "region": "関東",
     "prefecture": "埼玉県",
     "day": "水",
-    "start": "16:20",
-    "end": "17:20",
-    "class_name": "チアダンス スクール ベーシック",
-    "category": "JAZZ DANCE",
-    "instructor": null,
-    "studio": "アリーナ②",
-    "reservation_required": false,
-    "genre": null,
-    "note": null,
-    "instructor_id": null
-  },
-  {
-    "gym_id": "jexer",
-    "store_id": "fitness_6",
-    "store": "ジェクサー・フィットネス＆スパ 大宮",
-    "region": "関東",
-    "prefecture": "埼玉県",
-    "day": "水",
     "start": "10:00",
     "end": "10:45",
     "class_name": "アクア",
@@ -2463,7 +2607,7 @@
     "reservation_required": true,
     "genre": null,
     "note": null,
-    "instructor_id": "i11052"
+    "instructor_id": "i11080"
   },
   {
     "gym_id": "jexer",
@@ -2494,12 +2638,12 @@
     "end": "13:20",
     "class_name": "アクア",
     "category": "AQUA",
-    "instructor": "黒鳥奈々美",
+    "instructor": "田中あすか",
     "studio": "スポーツプール",
     "reservation_required": true,
     "genre": null,
     "note": null,
-    "instructor_id": "i11134"
+    "instructor_id": "i11162"
   },
   {
     "gym_id": "jexer",
@@ -2517,7 +2661,7 @@
     "reservation_required": true,
     "genre": null,
     "note": null,
-    "instructor_id": "i11122"
+    "instructor_id": "i11153"
   },
   {
     "gym_id": "jexer",
@@ -2598,34 +2742,16 @@
     "region": "関東",
     "prefecture": "埼玉県",
     "day": "水",
-    "start": "20:30",
-    "end": "21:15",
-    "class_name": "スピード&ディスタンス",
-    "category": "OTHER",
-    "instructor": null,
-    "studio": "スポーツプール",
-    "reservation_required": true,
-    "genre": null,
-    "note": null,
-    "instructor_id": null
-  },
-  {
-    "gym_id": "jexer",
-    "store_id": "fitness_6",
-    "store": "ジェクサー・フィットネス＆スパ 大宮",
-    "region": "関東",
-    "prefecture": "埼玉県",
-    "day": "水",
     "start": "10:15",
     "end": "10:45",
-    "class_name": "平泳ぎベーシック",
+    "class_name": "クロールベーシック",
     "category": "SWIMMING",
     "instructor": "山崎一成",
     "studio": "リラックスプール",
     "reservation_required": true,
     "genre": null,
     "note": null,
-    "instructor_id": "i11135"
+    "instructor_id": "i11166"
   },
   {
     "gym_id": "jexer",
@@ -2643,7 +2769,7 @@
     "reservation_required": true,
     "genre": null,
     "note": null,
-    "instructor_id": "i11123"
+    "instructor_id": "i11154"
   },
   {
     "gym_id": "jexer",
@@ -2661,7 +2787,7 @@
     "reservation_required": true,
     "genre": null,
     "note": null,
-    "instructor_id": "i775"
+    "instructor_id": "i757"
   },
   {
     "gym_id": "jexer",
@@ -2679,7 +2805,7 @@
     "reservation_required": true,
     "genre": null,
     "note": null,
-    "instructor_id": "i11132"
+    "instructor_id": "i11165"
   },
   {
     "gym_id": "jexer",
@@ -2690,14 +2816,14 @@
     "day": "木",
     "start": "12:05",
     "end": "12:50",
-    "class_name": "UBOUND",
-    "category": "CYCLING",
-    "instructor": "関根隆介",
+    "class_name": "Lesmills DANCE",
+    "category": "JAZZ DANCE",
+    "instructor": "長谷川佑可子",
     "studio": "スタジオA",
     "reservation_required": true,
     "genre": null,
     "note": "備品制限あり",
-    "instructor_id": "i11136"
+    "instructor_id": "i11167"
   },
   {
     "gym_id": "jexer",
@@ -2714,8 +2840,8 @@
     "studio": "スタジオA",
     "reservation_required": true,
     "genre": null,
-    "note": "備品制限あり / 女性限定",
-    "instructor_id": "i11120"
+    "note": "初心者向け・備品制限あり / 女性限定 / 予約不要",
+    "instructor_id": "i11151"
   },
   {
     "gym_id": "jexer",
@@ -2769,7 +2895,7 @@
     "reservation_required": true,
     "genre": null,
     "note": "備品制限あり",
-    "instructor_id": "i10908"
+    "instructor_id": "i10929"
   },
   {
     "gym_id": "jexer",
@@ -2787,7 +2913,7 @@
     "reservation_required": true,
     "genre": null,
     "note": "備品制限あり",
-    "instructor_id": "i10809"
+    "instructor_id": "i10828"
   },
   {
     "gym_id": "jexer",
@@ -2805,7 +2931,7 @@
     "reservation_required": true,
     "genre": null,
     "note": "備品制限あり",
-    "instructor_id": "i11119"
+    "instructor_id": "i11164"
   },
   {
     "gym_id": "jexer",
@@ -2818,12 +2944,12 @@
     "end": "21:55",
     "class_name": "BODYCOMBAT",
     "category": "MARTIAL ARTS",
-    "instructor": "白石周史",
+    "instructor": "手塚悠斗",
     "studio": "スタジオA",
     "reservation_required": true,
     "genre": null,
     "note": null,
-    "instructor_id": "i10809"
+    "instructor_id": "i11168"
   },
   {
     "gym_id": "jexer",
@@ -2841,7 +2967,7 @@
     "reservation_required": true,
     "genre": null,
     "note": "初心者向け・備品制限あり",
-    "instructor_id": "i10993"
+    "instructor_id": "i10938"
   },
   {
     "gym_id": "jexer",
@@ -2859,7 +2985,7 @@
     "reservation_required": true,
     "genre": null,
     "note": "初心者向け・備品制限あり",
-    "instructor_id": "i11137"
+    "instructor_id": "i11169"
   },
   {
     "gym_id": "jexer",
@@ -2877,7 +3003,7 @@
     "reservation_required": true,
     "genre": null,
     "note": "備品制限あり",
-    "instructor_id": "i11052"
+    "instructor_id": "i11080"
   },
   {
     "gym_id": "jexer",
@@ -2895,7 +3021,7 @@
     "reservation_required": true,
     "genre": null,
     "note": "初心者向け・備品制限あり",
-    "instructor_id": "i11129"
+    "instructor_id": "i11160"
   },
   {
     "gym_id": "jexer",
@@ -2913,7 +3039,7 @@
     "reservation_required": true,
     "genre": null,
     "note": "ホット・備品制限あり",
-    "instructor_id": "i10985"
+    "instructor_id": "i11015"
   },
   {
     "gym_id": "jexer",
@@ -2931,7 +3057,7 @@
     "reservation_required": true,
     "genre": null,
     "note": "ホット・備品制限あり",
-    "instructor_id": "i10985"
+    "instructor_id": "i11015"
   },
   {
     "gym_id": "jexer",
@@ -2949,7 +3075,7 @@
     "reservation_required": true,
     "genre": null,
     "note": "ホット・備品制限あり",
-    "instructor_id": "i10871"
+    "instructor_id": "i10895"
   },
   {
     "gym_id": "jexer",
@@ -2967,7 +3093,25 @@
     "reservation_required": true,
     "genre": null,
     "note": "ホット・備品制限あり",
-    "instructor_id": "i11112"
+    "instructor_id": "i11142"
+  },
+  {
+    "gym_id": "jexer",
+    "store_id": "fitness_6",
+    "store": "ジェクサー・フィットネス＆スパ 大宮",
+    "region": "関東",
+    "prefecture": "埼玉県",
+    "day": "木",
+    "start": "09:40",
+    "end": "09:55",
+    "class_name": "ストレッチ",
+    "category": "STRETCH & RELAX",
+    "instructor": null,
+    "studio": "スタジオC",
+    "reservation_required": true,
+    "genre": null,
+    "note": "初心者向け・備品制限あり",
+    "instructor_id": null
   },
   {
     "gym_id": "jexer",
@@ -3003,7 +3147,61 @@
     "reservation_required": true,
     "genre": null,
     "note": "備品制限あり",
-    "instructor_id": "i11120"
+    "instructor_id": "i11151"
+  },
+  {
+    "gym_id": "jexer",
+    "store_id": "fitness_6",
+    "store": "ジェクサー・フィットネス＆スパ 大宮",
+    "region": "関東",
+    "prefecture": "埼玉県",
+    "day": "木",
+    "start": "13:45",
+    "end": "14:30",
+    "class_name": "フラダンス AJDF 短期教室",
+    "category": "HULA",
+    "instructor": null,
+    "studio": "スタジオC",
+    "reservation_required": false,
+    "genre": null,
+    "note": null,
+    "instructor_id": null
+  },
+  {
+    "gym_id": "jexer",
+    "store_id": "fitness_6",
+    "store": "ジェクサー・フィットネス＆スパ 大宮",
+    "region": "関東",
+    "prefecture": "埼玉県",
+    "day": "木",
+    "start": "14:45",
+    "end": "15:45",
+    "class_name": "レンタル",
+    "category": "OTHER",
+    "instructor": null,
+    "studio": "スタジオC",
+    "reservation_required": false,
+    "genre": null,
+    "note": null,
+    "instructor_id": null
+  },
+  {
+    "gym_id": "jexer",
+    "store_id": "fitness_6",
+    "store": "ジェクサー・フィットネス＆スパ 大宮",
+    "region": "関東",
+    "prefecture": "埼玉県",
+    "day": "木",
+    "start": "19:15",
+    "end": "20:15",
+    "class_name": "レンタル",
+    "category": "OTHER",
+    "instructor": null,
+    "studio": "スタジオC",
+    "reservation_required": false,
+    "genre": null,
+    "note": null,
+    "instructor_id": null
   },
   {
     "gym_id": "jexer",
@@ -3014,8 +3212,8 @@
     "day": "木",
     "start": "20:30",
     "end": "21:30",
-    "class_name": "レンタル",
-    "category": "OTHER",
+    "class_name": "HIPHOPダンス AJDF 短期教室",
+    "category": "HIP HOP",
     "instructor": null,
     "studio": "スタジオC",
     "reservation_required": false,
@@ -3120,6 +3318,24 @@
     "region": "関東",
     "prefecture": "埼玉県",
     "day": "木",
+    "start": "20:15",
+    "end": "20:45",
+    "class_name": "マンツーマン サポート",
+    "category": "WELLNESS",
+    "instructor": null,
+    "studio": "ジム",
+    "reservation_required": true,
+    "genre": null,
+    "note": null,
+    "instructor_id": null
+  },
+  {
+    "gym_id": "jexer",
+    "store_id": "fitness_6",
+    "store": "ジェクサー・フィットネス＆スパ 大宮",
+    "region": "関東",
+    "prefecture": "埼玉県",
+    "day": "木",
     "start": "09:30",
     "end": "10:40",
     "class_name": "フリーバドミントン",
@@ -3165,7 +3381,7 @@
     "reservation_required": true,
     "genre": null,
     "note": null,
-    "instructor_id": "i11138"
+    "instructor_id": "i11170"
   },
   {
     "gym_id": "jexer",
@@ -3183,7 +3399,7 @@
     "reservation_required": true,
     "genre": null,
     "note": "初心者向け・備品制限あり",
-    "instructor_id": "i10995"
+    "instructor_id": "i11024"
   },
   {
     "gym_id": "jexer",
@@ -3246,6 +3462,24 @@
     "region": "関東",
     "prefecture": "埼玉県",
     "day": "木",
+    "start": "17:30",
+    "end": "18:30",
+    "class_name": "チアダンス スクール 中学生",
+    "category": "JAZZ DANCE",
+    "instructor": null,
+    "studio": "アリーナ②",
+    "reservation_required": false,
+    "genre": null,
+    "note": null,
+    "instructor_id": null
+  },
+  {
+    "gym_id": "jexer",
+    "store_id": "fitness_6",
+    "store": "ジェクサー・フィットネス＆スパ 大宮",
+    "region": "関東",
+    "prefecture": "埼玉県",
+    "day": "木",
     "start": "10:00",
     "end": "10:45",
     "class_name": "アクア",
@@ -3255,7 +3489,7 @@
     "reservation_required": true,
     "genre": null,
     "note": null,
-    "instructor_id": "i699"
+    "instructor_id": "i694"
   },
   {
     "gym_id": "jexer",
@@ -3291,7 +3525,7 @@
     "reservation_required": true,
     "genre": null,
     "note": null,
-    "instructor_id": "i11052"
+    "instructor_id": "i11080"
   },
   {
     "gym_id": "jexer",
@@ -3310,6 +3544,24 @@
     "genre": null,
     "note": null,
     "instructor_id": null
+  },
+  {
+    "gym_id": "jexer",
+    "store_id": "fitness_6",
+    "store": "ジェクサー・フィットネス＆スパ 大宮",
+    "region": "関東",
+    "prefecture": "埼玉県",
+    "day": "木",
+    "start": "14:45",
+    "end": "15:15",
+    "class_name": "背泳ぎインター",
+    "category": "SWIMMING",
+    "instructor": "加藤梢真",
+    "studio": "スポーツプール",
+    "reservation_required": true,
+    "genre": null,
+    "note": null,
+    "instructor_id": "i11171"
   },
   {
     "gym_id": "jexer",
@@ -3381,7 +3633,25 @@
     "reservation_required": true,
     "genre": null,
     "note": null,
-    "instructor_id": "i11024"
+    "instructor_id": "i11053"
+  },
+  {
+    "gym_id": "jexer",
+    "store_id": "fitness_6",
+    "store": "ジェクサー・フィットネス＆スパ 大宮",
+    "region": "関東",
+    "prefecture": "埼玉県",
+    "day": "木",
+    "start": "20:30",
+    "end": "21:15",
+    "class_name": "スピード&ディスタンス",
+    "category": "OTHER",
+    "instructor": null,
+    "studio": "スポーツプール",
+    "reservation_required": true,
+    "genre": null,
+    "note": null,
+    "instructor_id": null
   },
   {
     "gym_id": "jexer",
@@ -3392,32 +3662,14 @@
     "day": "木",
     "start": "12:05",
     "end": "12:35",
-    "class_name": "バタフライベーシック",
-    "category": "HULA",
-    "instructor": "加藤梢真",
-    "studio": "リラックスプール",
-    "reservation_required": true,
-    "genre": null,
-    "note": null,
-    "instructor_id": "i11139"
-  },
-  {
-    "gym_id": "jexer",
-    "store_id": "fitness_6",
-    "store": "ジェクサー・フィットネス＆スパ 大宮",
-    "region": "関東",
-    "prefecture": "埼玉県",
-    "day": "木",
-    "start": "14:45",
-    "end": "15:15",
-    "class_name": "クロールベーシック",
+    "class_name": "背泳ぎベーシック",
     "category": "SWIMMING",
     "instructor": "加藤梢真",
     "studio": "リラックスプール",
     "reservation_required": true,
     "genre": null,
     "note": null,
-    "instructor_id": "i11139"
+    "instructor_id": "i11171"
   },
   {
     "gym_id": "jexer",
@@ -3435,7 +3687,7 @@
     "reservation_required": true,
     "genre": null,
     "note": null,
-    "instructor_id": "i10887"
+    "instructor_id": "i10911"
   },
   {
     "gym_id": "jexer",
@@ -3453,7 +3705,7 @@
     "reservation_required": true,
     "genre": null,
     "note": null,
-    "instructor_id": "i11140"
+    "instructor_id": "i11172"
   },
   {
     "gym_id": "jexer",
@@ -3464,14 +3716,14 @@
     "day": "土",
     "start": "12:10",
     "end": "12:55",
-    "class_name": "TONE",
-    "category": "OTHER",
-    "instructor": "草野麻由",
+    "class_name": "BODY JAM",
+    "category": "JAZZ DANCE",
+    "instructor": "Roku",
     "studio": "スタジオA",
     "reservation_required": true,
     "genre": null,
     "note": null,
-    "instructor_id": "i11141"
+    "instructor_id": "i11173"
   },
   {
     "gym_id": "jexer",
@@ -3489,7 +3741,7 @@
     "reservation_required": true,
     "genre": null,
     "note": null,
-    "instructor_id": "i11131"
+    "instructor_id": "i11163"
   },
   {
     "gym_id": "jexer",
@@ -3507,7 +3759,7 @@
     "reservation_required": true,
     "genre": null,
     "note": null,
-    "instructor_id": "i10800"
+    "instructor_id": "i10819"
   },
   {
     "gym_id": "jexer",
@@ -3525,7 +3777,7 @@
     "reservation_required": true,
     "genre": null,
     "note": null,
-    "instructor_id": "i10800"
+    "instructor_id": "i10819"
   },
   {
     "gym_id": "jexer",
@@ -3538,12 +3790,12 @@
     "end": "17:10",
     "class_name": "BODYATTACK",
     "category": "MARTIAL ARTS",
-    "instructor": "阿部隼翔",
+    "instructor": "関根隆介",
     "studio": "スタジオA",
     "reservation_required": true,
     "genre": null,
     "note": "備品制限あり",
-    "instructor_id": "i11142"
+    "instructor_id": "i11174"
   },
   {
     "gym_id": "jexer",
@@ -3561,7 +3813,7 @@
     "reservation_required": true,
     "genre": null,
     "note": null,
-    "instructor_id": "i11132"
+    "instructor_id": "i11165"
   },
   {
     "gym_id": "jexer",
@@ -3574,12 +3826,12 @@
     "end": "10:40",
     "class_name": "ホットヨガ 骨盤調整",
     "category": "HOT YOGA",
-    "instructor": "Marina",
+    "instructor": "前迫真希",
     "studio": "スタジオB",
     "reservation_required": true,
     "genre": null,
     "note": "ホット・備品制限あり",
-    "instructor_id": "i11045"
+    "instructor_id": "i11175"
   },
   {
     "gym_id": "jexer",
@@ -3590,14 +3842,14 @@
     "day": "土",
     "start": "11:15",
     "end": "12:00",
-    "class_name": "ホットヨガ リフレッシュ",
+    "class_name": "ホットヨガ リンパフロー",
     "category": "HOT YOGA",
-    "instructor": "松成広子",
+    "instructor": "前迫真希",
     "studio": "スタジオB",
     "reservation_required": true,
     "genre": null,
     "note": "ホット・備品制限あり",
-    "instructor_id": "i10868"
+    "instructor_id": "i11175"
   },
   {
     "gym_id": "jexer",
@@ -3615,7 +3867,7 @@
     "reservation_required": true,
     "genre": null,
     "note": "備品制限あり",
-    "instructor_id": "i10868"
+    "instructor_id": "i10891"
   },
   {
     "gym_id": "jexer",
@@ -3633,7 +3885,7 @@
     "reservation_required": true,
     "genre": null,
     "note": "備品制限あり",
-    "instructor_id": "i11048"
+    "instructor_id": "i11075"
   },
   {
     "gym_id": "jexer",
@@ -3651,7 +3903,7 @@
     "reservation_required": true,
     "genre": null,
     "note": "備品制限あり",
-    "instructor_id": "i11120"
+    "instructor_id": "i11151"
   },
   {
     "gym_id": "jexer",
@@ -3669,7 +3921,7 @@
     "reservation_required": true,
     "genre": null,
     "note": "初心者向け・備品制限あり",
-    "instructor_id": "i11120"
+    "instructor_id": "i11151"
   },
   {
     "gym_id": "jexer",
@@ -3687,7 +3939,25 @@
     "reservation_required": true,
     "genre": null,
     "note": null,
-    "instructor_id": "i11143"
+    "instructor_id": "i11176"
+  },
+  {
+    "gym_id": "jexer",
+    "store_id": "fitness_6",
+    "store": "ジェクサー・フィットネス＆スパ 大宮",
+    "region": "関東",
+    "prefecture": "埼玉県",
+    "day": "土",
+    "start": "09:15",
+    "end": "10:30",
+    "class_name": "バレエ AJDF短期教室",
+    "category": "BALLET",
+    "instructor": null,
+    "studio": "スタジオC",
+    "reservation_required": false,
+    "genre": null,
+    "note": null,
+    "instructor_id": null
   },
   {
     "gym_id": "jexer",
@@ -3705,7 +3975,7 @@
     "reservation_required": true,
     "genre": null,
     "note": "備品制限あり",
-    "instructor_id": "i11144"
+    "instructor_id": "i11177"
   },
   {
     "gym_id": "jexer",
@@ -3723,7 +3993,7 @@
     "reservation_required": true,
     "genre": null,
     "note": "初心者向け・備品制限あり",
-    "instructor_id": "i11133"
+    "instructor_id": "i11146"
   },
   {
     "gym_id": "jexer",
@@ -3957,7 +4227,7 @@
     "reservation_required": true,
     "genre": null,
     "note": "初心者向け・備品制限あり",
-    "instructor_id": "i11145"
+    "instructor_id": "i11178"
   },
   {
     "gym_id": "jexer",
@@ -3975,7 +4245,7 @@
     "reservation_required": true,
     "genre": null,
     "note": null,
-    "instructor_id": "i11131"
+    "instructor_id": "i11163"
   },
   {
     "gym_id": "jexer",
@@ -4026,24 +4296,6 @@
     "category": "JAZZ DANCE",
     "instructor": null,
     "studio": "アリーナ①",
-    "reservation_required": false,
-    "genre": null,
-    "note": null,
-    "instructor_id": null
-  },
-  {
-    "gym_id": "jexer",
-    "store_id": "fitness_6",
-    "store": "ジェクサー・フィットネス＆スパ 大宮",
-    "region": "関東",
-    "prefecture": "埼玉県",
-    "day": "土",
-    "start": "15:15",
-    "end": "16:15",
-    "class_name": "チアダンス スクール ベーシック",
-    "category": "JAZZ DANCE",
-    "instructor": null,
-    "studio": "アリーナ②",
     "reservation_required": false,
     "genre": null,
     "note": null,
@@ -4119,7 +4371,7 @@
     "reservation_required": true,
     "genre": null,
     "note": null,
-    "instructor_id": "i11024"
+    "instructor_id": "i11053"
   },
   {
     "gym_id": "jexer",
@@ -4209,7 +4461,7 @@
     "reservation_required": true,
     "genre": null,
     "note": "備品制限あり",
-    "instructor_id": "i11146"
+    "instructor_id": "i11179"
   },
   {
     "gym_id": "jexer",
@@ -4227,7 +4479,7 @@
     "reservation_required": true,
     "genre": null,
     "note": null,
-    "instructor_id": "i10800"
+    "instructor_id": "i10819"
   },
   {
     "gym_id": "jexer",
@@ -4245,7 +4497,7 @@
     "reservation_required": true,
     "genre": null,
     "note": "備品制限あり",
-    "instructor_id": "i10800"
+    "instructor_id": "i10819"
   },
   {
     "gym_id": "jexer",
@@ -4263,7 +4515,7 @@
     "reservation_required": true,
     "genre": null,
     "note": "備品制限あり",
-    "instructor_id": "i11147"
+    "instructor_id": "i11180"
   },
   {
     "gym_id": "jexer",
@@ -4281,7 +4533,7 @@
     "reservation_required": true,
     "genre": null,
     "note": null,
-    "instructor_id": "i11147"
+    "instructor_id": "i11180"
   },
   {
     "gym_id": "jexer",
@@ -4299,7 +4551,7 @@
     "reservation_required": true,
     "genre": null,
     "note": null,
-    "instructor_id": "i11012"
+    "instructor_id": "i11042"
   },
   {
     "gym_id": "jexer",
@@ -4317,7 +4569,7 @@
     "reservation_required": true,
     "genre": null,
     "note": "備品制限あり",
-    "instructor_id": "i11131"
+    "instructor_id": "i11163"
   },
   {
     "gym_id": "jexer",
@@ -4335,7 +4587,7 @@
     "reservation_required": true,
     "genre": null,
     "note": null,
-    "instructor_id": "i10809"
+    "instructor_id": "i10828"
   },
   {
     "gym_id": "jexer",
@@ -4353,7 +4605,7 @@
     "reservation_required": true,
     "genre": null,
     "note": "初心者向け・備品制限あり",
-    "instructor_id": "i10929"
+    "instructor_id": "i10955"
   },
   {
     "gym_id": "jexer",
@@ -4371,7 +4623,7 @@
     "reservation_required": true,
     "genre": null,
     "note": "初心者向け・備品制限あり",
-    "instructor_id": "i10929"
+    "instructor_id": "i10955"
   },
   {
     "gym_id": "jexer",
@@ -4389,7 +4641,7 @@
     "reservation_required": true,
     "genre": null,
     "note": "初心者向け・備品制限あり",
-    "instructor_id": "i11148"
+    "instructor_id": "i11181"
   },
   {
     "gym_id": "jexer",
@@ -4400,14 +4652,14 @@
     "day": "日",
     "start": "13:00",
     "end": "13:30",
-    "class_name": "WOW!HIP",
+    "class_name": "ウォームクラス WOW!HIP",
     "category": "OTHER",
-    "instructor": "田畑亜咲里",
+    "instructor": "下彩純",
     "studio": "スタジオB",
     "reservation_required": true,
     "genre": null,
-    "note": "初心者向け・備品制限あり / ウォームクラス",
-    "instructor_id": "i11149"
+    "note": "初心者向け・備品制限あり / 予約不要",
+    "instructor_id": "i11182"
   },
   {
     "gym_id": "jexer",
@@ -4425,7 +4677,7 @@
     "reservation_required": true,
     "genre": null,
     "note": "ホット・備品制限あり",
-    "instructor_id": "i11149"
+    "instructor_id": "i11183"
   },
   {
     "gym_id": "jexer",
@@ -4438,12 +4690,12 @@
     "end": "15:35",
     "class_name": "ホットヨガ リフレッシュ",
     "category": "HOT YOGA",
-    "instructor": "綱島美智子",
+    "instructor": "岡村朋美",
     "studio": "スタジオB",
     "reservation_required": true,
     "genre": null,
     "note": "ホット・備品制限あり",
-    "instructor_id": "i11006"
+    "instructor_id": "i11184"
   },
   {
     "gym_id": "jexer",
@@ -4454,14 +4706,14 @@
     "day": "日",
     "start": "15:55",
     "end": "16:40",
-    "class_name": "ホットZENSEE",
+    "class_name": "ホットヨガ 骨盤調整",
     "category": "HOT YOGA",
-    "instructor": "岡村明美",
+    "instructor": "綱島美智子",
     "studio": "スタジオB",
     "reservation_required": true,
     "genre": null,
     "note": "ホット・備品制限あり",
-    "instructor_id": "i11129"
+    "instructor_id": "i11036"
   },
   {
     "gym_id": "jexer",
@@ -4479,7 +4731,7 @@
     "reservation_required": true,
     "genre": null,
     "note": "ホット・備品制限あり",
-    "instructor_id": "i7606"
+    "instructor_id": "i7641"
   },
   {
     "gym_id": "jexer",
@@ -4524,6 +4776,78 @@
     "region": "関東",
     "prefecture": "埼玉県",
     "day": "日",
+    "start": "13:20",
+    "end": "14:10",
+    "class_name": "マシンピラティス スクール",
+    "category": "PILATES",
+    "instructor": "岡村明美",
+    "studio": "スタジオC",
+    "reservation_required": false,
+    "genre": null,
+    "note": null,
+    "instructor_id": "i11160"
+  },
+  {
+    "gym_id": "jexer",
+    "store_id": "fitness_6",
+    "store": "ジェクサー・フィットネス＆スパ 大宮",
+    "region": "関東",
+    "prefecture": "埼玉県",
+    "day": "日",
+    "start": "14:45",
+    "end": "15:45",
+    "class_name": "レンタル",
+    "category": "OTHER",
+    "instructor": null,
+    "studio": "スタジオC",
+    "reservation_required": false,
+    "genre": null,
+    "note": null,
+    "instructor_id": null
+  },
+  {
+    "gym_id": "jexer",
+    "store_id": "fitness_6",
+    "store": "ジェクサー・フィットネス＆スパ 大宮",
+    "region": "関東",
+    "prefecture": "埼玉県",
+    "day": "日",
+    "start": "16:15",
+    "end": "17:15",
+    "class_name": "レンタル",
+    "category": "OTHER",
+    "instructor": null,
+    "studio": "スタジオC",
+    "reservation_required": false,
+    "genre": null,
+    "note": null,
+    "instructor_id": null
+  },
+  {
+    "gym_id": "jexer",
+    "store_id": "fitness_6",
+    "store": "ジェクサー・フィットネス＆スパ 大宮",
+    "region": "関東",
+    "prefecture": "埼玉県",
+    "day": "日",
+    "start": "17:30",
+    "end": "18:30",
+    "class_name": "バレエ AJDF短期教室",
+    "category": "BALLET",
+    "instructor": null,
+    "studio": "スタジオC",
+    "reservation_required": false,
+    "genre": null,
+    "note": null,
+    "instructor_id": null
+  },
+  {
+    "gym_id": "jexer",
+    "store_id": "fitness_6",
+    "store": "ジェクサー・フィットネス＆スパ 大宮",
+    "region": "関東",
+    "prefecture": "埼玉県",
+    "day": "日",
     "start": "10:15",
     "end": "10:45",
     "class_name": "マンツーマン サポート",
@@ -4542,8 +4866,62 @@
     "region": "関東",
     "prefecture": "埼玉県",
     "day": "日",
+    "start": "11:15",
+    "end": "11:45",
+    "class_name": "マンツーマン サポート",
+    "category": "WELLNESS",
+    "instructor": null,
+    "studio": "ジム",
+    "reservation_required": true,
+    "genre": null,
+    "note": null,
+    "instructor_id": null
+  },
+  {
+    "gym_id": "jexer",
+    "store_id": "fitness_6",
+    "store": "ジェクサー・フィットネス＆スパ 大宮",
+    "region": "関東",
+    "prefecture": "埼玉県",
+    "day": "日",
+    "start": "12:15",
+    "end": "12:45",
+    "class_name": "マンツーマン サポート",
+    "category": "WELLNESS",
+    "instructor": null,
+    "studio": "ジム",
+    "reservation_required": true,
+    "genre": null,
+    "note": null,
+    "instructor_id": null
+  },
+  {
+    "gym_id": "jexer",
+    "store_id": "fitness_6",
+    "store": "ジェクサー・フィットネス＆スパ 大宮",
+    "region": "関東",
+    "prefecture": "埼玉県",
+    "day": "日",
     "start": "14:15",
     "end": "14:45",
+    "class_name": "マンツーマン サポート",
+    "category": "WELLNESS",
+    "instructor": null,
+    "studio": "ジム",
+    "reservation_required": true,
+    "genre": null,
+    "note": null,
+    "instructor_id": null
+  },
+  {
+    "gym_id": "jexer",
+    "store_id": "fitness_6",
+    "store": "ジェクサー・フィットネス＆スパ 大宮",
+    "region": "関東",
+    "prefecture": "埼玉県",
+    "day": "日",
+    "start": "15:15",
+    "end": "15:45",
     "class_name": "マンツーマン サポート",
     "category": "WELLNESS",
     "instructor": null,
@@ -4704,6 +5082,24 @@
     "region": "関東",
     "prefecture": "埼玉県",
     "day": "日",
+    "start": "18:30",
+    "end": "19:30",
+    "class_name": "レンタル",
+    "category": "OTHER",
+    "instructor": null,
+    "studio": "アリーナ①",
+    "reservation_required": false,
+    "genre": null,
+    "note": null,
+    "instructor_id": null
+  },
+  {
+    "gym_id": "jexer",
+    "store_id": "fitness_6",
+    "store": "ジェクサー・フィットネス＆スパ 大宮",
+    "region": "関東",
+    "prefecture": "埼玉県",
+    "day": "日",
     "start": "10:30",
     "end": "11:30",
     "class_name": "Jrスイミング スクール",
@@ -4749,7 +5145,7 @@
     "reservation_required": true,
     "genre": null,
     "note": null,
-    "instructor_id": "i11150"
+    "instructor_id": "i11185"
   },
   {
     "gym_id": "jexer",
@@ -4778,14 +5174,14 @@
     "day": "日",
     "start": "15:45",
     "end": "16:15",
-    "class_name": "クロールインター",
+    "class_name": "平泳ぎインター",
     "category": "SWIMMING",
     "instructor": "金井元気",
     "studio": "スポーツプール",
     "reservation_required": true,
     "genre": null,
     "note": null,
-    "instructor_id": "i11151"
+    "instructor_id": "i11186"
   },
   {
     "gym_id": "jexer",
@@ -4803,7 +5199,7 @@
     "reservation_required": true,
     "genre": null,
     "note": null,
-    "instructor_id": "i11151"
+    "instructor_id": "i11186"
   },
   {
     "gym_id": "jexer",
@@ -4821,6 +5217,6 @@
     "reservation_required": true,
     "genre": null,
     "note": "初心者向け",
-    "instructor_id": "i11150"
+    "instructor_id": "i11185"
   }
 ]

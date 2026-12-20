@@ -7,9 +7,9 @@
     "prefecture": "兵庫県",
     "day": "火",
     "start": "10:15",
-    "end": "10:45",
-    "class_name": "フラエクササイズ",
-    "category": "HULA",
+    "end": "10:35",
+    "class_name": "メディカルフィットネスシリーズ",
+    "category": "OTHER",
     "instructor": null,
     "studio": "WEST",
     "reservation_required": false,
@@ -25,9 +25,9 @@
     "prefecture": "兵庫県",
     "day": "水",
     "start": "10:20",
-    "end": "10:40",
-    "class_name": "メディカルフィットネスシリーズ",
-    "category": "OTHER",
+    "end": "10:50",
+    "class_name": "フラエクササイズ",
+    "category": "HULA",
     "instructor": null,
     "studio": "WEST",
     "reservation_required": false,
@@ -51,7 +51,7 @@
     "reservation_required": false,
     "genre": null,
     "note": null,
-    "instructor_id": "i2505"
+    "instructor_id": "i2480"
   },
   {
     "gym_id": "central",
@@ -87,7 +87,43 @@
     "reservation_required": false,
     "genre": null,
     "note": null,
-    "instructor_id": "i3930"
+    "instructor_id": "i3870"
+  },
+  {
+    "gym_id": "central",
+    "store_id": "himeji-csp",
+    "store": "セントラルスポーツプラザ24姫路",
+    "region": "近畿",
+    "prefecture": "兵庫県",
+    "day": "金",
+    "start": "10:40",
+    "end": "11:00",
+    "class_name": "はじめてサポート",
+    "category": "WELLNESS",
+    "instructor": null,
+    "studio": "ジム",
+    "reservation_required": true,
+    "genre": null,
+    "note": null,
+    "instructor_id": null
+  },
+  {
+    "gym_id": "central",
+    "store_id": "himeji-csp",
+    "store": "セントラルスポーツプラザ24姫路",
+    "region": "近畿",
+    "prefecture": "兵庫県",
+    "day": "火",
+    "start": "10:45",
+    "end": "11:45",
+    "class_name": "ヨガスクール",
+    "category": "YOGA",
+    "instructor": "natsuki",
+    "studio": "WEST",
+    "reservation_required": false,
+    "genre": "有料",
+    "note": null,
+    "instructor_id": "i3871"
   },
   {
     "gym_id": "central",
@@ -123,7 +159,7 @@
     "reservation_required": false,
     "genre": null,
     "note": null,
-    "instructor_id": "i3931"
+    "instructor_id": "i3872"
   },
   {
     "gym_id": "central",
@@ -141,25 +177,7 @@
     "reservation_required": false,
     "genre": null,
     "note": null,
-    "instructor_id": "i3932"
-  },
-  {
-    "gym_id": "central",
-    "store_id": "himeji-csp",
-    "store": "セントラルスポーツプラザ24姫路",
-    "region": "近畿",
-    "prefecture": "兵庫県",
-    "day": "月",
-    "start": "11:00",
-    "end": "11:20",
-    "class_name": "肩こり予防・改善",
-    "category": "STRETCH & RELAX",
-    "instructor": null,
-    "studio": "ジム",
-    "reservation_required": false,
-    "genre": null,
-    "note": "ｼﾞﾑｽﾓ",
-    "instructor_id": null
+    "instructor_id": "i3873"
   },
   {
     "gym_id": "central",
@@ -177,7 +195,7 @@
     "reservation_required": false,
     "genre": null,
     "note": "R",
-    "instructor_id": "i2183"
+    "instructor_id": "i2169"
   },
   {
     "gym_id": "central",
@@ -195,43 +213,7 @@
     "reservation_required": false,
     "genre": null,
     "note": null,
-    "instructor_id": "i3933"
-  },
-  {
-    "gym_id": "central",
-    "store_id": "himeji-csp",
-    "store": "セントラルスポーツプラザ24姫路",
-    "region": "近畿",
-    "prefecture": "兵庫県",
-    "day": "火",
-    "start": "11:00",
-    "end": "11:40",
-    "class_name": "ヨガ",
-    "category": "YOGA",
-    "instructor": "natsuki",
-    "studio": "WEST",
-    "reservation_required": false,
-    "genre": null,
-    "note": null,
-    "instructor_id": "i2347"
-  },
-  {
-    "gym_id": "central",
-    "store_id": "himeji-csp",
-    "store": "セントラルスポーツプラザ24姫路",
-    "region": "近畿",
-    "prefecture": "兵庫県",
-    "day": "金",
-    "start": "11:00",
-    "end": "11:30",
-    "class_name": "アクアダンス",
-    "category": "JAZZ DANCE",
-    "instructor": "YOSHIMI",
-    "studio": null,
-    "reservation_required": false,
-    "genre": null,
-    "note": null,
-    "instructor_id": "i3934"
+    "instructor_id": "i3874"
   },
   {
     "gym_id": "central",
@@ -242,47 +224,11 @@
     "day": "火",
     "start": "11:10",
     "end": "11:30",
-    "class_name": "ジム利用説明",
-    "category": "OTHER",
+    "class_name": "はじめてサポート",
+    "category": "WELLNESS",
     "instructor": null,
     "studio": "ジム",
-    "reservation_required": false,
-    "genre": null,
-    "note": null,
-    "instructor_id": null
-  },
-  {
-    "gym_id": "central",
-    "store_id": "himeji-csp",
-    "store": "セントラルスポーツプラザ24姫路",
-    "region": "近畿",
-    "prefecture": "兵庫県",
-    "day": "水",
-    "start": "11:10",
-    "end": "11:30",
-    "class_name": "腰痛予防・改善",
-    "category": "STRETCH & RELAX",
-    "instructor": null,
-    "studio": "ジム",
-    "reservation_required": false,
-    "genre": null,
-    "note": "ｼﾞﾑｽﾓ",
-    "instructor_id": null
-  },
-  {
-    "gym_id": "central",
-    "store_id": "himeji-csp",
-    "store": "セントラルスポーツプラザ24姫路",
-    "region": "近畿",
-    "prefecture": "兵庫県",
-    "day": "金",
-    "start": "11:10",
-    "end": "11:30",
-    "class_name": "ジム利用説明",
-    "category": "OTHER",
-    "instructor": null,
-    "studio": "ジム",
-    "reservation_required": false,
+    "reservation_required": true,
     "genre": null,
     "note": null,
     "instructor_id": null
@@ -303,7 +249,7 @@
     "reservation_required": false,
     "genre": null,
     "note": null,
-    "instructor_id": "i3930"
+    "instructor_id": "i3870"
   },
   {
     "gym_id": "central",
@@ -321,7 +267,7 @@
     "reservation_required": false,
     "genre": null,
     "note": null,
-    "instructor_id": "i3935"
+    "instructor_id": "i3875"
   },
   {
     "gym_id": "central",
@@ -339,7 +285,7 @@
     "reservation_required": false,
     "genre": null,
     "note": null,
-    "instructor_id": "i3936"
+    "instructor_id": "i3876"
   },
   {
     "gym_id": "central",
@@ -350,14 +296,14 @@
     "day": "金",
     "start": "11:45",
     "end": "12:15",
-    "class_name": "初級スイムトレーニング",
-    "category": "SWIMMING",
-    "instructor": "KEISUKE",
+    "class_name": "アクアダンス",
+    "category": "JAZZ DANCE",
+    "instructor": "YOSHIMI",
     "studio": null,
     "reservation_required": false,
     "genre": null,
     "note": null,
-    "instructor_id": "i3937"
+    "instructor_id": "i3877"
   },
   {
     "gym_id": "central",
@@ -375,7 +321,7 @@
     "reservation_required": false,
     "genre": null,
     "note": null,
-    "instructor_id": "i3931"
+    "instructor_id": "i3872"
   },
   {
     "gym_id": "central",
@@ -393,7 +339,7 @@
     "reservation_required": false,
     "genre": null,
     "note": null,
-    "instructor_id": "i3938"
+    "instructor_id": "i3878"
   },
   {
     "gym_id": "central",
@@ -429,7 +375,7 @@
     "reservation_required": false,
     "genre": null,
     "note": null,
-    "instructor_id": "i3935"
+    "instructor_id": "i3875"
   },
   {
     "gym_id": "central",
@@ -447,7 +393,25 @@
     "reservation_required": false,
     "genre": null,
     "note": null,
-    "instructor_id": "i3933"
+    "instructor_id": "i3874"
+  },
+  {
+    "gym_id": "central",
+    "store_id": "himeji-csp",
+    "store": "セントラルスポーツプラザ24姫路",
+    "region": "近畿",
+    "prefecture": "兵庫県",
+    "day": "土",
+    "start": "12:00",
+    "end": "12:20",
+    "class_name": "はじめてサポート",
+    "category": "WELLNESS",
+    "instructor": null,
+    "studio": "ジム",
+    "reservation_required": true,
+    "genre": null,
+    "note": null,
+    "instructor_id": null
   },
   {
     "gym_id": "central",
@@ -465,7 +429,7 @@
     "reservation_required": false,
     "genre": null,
     "note": null,
-    "instructor_id": "i2347"
+    "instructor_id": "i3871"
   },
   {
     "gym_id": "central",
@@ -483,7 +447,7 @@
     "reservation_required": false,
     "genre": null,
     "note": null,
-    "instructor_id": "i2183"
+    "instructor_id": "i2169"
   },
   {
     "gym_id": "central",
@@ -501,7 +465,7 @@
     "reservation_required": false,
     "genre": null,
     "note": null,
-    "instructor_id": "i3935"
+    "instructor_id": "i3875"
   },
   {
     "gym_id": "central",
@@ -519,7 +483,7 @@
     "reservation_required": false,
     "genre": null,
     "note": null,
-    "instructor_id": "i3935"
+    "instructor_id": "i3875"
   },
   {
     "gym_id": "central",
@@ -537,79 +501,7 @@
     "reservation_required": false,
     "genre": "有料",
     "note": "初中級",
-    "instructor_id": "i3939"
-  },
-  {
-    "gym_id": "central",
-    "store_id": "himeji-csp",
-    "store": "セントラルスポーツプラザ24姫路",
-    "region": "近畿",
-    "prefecture": "兵庫県",
-    "day": "火",
-    "start": "12:10",
-    "end": "12:30",
-    "class_name": "かんたんストレッチ",
-    "category": "STRETCH & RELAX",
-    "instructor": null,
-    "studio": "ジム",
-    "reservation_required": false,
-    "genre": null,
-    "note": "ｼﾞﾑｽﾓ",
-    "instructor_id": null
-  },
-  {
-    "gym_id": "central",
-    "store_id": "himeji-csp",
-    "store": "セントラルスポーツプラザ24姫路",
-    "region": "近畿",
-    "prefecture": "兵庫県",
-    "day": "水",
-    "start": "12:10",
-    "end": "12:30",
-    "class_name": "ジム利用説明",
-    "category": "OTHER",
-    "instructor": null,
-    "studio": "ジム",
-    "reservation_required": false,
-    "genre": null,
-    "note": null,
-    "instructor_id": null
-  },
-  {
-    "gym_id": "central",
-    "store_id": "himeji-csp",
-    "store": "セントラルスポーツプラザ24姫路",
-    "region": "近畿",
-    "prefecture": "兵庫県",
-    "day": "土",
-    "start": "12:10",
-    "end": "12:30",
-    "class_name": "ジム利用説明",
-    "category": "OTHER",
-    "instructor": null,
-    "studio": "ジム",
-    "reservation_required": false,
-    "genre": null,
-    "note": null,
-    "instructor_id": null
-  },
-  {
-    "gym_id": "central",
-    "store_id": "himeji-csp",
-    "store": "セントラルスポーツプラザ24姫路",
-    "region": "近畿",
-    "prefecture": "兵庫県",
-    "day": "日",
-    "start": "12:10",
-    "end": "12:30",
-    "class_name": "ジム利用説明",
-    "category": "OTHER",
-    "instructor": null,
-    "studio": "ジム",
-    "reservation_required": false,
-    "genre": null,
-    "note": null,
-    "instructor_id": null
+    "instructor_id": "i3879"
   },
   {
     "gym_id": "central",
@@ -627,7 +519,7 @@
     "reservation_required": false,
     "genre": null,
     "note": null,
-    "instructor_id": "i3936"
+    "instructor_id": "i3876"
   },
   {
     "gym_id": "central",
@@ -645,7 +537,7 @@
     "reservation_required": false,
     "genre": null,
     "note": "R",
-    "instructor_id": "i3940"
+    "instructor_id": "i3880"
   },
   {
     "gym_id": "central",
@@ -663,7 +555,25 @@
     "reservation_required": false,
     "genre": null,
     "note": null,
-    "instructor_id": "i3937"
+    "instructor_id": "i3881"
+  },
+  {
+    "gym_id": "central",
+    "store_id": "himeji-csp",
+    "store": "セントラルスポーツプラザ24姫路",
+    "region": "近畿",
+    "prefecture": "兵庫県",
+    "day": "金",
+    "start": "12:30",
+    "end": "13:00",
+    "class_name": "初級スイムトレーニング",
+    "category": "SWIMMING",
+    "instructor": "KEISUKE",
+    "studio": null,
+    "reservation_required": false,
+    "genre": null,
+    "note": null,
+    "instructor_id": "i3881"
   },
   {
     "gym_id": "central",
@@ -681,7 +591,43 @@
     "reservation_required": false,
     "genre": null,
     "note": null,
-    "instructor_id": "i3941"
+    "instructor_id": "i3882"
+  },
+  {
+    "gym_id": "central",
+    "store_id": "himeji-csp",
+    "store": "セントラルスポーツプラザ24姫路",
+    "region": "近畿",
+    "prefecture": "兵庫県",
+    "day": "月",
+    "start": "12:40",
+    "end": "13:00",
+    "class_name": "はじめてサポート",
+    "category": "WELLNESS",
+    "instructor": null,
+    "studio": "ジム",
+    "reservation_required": true,
+    "genre": null,
+    "note": null,
+    "instructor_id": null
+  },
+  {
+    "gym_id": "central",
+    "store_id": "himeji-csp",
+    "store": "セントラルスポーツプラザ24姫路",
+    "region": "近畿",
+    "prefecture": "兵庫県",
+    "day": "水",
+    "start": "12:40",
+    "end": "13:00",
+    "class_name": "はじめてサポート",
+    "category": "WELLNESS",
+    "instructor": null,
+    "studio": "ジム",
+    "reservation_required": true,
+    "genre": null,
+    "note": null,
+    "instructor_id": null
   },
   {
     "gym_id": "central",
@@ -717,7 +663,7 @@
     "reservation_required": false,
     "genre": null,
     "note": null,
-    "instructor_id": "i3937"
+    "instructor_id": "i3881"
   },
   {
     "gym_id": "central",
@@ -735,7 +681,7 @@
     "reservation_required": false,
     "genre": null,
     "note": null,
-    "instructor_id": "i3942"
+    "instructor_id": "i3883"
   },
   {
     "gym_id": "central",
@@ -753,7 +699,7 @@
     "reservation_required": false,
     "genre": null,
     "note": null,
-    "instructor_id": "i3936"
+    "instructor_id": "i3876"
   },
   {
     "gym_id": "central",
@@ -771,7 +717,7 @@
     "reservation_required": false,
     "genre": null,
     "note": null,
-    "instructor_id": "i3938"
+    "instructor_id": "i3878"
   },
   {
     "gym_id": "central",
@@ -789,7 +735,7 @@
     "reservation_required": false,
     "genre": null,
     "note": null,
-    "instructor_id": "i3936"
+    "instructor_id": "i3876"
   },
   {
     "gym_id": "central",
@@ -843,7 +789,7 @@
     "reservation_required": false,
     "genre": null,
     "note": null,
-    "instructor_id": "i3936"
+    "instructor_id": "i3876"
   },
   {
     "gym_id": "central",
@@ -854,14 +800,14 @@
     "day": "金",
     "start": "13:00",
     "end": "13:40",
-    "class_name": "ファイトアタックBEAT",
-    "category": "MARTIAL ARTS",
-    "instructor": "FUKA",
+    "class_name": "シェイプパンプ",
+    "category": "STRENGTH & CORE",
+    "instructor": "YOSHIMI",
     "studio": "EAST",
     "reservation_required": false,
     "genre": null,
     "note": null,
-    "instructor_id": "i3943"
+    "instructor_id": "i3877"
   },
   {
     "gym_id": "central",
@@ -872,32 +818,14 @@
     "day": "金",
     "start": "13:05",
     "end": "13:45",
-    "class_name": "エアサイクルフィットネス/リズムライド",
-    "category": "JAZZ DANCE",
-    "instructor": "YOSHIMI",
+    "class_name": "ファイトアタックBEAT",
+    "category": "MARTIAL ARTS",
+    "instructor": "FUKA",
     "studio": "WEST",
     "reservation_required": false,
     "genre": null,
     "note": null,
-    "instructor_id": "i3934"
-  },
-  {
-    "gym_id": "central",
-    "store_id": "himeji-csp",
-    "store": "セントラルスポーツプラザ24姫路",
-    "region": "近畿",
-    "prefecture": "兵庫県",
-    "day": "月",
-    "start": "13:10",
-    "end": "13:30",
-    "class_name": "ジム利用説明",
-    "category": "OTHER",
-    "instructor": null,
-    "studio": "ジム",
-    "reservation_required": false,
-    "genre": null,
-    "note": null,
-    "instructor_id": null
+    "instructor_id": "i3884"
   },
   {
     "gym_id": "central",
@@ -908,11 +836,11 @@
     "day": "火",
     "start": "13:10",
     "end": "13:30",
-    "class_name": "ジム利用説明",
-    "category": "OTHER",
+    "class_name": "はじめてサポート",
+    "category": "WELLNESS",
     "instructor": null,
     "studio": "ジム",
-    "reservation_required": false,
+    "reservation_required": true,
     "genre": null,
     "note": null,
     "instructor_id": null
@@ -923,34 +851,16 @@
     "store": "セントラルスポーツプラザ24姫路",
     "region": "近畿",
     "prefecture": "兵庫県",
-    "day": "水",
+    "day": "金",
     "start": "13:10",
     "end": "13:30",
-    "class_name": "お腹引き締め",
-    "category": "STRENGTH & CORE",
+    "class_name": "はじめてサポート",
+    "category": "WELLNESS",
     "instructor": null,
     "studio": "ジム",
-    "reservation_required": false,
+    "reservation_required": true,
     "genre": null,
-    "note": "ｼﾞﾑｽﾓ",
-    "instructor_id": null
-  },
-  {
-    "gym_id": "central",
-    "store_id": "himeji-csp",
-    "store": "セントラルスポーツプラザ24姫路",
-    "region": "近畿",
-    "prefecture": "兵庫県",
-    "day": "日",
-    "start": "13:10",
-    "end": "13:30",
-    "class_name": "二の腕&胸引き締め",
-    "category": "STRENGTH & CORE",
-    "instructor": null,
-    "studio": "ジム",
-    "reservation_required": false,
-    "genre": null,
-    "note": "ｼﾞﾑｽﾓ",
+    "note": null,
     "instructor_id": null
   },
   {
@@ -969,7 +879,7 @@
     "reservation_required": false,
     "genre": null,
     "note": "R / *ｸﾗﾌﾞ限定",
-    "instructor_id": "i3940"
+    "instructor_id": "i3880"
   },
   {
     "gym_id": "central",
@@ -987,7 +897,7 @@
     "reservation_required": false,
     "genre": null,
     "note": null,
-    "instructor_id": "i3932"
+    "instructor_id": "i3873"
   },
   {
     "gym_id": "central",
@@ -1005,7 +915,7 @@
     "reservation_required": false,
     "genre": null,
     "note": null,
-    "instructor_id": "i3938"
+    "instructor_id": "i3878"
   },
   {
     "gym_id": "central",
@@ -1023,7 +933,7 @@
     "reservation_required": false,
     "genre": null,
     "note": null,
-    "instructor_id": "i3944"
+    "instructor_id": "i3885"
   },
   {
     "gym_id": "central",
@@ -1041,7 +951,7 @@
     "reservation_required": false,
     "genre": null,
     "note": null,
-    "instructor_id": "i3945"
+    "instructor_id": "i3886"
   },
   {
     "gym_id": "central",
@@ -1059,7 +969,7 @@
     "reservation_required": false,
     "genre": null,
     "note": null,
-    "instructor_id": "i3933"
+    "instructor_id": "i3874"
   },
   {
     "gym_id": "central",
@@ -1077,6 +987,24 @@
     "reservation_required": false,
     "genre": null,
     "note": "CSLive",
+    "instructor_id": null
+  },
+  {
+    "gym_id": "central",
+    "store_id": "himeji-csp",
+    "store": "セントラルスポーツプラザ24姫路",
+    "region": "近畿",
+    "prefecture": "兵庫県",
+    "day": "土",
+    "start": "13:40",
+    "end": "14:00",
+    "class_name": "はじめてサポート",
+    "category": "WELLNESS",
+    "instructor": null,
+    "studio": "ジム",
+    "reservation_required": true,
+    "genre": null,
+    "note": null,
     "instructor_id": null
   },
   {
@@ -1113,7 +1041,7 @@
     "reservation_required": false,
     "genre": null,
     "note": null,
-    "instructor_id": "i3934"
+    "instructor_id": "i3877"
   },
   {
     "gym_id": "central",
@@ -1131,7 +1059,7 @@
     "reservation_required": false,
     "genre": "有料",
     "note": "初中級",
-    "instructor_id": "i3939"
+    "instructor_id": "i3879"
   },
   {
     "gym_id": "central",
@@ -1149,7 +1077,7 @@
     "reservation_required": false,
     "genre": null,
     "note": null,
-    "instructor_id": "i3946"
+    "instructor_id": "i3887"
   },
   {
     "gym_id": "central",
@@ -1167,7 +1095,7 @@
     "reservation_required": false,
     "genre": "有料",
     "note": "初中級",
-    "instructor_id": "i3939"
+    "instructor_id": "i3879"
   },
   {
     "gym_id": "central",
@@ -1178,14 +1106,14 @@
     "day": "水",
     "start": "14:00",
     "end": "14:40",
-    "class_name": "フィールヨガ",
-    "category": "YOGA",
-    "instructor": "AYA",
+    "class_name": "Pilates Shape",
+    "category": "PILATES",
+    "instructor": null,
     "studio": "WEST",
     "reservation_required": false,
     "genre": null,
-    "note": null,
-    "instructor_id": "i2505"
+    "note": "CSLive",
+    "instructor_id": null
   },
   {
     "gym_id": "central",
@@ -1203,7 +1131,7 @@
     "reservation_required": false,
     "genre": null,
     "note": "*ｸﾗﾌﾞ限定",
-    "instructor_id": "i3947"
+    "instructor_id": "i3888"
   },
   {
     "gym_id": "central",
@@ -1221,61 +1149,7 @@
     "reservation_required": false,
     "genre": null,
     "note": null,
-    "instructor_id": "i2347"
-  },
-  {
-    "gym_id": "central",
-    "store_id": "himeji-csp",
-    "store": "セントラルスポーツプラザ24姫路",
-    "region": "近畿",
-    "prefecture": "兵庫県",
-    "day": "月",
-    "start": "14:10",
-    "end": "14:30",
-    "class_name": "二の腕&胸引き締め",
-    "category": "STRENGTH & CORE",
-    "instructor": null,
-    "studio": "ジム",
-    "reservation_required": false,
-    "genre": null,
-    "note": "ｼﾞﾑｽﾓ",
-    "instructor_id": null
-  },
-  {
-    "gym_id": "central",
-    "store_id": "himeji-csp",
-    "store": "セントラルスポーツプラザ24姫路",
-    "region": "近畿",
-    "prefecture": "兵庫県",
-    "day": "火",
-    "start": "14:10",
-    "end": "14:30",
-    "class_name": "脚&お尻引き締め",
-    "category": "STRENGTH & CORE",
-    "instructor": null,
-    "studio": "ジム",
-    "reservation_required": false,
-    "genre": null,
-    "note": "ｼﾞﾑｽﾓ",
-    "instructor_id": null
-  },
-  {
-    "gym_id": "central",
-    "store_id": "himeji-csp",
-    "store": "セントラルスポーツプラザ24姫路",
-    "region": "近畿",
-    "prefecture": "兵庫県",
-    "day": "金",
-    "start": "14:10",
-    "end": "14:30",
-    "class_name": "かんたんストレッチ",
-    "category": "STRETCH & RELAX",
-    "instructor": null,
-    "studio": "ジム",
-    "reservation_required": false,
-    "genre": null,
-    "note": "ｼﾞﾑｽﾓ",
-    "instructor_id": null
+    "instructor_id": "i3871"
   },
   {
     "gym_id": "central",
@@ -1293,7 +1167,7 @@
     "reservation_required": false,
     "genre": null,
     "note": null,
-    "instructor_id": "i3938"
+    "instructor_id": "i3878"
   },
   {
     "gym_id": "central",
@@ -1306,12 +1180,12 @@
     "end": "15:10",
     "class_name": "エアサイクルフィットネス/リズムライド",
     "category": "JAZZ DANCE",
-    "instructor": "MIKI.N",
+    "instructor": "YOSHIMI",
     "studio": "WEST",
     "reservation_required": false,
     "genre": null,
     "note": null,
-    "instructor_id": "i3936"
+    "instructor_id": "i3877"
   },
   {
     "gym_id": "central",
@@ -1329,7 +1203,7 @@
     "reservation_required": false,
     "genre": null,
     "note": null,
-    "instructor_id": "i3935"
+    "instructor_id": "i3875"
   },
   {
     "gym_id": "central",
@@ -1347,7 +1221,7 @@
     "reservation_required": false,
     "genre": null,
     "note": null,
-    "instructor_id": "i3933"
+    "instructor_id": "i3874"
   },
   {
     "gym_id": "central",
@@ -1376,7 +1250,7 @@
     "day": "日",
     "start": "14:30",
     "end": "15:00",
-    "class_name": "エアサイクルフィットネス/リズムライド",
+    "class_name": "エアサイクルフィットネス リズムライド",
     "category": "JAZZ DANCE",
     "instructor": null,
     "studio": "WEST",
@@ -1401,7 +1275,7 @@
     "reservation_required": false,
     "genre": null,
     "note": null,
-    "instructor_id": "i3947"
+    "instructor_id": "i3888"
   },
   {
     "gym_id": "central",
@@ -1437,7 +1311,7 @@
     "reservation_required": false,
     "genre": null,
     "note": null,
-    "instructor_id": "i3936"
+    "instructor_id": "i3876"
   },
   {
     "gym_id": "central",
@@ -1455,7 +1329,7 @@
     "reservation_required": false,
     "genre": null,
     "note": null,
-    "instructor_id": "i3948"
+    "instructor_id": "i3889"
   },
   {
     "gym_id": "central",
@@ -1466,14 +1340,14 @@
     "day": "土",
     "start": "15:30",
     "end": "16:10",
-    "class_name": "エアサイクルフィットネス/リズムライド",
-    "category": "JAZZ DANCE",
-    "instructor": "KENSAKU",
+    "class_name": "エアサイクルフィットネス パワーライド",
+    "category": "CYCLING",
+    "instructor": null,
     "studio": "WEST",
     "reservation_required": false,
     "genre": null,
-    "note": null,
-    "instructor_id": "i3949"
+    "note": "CSLive",
+    "instructor_id": null
   },
   {
     "gym_id": "central",
@@ -1527,7 +1401,7 @@
     "reservation_required": false,
     "genre": null,
     "note": null,
-    "instructor_id": "i3942"
+    "instructor_id": "i3883"
   },
   {
     "gym_id": "central",
@@ -1563,6 +1437,24 @@
     "reservation_required": false,
     "genre": null,
     "note": "CSLive",
+    "instructor_id": null
+  },
+  {
+    "gym_id": "central",
+    "store_id": "himeji-csp",
+    "store": "セントラルスポーツプラザ24姫路",
+    "region": "近畿",
+    "prefecture": "兵庫県",
+    "day": "日",
+    "start": "16:40",
+    "end": "17:00",
+    "class_name": "はじめてサポート",
+    "category": "WELLNESS",
+    "instructor": null,
+    "studio": "ジム",
+    "reservation_required": true,
+    "genre": null,
+    "note": null,
     "instructor_id": null
   },
   {
@@ -1617,7 +1509,7 @@
     "reservation_required": false,
     "genre": null,
     "note": null,
-    "instructor_id": "i3938"
+    "instructor_id": "i3878"
   },
   {
     "gym_id": "central",
@@ -1635,7 +1527,25 @@
     "reservation_required": false,
     "genre": null,
     "note": null,
-    "instructor_id": "i3949"
+    "instructor_id": "i3890"
+  },
+  {
+    "gym_id": "central",
+    "store_id": "himeji-csp",
+    "store": "セントラルスポーツプラザ24姫路",
+    "region": "近畿",
+    "prefecture": "兵庫県",
+    "day": "金",
+    "start": "19:00",
+    "end": "19:40",
+    "class_name": "ヨガ",
+    "category": "YOGA",
+    "instructor": "Wakana",
+    "studio": "EAST",
+    "reservation_required": false,
+    "genre": null,
+    "note": null,
+    "instructor_id": "i3882"
   },
   {
     "gym_id": "central",
@@ -1653,7 +1563,7 @@
     "reservation_required": false,
     "genre": null,
     "note": null,
-    "instructor_id": "i3936"
+    "instructor_id": "i3876"
   },
   {
     "gym_id": "central",
@@ -1671,7 +1581,25 @@
     "reservation_required": false,
     "genre": null,
     "note": null,
-    "instructor_id": "i3943"
+    "instructor_id": "i3884"
+  },
+  {
+    "gym_id": "central",
+    "store_id": "himeji-csp",
+    "store": "セントラルスポーツプラザ24姫路",
+    "region": "近畿",
+    "prefecture": "兵庫県",
+    "day": "火",
+    "start": "19:10",
+    "end": "19:30",
+    "class_name": "はじめてサポート",
+    "category": "WELLNESS",
+    "instructor": null,
+    "studio": "ジム",
+    "reservation_required": true,
+    "genre": null,
+    "note": null,
+    "instructor_id": null
   },
   {
     "gym_id": "central",
@@ -1697,89 +1625,17 @@
     "store": "セントラルスポーツプラザ24姫路",
     "region": "近畿",
     "prefecture": "兵庫県",
-    "day": "火",
-    "start": "19:10",
-    "end": "19:30",
-    "class_name": "ジム利用説明",
-    "category": "OTHER",
-    "instructor": null,
-    "studio": "ジム",
-    "reservation_required": false,
-    "genre": null,
-    "note": null,
-    "instructor_id": null
-  },
-  {
-    "gym_id": "central",
-    "store_id": "himeji-csp",
-    "store": "セントラルスポーツプラザ24姫路",
-    "region": "近畿",
-    "prefecture": "兵庫県",
-    "day": "水",
-    "start": "19:10",
-    "end": "19:30",
-    "class_name": "背中引き締め",
-    "category": "OTHER",
-    "instructor": null,
-    "studio": "ジム",
-    "reservation_required": false,
-    "genre": null,
-    "note": "ｼﾞﾑｽﾓ",
-    "instructor_id": null
-  },
-  {
-    "gym_id": "central",
-    "store_id": "himeji-csp",
-    "store": "セントラルスポーツプラザ24姫路",
-    "region": "近畿",
-    "prefecture": "兵庫県",
-    "day": "金",
-    "start": "19:10",
-    "end": "19:30",
-    "class_name": "ジム利用説明",
-    "category": "OTHER",
-    "instructor": null,
-    "studio": "ジム",
-    "reservation_required": false,
-    "genre": null,
-    "note": null,
-    "instructor_id": null
-  },
-  {
-    "gym_id": "central",
-    "store_id": "himeji-csp",
-    "store": "セントラルスポーツプラザ24姫路",
-    "region": "近畿",
-    "prefecture": "兵庫県",
     "day": "水",
     "start": "19:10",
     "end": "19:50",
     "class_name": "シェイプパンプ",
     "category": "STRENGTH & CORE",
-    "instructor": "世良",
+    "instructor": "KURUMI",
     "studio": "EAST",
     "reservation_required": false,
     "genre": null,
     "note": null,
-    "instructor_id": "i3945"
-  },
-  {
-    "gym_id": "central",
-    "store_id": "himeji-csp",
-    "store": "セントラルスポーツプラザ24姫路",
-    "region": "近畿",
-    "prefecture": "兵庫県",
-    "day": "金",
-    "start": "19:10",
-    "end": "19:40",
-    "class_name": "ポールdeリラックス",
-    "category": "STRETCH & RELAX",
-    "instructor": "FUKA",
-    "studio": "EAST",
-    "reservation_required": false,
-    "genre": null,
-    "note": null,
-    "instructor_id": "i3943"
+    "instructor_id": "i3883"
   },
   {
     "gym_id": "central",
@@ -1797,7 +1653,7 @@
     "reservation_required": false,
     "genre": null,
     "note": null,
-    "instructor_id": "i3943"
+    "instructor_id": "i3884"
   },
   {
     "gym_id": "central",
@@ -1810,30 +1666,12 @@
     "end": "20:40",
     "class_name": "シェイプパンプ",
     "category": "STRENGTH & CORE",
-    "instructor": "KURUMI",
+    "instructor": "FUKA",
     "studio": "EAST",
     "reservation_required": false,
     "genre": null,
     "note": null,
-    "instructor_id": "i3942"
-  },
-  {
-    "gym_id": "central",
-    "store_id": "himeji-csp",
-    "store": "セントラルスポーツプラザ24姫路",
-    "region": "近畿",
-    "prefecture": "兵庫県",
-    "day": "月",
-    "start": "20:00",
-    "end": "20:45",
-    "class_name": "目指せマスターズ",
-    "category": "OTHER",
-    "instructor": "IZUMI",
-    "studio": null,
-    "reservation_required": false,
-    "genre": null,
-    "note": null,
-    "instructor_id": "i3950"
+    "instructor_id": "i3884"
   },
   {
     "gym_id": "central",
@@ -1844,13 +1682,13 @@
     "day": "月",
     "start": "20:00",
     "end": "20:40",
-    "class_name": "Lati",
-    "category": "LATIN",
+    "class_name": "RITMOS",
+    "category": "RITMOS",
     "instructor": null,
     "studio": "WEST",
     "reservation_required": false,
     "genre": null,
-    "note": "CSLive",
+    "note": "*ｸﾗﾌﾞ限定",
     "instructor_id": null
   },
   {
@@ -1869,7 +1707,7 @@
     "reservation_required": false,
     "genre": null,
     "note": "R",
-    "instructor_id": "i3951"
+    "instructor_id": "i3891"
   },
   {
     "gym_id": "central",
@@ -1887,7 +1725,7 @@
     "reservation_required": false,
     "genre": null,
     "note": null,
-    "instructor_id": "i3938"
+    "instructor_id": "i3878"
   },
   {
     "gym_id": "central",
@@ -1905,7 +1743,7 @@
     "reservation_required": false,
     "genre": null,
     "note": null,
-    "instructor_id": "i3941"
+    "instructor_id": "i3882"
   },
   {
     "gym_id": "central",
@@ -1916,13 +1754,31 @@
     "day": "金",
     "start": "20:00",
     "end": "20:40",
-    "class_name": "エアサイクルフィットネス/パワーライド",
+    "class_name": "エアサイクルフィットネス パワーライド",
     "category": "CYCLING",
     "instructor": null,
     "studio": "WEST",
     "reservation_required": false,
     "genre": null,
     "note": "CSLive",
+    "instructor_id": null
+  },
+  {
+    "gym_id": "central",
+    "store_id": "himeji-csp",
+    "store": "セントラルスポーツプラザ24姫路",
+    "region": "近畿",
+    "prefecture": "兵庫県",
+    "day": "月",
+    "start": "20:10",
+    "end": "20:30",
+    "class_name": "はじめてサポート",
+    "category": "WELLNESS",
+    "instructor": null,
+    "studio": "ジム",
+    "reservation_required": true,
+    "genre": null,
+    "note": null,
     "instructor_id": null
   },
   {
@@ -1941,7 +1797,7 @@
     "reservation_required": false,
     "genre": null,
     "note": null,
-    "instructor_id": "i3937"
+    "instructor_id": "i3881"
   },
   {
     "gym_id": "central",
@@ -1950,33 +1806,15 @@
     "region": "近畿",
     "prefecture": "兵庫県",
     "day": "水",
-    "start": "20:10",
-    "end": "20:30",
-    "class_name": "ジム利用説明",
-    "category": "OTHER",
+    "start": "20:20",
+    "end": "20:40",
+    "class_name": "はじめてサポート",
+    "category": "WELLNESS",
     "instructor": null,
     "studio": "ジム",
-    "reservation_required": false,
+    "reservation_required": true,
     "genre": null,
     "note": null,
-    "instructor_id": null
-  },
-  {
-    "gym_id": "central",
-    "store_id": "himeji-csp",
-    "store": "セントラルスポーツプラザ24姫路",
-    "region": "近畿",
-    "prefecture": "兵庫県",
-    "day": "金",
-    "start": "20:10",
-    "end": "20:30",
-    "class_name": "脚&お尻引き締め",
-    "category": "STRENGTH & CORE",
-    "instructor": null,
-    "studio": "ジム",
-    "reservation_required": false,
-    "genre": null,
-    "note": "ｼﾞﾑｽﾓ",
     "instructor_id": null
   },
   {
@@ -2013,7 +1851,7 @@
     "reservation_required": false,
     "genre": null,
     "note": null,
-    "instructor_id": "i3942"
+    "instructor_id": "i3883"
   },
   {
     "gym_id": "central",
@@ -2042,14 +1880,14 @@
     "day": "火",
     "start": "21:00",
     "end": "21:30",
-    "class_name": "X−CORE FIGHTING",
+    "class_name": "X-CORE FIGHTING",
     "category": "MARTIAL ARTS",
     "instructor": "KENSAKU",
     "studio": "EAST",
     "reservation_required": false,
     "genre": null,
     "note": null,
-    "instructor_id": "i3949"
+    "instructor_id": "i3890"
   },
   {
     "gym_id": "central",
@@ -2067,7 +1905,7 @@
     "reservation_required": false,
     "genre": null,
     "note": null,
-    "instructor_id": "i3949"
+    "instructor_id": "i3890"
   },
   {
     "gym_id": "central",
@@ -2078,31 +1916,13 @@
     "day": "金",
     "start": "21:00",
     "end": "21:40",
-    "class_name": "ヨガ",
-    "category": "YOGA",
-    "instructor": "Wakana",
+    "class_name": "Pilates Shape",
+    "category": "PILATES",
+    "instructor": null,
     "studio": "WEST",
     "reservation_required": false,
     "genre": null,
-    "note": null,
-    "instructor_id": "i3941"
-  },
-  {
-    "gym_id": "central",
-    "store_id": "himeji-csp",
-    "store": "セントラルスポーツプラザ24姫路",
-    "region": "近畿",
-    "prefecture": "兵庫県",
-    "day": "月",
-    "start": "21:10",
-    "end": "21:30",
-    "class_name": "腰痛予防・改善",
-    "category": "STRETCH & RELAX",
-    "instructor": null,
-    "studio": "ジム",
-    "reservation_required": false,
-    "genre": null,
-    "note": "ｼﾞﾑｽﾓ",
+    "note": "CSLive",
     "instructor_id": null
   },
   {
@@ -2114,11 +1934,11 @@
     "day": "金",
     "start": "21:10",
     "end": "21:30",
-    "class_name": "ジム利用説明",
-    "category": "OTHER",
+    "class_name": "はじめてサポート",
+    "category": "WELLNESS",
     "instructor": null,
     "studio": "ジム",
-    "reservation_required": false,
+    "reservation_required": true,
     "genre": null,
     "note": null,
     "instructor_id": null
@@ -2139,7 +1959,7 @@
     "reservation_required": false,
     "genre": null,
     "note": null,
-    "instructor_id": "i3952"
+    "instructor_id": "i3892"
   },
   {
     "gym_id": "central",

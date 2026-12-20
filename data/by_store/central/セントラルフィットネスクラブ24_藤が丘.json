@@ -14,7 +14,7 @@
     "studio": "ジム",
     "reservation_required": false,
     "genre": null,
-    "note": "ｼﾞﾑｽﾓ",
+    "note": "ジムスモ",
     "instructor_id": null
   },
   {
@@ -51,7 +51,7 @@
     "reservation_required": false,
     "genre": null,
     "note": null,
-    "instructor_id": "i3583"
+    "instructor_id": "i3515"
   },
   {
     "gym_id": "central",
@@ -69,7 +69,7 @@
     "reservation_required": false,
     "genre": null,
     "note": null,
-    "instructor_id": "i3584"
+    "instructor_id": "i3516"
   },
   {
     "gym_id": "central",
@@ -141,7 +141,7 @@
     "reservation_required": false,
     "genre": null,
     "note": null,
-    "instructor_id": "i3585"
+    "instructor_id": "i3517"
   },
   {
     "gym_id": "central",
@@ -152,14 +152,14 @@
     "day": "火",
     "start": "09:45",
     "end": "10:15",
-    "class_name": "アクアサーキット",
+    "class_name": "アクアウォーク&トレーニング",
     "category": "AQUA",
-    "instructor": "由田",
+    "instructor": "亀井",
     "studio": null,
     "reservation_required": false,
     "genre": null,
     "note": null,
-    "instructor_id": "i3583"
+    "instructor_id": "i3517"
   },
   {
     "gym_id": "central",
@@ -177,7 +177,7 @@
     "reservation_required": false,
     "genre": null,
     "note": "R",
-    "instructor_id": "i3098"
+    "instructor_id": "i3028"
   },
   {
     "gym_id": "central",
@@ -206,13 +206,31 @@
     "day": "火",
     "start": "10:10",
     "end": "10:40",
-    "class_name": "ビューティプロジェクト/ウエストライン",
-    "category": "STRENGTH & CORE",
+    "class_name": "ビューティプロジェクト/レッグライン",
+    "category": "OTHER",
     "instructor": null,
     "studio": "スタジオ2",
     "reservation_required": false,
     "genre": null,
     "note": "CSLive",
+    "instructor_id": null
+  },
+  {
+    "gym_id": "central",
+    "store_id": "fujigaoka",
+    "store": "セントラルフィットネスクラブ24 藤が丘",
+    "region": "中部・北陸",
+    "prefecture": "愛知県",
+    "day": "日",
+    "start": "10:10",
+    "end": "10:20",
+    "class_name": "お腹引き締め",
+    "category": "STRENGTH & CORE",
+    "instructor": null,
+    "studio": "ジム",
+    "reservation_required": false,
+    "genre": null,
+    "note": "ジムスモ",
     "instructor_id": null
   },
   {
@@ -230,8 +248,44 @@
     "studio": "ジム",
     "reservation_required": false,
     "genre": null,
-    "note": "ｼﾞﾑｽﾓ",
+    "note": "ジムスモ",
     "instructor_id": null
+  },
+  {
+    "gym_id": "central",
+    "store_id": "fujigaoka",
+    "store": "セントラルフィットネスクラブ24 藤が丘",
+    "region": "中部・北陸",
+    "prefecture": "愛知県",
+    "day": "水",
+    "start": "10:15",
+    "end": "11:00",
+    "class_name": "アクアビクス",
+    "category": "AQUA",
+    "instructor": "榊原",
+    "studio": null,
+    "reservation_required": false,
+    "genre": null,
+    "note": null,
+    "instructor_id": "i1797"
+  },
+  {
+    "gym_id": "central",
+    "store_id": "fujigaoka",
+    "store": "セントラルフィットネスクラブ24 藤が丘",
+    "region": "中部・北陸",
+    "prefecture": "愛知県",
+    "day": "木",
+    "start": "10:15",
+    "end": "10:45",
+    "class_name": "アクアビクス",
+    "category": "AQUA",
+    "instructor": "由田",
+    "studio": null,
+    "reservation_required": false,
+    "genre": null,
+    "note": null,
+    "instructor_id": "i3515"
   },
   {
     "gym_id": "central",
@@ -249,7 +303,7 @@
     "reservation_required": false,
     "genre": null,
     "note": null,
-    "instructor_id": "i3210"
+    "instructor_id": "i3141"
   },
   {
     "gym_id": "central",
@@ -267,7 +321,7 @@
     "reservation_required": false,
     "genre": null,
     "note": null,
-    "instructor_id": "i3585"
+    "instructor_id": "i3517"
   },
   {
     "gym_id": "central",
@@ -284,7 +338,7 @@
     "studio": "ジム",
     "reservation_required": false,
     "genre": null,
-    "note": "ｼﾞﾑｽﾓ",
+    "note": "ジムスモ",
     "instructor_id": null
   },
   {
@@ -303,7 +357,7 @@
     "reservation_required": false,
     "genre": null,
     "note": null,
-    "instructor_id": "i3586"
+    "instructor_id": "i3518"
   },
   {
     "gym_id": "central",
@@ -339,7 +393,7 @@
     "reservation_required": false,
     "genre": null,
     "note": null,
-    "instructor_id": "i3584"
+    "instructor_id": "i3516"
   },
   {
     "gym_id": "central",
@@ -357,7 +411,7 @@
     "reservation_required": false,
     "genre": null,
     "note": null,
-    "instructor_id": "i3587"
+    "instructor_id": "i3519"
   },
   {
     "gym_id": "central",
@@ -368,7 +422,7 @@
     "day": "金",
     "start": "10:35",
     "end": "10:55",
-    "class_name": "エアーサイクルフィットネス/ジムライド",
+    "class_name": "エアサイクルフィットネス/ジムライド",
     "category": "CYCLING",
     "instructor": null,
     "studio": "ジム",
@@ -392,7 +446,7 @@
     "studio": "ジム",
     "reservation_required": false,
     "genre": null,
-    "note": "ｼﾞﾑｽﾓ",
+    "note": "ジムスモ",
     "instructor_id": null
   },
   {
@@ -411,7 +465,7 @@
     "reservation_required": false,
     "genre": null,
     "note": null,
-    "instructor_id": "i3111"
+    "instructor_id": "i3039"
   },
   {
     "gym_id": "central",
@@ -429,7 +483,7 @@
     "reservation_required": false,
     "genre": null,
     "note": null,
-    "instructor_id": "i3113"
+    "instructor_id": "i3041"
   },
   {
     "gym_id": "central",
@@ -440,14 +494,32 @@
     "day": "火",
     "start": "10:55",
     "end": "11:35",
-    "class_name": "フィールピラティス",
+    "class_name": "Pilates Shape",
     "category": "PILATES",
     "instructor": "大家",
     "studio": "スタジオ1",
     "reservation_required": false,
     "genre": null,
     "note": null,
-    "instructor_id": "i3584"
+    "instructor_id": "i3516"
+  },
+  {
+    "gym_id": "central",
+    "store_id": "fujigaoka",
+    "store": "セントラルフィットネスクラブ24 藤が丘",
+    "region": "中部・北陸",
+    "prefecture": "愛知県",
+    "day": "木",
+    "start": "10:55",
+    "end": "11:25",
+    "class_name": "初級水泳",
+    "category": "SWIMMING",
+    "instructor": "田村",
+    "studio": null,
+    "reservation_required": false,
+    "genre": null,
+    "note": null,
+    "instructor_id": "i3520"
   },
   {
     "gym_id": "central",
@@ -465,7 +537,7 @@
     "reservation_required": false,
     "genre": null,
     "note": null,
-    "instructor_id": "i3098"
+    "instructor_id": "i3028"
   },
   {
     "gym_id": "central",
@@ -478,12 +550,12 @@
     "end": "11:50",
     "class_name": "ZUMBA",
     "category": "ZUMBA",
-    "instructor": "川下",
+    "instructor": "中川",
     "studio": "スタジオ1",
     "reservation_required": false,
     "genre": null,
     "note": "R",
-    "instructor_id": "i1201"
+    "instructor_id": "i55"
   },
   {
     "gym_id": "central",
@@ -500,43 +572,7 @@
     "studio": "ジム",
     "reservation_required": false,
     "genre": null,
-    "note": "ｼﾞﾑｽﾓ",
-    "instructor_id": null
-  },
-  {
-    "gym_id": "central",
-    "store_id": "fujigaoka",
-    "store": "セントラルフィットネスクラブ24 藤が丘",
-    "region": "中部・北陸",
-    "prefecture": "愛知県",
-    "day": "木",
-    "start": "11:20",
-    "end": "11:30",
-    "class_name": "かんたん筋トレ",
-    "category": "STRENGTH & CORE",
-    "instructor": null,
-    "studio": "ジム",
-    "reservation_required": false,
-    "genre": null,
-    "note": "ｼﾞﾑｽﾓ",
-    "instructor_id": null
-  },
-  {
-    "gym_id": "central",
-    "store_id": "fujigaoka",
-    "store": "セントラルフィットネスクラブ24 藤が丘",
-    "region": "中部・北陸",
-    "prefecture": "愛知県",
-    "day": "日",
-    "start": "11:20",
-    "end": "11:30",
-    "class_name": "お腹引き締め",
-    "category": "STRENGTH & CORE",
-    "instructor": null,
-    "studio": "ジム",
-    "reservation_required": false,
-    "genre": null,
-    "note": "ｼﾞﾑｽﾓ",
+    "note": "ジムスモ",
     "instructor_id": null
   },
   {
@@ -555,7 +591,7 @@
     "reservation_required": false,
     "genre": null,
     "note": null,
-    "instructor_id": "i3113"
+    "instructor_id": "i3041"
   },
   {
     "gym_id": "central",
@@ -566,7 +602,7 @@
     "day": "日",
     "start": "11:30",
     "end": "12:10",
-    "class_name": "エアサイクルフィットネス/パワーライド",
+    "class_name": "エアサイクルフィットネス パワーライド",
     "category": "CYCLING",
     "instructor": null,
     "studio": "スタジオ2",
@@ -591,25 +627,7 @@
     "reservation_required": false,
     "genre": null,
     "note": null,
-    "instructor_id": "i3588"
-  },
-  {
-    "gym_id": "central",
-    "store_id": "fujigaoka",
-    "store": "セントラルフィットネスクラブ24 藤が丘",
-    "region": "中部・北陸",
-    "prefecture": "愛知県",
-    "day": "火",
-    "start": "11:50",
-    "end": "12:30",
-    "class_name": "シェイプパンプ",
-    "category": "STRENGTH & CORE",
-    "instructor": "江藤",
-    "studio": "スタジオ1",
-    "reservation_required": false,
-    "genre": null,
-    "note": null,
-    "instructor_id": "i3589"
+    "instructor_id": "i3521"
   },
   {
     "gym_id": "central",
@@ -626,7 +644,7 @@
     "studio": "ジム",
     "reservation_required": false,
     "genre": null,
-    "note": "ｼﾞﾑｽﾓ",
+    "note": "ジムスモ",
     "instructor_id": null
   },
   {
@@ -645,7 +663,7 @@
     "reservation_required": false,
     "genre": "有料",
     "note": null,
-    "instructor_id": "i3588"
+    "instructor_id": "i3521"
   },
   {
     "gym_id": "central",
@@ -656,7 +674,7 @@
     "day": "土",
     "start": "11:50",
     "end": "12:20",
-    "class_name": "エアサイクルフィットネス/リズムライド",
+    "class_name": "エアサイクルフィットネス リズムライド",
     "category": "JAZZ DANCE",
     "instructor": null,
     "studio": "スタジオ2",
@@ -672,6 +690,42 @@
     "region": "中部・北陸",
     "prefecture": "愛知県",
     "day": "火",
+    "start": "12:00",
+    "end": "12:30",
+    "class_name": "エアロサーキット",
+    "category": "STRENGTH & CORE",
+    "instructor": null,
+    "studio": "スタジオ2",
+    "reservation_required": false,
+    "genre": null,
+    "note": "CSLive",
+    "instructor_id": null
+  },
+  {
+    "gym_id": "central",
+    "store_id": "fujigaoka",
+    "store": "セントラルフィットネスクラブ24 藤が丘",
+    "region": "中部・北陸",
+    "prefecture": "愛知県",
+    "day": "火",
+    "start": "12:00",
+    "end": "12:40",
+    "class_name": "バレトン",
+    "category": "BALLET",
+    "instructor": "山田",
+    "studio": "スタジオ1",
+    "reservation_required": false,
+    "genre": null,
+    "note": "*ｸﾗﾌﾞ限定",
+    "instructor_id": "i58"
+  },
+  {
+    "gym_id": "central",
+    "store_id": "fujigaoka",
+    "store": "セントラルフィットネスクラブ24 藤が丘",
+    "region": "中部・北陸",
+    "prefecture": "愛知県",
+    "day": "火",
     "start": "12:05",
     "end": "12:35",
     "class_name": "プライベートレッスン",
@@ -679,7 +733,7 @@
     "instructor": null,
     "studio": null,
     "reservation_required": false,
-    "genre": null,
+    "genre": "有料",
     "note": null,
     "instructor_id": null
   },
@@ -697,7 +751,7 @@
     "instructor": null,
     "studio": null,
     "reservation_required": false,
-    "genre": null,
+    "genre": "有料",
     "note": null,
     "instructor_id": null
   },
@@ -715,7 +769,7 @@
     "instructor": null,
     "studio": null,
     "reservation_required": false,
-    "genre": null,
+    "genre": "有料",
     "note": null,
     "instructor_id": null
   },
@@ -733,7 +787,7 @@
     "instructor": null,
     "studio": null,
     "reservation_required": false,
-    "genre": null,
+    "genre": "有料",
     "note": null,
     "instructor_id": null
   },
@@ -753,7 +807,7 @@
     "reservation_required": false,
     "genre": null,
     "note": null,
-    "instructor_id": "i3583"
+    "instructor_id": "i3515"
   },
   {
     "gym_id": "central",
@@ -771,7 +825,7 @@
     "reservation_required": false,
     "genre": null,
     "note": null,
-    "instructor_id": "i3584"
+    "instructor_id": "i3516"
   },
   {
     "gym_id": "central",
@@ -789,7 +843,7 @@
     "reservation_required": false,
     "genre": null,
     "note": null,
-    "instructor_id": "i3586"
+    "instructor_id": "i3518"
   },
   {
     "gym_id": "central",
@@ -833,24 +887,6 @@
     "store": "セントラルフィットネスクラブ24 藤が丘",
     "region": "中部・北陸",
     "prefecture": "愛知県",
-    "day": "木",
-    "start": "12:35",
-    "end": "13:05",
-    "class_name": "プライベートレッスン",
-    "category": "OTHER",
-    "instructor": null,
-    "studio": null,
-    "reservation_required": false,
-    "genre": null,
-    "note": null,
-    "instructor_id": null
-  },
-  {
-    "gym_id": "central",
-    "store_id": "fujigaoka",
-    "store": "セントラルフィットネスクラブ24 藤が丘",
-    "region": "中部・北陸",
-    "prefecture": "愛知県",
     "day": "金",
     "start": "12:35",
     "end": "13:15",
@@ -861,7 +897,25 @@
     "reservation_required": false,
     "genre": null,
     "note": null,
-    "instructor_id": "i3586"
+    "instructor_id": "i3518"
+  },
+  {
+    "gym_id": "central",
+    "store_id": "fujigaoka",
+    "store": "セントラルフィットネスクラブ24 藤が丘",
+    "region": "中部・北陸",
+    "prefecture": "愛知県",
+    "day": "木",
+    "start": "12:35",
+    "end": "13:05",
+    "class_name": "プライベートレッスン",
+    "category": "OTHER",
+    "instructor": null,
+    "studio": null,
+    "reservation_required": false,
+    "genre": "有料",
+    "note": null,
+    "instructor_id": null
   },
   {
     "gym_id": "central",
@@ -879,7 +933,7 @@
     "reservation_required": false,
     "genre": null,
     "note": null,
-    "instructor_id": "i3584"
+    "instructor_id": "i3516"
   },
   {
     "gym_id": "central",
@@ -897,43 +951,7 @@
     "reservation_required": false,
     "genre": null,
     "note": null,
-    "instructor_id": "i3588"
-  },
-  {
-    "gym_id": "central",
-    "store_id": "fujigaoka",
-    "store": "セントラルフィットネスクラブ24 藤が丘",
-    "region": "中部・北陸",
-    "prefecture": "愛知県",
-    "day": "火",
-    "start": "12:45",
-    "end": "12:55",
-    "class_name": "かんたんストレッチ",
-    "category": "STRETCH & RELAX",
-    "instructor": null,
-    "studio": "ジム",
-    "reservation_required": false,
-    "genre": null,
-    "note": "ｼﾞﾑｽﾓ",
-    "instructor_id": null
-  },
-  {
-    "gym_id": "central",
-    "store_id": "fujigaoka",
-    "store": "セントラルフィットネスクラブ24 藤が丘",
-    "region": "中部・北陸",
-    "prefecture": "愛知県",
-    "day": "火",
-    "start": "12:45",
-    "end": "13:25",
-    "class_name": "バレトン",
-    "category": "BALLET",
-    "instructor": "山田",
-    "studio": "スタジオ1",
-    "reservation_required": false,
-    "genre": null,
-    "note": "*ｸﾗﾌﾞ限定",
-    "instructor_id": "i58"
+    "instructor_id": "i3521"
   },
   {
     "gym_id": "central",
@@ -959,6 +977,24 @@
     "store": "セントラルフィットネスクラブ24 藤が丘",
     "region": "中部・北陸",
     "prefecture": "愛知県",
+    "day": "火",
+    "start": "12:50",
+    "end": "13:00",
+    "class_name": "かんたんストレッチ",
+    "category": "STRETCH & RELAX",
+    "instructor": null,
+    "studio": "ジム",
+    "reservation_required": false,
+    "genre": null,
+    "note": "ジムスモ",
+    "instructor_id": null
+  },
+  {
+    "gym_id": "central",
+    "store_id": "fujigaoka",
+    "store": "セントラルフィットネスクラブ24 藤が丘",
+    "region": "中部・北陸",
+    "prefecture": "愛知県",
     "day": "水",
     "start": "12:55",
     "end": "13:25",
@@ -967,7 +1003,7 @@
     "instructor": null,
     "studio": null,
     "reservation_required": false,
-    "genre": null,
+    "genre": "有料",
     "note": null,
     "instructor_id": null
   },
@@ -987,7 +1023,7 @@
     "reservation_required": false,
     "genre": null,
     "note": null,
-    "instructor_id": "i3590"
+    "instructor_id": "i3522"
   },
   {
     "gym_id": "central",
@@ -1004,7 +1040,7 @@
     "studio": "ジム",
     "reservation_required": false,
     "genre": null,
-    "note": "ｼﾞﾑｽﾓ",
+    "note": "ジムスモ",
     "instructor_id": null
   },
   {
@@ -1031,6 +1067,24 @@
     "store": "セントラルフィットネスクラブ24 藤が丘",
     "region": "中部・北陸",
     "prefecture": "愛知県",
+    "day": "火",
+    "start": "13:15",
+    "end": "13:25",
+    "class_name": "かんたん筋トレ",
+    "category": "STRENGTH & CORE",
+    "instructor": null,
+    "studio": "ジム",
+    "reservation_required": false,
+    "genre": null,
+    "note": "ジムスモ",
+    "instructor_id": null
+  },
+  {
+    "gym_id": "central",
+    "store_id": "fujigaoka",
+    "store": "セントラルフィットネスクラブ24 藤が丘",
+    "region": "中部・北陸",
+    "prefecture": "愛知県",
     "day": "木",
     "start": "13:15",
     "end": "13:55",
@@ -1041,25 +1095,7 @@
     "reservation_required": false,
     "genre": null,
     "note": null,
-    "instructor_id": "i3587"
-  },
-  {
-    "gym_id": "central",
-    "store_id": "fujigaoka",
-    "store": "セントラルフィットネスクラブ24 藤が丘",
-    "region": "中部・北陸",
-    "prefecture": "愛知県",
-    "day": "火",
-    "start": "13:20",
-    "end": "13:30",
-    "class_name": "二の腕&胸引き締め",
-    "category": "STRENGTH & CORE",
-    "instructor": null,
-    "studio": "ジム",
-    "reservation_required": false,
-    "genre": null,
-    "note": "ｼﾞﾑｽﾓ",
-    "instructor_id": null
+    "instructor_id": "i3519"
   },
   {
     "gym_id": "central",
@@ -1070,7 +1106,7 @@
     "day": "木",
     "start": "13:20",
     "end": "13:40",
-    "class_name": "エアーサイクルフィットネス/ジムライド",
+    "class_name": "エアサイクルフィットネス/ジムライド",
     "category": "CYCLING",
     "instructor": null,
     "studio": "ジム",
@@ -1095,7 +1131,7 @@
     "reservation_required": false,
     "genre": null,
     "note": null,
-    "instructor_id": "i3111"
+    "instructor_id": "i3039"
   },
   {
     "gym_id": "central",
@@ -1113,7 +1149,7 @@
     "reservation_required": false,
     "genre": null,
     "note": null,
-    "instructor_id": "i3591"
+    "instructor_id": "i3044"
   },
   {
     "gym_id": "central",
@@ -1124,7 +1160,7 @@
     "day": "火",
     "start": "13:30",
     "end": "14:10",
-    "class_name": "エアサイクルフィットネス/パワーライド",
+    "class_name": "エアサイクルフィットネス パワーライド",
     "category": "CYCLING",
     "instructor": null,
     "studio": "スタジオ2",
@@ -1149,7 +1185,7 @@
     "reservation_required": false,
     "genre": null,
     "note": null,
-    "instructor_id": "i3585"
+    "instructor_id": "i3517"
   },
   {
     "gym_id": "central",
@@ -1178,14 +1214,14 @@
     "day": "金",
     "start": "13:30",
     "end": "14:10",
-    "class_name": "スイムトレーニング",
-    "category": "SWIMMING",
-    "instructor": "余",
-    "studio": null,
+    "class_name": "ZUMBA",
+    "category": "ZUMBA",
+    "instructor": "竹之内",
+    "studio": "スタジオ1",
     "reservation_required": false,
     "genre": null,
-    "note": null,
-    "instructor_id": "i3588"
+    "note": "R",
+    "instructor_id": "i3523"
   },
   {
     "gym_id": "central",
@@ -1196,14 +1232,14 @@
     "day": "金",
     "start": "13:30",
     "end": "14:10",
-    "class_name": "ZUMBA",
-    "category": "ZUMBA",
-    "instructor": "竹之内",
-    "studio": "スタジオ1",
+    "class_name": "スイムトレーニング",
+    "category": "SWIMMING",
+    "instructor": "余",
+    "studio": null,
     "reservation_required": false,
     "genre": null,
-    "note": "R",
-    "instructor_id": "i3592"
+    "note": null,
+    "instructor_id": "i3521"
   },
   {
     "gym_id": "central",
@@ -1221,7 +1257,7 @@
     "reservation_required": false,
     "genre": null,
     "note": null,
-    "instructor_id": "i3588"
+    "instructor_id": "i3521"
   },
   {
     "gym_id": "central",
@@ -1239,7 +1275,7 @@
     "reservation_required": false,
     "genre": null,
     "note": null,
-    "instructor_id": "i3588"
+    "instructor_id": "i3521"
   },
   {
     "gym_id": "central",
@@ -1257,7 +1293,7 @@
     "reservation_required": false,
     "genre": null,
     "note": null,
-    "instructor_id": "i3584"
+    "instructor_id": "i3516"
   },
   {
     "gym_id": "central",
@@ -1267,9 +1303,9 @@
     "prefecture": "愛知県",
     "day": "金",
     "start": "13:40",
-    "end": "14:20",
-    "class_name": "ビューティプロジェクト/ヒップライン",
-    "category": "HIP HOP",
+    "end": "14:10",
+    "class_name": "はじめて太極拳",
+    "category": "KUNG FU",
     "instructor": null,
     "studio": "スタジオ2",
     "reservation_required": false,
@@ -1311,7 +1347,7 @@
     "reservation_required": false,
     "genre": null,
     "note": null,
-    "instructor_id": "i3586"
+    "instructor_id": "i3518"
   },
   {
     "gym_id": "central",
@@ -1329,7 +1365,7 @@
     "reservation_required": false,
     "genre": null,
     "note": null,
-    "instructor_id": "i3586"
+    "instructor_id": "i3518"
   },
   {
     "gym_id": "central",
@@ -1347,7 +1383,7 @@
     "reservation_required": false,
     "genre": null,
     "note": null,
-    "instructor_id": "i3588"
+    "instructor_id": "i3521"
   },
   {
     "gym_id": "central",
@@ -1365,7 +1401,7 @@
     "reservation_required": false,
     "genre": "有料",
     "note": null,
-    "instructor_id": "i3588"
+    "instructor_id": "i3521"
   },
   {
     "gym_id": "central",
@@ -1399,7 +1435,7 @@
     "instructor": null,
     "studio": null,
     "reservation_required": false,
-    "genre": null,
+    "genre": "有料",
     "note": null,
     "instructor_id": null
   },
@@ -1418,7 +1454,7 @@
     "studio": "ジム",
     "reservation_required": false,
     "genre": null,
-    "note": "ｼﾞﾑｽﾓ",
+    "note": "ジムスモ",
     "instructor_id": null
   },
   {
@@ -1430,7 +1466,7 @@
     "day": "日",
     "start": "14:50",
     "end": "15:30",
-    "class_name": "ピラティス",
+    "class_name": "Pilates Shape",
     "category": "PILATES",
     "instructor": null,
     "studio": "スタジオ2",
@@ -1454,7 +1490,7 @@
     "studio": "ジム",
     "reservation_required": false,
     "genre": null,
-    "note": "ｼﾞﾑｽﾓ",
+    "note": "ジムスモ",
     "instructor_id": null
   },
   {
@@ -1473,25 +1509,7 @@
     "reservation_required": false,
     "genre": null,
     "note": null,
-    "instructor_id": "i3588"
-  },
-  {
-    "gym_id": "central",
-    "store_id": "fujigaoka",
-    "store": "セントラルフィットネスクラブ24 藤が丘",
-    "region": "中部・北陸",
-    "prefecture": "愛知県",
-    "day": "日",
-    "start": "15:45",
-    "end": "16:25",
-    "class_name": "シェイプパンプ",
-    "category": "STRENGTH & CORE",
-    "instructor": "江藤",
-    "studio": "スタジオ1",
-    "reservation_required": false,
-    "genre": null,
-    "note": null,
-    "instructor_id": "i3589"
+    "instructor_id": "i3521"
   },
   {
     "gym_id": "central",
@@ -1526,7 +1544,7 @@
     "studio": "ジム",
     "reservation_required": false,
     "genre": null,
-    "note": "ｼﾞﾑｽﾓ",
+    "note": "ジムスモ",
     "instructor_id": null
   },
   {
@@ -1545,25 +1563,7 @@
     "reservation_required": false,
     "genre": null,
     "note": null,
-    "instructor_id": "i3101"
-  },
-  {
-    "gym_id": "central",
-    "store_id": "fujigaoka",
-    "store": "セントラルフィットネスクラブ24 藤が丘",
-    "region": "中部・北陸",
-    "prefecture": "愛知県",
-    "day": "日",
-    "start": "16:40",
-    "end": "17:00",
-    "class_name": "フリーウェイト利用説明",
-    "category": "OTHER",
-    "instructor": null,
-    "studio": "ジム",
-    "reservation_required": false,
-    "genre": null,
-    "note": null,
-    "instructor_id": null
+    "instructor_id": "i3031"
   },
   {
     "gym_id": "central",
@@ -1598,7 +1598,7 @@
     "studio": "ジム",
     "reservation_required": false,
     "genre": null,
-    "note": "ｼﾞﾑｽﾓ",
+    "note": "ジムスモ",
     "instructor_id": null
   },
   {
@@ -1610,13 +1610,13 @@
     "day": "火",
     "start": "17:30",
     "end": "18:30",
-    "class_name": "選手コース陸上トレーニング",
-    "category": "STRENGTH & CORE",
+    "class_name": "競技水泳",
+    "category": "SWIMMING",
     "instructor": null,
     "studio": "スタジオ2",
     "reservation_required": false,
     "genre": "有料",
-    "note": null,
+    "note": "選手コース",
     "instructor_id": null
   },
   {
@@ -1628,13 +1628,13 @@
     "day": "水",
     "start": "17:30",
     "end": "18:30",
-    "class_name": "選手コース陸上トレーニング",
-    "category": "STRENGTH & CORE",
+    "class_name": "競技水泳",
+    "category": "SWIMMING",
     "instructor": null,
     "studio": "スタジオ2",
     "reservation_required": false,
     "genre": "有料",
-    "note": null,
+    "note": "選手コース",
     "instructor_id": null
   },
   {
@@ -1646,13 +1646,13 @@
     "day": "木",
     "start": "17:30",
     "end": "18:30",
-    "class_name": "選手コース陸上トレーニング",
-    "category": "STRENGTH & CORE",
+    "class_name": "競技水泳",
+    "category": "SWIMMING",
     "instructor": null,
     "studio": "スタジオ2",
     "reservation_required": false,
     "genre": "有料",
-    "note": null,
+    "note": "選手コース",
     "instructor_id": null
   },
   {
@@ -1671,7 +1671,7 @@
     "reservation_required": false,
     "genre": null,
     "note": null,
-    "instructor_id": "i3101"
+    "instructor_id": "i3031"
   },
   {
     "gym_id": "central",
@@ -1715,24 +1715,6 @@
     "store": "セントラルフィットネスクラブ24 藤が丘",
     "region": "中部・北陸",
     "prefecture": "愛知県",
-    "day": "土",
-    "start": "18:40",
-    "end": "19:00",
-    "class_name": "フリーウェイト利用説明",
-    "category": "OTHER",
-    "instructor": null,
-    "studio": "ジム",
-    "reservation_required": false,
-    "genre": null,
-    "note": null,
-    "instructor_id": null
-  },
-  {
-    "gym_id": "central",
-    "store_id": "fujigaoka",
-    "store": "セントラルフィットネスクラブ24 藤が丘",
-    "region": "中部・北陸",
-    "prefecture": "愛知県",
     "day": "金",
     "start": "18:50",
     "end": "19:50",
@@ -1743,25 +1725,7 @@
     "reservation_required": false,
     "genre": "有料",
     "note": null,
-    "instructor_id": "i3593"
-  },
-  {
-    "gym_id": "central",
-    "store_id": "fujigaoka",
-    "store": "セントラルフィットネスクラブ24 藤が丘",
-    "region": "中部・北陸",
-    "prefecture": "愛知県",
-    "day": "金",
-    "start": "19:00",
-    "end": "19:20",
-    "class_name": "フリーウェイト利用説明",
-    "category": "OTHER",
-    "instructor": null,
-    "studio": "ジム",
-    "reservation_required": false,
-    "genre": null,
-    "note": null,
-    "instructor_id": null
+    "instructor_id": "i3524"
   },
   {
     "gym_id": "central",
@@ -1779,7 +1743,25 @@
     "reservation_required": false,
     "genre": null,
     "note": null,
-    "instructor_id": "i3588"
+    "instructor_id": "i3521"
+  },
+  {
+    "gym_id": "central",
+    "store_id": "fujigaoka",
+    "store": "セントラルフィットネスクラブ24 藤が丘",
+    "region": "中部・北陸",
+    "prefecture": "愛知県",
+    "day": "水",
+    "start": "19:10",
+    "end": "19:20",
+    "class_name": "かんたん筋トレ",
+    "category": "STRENGTH & CORE",
+    "instructor": null,
+    "studio": "ジム",
+    "reservation_required": false,
+    "genre": null,
+    "note": "ジムスモ",
+    "instructor_id": null
   },
   {
     "gym_id": "central",
@@ -1805,35 +1787,17 @@
     "store": "セントラルフィットネスクラブ24 藤が丘",
     "region": "中部・北陸",
     "prefecture": "愛知県",
-    "day": "水",
-    "start": "19:10",
-    "end": "19:20",
-    "class_name": "かんたん筋トレ",
-    "category": "STRENGTH & CORE",
-    "instructor": null,
-    "studio": "ジム",
-    "reservation_required": false,
-    "genre": null,
-    "note": "ｼﾞﾑｽﾓ",
-    "instructor_id": null
-  },
-  {
-    "gym_id": "central",
-    "store_id": "fujigaoka",
-    "store": "セントラルフィットネスクラブ24 藤が丘",
-    "region": "中部・北陸",
-    "prefecture": "愛知県",
     "day": "火",
     "start": "19:20",
     "end": "20:00",
-    "class_name": "ZenYoga",
+    "class_name": "フィールヨガ",
     "category": "YOGA",
     "instructor": "余",
     "studio": "スタジオ1",
     "reservation_required": false,
     "genre": null,
     "note": null,
-    "instructor_id": "i3588"
+    "instructor_id": "i3521"
   },
   {
     "gym_id": "central",
@@ -1850,7 +1814,7 @@
     "studio": "ジム",
     "reservation_required": false,
     "genre": null,
-    "note": "ｼﾞﾑｽﾓ",
+    "note": "ジムスモ",
     "instructor_id": null
   },
   {
@@ -1869,7 +1833,7 @@
     "reservation_required": false,
     "genre": null,
     "note": null,
-    "instructor_id": "i3586"
+    "instructor_id": "i3518"
   },
   {
     "gym_id": "central",
@@ -1886,25 +1850,7 @@
     "studio": "ジム",
     "reservation_required": false,
     "genre": null,
-    "note": "ｼﾞﾑｽﾓ",
-    "instructor_id": null
-  },
-  {
-    "gym_id": "central",
-    "store_id": "fujigaoka",
-    "store": "セントラルフィットネスクラブ24 藤が丘",
-    "region": "中部・北陸",
-    "prefecture": "愛知県",
-    "day": "水",
-    "start": "19:40",
-    "end": "19:50",
-    "class_name": "背中引き締め",
-    "category": "OTHER",
-    "instructor": null,
-    "studio": "ジム",
-    "reservation_required": false,
-    "genre": null,
-    "note": "ｼﾞﾑｽﾓ",
+    "note": "ジムスモ",
     "instructor_id": null
   },
   {
@@ -1922,7 +1868,7 @@
     "studio": "ジム",
     "reservation_required": false,
     "genre": null,
-    "note": "ｼﾞﾑｽﾓ",
+    "note": "ジムスモ",
     "instructor_id": null
   },
   {
@@ -1936,12 +1882,12 @@
     "end": "20:30",
     "class_name": "ZUMBA",
     "category": "ZUMBA",
-    "instructor": "川下",
+    "instructor": "MAAYA",
     "studio": "スタジオ1",
     "reservation_required": false,
     "genre": null,
     "note": "R",
-    "instructor_id": "i1201"
+    "instructor_id": "i3525"
   },
   {
     "gym_id": "central",
@@ -1949,17 +1895,17 @@
     "store": "セントラルフィットネスクラブ24 藤が丘",
     "region": "中部・北陸",
     "prefecture": "愛知県",
-    "day": "火",
-    "start": "20:10",
-    "end": "20:30",
-    "class_name": "フリーウェイト利用説明",
-    "category": "OTHER",
-    "instructor": null,
-    "studio": "ジム",
+    "day": "金",
+    "start": "20:00",
+    "end": "20:40",
+    "class_name": "ZUMBA",
+    "category": "ZUMBA",
+    "instructor": "山田",
+    "studio": "スタジオ1",
     "reservation_required": false,
     "genre": null,
-    "note": null,
-    "instructor_id": null
+    "note": "R",
+    "instructor_id": "i58"
   },
   {
     "gym_id": "central",
@@ -1977,7 +1923,7 @@
     "reservation_required": false,
     "genre": null,
     "note": null,
-    "instructor_id": "i3586"
+    "instructor_id": "i3518"
   },
   {
     "gym_id": "central",
@@ -1994,7 +1940,7 @@
     "studio": "ジム",
     "reservation_required": false,
     "genre": null,
-    "note": "ｼﾞﾑｽﾓ",
+    "note": "ジムスモ",
     "instructor_id": null
   },
   {
@@ -2012,7 +1958,7 @@
     "studio": "ジム",
     "reservation_required": false,
     "genre": null,
-    "note": "ｼﾞﾑｽﾓ",
+    "note": "ジムスモ",
     "instructor_id": null
   },
   {
@@ -2067,25 +2013,7 @@
     "reservation_required": false,
     "genre": null,
     "note": "*ｸﾗﾌﾞ限定",
-    "instructor_id": "i3113"
-  },
-  {
-    "gym_id": "central",
-    "store_id": "fujigaoka",
-    "store": "セントラルフィットネスクラブ24 藤が丘",
-    "region": "中部・北陸",
-    "prefecture": "愛知県",
-    "day": "金",
-    "start": "20:25",
-    "end": "21:05",
-    "class_name": "ZUMBA",
-    "category": "ZUMBA",
-    "instructor": "山田",
-    "studio": "スタジオ1",
-    "reservation_required": false,
-    "genre": null,
-    "note": "R",
-    "instructor_id": "i58"
+    "instructor_id": "i3041"
   },
   {
     "gym_id": "central",
@@ -2121,79 +2049,7 @@
     "reservation_required": false,
     "genre": null,
     "note": null,
-    "instructor_id": "i3101"
-  },
-  {
-    "gym_id": "central",
-    "store_id": "fujigaoka",
-    "store": "セントラルフィットネスクラブ24 藤が丘",
-    "region": "中部・北陸",
-    "prefecture": "愛知県",
-    "day": "木",
-    "start": "20:40",
-    "end": "21:20",
-    "class_name": "エアサイクルフィットネス/パワーライド",
-    "category": "CYCLING",
-    "instructor": null,
-    "studio": "スタジオ2",
-    "reservation_required": false,
-    "genre": null,
-    "note": "CSLive",
-    "instructor_id": null
-  },
-  {
-    "gym_id": "central",
-    "store_id": "fujigaoka",
-    "store": "セントラルフィットネスクラブ24 藤が丘",
-    "region": "中部・北陸",
-    "prefecture": "愛知県",
-    "day": "火",
-    "start": "20:45",
-    "end": "20:55",
-    "class_name": "かんたん筋トレ",
-    "category": "STRENGTH & CORE",
-    "instructor": null,
-    "studio": "ジム",
-    "reservation_required": false,
-    "genre": null,
-    "note": "ｼﾞﾑｽﾓ",
-    "instructor_id": null
-  },
-  {
-    "gym_id": "central",
-    "store_id": "fujigaoka",
-    "store": "セントラルフィットネスクラブ24 藤が丘",
-    "region": "中部・北陸",
-    "prefecture": "愛知県",
-    "day": "木",
-    "start": "20:45",
-    "end": "20:55",
-    "class_name": "足裏ほぐし",
-    "category": "STRETCH & RELAX",
-    "instructor": null,
-    "studio": "ジム",
-    "reservation_required": false,
-    "genre": null,
-    "note": "ｼﾞﾑｽﾓ",
-    "instructor_id": null
-  },
-  {
-    "gym_id": "central",
-    "store_id": "fujigaoka",
-    "store": "セントラルフィットネスクラブ24 藤が丘",
-    "region": "中部・北陸",
-    "prefecture": "愛知県",
-    "day": "金",
-    "start": "20:45",
-    "end": "20:55",
-    "class_name": "足裏ほぐし",
-    "category": "STRETCH & RELAX",
-    "instructor": null,
-    "studio": "ジム",
-    "reservation_required": false,
-    "genre": null,
-    "note": "ｼﾞﾑｽﾓ",
-    "instructor_id": null
+    "instructor_id": "i3031"
   },
   {
     "gym_id": "central",
@@ -2211,6 +2067,6 @@
     "reservation_required": false,
     "genre": null,
     "note": null,
-    "instructor_id": "i3586"
+    "instructor_id": "i3518"
   }
 ]

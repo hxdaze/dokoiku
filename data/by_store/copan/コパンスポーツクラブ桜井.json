@@ -5,6 +5,42 @@
     "store": "コパンスポーツクラブ桜井",
     "region": "近畿",
     "prefecture": "奈良県",
+    "day": "月",
+    "start": "10:15",
+    "end": "10:45",
+    "class_name": "あさイチ運動",
+    "category": "OTHER",
+    "instructor": null,
+    "studio": "スタジオ",
+    "reservation_required": false,
+    "genre": null,
+    "note": null,
+    "instructor_id": null
+  },
+  {
+    "gym_id": "copan",
+    "store_id": "sakurai",
+    "store": "コパンスポーツクラブ桜井",
+    "region": "近畿",
+    "prefecture": "奈良県",
+    "day": "火",
+    "start": "10:15",
+    "end": "10:45",
+    "class_name": "あさイチ運動",
+    "category": "OTHER",
+    "instructor": null,
+    "studio": "スタジオ",
+    "reservation_required": false,
+    "genre": null,
+    "note": null,
+    "instructor_id": null
+  },
+  {
+    "gym_id": "copan",
+    "store_id": "sakurai",
+    "store": "コパンスポーツクラブ桜井",
+    "region": "近畿",
+    "prefecture": "奈良県",
     "day": "水",
     "start": "10:15",
     "end": "10:45",
@@ -51,7 +87,7 @@
     "reservation_required": false,
     "genre": null,
     "note": null,
-    "instructor_id": "i6273"
+    "instructor_id": "i6282"
   },
   {
     "gym_id": "copan",
@@ -69,79 +105,7 @@
     "reservation_required": false,
     "genre": null,
     "note": "初心者",
-    "instructor_id": "i6274"
-  },
-  {
-    "gym_id": "copan",
-    "store_id": "sakurai",
-    "store": "コパンスポーツクラブ桜井",
-    "region": "近畿",
-    "prefecture": "奈良県",
-    "day": "月",
-    "start": "10:15",
-    "end": "10:45",
-    "class_name": "あさイチ運動",
-    "category": "OTHER",
-    "instructor": null,
-    "studio": "スタジオ",
-    "reservation_required": false,
-    "genre": null,
-    "note": null,
-    "instructor_id": null
-  },
-  {
-    "gym_id": "copan",
-    "store_id": "sakurai",
-    "store": "コパンスポーツクラブ桜井",
-    "region": "近畿",
-    "prefecture": "奈良県",
-    "day": "火",
-    "start": "10:15",
-    "end": "10:45",
-    "class_name": "あさイチ運動",
-    "category": "OTHER",
-    "instructor": null,
-    "studio": "スタジオ",
-    "reservation_required": false,
-    "genre": null,
-    "note": null,
-    "instructor_id": null
-  },
-  {
-    "gym_id": "copan",
-    "store_id": "sakurai",
-    "store": "コパンスポーツクラブ桜井",
-    "region": "近畿",
-    "prefecture": "奈良県",
-    "day": "水",
-    "start": "11:00",
-    "end": "11:45",
-    "class_name": "エアロ",
-    "category": "AEROBICS",
-    "instructor": "村井",
-    "studio": "スタジオ",
-    "reservation_required": false,
-    "genre": null,
-    "note": null,
-    "instructor_id": "i6275"
-  },
-  {
-    "gym_id": "copan",
-    "store_id": "sakurai",
-    "store": "コパンスポーツクラブ桜井",
-    "region": "近畿",
-    "prefecture": "奈良県",
-    "day": "土",
-    "start": "11:05",
-    "end": "11:50",
-    "class_name": "エアロ",
-    "category": "AEROBICS",
-    "instructor": "島田",
-    "studio": "スタジオ",
-    "reservation_required": false,
-    "genre": null,
-    "note": null,
-    "instructor_id": "i6274"
+    "instructor_id": "i6283"
   },
   {
     "gym_id": "copan",
@@ -159,7 +123,7 @@
     "reservation_required": false,
     "genre": null,
     "note": null,
-    "instructor_id": "i6276"
+    "instructor_id": "i6284"
   },
   {
     "gym_id": "copan",
@@ -177,7 +141,7 @@
     "reservation_required": false,
     "genre": null,
     "note": "初心者",
-    "instructor_id": "i6277"
+    "instructor_id": "i6285"
   },
   {
     "gym_id": "copan",
@@ -195,7 +159,97 @@
     "reservation_required": false,
     "genre": null,
     "note": null,
-    "instructor_id": "i6277"
+    "instructor_id": "i6285"
+  },
+  {
+    "gym_id": "copan",
+    "store_id": "sakurai",
+    "store": "コパンスポーツクラブ桜井",
+    "region": "近畿",
+    "prefecture": "奈良県",
+    "day": "水",
+    "start": "11:00",
+    "end": "11:45",
+    "class_name": "エアロ",
+    "category": "AEROBICS",
+    "instructor": "村井",
+    "studio": "スタジオ",
+    "reservation_required": false,
+    "genre": null,
+    "note": null,
+    "instructor_id": "i6286"
+  },
+  {
+    "gym_id": "copan",
+    "store_id": "sakurai",
+    "store": "コパンスポーツクラブ桜井",
+    "region": "近畿",
+    "prefecture": "奈良県",
+    "day": "土",
+    "start": "11:05",
+    "end": "11:50",
+    "class_name": "エアロ",
+    "category": "AEROBICS",
+    "instructor": "島田",
+    "studio": "スタジオ",
+    "reservation_required": false,
+    "genre": null,
+    "note": null,
+    "instructor_id": "i6283"
+  },
+  {
+    "gym_id": "copan",
+    "store_id": "sakurai",
+    "store": "コパンスポーツクラブ桜井",
+    "region": "近畿",
+    "prefecture": "奈良県",
+    "day": "日",
+    "start": "12:55",
+    "end": "13:55",
+    "class_name": "ハタヨガ",
+    "category": "YOGA",
+    "instructor": "村島",
+    "studio": "スタジオ",
+    "reservation_required": false,
+    "genre": null,
+    "note": "初心者",
+    "instructor_id": "i6287"
+  },
+  {
+    "gym_id": "copan",
+    "store_id": "sakurai",
+    "store": "コパンスポーツクラブ桜井",
+    "region": "近畿",
+    "prefecture": "奈良県",
+    "day": "月",
+    "start": "12:15",
+    "end": "13:00",
+    "class_name": "エアロ",
+    "category": "AEROBICS",
+    "instructor": "椛木",
+    "studio": "スタジオ",
+    "reservation_required": false,
+    "genre": null,
+    "note": "1・2週目：初級エアロ",
+    "instructor_id": "i6288"
+  },
+  {
+    "gym_id": "copan",
+    "store_id": "sakurai",
+    "store": "コパンスポーツクラブ桜井",
+    "region": "近畿",
+    "prefecture": "奈良県",
+    "day": "火",
+    "start": "12:20",
+    "end": "13:05",
+    "class_name": "ラテンエアロ",
+    "category": "LATIN",
+    "instructor": "村井",
+    "studio": "スタジオ",
+    "reservation_required": false,
+    "genre": null,
+    "note": null,
+    "instructor_id": "i6286"
   },
   {
     "gym_id": "copan",
@@ -231,7 +285,7 @@
     "reservation_required": false,
     "genre": null,
     "note": "初心者",
-    "instructor_id": "i6275"
+    "instructor_id": "i6286"
   },
   {
     "gym_id": "copan",
@@ -249,25 +303,7 @@
     "reservation_required": false,
     "genre": null,
     "note": "初心者",
-    "instructor_id": "i6274"
-  },
-  {
-    "gym_id": "copan",
-    "store_id": "sakurai",
-    "store": "コパンスポーツクラブ桜井",
-    "region": "近畿",
-    "prefecture": "奈良県",
-    "day": "日",
-    "start": "12:55",
-    "end": "13:55",
-    "class_name": "ハタヨガ",
-    "category": "YOGA",
-    "instructor": "村島",
-    "studio": "スタジオ",
-    "reservation_required": false,
-    "genre": null,
-    "note": "初心者",
-    "instructor_id": "i6278"
+    "instructor_id": "i6283"
   },
   {
     "gym_id": "copan",
@@ -276,16 +312,16 @@
     "region": "近畿",
     "prefecture": "奈良県",
     "day": "月",
-    "start": "12:15",
-    "end": "13:00",
-    "class_name": "エアロ",
-    "category": "AEROBICS",
-    "instructor": null,
+    "start": "13:15",
+    "end": "14:15",
+    "class_name": "ハタヨガ",
+    "category": "YOGA",
+    "instructor": "村島",
     "studio": "スタジオ",
     "reservation_required": false,
     "genre": null,
-    "note": "1・2週目：初級エアロ",
-    "instructor_id": null
+    "note": "初級",
+    "instructor_id": "i6287"
   },
   {
     "gym_id": "copan",
@@ -294,16 +330,16 @@
     "region": "近畿",
     "prefecture": "奈良県",
     "day": "火",
-    "start": "12:20",
-    "end": "13:05",
-    "class_name": "ラテンエアロ",
-    "category": "LATIN",
-    "instructor": "村井",
+    "start": "13:20",
+    "end": "14:05",
+    "class_name": "カンタンHIPHOP",
+    "category": "HIP HOP",
+    "instructor": "KANA",
     "studio": "スタジオ",
     "reservation_required": false,
     "genre": null,
     "note": null,
-    "instructor_id": "i6275"
+    "instructor_id": "i6253"
   },
   {
     "gym_id": "copan",
@@ -321,7 +357,7 @@
     "reservation_required": false,
     "genre": null,
     "note": "初級",
-    "instructor_id": "i6279"
+    "instructor_id": "i6289"
   },
   {
     "gym_id": "copan",
@@ -339,7 +375,7 @@
     "reservation_required": false,
     "genre": null,
     "note": null,
-    "instructor_id": "i6273"
+    "instructor_id": "i6282"
   },
   {
     "gym_id": "copan",
@@ -365,17 +401,35 @@
     "store": "コパンスポーツクラブ桜井",
     "region": "近畿",
     "prefecture": "奈良県",
-    "day": "月",
-    "start": "13:15",
-    "end": "14:15",
-    "class_name": "ハタヨガ",
-    "category": "YOGA",
-    "instructor": "村島",
+    "day": "日",
+    "start": "14:10",
+    "end": "14:40",
+    "class_name": "ボディメイク",
+    "category": "STRENGTH & CORE",
+    "instructor": "上野",
     "studio": "スタジオ",
     "reservation_required": false,
     "genre": null,
-    "note": "初級",
-    "instructor_id": "i6278"
+    "note": "初心者",
+    "instructor_id": "i6290"
+  },
+  {
+    "gym_id": "copan",
+    "store_id": "sakurai",
+    "store": "コパンスポーツクラブ桜井",
+    "region": "近畿",
+    "prefecture": "奈良県",
+    "day": "月",
+    "start": "14:35",
+    "end": "15:35",
+    "class_name": "太極拳",
+    "category": "KUNG FU",
+    "instructor": "仲田",
+    "studio": "スタジオ",
+    "reservation_required": false,
+    "genre": null,
+    "note": null,
+    "instructor_id": "i6291"
   },
   {
     "gym_id": "copan",
@@ -384,16 +438,16 @@
     "region": "近畿",
     "prefecture": "奈良県",
     "day": "火",
-    "start": "13:20",
-    "end": "14:05",
-    "class_name": "カンタンHIPHOP",
-    "category": "HIP HOP",
+    "start": "14:15",
+    "end": "15:00",
+    "class_name": "ハタヨガ",
+    "category": "YOGA",
     "instructor": "KANA",
     "studio": "スタジオ",
     "reservation_required": false,
     "genre": null,
-    "note": null,
-    "instructor_id": "i6244"
+    "note": "初級",
+    "instructor_id": "i6253"
   },
   {
     "gym_id": "copan",
@@ -411,7 +465,7 @@
     "reservation_required": false,
     "genre": null,
     "note": "初級",
-    "instructor_id": "i6280"
+    "instructor_id": "i6292"
   },
   {
     "gym_id": "copan",
@@ -429,7 +483,7 @@
     "reservation_required": false,
     "genre": null,
     "note": "初心者",
-    "instructor_id": "i6273"
+    "instructor_id": "i6282"
   },
   {
     "gym_id": "copan",
@@ -456,96 +510,6 @@
     "region": "近畿",
     "prefecture": "奈良県",
     "day": "日",
-    "start": "14:10",
-    "end": "14:40",
-    "class_name": "ボディメイク",
-    "category": "STRENGTH & CORE",
-    "instructor": "上野",
-    "studio": "スタジオ",
-    "reservation_required": false,
-    "genre": null,
-    "note": "初心者",
-    "instructor_id": "i6281"
-  },
-  {
-    "gym_id": "copan",
-    "store_id": "sakurai",
-    "store": "コパンスポーツクラブ桜井",
-    "region": "近畿",
-    "prefecture": "奈良県",
-    "day": "月",
-    "start": "14:35",
-    "end": "15:35",
-    "class_name": "太極拳",
-    "category": "KUNG FU",
-    "instructor": "仲田",
-    "studio": "スタジオ",
-    "reservation_required": false,
-    "genre": null,
-    "note": null,
-    "instructor_id": "i6282"
-  },
-  {
-    "gym_id": "copan",
-    "store_id": "sakurai",
-    "store": "コパンスポーツクラブ桜井",
-    "region": "近畿",
-    "prefecture": "奈良県",
-    "day": "火",
-    "start": "14:15",
-    "end": "15:00",
-    "class_name": "ハタヨガ",
-    "category": "YOGA",
-    "instructor": "KANA",
-    "studio": "スタジオ",
-    "reservation_required": false,
-    "genre": null,
-    "note": "初級",
-    "instructor_id": "i6244"
-  },
-  {
-    "gym_id": "copan",
-    "store_id": "sakurai",
-    "store": "コパンスポーツクラブ桜井",
-    "region": "近畿",
-    "prefecture": "奈良県",
-    "day": "金",
-    "start": "15:15",
-    "end": "16:00",
-    "class_name": "オリジナルレッスン",
-    "category": "OTHER",
-    "instructor": "村井",
-    "studio": "スタジオ",
-    "reservation_required": false,
-    "genre": null,
-    "note": "初心者",
-    "instructor_id": "i6275"
-  },
-  {
-    "gym_id": "copan",
-    "store_id": "sakurai",
-    "store": "コパンスポーツクラブ桜井",
-    "region": "近畿",
-    "prefecture": "奈良県",
-    "day": "土",
-    "start": "15:10",
-    "end": "15:55",
-    "class_name": "ハワイアンフラ",
-    "category": "HULA",
-    "instructor": null,
-    "studio": "スタジオ",
-    "reservation_required": false,
-    "genre": null,
-    "note": null,
-    "instructor_id": null
-  },
-  {
-    "gym_id": "copan",
-    "store_id": "sakurai",
-    "store": "コパンスポーツクラブ桜井",
-    "region": "近畿",
-    "prefecture": "奈良県",
-    "day": "日",
     "start": "15:00",
     "end": "15:45",
     "class_name": "ZUMBA",
@@ -555,7 +519,7 @@
     "reservation_required": false,
     "genre": null,
     "note": null,
-    "instructor_id": "i6281"
+    "instructor_id": "i6290"
   },
   {
     "gym_id": "copan",
@@ -573,7 +537,7 @@
     "reservation_required": false,
     "genre": null,
     "note": null,
-    "instructor_id": "i6282"
+    "instructor_id": "i6291"
   },
   {
     "gym_id": "copan",
@@ -591,7 +555,7 @@
     "reservation_required": false,
     "genre": null,
     "note": null,
-    "instructor_id": "i6283"
+    "instructor_id": "i6293"
   },
   {
     "gym_id": "copan",
@@ -600,16 +564,34 @@
     "region": "近畿",
     "prefecture": "奈良県",
     "day": "金",
-    "start": "19:45",
-    "end": "20:30",
-    "class_name": "ラテンエアロ",
-    "category": "LATIN",
-    "instructor": "福井",
+    "start": "15:15",
+    "end": "16:00",
+    "class_name": "オリジナルレッスン",
+    "category": "OTHER",
+    "instructor": "村井",
+    "studio": "スタジオ",
+    "reservation_required": false,
+    "genre": null,
+    "note": "初心者",
+    "instructor_id": "i6286"
+  },
+  {
+    "gym_id": "copan",
+    "store_id": "sakurai",
+    "store": "コパンスポーツクラブ桜井",
+    "region": "近畿",
+    "prefecture": "奈良県",
+    "day": "土",
+    "start": "15:10",
+    "end": "15:55",
+    "class_name": "ハワイアンフラ",
+    "category": "HULA",
+    "instructor": "杉尾",
     "studio": "スタジオ",
     "reservation_required": false,
     "genre": null,
     "note": null,
-    "instructor_id": "i6283"
+    "instructor_id": "i6294"
   },
   {
     "gym_id": "copan",
@@ -627,7 +609,7 @@
     "reservation_required": false,
     "genre": null,
     "note": null,
-    "instructor_id": "i6283"
+    "instructor_id": "i6293"
   },
   {
     "gym_id": "copan",
@@ -645,25 +627,7 @@
     "reservation_required": false,
     "genre": null,
     "note": null,
-    "instructor_id": "i6280"
-  },
-  {
-    "gym_id": "copan",
-    "store_id": "sakurai",
-    "store": "コパンスポーツクラブ桜井",
-    "region": "近畿",
-    "prefecture": "奈良県",
-    "day": "水",
-    "start": "20:00",
-    "end": "20:45",
-    "class_name": "コンディショニング&コアトレ",
-    "category": "STRENGTH & CORE",
-    "instructor": "松田",
-    "studio": "スタジオ",
-    "reservation_required": false,
-    "genre": null,
-    "note": "初級",
-    "instructor_id": "i6284"
+    "instructor_id": "i6292"
   },
   {
     "gym_id": "copan",
@@ -672,16 +636,16 @@
     "region": "近畿",
     "prefecture": "奈良県",
     "day": "金",
-    "start": "20:45",
-    "end": "21:45",
-    "class_name": "ZUMBA",
-    "category": "ZUMBA",
+    "start": "19:45",
+    "end": "20:30",
+    "class_name": "ラテンエアロ",
+    "category": "LATIN",
     "instructor": "福井",
     "studio": "スタジオ",
     "reservation_required": false,
     "genre": null,
     "note": null,
-    "instructor_id": "i6283"
+    "instructor_id": "i6293"
   },
   {
     "gym_id": "copan",
@@ -699,7 +663,7 @@
     "reservation_required": false,
     "genre": null,
     "note": null,
-    "instructor_id": "i6283"
+    "instructor_id": "i6293"
   },
   {
     "gym_id": "copan",
@@ -717,7 +681,7 @@
     "reservation_required": false,
     "genre": null,
     "note": null,
-    "instructor_id": "i6276"
+    "instructor_id": "i6284"
   },
   {
     "gym_id": "copan",
@@ -726,15 +690,51 @@
     "region": "近畿",
     "prefecture": "奈良県",
     "day": "水",
-    "start": "21:05",
-    "end": "21:50",
+    "start": "20:00",
+    "end": "20:45",
+    "class_name": "コンディショニング&コアトレ",
+    "category": "STRENGTH & CORE",
+    "instructor": "松田",
+    "studio": "スタジオ",
+    "reservation_required": false,
+    "genre": null,
+    "note": "初級",
+    "instructor_id": "i6295"
+  },
+  {
+    "gym_id": "copan",
+    "store_id": "sakurai",
+    "store": "コパンスポーツクラブ桜井",
+    "region": "近畿",
+    "prefecture": "奈良県",
+    "day": "水",
+    "start": "20:55",
+    "end": "21:40",
     "class_name": "初級エアロ",
     "category": "AEROBICS",
-    "instructor": null,
+    "instructor": "岸岡",
     "studio": "スタジオ",
     "reservation_required": false,
     "genre": null,
     "note": null,
-    "instructor_id": null
+    "instructor_id": "i6296"
+  },
+  {
+    "gym_id": "copan",
+    "store_id": "sakurai",
+    "store": "コパンスポーツクラブ桜井",
+    "region": "近畿",
+    "prefecture": "奈良県",
+    "day": "金",
+    "start": "20:45",
+    "end": "21:45",
+    "class_name": "ZUMBA",
+    "category": "ZUMBA",
+    "instructor": "福井",
+    "studio": "スタジオ",
+    "reservation_required": false,
+    "genre": null,
+    "note": null,
+    "instructor_id": "i6293"
   }
 ]

@@ -5,24 +5,6 @@
     "store": "セントラルスポーツプラザ24高松",
     "region": "中国・四国",
     "prefecture": "香川県",
-    "day": "火",
-    "start": "10:10",
-    "end": "10:40",
-    "class_name": "プライベートレッスン",
-    "category": "OTHER",
-    "instructor": "杉原",
-    "studio": null,
-    "reservation_required": true,
-    "genre": null,
-    "note": null,
-    "instructor_id": "i5172"
-  },
-  {
-    "gym_id": "central",
-    "store_id": "takamatsu-csp",
-    "store": "セントラルスポーツプラザ24高松",
-    "region": "中国・四国",
-    "prefecture": "香川県",
     "day": "月",
     "start": "10:30",
     "end": "11:10",
@@ -33,7 +15,7 @@
     "reservation_required": false,
     "genre": null,
     "note": null,
-    "instructor_id": "i5173"
+    "instructor_id": "i5142"
   },
   {
     "gym_id": "central",
@@ -43,15 +25,15 @@
     "prefecture": "香川県",
     "day": "月",
     "start": "10:30",
-    "end": "10:50",
-    "class_name": "メディカルフィットネスシリーズ",
-    "category": "OTHER",
+    "end": "10:45",
+    "class_name": "やさしい体操",
+    "category": "WELLNESS",
     "instructor": "CSLive",
     "studio": "フィールドスタジオ",
     "reservation_required": false,
     "genre": null,
     "note": "CSLive",
-    "instructor_id": "i2952"
+    "instructor_id": "i2887"
   },
   {
     "gym_id": "central",
@@ -69,7 +51,7 @@
     "reservation_required": true,
     "genre": null,
     "note": null,
-    "instructor_id": "i5174"
+    "instructor_id": "i5143"
   },
   {
     "gym_id": "central",
@@ -79,15 +61,15 @@
     "prefecture": "香川県",
     "day": "火",
     "start": "10:30",
-    "end": "11:00",
-    "class_name": "やさしい体操",
-    "category": "WELLNESS",
+    "end": "10:45",
+    "class_name": "やさしいストレッチ",
+    "category": "STRETCH & RELAX",
     "instructor": "CSLive",
     "studio": "フィールドスタジオ",
     "reservation_required": false,
     "genre": null,
     "note": "CSLive",
-    "instructor_id": "i2952"
+    "instructor_id": "i2887"
   },
   {
     "gym_id": "central",
@@ -104,7 +86,7 @@
     "studio": "ワークアウトスタジオ",
     "reservation_required": false,
     "genre": null,
-    "note": "ｼﾞﾑｽﾓ",
+    "note": "ジムスモ",
     "instructor_id": null
   },
   {
@@ -115,7 +97,7 @@
     "prefecture": "香川県",
     "day": "水",
     "start": "10:30",
-    "end": "10:50",
+    "end": "11:00",
     "class_name": "からだアクティブ",
     "category": "OTHER",
     "instructor": "CSLive",
@@ -123,7 +105,7 @@
     "reservation_required": false,
     "genre": null,
     "note": "CSLive",
-    "instructor_id": "i2952"
+    "instructor_id": "i2887"
   },
   {
     "gym_id": "central",
@@ -141,7 +123,7 @@
     "reservation_required": false,
     "genre": null,
     "note": null,
-    "instructor_id": "i5172"
+    "instructor_id": "i5144"
   },
   {
     "gym_id": "central",
@@ -159,7 +141,7 @@
     "reservation_required": false,
     "genre": null,
     "note": "CSLive",
-    "instructor_id": "i2952"
+    "instructor_id": "i2887"
   },
   {
     "gym_id": "central",
@@ -177,7 +159,7 @@
     "reservation_required": false,
     "genre": null,
     "note": null,
-    "instructor_id": "i5175"
+    "instructor_id": "i5145"
   },
   {
     "gym_id": "central",
@@ -192,28 +174,10 @@
     "category": "AQUA",
     "instructor": "倉田",
     "studio": null,
-    "reservation_required": true,
+    "reservation_required": false,
     "genre": null,
     "note": null,
-    "instructor_id": "i5176"
-  },
-  {
-    "gym_id": "central",
-    "store_id": "takamatsu-csp",
-    "store": "セントラルスポーツプラザ24高松",
-    "region": "中国・四国",
-    "prefecture": "香川県",
-    "day": "月",
-    "start": "11:00",
-    "end": "11:30",
-    "class_name": "プライベートレッスン",
-    "category": "OTHER",
-    "instructor": "萬納",
-    "studio": null,
-    "reservation_required": true,
-    "genre": null,
-    "note": null,
-    "instructor_id": "i5177"
+    "instructor_id": "i5146"
   },
   {
     "gym_id": "central",
@@ -224,13 +188,13 @@
     "day": "月",
     "start": "11:00",
     "end": "11:15",
-    "class_name": "かんたん筋トレ",
-    "category": "STRENGTH & CORE",
+    "class_name": "かんたんストレッチ",
+    "category": "STRETCH & RELAX",
     "instructor": null,
     "studio": "フィールドスタジオ",
     "reservation_required": false,
     "genre": null,
-    "note": "ｼﾞﾑｽﾓ",
+    "note": "ジムスモ",
     "instructor_id": null
   },
   {
@@ -267,7 +231,7 @@
     "reservation_required": true,
     "genre": null,
     "note": null,
-    "instructor_id": "i5178"
+    "instructor_id": "i5147"
   },
   {
     "gym_id": "central",
@@ -280,12 +244,12 @@
     "end": "11:55",
     "class_name": "ファイトアタックBEAT",
     "category": "MARTIAL ARTS",
-    "instructor": "萬納",
+    "instructor": "CSLive",
     "studio": "フィールドスタジオ",
     "reservation_required": false,
     "genre": null,
     "note": null,
-    "instructor_id": "i5177"
+    "instructor_id": "i2887"
   },
   {
     "gym_id": "central",
@@ -303,7 +267,7 @@
     "reservation_required": false,
     "genre": null,
     "note": "CSLive",
-    "instructor_id": "i2952"
+    "instructor_id": "i2887"
   },
   {
     "gym_id": "central",
@@ -321,7 +285,7 @@
     "reservation_required": false,
     "genre": null,
     "note": null,
-    "instructor_id": "i5177"
+    "instructor_id": "i5148"
   },
   {
     "gym_id": "central",
@@ -339,25 +303,7 @@
     "reservation_required": false,
     "genre": null,
     "note": null,
-    "instructor_id": "i5173"
-  },
-  {
-    "gym_id": "central",
-    "store_id": "takamatsu-csp",
-    "store": "セントラルスポーツプラザ24高松",
-    "region": "中国・四国",
-    "prefecture": "香川県",
-    "day": "月",
-    "start": "11:30",
-    "end": "12:00",
-    "class_name": "プライベートレッスン",
-    "category": "OTHER",
-    "instructor": "萬納",
-    "studio": null,
-    "reservation_required": true,
-    "genre": null,
-    "note": null,
-    "instructor_id": "i5177"
+    "instructor_id": "i5142"
   },
   {
     "gym_id": "central",
@@ -375,7 +321,25 @@
     "reservation_required": false,
     "genre": null,
     "note": "CSLive",
-    "instructor_id": "i2952"
+    "instructor_id": "i2887"
+  },
+  {
+    "gym_id": "central",
+    "store_id": "takamatsu-csp",
+    "store": "セントラルスポーツプラザ24高松",
+    "region": "中国・四国",
+    "prefecture": "香川県",
+    "day": "月",
+    "start": "11:30",
+    "end": "12:00",
+    "class_name": "プライベートレッスン",
+    "category": "OTHER",
+    "instructor": "萬納",
+    "studio": null,
+    "reservation_required": true,
+    "genre": "有料",
+    "note": null,
+    "instructor_id": "i5148"
   },
   {
     "gym_id": "central",
@@ -393,7 +357,7 @@
     "reservation_required": true,
     "genre": null,
     "note": null,
-    "instructor_id": "i5174"
+    "instructor_id": "i5143"
   },
   {
     "gym_id": "central",
@@ -411,7 +375,7 @@
     "reservation_required": false,
     "genre": null,
     "note": null,
-    "instructor_id": "i5179"
+    "instructor_id": "i5149"
   },
   {
     "gym_id": "central",
@@ -429,7 +393,7 @@
     "reservation_required": false,
     "genre": null,
     "note": null,
-    "instructor_id": "i5180"
+    "instructor_id": "i5150"
   },
   {
     "gym_id": "central",
@@ -447,7 +411,7 @@
     "reservation_required": false,
     "genre": null,
     "note": null,
-    "instructor_id": "i5181"
+    "instructor_id": "i5151"
   },
   {
     "gym_id": "central",
@@ -465,7 +429,7 @@
     "reservation_required": true,
     "genre": null,
     "note": "R",
-    "instructor_id": "i5175"
+    "instructor_id": "i5145"
   },
   {
     "gym_id": "central",
@@ -474,16 +438,16 @@
     "region": "中国・四国",
     "prefecture": "香川県",
     "day": "火",
-    "start": "11:45",
+    "start": "11:35",
     "end": "12:15",
-    "class_name": "ボディメイクトレーニング",
-    "category": "STRENGTH & CORE",
-    "instructor": "谷本",
+    "class_name": "エアサイクルフィットネス パワーライド",
+    "category": "CYCLING",
+    "instructor": "CSLive",
     "studio": "フィールドスタジオ",
     "reservation_required": true,
     "genre": null,
-    "note": null,
-    "instructor_id": "i5182"
+    "note": "CSLive",
+    "instructor_id": "i2887"
   },
   {
     "gym_id": "central",
@@ -493,15 +457,15 @@
     "prefecture": "香川県",
     "day": "水",
     "start": "11:55",
-    "end": "12:15",
-    "class_name": "やさしい体操",
-    "category": "WELLNESS",
+    "end": "12:25",
+    "class_name": "メディカルフィットネスシリーズ",
+    "category": "OTHER",
     "instructor": "CSLive",
     "studio": "フィールドスタジオ",
     "reservation_required": false,
     "genre": null,
     "note": "CSLive",
-    "instructor_id": "i2952"
+    "instructor_id": "i2887"
   },
   {
     "gym_id": "central",
@@ -519,7 +483,7 @@
     "reservation_required": false,
     "genre": "有料",
     "note": "中級",
-    "instructor_id": "i5177"
+    "instructor_id": "i5148"
   },
   {
     "gym_id": "central",
@@ -537,7 +501,7 @@
     "reservation_required": false,
     "genre": "有料",
     "note": "初級",
-    "instructor_id": "i5172"
+    "instructor_id": "i5144"
   },
   {
     "gym_id": "central",
@@ -555,7 +519,7 @@
     "reservation_required": false,
     "genre": null,
     "note": "CSLive",
-    "instructor_id": "i2952"
+    "instructor_id": "i2887"
   },
   {
     "gym_id": "central",
@@ -566,14 +530,14 @@
     "day": "月",
     "start": "12:10",
     "end": "12:40",
-    "class_name": "初級背泳ぎ",
+    "class_name": "初級平泳ぎ",
     "category": "SWIMMING",
     "instructor": "萬納",
     "studio": null,
     "reservation_required": false,
     "genre": null,
     "note": null,
-    "instructor_id": "i5177"
+    "instructor_id": "i5148"
   },
   {
     "gym_id": "central",
@@ -591,7 +555,7 @@
     "reservation_required": false,
     "genre": null,
     "note": null,
-    "instructor_id": "i5172"
+    "instructor_id": "i5144"
   },
   {
     "gym_id": "central",
@@ -609,7 +573,7 @@
     "reservation_required": false,
     "genre": null,
     "note": null,
-    "instructor_id": "i5183"
+    "instructor_id": "i5152"
   },
   {
     "gym_id": "central",
@@ -627,7 +591,7 @@
     "reservation_required": true,
     "genre": null,
     "note": null,
-    "instructor_id": "i5184"
+    "instructor_id": "i5153"
   },
   {
     "gym_id": "central",
@@ -645,7 +609,25 @@
     "reservation_required": false,
     "genre": null,
     "note": null,
-    "instructor_id": "i5185"
+    "instructor_id": "i5154"
+  },
+  {
+    "gym_id": "central",
+    "store_id": "takamatsu-csp",
+    "store": "セントラルスポーツプラザ24高松",
+    "region": "中国・四国",
+    "prefecture": "香川県",
+    "day": "月",
+    "start": "12:30",
+    "end": "13:10",
+    "class_name": "ボディメイクトレーニング",
+    "category": "STRENGTH & CORE",
+    "instructor": "谷本",
+    "studio": "フィールドスタジオ",
+    "reservation_required": false,
+    "genre": null,
+    "note": null,
+    "instructor_id": "i5155"
   },
   {
     "gym_id": "central",
@@ -663,7 +645,7 @@
     "reservation_required": true,
     "genre": null,
     "note": "R",
-    "instructor_id": "i5181"
+    "instructor_id": "i5151"
   },
   {
     "gym_id": "central",
@@ -674,14 +656,14 @@
     "day": "火",
     "start": "12:30",
     "end": "13:10",
-    "class_name": "健康太極拳",
-    "category": "KUNG FU",
+    "class_name": "シェイプパンプ",
+    "category": "STRENGTH & CORE",
     "instructor": "CSLive",
     "studio": "フィールドスタジオ",
     "reservation_required": false,
     "genre": null,
     "note": "CSLive",
-    "instructor_id": "i2952"
+    "instructor_id": "i2887"
   },
   {
     "gym_id": "central",
@@ -699,7 +681,7 @@
     "reservation_required": true,
     "genre": null,
     "note": null,
-    "instructor_id": "i5186"
+    "instructor_id": "i5156"
   },
   {
     "gym_id": "central",
@@ -710,14 +692,14 @@
     "day": "水",
     "start": "12:30",
     "end": "13:00",
-    "class_name": "エアサイクルフィットネス/リズムライド",
+    "class_name": "エアサイクルフィットネス リズムライド",
     "category": "JAZZ DANCE",
     "instructor": "萬納",
     "studio": "フィールドスタジオ",
-    "reservation_required": false,
+    "reservation_required": true,
     "genre": null,
     "note": "CSLive",
-    "instructor_id": "i5177"
+    "instructor_id": "i5148"
   },
   {
     "gym_id": "central",
@@ -728,14 +710,14 @@
     "day": "土",
     "start": "12:30",
     "end": "13:10",
-    "class_name": "シェイプパンプ",
-    "category": "STRENGTH & CORE",
-    "instructor": "鹿井",
+    "class_name": "ZUMBA",
+    "category": "ZUMBA",
+    "instructor": "山家",
     "studio": "ワークアウトスタジオ",
-    "reservation_required": true,
+    "reservation_required": false,
     "genre": null,
-    "note": null,
-    "instructor_id": "i5187"
+    "note": "R",
+    "instructor_id": "i5157"
   },
   {
     "gym_id": "central",
@@ -753,7 +735,7 @@
     "reservation_required": true,
     "genre": null,
     "note": null,
-    "instructor_id": "i5188"
+    "instructor_id": "i5158"
   },
   {
     "gym_id": "central",
@@ -771,25 +753,7 @@
     "reservation_required": false,
     "genre": null,
     "note": "CSLive",
-    "instructor_id": "i2952"
-  },
-  {
-    "gym_id": "central",
-    "store_id": "takamatsu-csp",
-    "store": "セントラルスポーツプラザ24高松",
-    "region": "中国・四国",
-    "prefecture": "香川県",
-    "day": "月",
-    "start": "12:35",
-    "end": "13:15",
-    "class_name": "エアサイクルフィットネス/パワーライド",
-    "category": "CYCLING",
-    "instructor": "CSLive",
-    "studio": "フィールドスタジオ",
-    "reservation_required": true,
-    "genre": null,
-    "note": "CSLive",
-    "instructor_id": "i2952"
+    "instructor_id": "i2887"
   },
   {
     "gym_id": "central",
@@ -802,12 +766,12 @@
     "end": "13:10",
     "class_name": "エアサイクルフィットネス/リズムライド",
     "category": "JAZZ DANCE",
-    "instructor": "谷本",
+    "instructor": "萬納",
     "studio": "フィールドスタジオ",
     "reservation_required": true,
     "genre": null,
     "note": null,
-    "instructor_id": "i5182"
+    "instructor_id": "i5148"
   },
   {
     "gym_id": "central",
@@ -825,7 +789,7 @@
     "reservation_required": false,
     "genre": null,
     "note": null,
-    "instructor_id": "i5172"
+    "instructor_id": "i5144"
   },
   {
     "gym_id": "central",
@@ -843,25 +807,7 @@
     "reservation_required": false,
     "genre": null,
     "note": null,
-    "instructor_id": "i5177"
-  },
-  {
-    "gym_id": "central",
-    "store_id": "takamatsu-csp",
-    "store": "セントラルスポーツプラザ24高松",
-    "region": "中国・四国",
-    "prefecture": "香川県",
-    "day": "火",
-    "start": "13:00",
-    "end": "13:30",
-    "class_name": "プライベートレッスン",
-    "category": "OTHER",
-    "instructor": "萬納",
-    "studio": null,
-    "reservation_required": true,
-    "genre": null,
-    "note": null,
-    "instructor_id": "i5177"
+    "instructor_id": "i5148"
   },
   {
     "gym_id": "central",
@@ -877,27 +823,9 @@
     "instructor": "杉原",
     "studio": null,
     "reservation_required": true,
-    "genre": null,
+    "genre": "有料",
     "note": null,
-    "instructor_id": "i5172"
-  },
-  {
-    "gym_id": "central",
-    "store_id": "takamatsu-csp",
-    "store": "セントラルスポーツプラザ24高松",
-    "region": "中国・四国",
-    "prefecture": "香川県",
-    "day": "金",
-    "start": "13:00",
-    "end": "13:30",
-    "class_name": "プライベートレッスン",
-    "category": "OTHER",
-    "instructor": "杉原",
-    "studio": null,
-    "reservation_required": true,
-    "genre": null,
-    "note": null,
-    "instructor_id": "i5172"
+    "instructor_id": "i5144"
   },
   {
     "gym_id": "central",
@@ -915,7 +843,7 @@
     "reservation_required": false,
     "genre": null,
     "note": null,
-    "instructor_id": "i5182"
+    "instructor_id": "i5155"
   },
   {
     "gym_id": "central",
@@ -933,7 +861,7 @@
     "reservation_required": false,
     "genre": null,
     "note": null,
-    "instructor_id": "i5184"
+    "instructor_id": "i5153"
   },
   {
     "gym_id": "central",
@@ -951,7 +879,7 @@
     "reservation_required": false,
     "genre": null,
     "note": "CSLive",
-    "instructor_id": "i2952"
+    "instructor_id": "i2887"
   },
   {
     "gym_id": "central",
@@ -967,9 +895,9 @@
     "instructor": "杉原",
     "studio": null,
     "reservation_required": true,
-    "genre": null,
+    "genre": "有料",
     "note": null,
-    "instructor_id": "i5172"
+    "instructor_id": "i5144"
   },
   {
     "gym_id": "central",
@@ -987,7 +915,7 @@
     "reservation_required": true,
     "genre": null,
     "note": null,
-    "instructor_id": "i5189"
+    "instructor_id": "i5159"
   },
   {
     "gym_id": "central",
@@ -1005,7 +933,7 @@
     "reservation_required": false,
     "genre": null,
     "note": null,
-    "instructor_id": "i5180"
+    "instructor_id": "i5150"
   },
   {
     "gym_id": "central",
@@ -1023,7 +951,7 @@
     "reservation_required": false,
     "genre": null,
     "note": null,
-    "instructor_id": "i5190"
+    "instructor_id": "i5160"
   },
   {
     "gym_id": "central",
@@ -1041,7 +969,25 @@
     "reservation_required": true,
     "genre": null,
     "note": null,
-    "instructor_id": "i5181"
+    "instructor_id": "i5151"
+  },
+  {
+    "gym_id": "central",
+    "store_id": "takamatsu-csp",
+    "store": "セントラルスポーツプラザ24高松",
+    "region": "中国・四国",
+    "prefecture": "香川県",
+    "day": "火",
+    "start": "13:30",
+    "end": "14:00",
+    "class_name": "プライベートレッスン",
+    "category": "OTHER",
+    "instructor": "萬納",
+    "studio": null,
+    "reservation_required": true,
+    "genre": "有料",
+    "note": null,
+    "instructor_id": "i5148"
   },
   {
     "gym_id": "central",
@@ -1057,9 +1003,9 @@
     "instructor": "杉原",
     "studio": null,
     "reservation_required": true,
-    "genre": null,
+    "genre": "有料",
     "note": null,
-    "instructor_id": "i5172"
+    "instructor_id": "i5144"
   },
   {
     "gym_id": "central",
@@ -1077,7 +1023,7 @@
     "reservation_required": false,
     "genre": null,
     "note": null,
-    "instructor_id": "i5191"
+    "instructor_id": "i5161"
   },
   {
     "gym_id": "central",
@@ -1095,7 +1041,7 @@
     "reservation_required": false,
     "genre": null,
     "note": null,
-    "instructor_id": "i5177"
+    "instructor_id": "i5148"
   },
   {
     "gym_id": "central",
@@ -1111,9 +1057,9 @@
     "instructor": "杉原",
     "studio": null,
     "reservation_required": true,
-    "genre": null,
+    "genre": "有料",
     "note": null,
-    "instructor_id": "i5172"
+    "instructor_id": "i5144"
   },
   {
     "gym_id": "central",
@@ -1131,7 +1077,7 @@
     "reservation_required": true,
     "genre": null,
     "note": null,
-    "instructor_id": "i5192"
+    "instructor_id": "i5157"
   },
   {
     "gym_id": "central",
@@ -1149,7 +1095,7 @@
     "reservation_required": false,
     "genre": null,
     "note": null,
-    "instructor_id": "i5188"
+    "instructor_id": "i5158"
   },
   {
     "gym_id": "central",
@@ -1167,7 +1113,25 @@
     "reservation_required": false,
     "genre": null,
     "note": "CSLive",
-    "instructor_id": "i2952"
+    "instructor_id": "i2887"
+  },
+  {
+    "gym_id": "central",
+    "store_id": "takamatsu-csp",
+    "store": "セントラルスポーツプラザ24高松",
+    "region": "中国・四国",
+    "prefecture": "香川県",
+    "day": "火",
+    "start": "14:00",
+    "end": "14:30",
+    "class_name": "プライベートレッスン",
+    "category": "OTHER",
+    "instructor": "萬納",
+    "studio": null,
+    "reservation_required": true,
+    "genre": "有料",
+    "note": null,
+    "instructor_id": "i5148"
   },
   {
     "gym_id": "central",
@@ -1185,7 +1149,7 @@
     "reservation_required": false,
     "genre": "有料",
     "note": "中級",
-    "instructor_id": "i5172"
+    "instructor_id": "i5144"
   },
   {
     "gym_id": "central",
@@ -1201,9 +1165,9 @@
     "instructor": "杉原",
     "studio": null,
     "reservation_required": true,
-    "genre": null,
+    "genre": "有料",
     "note": null,
-    "instructor_id": "i5172"
+    "instructor_id": "i5144"
   },
   {
     "gym_id": "central",
@@ -1214,14 +1178,14 @@
     "day": "水",
     "start": "14:05",
     "end": "14:35",
-    "class_name": "初級クロール",
+    "class_name": "中級クロール",
     "category": "SWIMMING",
     "instructor": "杉原",
     "studio": null,
     "reservation_required": false,
     "genre": null,
     "note": null,
-    "instructor_id": "i5172"
+    "instructor_id": "i5144"
   },
   {
     "gym_id": "central",
@@ -1231,7 +1195,7 @@
     "prefecture": "香川県",
     "day": "水",
     "start": "14:20",
-    "end": "14:50",
+    "end": "15:00",
     "class_name": "シェイプパンプ",
     "category": "STRENGTH & CORE",
     "instructor": "萬納",
@@ -1239,7 +1203,7 @@
     "reservation_required": false,
     "genre": null,
     "note": null,
-    "instructor_id": "i5177"
+    "instructor_id": "i5148"
   },
   {
     "gym_id": "central",
@@ -1257,7 +1221,7 @@
     "reservation_required": false,
     "genre": null,
     "note": null,
-    "instructor_id": "i5193"
+    "instructor_id": "i5162"
   },
   {
     "gym_id": "central",
@@ -1275,7 +1239,7 @@
     "reservation_required": false,
     "genre": null,
     "note": "CSLive",
-    "instructor_id": "i2952"
+    "instructor_id": "i2887"
   },
   {
     "gym_id": "central",
@@ -1293,7 +1257,7 @@
     "reservation_required": false,
     "genre": null,
     "note": null,
-    "instructor_id": "i5189"
+    "instructor_id": "i5159"
   },
   {
     "gym_id": "central",
@@ -1303,15 +1267,15 @@
     "prefecture": "香川県",
     "day": "月",
     "start": "14:30",
-    "end": "15:00",
-    "class_name": "リズムCAMP",
-    "category": "JAZZ DANCE",
+    "end": "15:10",
+    "class_name": "ファイトアタックPRO",
+    "category": "MARTIAL ARTS",
     "instructor": "CSLive",
     "studio": "フィールドスタジオ",
     "reservation_required": false,
     "genre": null,
     "note": "CSLive",
-    "instructor_id": "i2952"
+    "instructor_id": "i2887"
   },
   {
     "gym_id": "central",
@@ -1322,14 +1286,14 @@
     "day": "火",
     "start": "14:30",
     "end": "15:00",
-    "class_name": "X−CORE FIGHTING",
+    "class_name": "X-CORE FIGHTING",
     "category": "MARTIAL ARTS",
     "instructor": "萬納",
     "studio": "ワークアウトスタジオ",
     "reservation_required": false,
     "genre": null,
     "note": null,
-    "instructor_id": "i5177"
+    "instructor_id": "i5148"
   },
   {
     "gym_id": "central",
@@ -1340,14 +1304,14 @@
     "day": "火",
     "start": "14:30",
     "end": "15:00",
-    "class_name": "ビューティプロジェクト",
-    "category": "OTHER",
+    "class_name": "やせる!脂肪燃焼ダンス",
+    "category": "JAZZ DANCE",
     "instructor": "CSLive",
     "studio": "フィールドスタジオ",
     "reservation_required": false,
     "genre": null,
-    "note": null,
-    "instructor_id": "i2952"
+    "note": "CSLive",
+    "instructor_id": "i2887"
   },
   {
     "gym_id": "central",
@@ -1365,7 +1329,7 @@
     "reservation_required": true,
     "genre": null,
     "note": "R",
-    "instructor_id": "i5192"
+    "instructor_id": "i5157"
   },
   {
     "gym_id": "central",
@@ -1383,7 +1347,7 @@
     "reservation_required": true,
     "genre": null,
     "note": null,
-    "instructor_id": "i5181"
+    "instructor_id": "i5151"
   },
   {
     "gym_id": "central",
@@ -1394,14 +1358,32 @@
     "day": "日",
     "start": "14:30",
     "end": "15:00",
-    "class_name": "ファイトアタックPRO",
-    "category": "MARTIAL ARTS",
-    "instructor": "鹿井",
+    "class_name": "EXCITE-BODY",
+    "category": "OTHER",
+    "instructor": "谷本",
     "studio": "ワークアウトスタジオ",
     "reservation_required": false,
     "genre": null,
     "note": null,
-    "instructor_id": "i5187"
+    "instructor_id": "i5155"
+  },
+  {
+    "gym_id": "central",
+    "store_id": "takamatsu-csp",
+    "store": "セントラルスポーツプラザ24高松",
+    "region": "中国・四国",
+    "prefecture": "香川県",
+    "day": "土",
+    "start": "14:30",
+    "end": "15:30",
+    "class_name": "成人スイミングスクール",
+    "category": "SWIMMING",
+    "instructor": "向井",
+    "studio": null,
+    "reservation_required": false,
+    "genre": "有料",
+    "note": "初級",
+    "instructor_id": "i5152"
   },
   {
     "gym_id": "central",
@@ -1419,7 +1401,7 @@
     "reservation_required": true,
     "genre": null,
     "note": null,
-    "instructor_id": "i5182"
+    "instructor_id": "i5155"
   },
   {
     "gym_id": "central",
@@ -1430,14 +1412,14 @@
     "day": "水",
     "start": "14:45",
     "end": "15:15",
-    "class_name": "中級水泳",
-    "category": "SWIMMING",
+    "class_name": "初級バタフライ",
+    "category": "HULA",
     "instructor": "杉原",
     "studio": null,
     "reservation_required": false,
     "genre": null,
     "note": null,
-    "instructor_id": "i5172"
+    "instructor_id": "i5144"
   },
   {
     "gym_id": "central",
@@ -1446,16 +1428,16 @@
     "region": "中国・四国",
     "prefecture": "香川県",
     "day": "日",
-    "start": "15:20",
-    "end": "15:50",
-    "class_name": "EXCITE-BODY",
-    "category": "OTHER",
-    "instructor": "谷本",
+    "start": "15:15",
+    "end": "15:55",
+    "class_name": "カラダデトックス",
+    "category": "STRETCH & RELAX",
+    "instructor": "佐藤",
     "studio": "ワークアウトスタジオ",
     "reservation_required": false,
     "genre": null,
     "note": null,
-    "instructor_id": "i5182"
+    "instructor_id": "i5150"
   },
   {
     "gym_id": "central",
@@ -1468,12 +1450,12 @@
     "end": "16:00",
     "class_name": "エアサイクルフィットネス/パワーライド",
     "category": "CYCLING",
-    "instructor": "鹿井",
+    "instructor": "CSLive",
     "studio": "フィールドスタジオ",
     "reservation_required": true,
     "genre": null,
     "note": null,
-    "instructor_id": "i5187"
+    "instructor_id": "i2887"
   },
   {
     "gym_id": "central",
@@ -1491,7 +1473,7 @@
     "reservation_required": false,
     "genre": null,
     "note": null,
-    "instructor_id": "i5188"
+    "instructor_id": "i5158"
   },
   {
     "gym_id": "central",
@@ -1508,7 +1490,7 @@
     "studio": "フィールドスタジオ",
     "reservation_required": false,
     "genre": null,
-    "note": "ｼﾞﾑｽﾓ",
+    "note": "ジムスモ",
     "instructor_id": null
   },
   {
@@ -1525,27 +1507,9 @@
     "instructor": "杉原",
     "studio": null,
     "reservation_required": true,
-    "genre": null,
+    "genre": "有料",
     "note": null,
-    "instructor_id": "i5172"
-  },
-  {
-    "gym_id": "central",
-    "store_id": "takamatsu-csp",
-    "store": "セントラルスポーツプラザ24高松",
-    "region": "中国・四国",
-    "prefecture": "香川県",
-    "day": "火",
-    "start": "19:15",
-    "end": "19:45",
-    "class_name": "初級水泳",
-    "category": "SWIMMING",
-    "instructor": "鹿井",
-    "studio": null,
-    "reservation_required": false,
-    "genre": null,
-    "note": null,
-    "instructor_id": "i5187"
+    "instructor_id": "i5144"
   },
   {
     "gym_id": "central",
@@ -1563,7 +1527,7 @@
     "reservation_required": false,
     "genre": null,
     "note": null,
-    "instructor_id": "i5193"
+    "instructor_id": "i5162"
   },
   {
     "gym_id": "central",
@@ -1581,7 +1545,7 @@
     "reservation_required": true,
     "genre": null,
     "note": null,
-    "instructor_id": "i5182"
+    "instructor_id": "i5155"
   },
   {
     "gym_id": "central",
@@ -1599,7 +1563,7 @@
     "reservation_required": false,
     "genre": "有料",
     "note": "初級",
-    "instructor_id": "i5172"
+    "instructor_id": "i5144"
   },
   {
     "gym_id": "central",
@@ -1617,7 +1581,7 @@
     "reservation_required": false,
     "genre": null,
     "note": null,
-    "instructor_id": "i5184"
+    "instructor_id": "i5153"
   },
   {
     "gym_id": "central",
@@ -1635,7 +1599,7 @@
     "reservation_required": false,
     "genre": null,
     "note": "CSLive",
-    "instructor_id": "i2952"
+    "instructor_id": "i2887"
   },
   {
     "gym_id": "central",
@@ -1653,7 +1617,25 @@
     "reservation_required": false,
     "genre": null,
     "note": null,
-    "instructor_id": "i5175"
+    "instructor_id": "i5145"
+  },
+  {
+    "gym_id": "central",
+    "store_id": "takamatsu-csp",
+    "store": "セントラルスポーツプラザ24高松",
+    "region": "中国・四国",
+    "prefecture": "香川県",
+    "day": "火",
+    "start": "19:30",
+    "end": "20:00",
+    "class_name": "初級水泳",
+    "category": "SWIMMING",
+    "instructor": "向井",
+    "studio": null,
+    "reservation_required": false,
+    "genre": null,
+    "note": null,
+    "instructor_id": "i5152"
   },
   {
     "gym_id": "central",
@@ -1671,7 +1653,25 @@
     "reservation_required": false,
     "genre": null,
     "note": null,
-    "instructor_id": "i5182"
+    "instructor_id": "i5155"
+  },
+  {
+    "gym_id": "central",
+    "store_id": "takamatsu-csp",
+    "store": "セントラルスポーツプラザ24高松",
+    "region": "中国・四国",
+    "prefecture": "香川県",
+    "day": "水",
+    "start": "19:30",
+    "end": "20:10",
+    "class_name": "エアサイクルフィットネス パワーライド",
+    "category": "CYCLING",
+    "instructor": "CSLive",
+    "studio": "フィールドスタジオ",
+    "reservation_required": true,
+    "genre": null,
+    "note": "CSLive",
+    "instructor_id": "i2887"
   },
   {
     "gym_id": "central",
@@ -1689,43 +1689,7 @@
     "reservation_required": false,
     "genre": null,
     "note": null,
-    "instructor_id": "i5194"
-  },
-  {
-    "gym_id": "central",
-    "store_id": "takamatsu-csp",
-    "store": "セントラルスポーツプラザ24高松",
-    "region": "中国・四国",
-    "prefecture": "香川県",
-    "day": "水",
-    "start": "19:30",
-    "end": "20:10",
-    "class_name": "エアサイクルフィットネス/パワーライド",
-    "category": "CYCLING",
-    "instructor": "鹿井",
-    "studio": "フィールドスタジオ",
-    "reservation_required": true,
-    "genre": null,
-    "note": null,
-    "instructor_id": "i5187"
-  },
-  {
-    "gym_id": "central",
-    "store_id": "takamatsu-csp",
-    "store": "セントラルスポーツプラザ24高松",
-    "region": "中国・四国",
-    "prefecture": "香川県",
-    "day": "金",
-    "start": "19:30",
-    "end": "20:00",
-    "class_name": "初級スイムトレーニング",
-    "category": "SWIMMING",
-    "instructor": "向井",
-    "studio": null,
-    "reservation_required": false,
-    "genre": null,
-    "note": null,
-    "instructor_id": "i5183"
+    "instructor_id": "i5163"
   },
   {
     "gym_id": "central",
@@ -1743,7 +1707,7 @@
     "reservation_required": false,
     "genre": null,
     "note": "CSLive",
-    "instructor_id": "i2952"
+    "instructor_id": "i2887"
   },
   {
     "gym_id": "central",
@@ -1761,7 +1725,7 @@
     "reservation_required": false,
     "genre": null,
     "note": "CSLive",
-    "instructor_id": "i2952"
+    "instructor_id": "i2887"
   },
   {
     "gym_id": "central",
@@ -1779,7 +1743,25 @@
     "reservation_required": false,
     "genre": null,
     "note": null,
-    "instructor_id": "i5184"
+    "instructor_id": "i5153"
+  },
+  {
+    "gym_id": "central",
+    "store_id": "takamatsu-csp",
+    "store": "セントラルスポーツプラザ24高松",
+    "region": "中国・四国",
+    "prefecture": "香川県",
+    "day": "金",
+    "start": "20:20",
+    "end": "20:50",
+    "class_name": "ボディメイクトレーニング",
+    "category": "STRENGTH & CORE",
+    "instructor": "谷本",
+    "studio": "ワークアウトスタジオ",
+    "reservation_required": false,
+    "genre": null,
+    "note": null,
+    "instructor_id": "i5155"
   },
   {
     "gym_id": "central",
@@ -1797,7 +1779,7 @@
     "reservation_required": false,
     "genre": null,
     "note": null,
-    "instructor_id": "i5175"
+    "instructor_id": "i5145"
   },
   {
     "gym_id": "central",
@@ -1815,7 +1797,7 @@
     "reservation_required": false,
     "genre": null,
     "note": "CSLive",
-    "instructor_id": "i2952"
+    "instructor_id": "i2887"
   },
   {
     "gym_id": "central",
@@ -1833,7 +1815,7 @@
     "reservation_required": false,
     "genre": null,
     "note": "CSLive",
-    "instructor_id": "i2952"
+    "instructor_id": "i2887"
   },
   {
     "gym_id": "central",
@@ -1851,25 +1833,7 @@
     "reservation_required": false,
     "genre": null,
     "note": "R",
-    "instructor_id": "i5175"
-  },
-  {
-    "gym_id": "central",
-    "store_id": "takamatsu-csp",
-    "store": "セントラルスポーツプラザ24高松",
-    "region": "中国・四国",
-    "prefecture": "香川県",
-    "day": "金",
-    "start": "20:25",
-    "end": "21:05",
-    "class_name": "ファイトアタックPRO",
-    "category": "MARTIAL ARTS",
-    "instructor": "鹿井",
-    "studio": "ワークアウトスタジオ",
-    "reservation_required": false,
-    "genre": null,
-    "note": null,
-    "instructor_id": "i5187"
+    "instructor_id": "i5145"
   },
   {
     "gym_id": "central",
@@ -1887,7 +1851,7 @@
     "reservation_required": false,
     "genre": null,
     "note": "CSLive",
-    "instructor_id": "i2952"
+    "instructor_id": "i2887"
   },
   {
     "gym_id": "central",
@@ -1905,7 +1869,7 @@
     "reservation_required": false,
     "genre": null,
     "note": null,
-    "instructor_id": "i5172"
+    "instructor_id": "i5144"
   },
   {
     "gym_id": "central",
@@ -1916,14 +1880,14 @@
     "day": "火",
     "start": "21:15",
     "end": "21:55",
-    "class_name": "エアサイクルフィットネス/パワーライド",
+    "class_name": "エアサイクルフィットネス パワーライド",
     "category": "CYCLING",
     "instructor": "CSLive",
     "studio": "フィールドスタジオ",
     "reservation_required": false,
     "genre": null,
     "note": "CSLive",
-    "instructor_id": "i2952"
+    "instructor_id": "i2887"
   },
   {
     "gym_id": "central",
@@ -1934,14 +1898,14 @@
     "day": "金",
     "start": "21:15",
     "end": "21:45",
-    "class_name": "エアサイクルフィットネス/リズムライド",
+    "class_name": "エアサイクルフィットネス リズムライド",
     "category": "JAZZ DANCE",
     "instructor": "CSLive",
     "studio": "フィールドスタジオ",
     "reservation_required": false,
     "genre": null,
     "note": "CSLive",
-    "instructor_id": "i2952"
+    "instructor_id": "i2887"
   },
   {
     "gym_id": "central",
@@ -1959,6 +1923,6 @@
     "reservation_required": false,
     "genre": null,
     "note": "CSLive",
-    "instructor_id": "i2952"
+    "instructor_id": "i2887"
   }
 ]

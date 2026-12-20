@@ -5,330 +5,6 @@
     "store": "スポーツスパ アスリエ熊谷",
     "region": "関東",
     "prefecture": "埼玉県",
-    "day": "日",
-    "start": "10:00",
-    "end": "10:30",
-    "class_name": "身体の調子が整うヨガ",
-    "category": "YOGA",
-    "instructor": "下村こゆき",
-    "studio": "プールビュースタジオ",
-    "reservation_required": true,
-    "genre": "ヨガ",
-    "note": "9:30～10:30",
-    "instructor_id": "i789"
-  },
-  {
-    "gym_id": "asurie",
-    "store_id": "kumagaya",
-    "store": "スポーツスパ アスリエ熊谷",
-    "region": "関東",
-    "prefecture": "埼玉県",
-    "day": "日",
-    "start": "10:40",
-    "end": "11:25",
-    "class_name": "ペースック",
-    "category": "OTHER",
-    "instructor": "中川昇",
-    "studio": "プールビュースタジオ",
-    "reservation_required": true,
-    "genre": "ペースック",
-    "note": "10:40～11:25",
-    "instructor_id": "i754"
-  },
-  {
-    "gym_id": "asurie",
-    "store_id": "kumagaya",
-    "store": "スポーツスパ アスリエ熊谷",
-    "region": "関東",
-    "prefecture": "埼玉県",
-    "day": "日",
-    "start": "11:35",
-    "end": "12:35",
-    "class_name": "ヨガ",
-    "category": "YOGA",
-    "instructor": "中川昇",
-    "studio": "プールビュースタジオ",
-    "reservation_required": true,
-    "genre": "ヨガ",
-    "note": "11:35～12:35",
-    "instructor_id": "i754"
-  },
-  {
-    "gym_id": "asurie",
-    "store_id": "kumagaya",
-    "store": "スポーツスパ アスリエ熊谷",
-    "region": "関東",
-    "prefecture": "埼玉県",
-    "day": "日",
-    "start": "13:00",
-    "end": "14:00",
-    "class_name": "サウナ",
-    "category": "OTHER",
-    "instructor": "山崎愛留",
-    "studio": "プールビュースタジオ",
-    "reservation_required": true,
-    "genre": "サウナ",
-    "note": "13:00～14:00",
-    "instructor_id": "i758"
-  },
-  {
-    "gym_id": "asurie",
-    "store_id": "kumagaya",
-    "store": "スポーツスパ アスリエ熊谷",
-    "region": "関東",
-    "prefecture": "埼玉県",
-    "day": "日",
-    "start": "14:15",
-    "end": "15:15",
-    "class_name": "ダンスフィット",
-    "category": "JAZZ DANCE",
-    "instructor": "山崎愛留",
-    "studio": "プールビュースタジオ",
-    "reservation_required": true,
-    "genre": "ダンスフィット",
-    "note": "14:15～15:15",
-    "instructor_id": "i758"
-  },
-  {
-    "gym_id": "asurie",
-    "store_id": "kumagaya",
-    "store": "スポーツスパ アスリエ熊谷",
-    "region": "関東",
-    "prefecture": "埼玉県",
-    "day": "日",
-    "start": "10:30",
-    "end": "11:00",
-    "class_name": "プライベートレッスン",
-    "category": "OTHER",
-    "instructor": "高橋千春",
-    "studio": "プールビュースタジオ",
-    "reservation_required": true,
-    "genre": "プライベート",
-    "note": "10:30～11:00",
-    "instructor_id": "i790"
-  },
-  {
-    "gym_id": "asurie",
-    "store_id": "kumagaya",
-    "store": "スポーツスパ アスリエ熊谷",
-    "region": "関東",
-    "prefecture": "埼玉県",
-    "day": "日",
-    "start": "11:05",
-    "end": "11:35",
-    "class_name": "プライベートレッスン",
-    "category": "OTHER",
-    "instructor": "高橋千春",
-    "studio": "プールビュースタジオ",
-    "reservation_required": true,
-    "genre": "プライベート",
-    "note": "11:05～11:35",
-    "instructor_id": "i790"
-  },
-  {
-    "gym_id": "asurie",
-    "store_id": "kumagaya",
-    "store": "スポーツスパ アスリエ熊谷",
-    "region": "関東",
-    "prefecture": "埼玉県",
-    "day": "水",
-    "start": "10:00",
-    "end": "10:50",
-    "class_name": "プライベートレッスン",
-    "category": "OTHER",
-    "instructor": "木原啓貴",
-    "studio": "プールビュースタジオ",
-    "reservation_required": false,
-    "genre": "フィットネス",
-    "note": "身体の使い方がわかる",
-    "instructor_id": "i791"
-  },
-  {
-    "gym_id": "asurie",
-    "store_id": "kumagaya",
-    "store": "スポーツスパ アスリエ熊谷",
-    "region": "関東",
-    "prefecture": "埼玉県",
-    "day": "水",
-    "start": "11:00",
-    "end": "11:50",
-    "class_name": "有酸素ダンス&トレーニング",
-    "category": "JAZZ DANCE",
-    "instructor": "木原啓貴",
-    "studio": "プールビュースタジオ",
-    "reservation_required": false,
-    "genre": "フィットネス",
-    "note": "身体の使い方がわかる",
-    "instructor_id": "i791"
-  },
-  {
-    "gym_id": "asurie",
-    "store_id": "kumagaya",
-    "store": "スポーツスパ アスリエ熊谷",
-    "region": "関東",
-    "prefecture": "埼玉県",
-    "day": "水",
-    "start": "11:30",
-    "end": "12:15",
-    "class_name": "チャレンジアクア",
-    "category": "AQUA",
-    "instructor": "NAGISA",
-    "studio": "プールビュースタジオ",
-    "reservation_required": false,
-    "genre": "アクアエクササイズ",
-    "note": "身体の使い方がわかる",
-    "instructor_id": "i662"
-  },
-  {
-    "gym_id": "asurie",
-    "store_id": "kumagaya",
-    "store": "スポーツスパ アスリエ熊谷",
-    "region": "関東",
-    "prefecture": "埼玉県",
-    "day": "水",
-    "start": "12:25",
-    "end": "12:55",
-    "class_name": "グループトレーニング",
-    "category": "STRENGTH & CORE",
-    "instructor": "沢野あずさ",
-    "studio": "プールビュースタジオ",
-    "reservation_required": false,
-    "genre": "フィットネス",
-    "note": "身体の使い方がわかる",
-    "instructor_id": "i792"
-  },
-  {
-    "gym_id": "asurie",
-    "store_id": "kumagaya",
-    "store": "スポーツスパ アスリエ熊谷",
-    "region": "関東",
-    "prefecture": "埼玉県",
-    "day": "水",
-    "start": "12:45",
-    "end": "13:30",
-    "class_name": "ファイト'45",
-    "category": "MARTIAL ARTS",
-    "instructor": "NAGISA",
-    "studio": "プールビュースタジオ",
-    "reservation_required": false,
-    "genre": "フィットネス",
-    "note": "身体の使い方がわかる",
-    "instructor_id": "i662"
-  },
-  {
-    "gym_id": "asurie",
-    "store_id": "kumagaya",
-    "store": "スポーツスパ アスリエ熊谷",
-    "region": "関東",
-    "prefecture": "埼玉県",
-    "day": "水",
-    "start": "13:00",
-    "end": "13:30",
-    "class_name": "ヨーヨウド'45",
-    "category": "OTHER",
-    "instructor": "NAGISA",
-    "studio": "プールビュースタジオ",
-    "reservation_required": false,
-    "genre": "フィットネス",
-    "note": "身体の使い方がわかる",
-    "instructor_id": "i662"
-  },
-  {
-    "gym_id": "asurie",
-    "store_id": "kumagaya",
-    "store": "スポーツスパ アスリエ熊谷",
-    "region": "関東",
-    "prefecture": "埼玉県",
-    "day": "水",
-    "start": "14:00",
-    "end": "14:30",
-    "class_name": "プライベートレッスン",
-    "category": "OTHER",
-    "instructor": "田島里佳",
-    "studio": "プールビュースタジオ",
-    "reservation_required": false,
-    "genre": "フィットネス",
-    "note": "身体の使い方がわかる",
-    "instructor_id": "i699"
-  },
-  {
-    "gym_id": "asurie",
-    "store_id": "kumagaya",
-    "store": "スポーツスパ アスリエ熊谷",
-    "region": "関東",
-    "prefecture": "埼玉県",
-    "day": "水",
-    "start": "14:30",
-    "end": "15:30",
-    "class_name": "オリジナルヨガ",
-    "category": "YOGA",
-    "instructor": "下村こゆき",
-    "studio": "プールビュースタジオ",
-    "reservation_required": false,
-    "genre": "ヨガ",
-    "note": "身体の使い方がわかる",
-    "instructor_id": "i789"
-  },
-  {
-    "gym_id": "asurie",
-    "store_id": "kumagaya",
-    "store": "スポーツスパ アスリエ熊谷",
-    "region": "関東",
-    "prefecture": "埼玉県",
-    "day": "水",
-    "start": "15:45",
-    "end": "16:45",
-    "class_name": "ビーティス",
-    "category": "OTHER",
-    "instructor": "下村こゆき",
-    "studio": "プールビュースタジオ",
-    "reservation_required": false,
-    "genre": "フィットネス",
-    "note": "身体の使い方がわかる",
-    "instructor_id": "i789"
-  },
-  {
-    "gym_id": "asurie",
-    "store_id": "kumagaya",
-    "store": "スポーツスパ アスリエ熊谷",
-    "region": "関東",
-    "prefecture": "埼玉県",
-    "day": "水",
-    "start": "17:00",
-    "end": "17:45",
-    "class_name": "ヨーヨウド'45",
-    "category": "OTHER",
-    "instructor": "NAGISA",
-    "studio": "プールビュースタジオ",
-    "reservation_required": false,
-    "genre": "フィットネス",
-    "note": "身体の使い方がわかる",
-    "instructor_id": "i662"
-  },
-  {
-    "gym_id": "asurie",
-    "store_id": "kumagaya",
-    "store": "スポーツスパ アスリエ熊谷",
-    "region": "関東",
-    "prefecture": "埼玉県",
-    "day": "水",
-    "start": "17:00",
-    "end": "18:00",
-    "class_name": "リラクゼーション",
-    "category": "STRETCH & RELAX",
-    "instructor": "下村こゆき",
-    "studio": "プールビュースタジオ",
-    "reservation_required": false,
-    "genre": "フィットネス",
-    "note": "身体の使い方がわかる",
-    "instructor_id": "i789"
-  },
-  {
-    "gym_id": "asurie",
-    "store_id": "kumagaya",
-    "store": "スポーツスパ アスリエ熊谷",
-    "region": "関東",
-    "prefecture": "埼玉県",
     "day": "月",
     "start": "10:30",
     "end": "11:00",
@@ -339,7 +15,7 @@
     "reservation_required": true,
     "genre": null,
     "note": null,
-    "instructor_id": "i790"
+    "instructor_id": "i775"
   },
   {
     "gym_id": "asurie",
@@ -357,7 +33,7 @@
     "reservation_required": true,
     "genre": null,
     "note": null,
-    "instructor_id": "i790"
+    "instructor_id": "i775"
   },
   {
     "gym_id": "asurie",
@@ -375,7 +51,7 @@
     "reservation_required": true,
     "genre": null,
     "note": "[2コース利用]",
-    "instructor_id": "i790"
+    "instructor_id": "i775"
   },
   {
     "gym_id": "asurie",
@@ -393,7 +69,7 @@
     "reservation_required": false,
     "genre": null,
     "note": null,
-    "instructor_id": "i745"
+    "instructor_id": "i758"
   },
   {
     "gym_id": "asurie",
@@ -411,7 +87,7 @@
     "reservation_required": true,
     "genre": null,
     "note": "11:50～12:50\n泳ぎをこれから習得する（初級の方）\n少し泳げるようになって25mを素に速く泳ぐようになりたい（中級の方）\nスキルアップを目指す（上級の方）\nどなたでもご参加いただけます！！！\n10回（WEB）13,200円(税込)\n前後半5回（フロント） 6,600円(税込)\n都度（フロント） 1,650円(税込) / 全10回",
-    "instructor_id": "i790"
+    "instructor_id": "i775"
   },
   {
     "gym_id": "asurie",
@@ -429,7 +105,7 @@
     "reservation_required": true,
     "genre": null,
     "note": "定員24名",
-    "instructor_id": "i793"
+    "instructor_id": "i776"
   },
   {
     "gym_id": "asurie",
@@ -447,7 +123,7 @@
     "reservation_required": false,
     "genre": null,
     "note": null,
-    "instructor_id": "i793"
+    "instructor_id": "i776"
   },
   {
     "gym_id": "asurie",
@@ -465,7 +141,7 @@
     "reservation_required": false,
     "genre": null,
     "note": null,
-    "instructor_id": "i745"
+    "instructor_id": "i758"
   },
   {
     "gym_id": "asurie",
@@ -483,7 +159,7 @@
     "reservation_required": true,
     "genre": null,
     "note": "定員24名",
-    "instructor_id": "i745"
+    "instructor_id": "i758"
   },
   {
     "gym_id": "asurie",
@@ -501,7 +177,7 @@
     "reservation_required": false,
     "genre": null,
     "note": null,
-    "instructor_id": "i745"
+    "instructor_id": "i758"
   },
   {
     "gym_id": "asurie",
@@ -519,7 +195,7 @@
     "reservation_required": false,
     "genre": null,
     "note": null,
-    "instructor_id": "i745"
+    "instructor_id": "i758"
   },
   {
     "gym_id": "asurie",
@@ -537,7 +213,7 @@
     "reservation_required": false,
     "genre": null,
     "note": "3,300円/回",
-    "instructor_id": "i794"
+    "instructor_id": "i777"
   },
   {
     "gym_id": "asurie",
@@ -555,7 +231,7 @@
     "reservation_required": false,
     "genre": null,
     "note": "3,300円/回",
-    "instructor_id": "i794"
+    "instructor_id": "i777"
   },
   {
     "gym_id": "asurie",
@@ -573,7 +249,7 @@
     "reservation_required": false,
     "genre": null,
     "note": "3,300円/回",
-    "instructor_id": "i794"
+    "instructor_id": "i777"
   },
   {
     "gym_id": "asurie",
@@ -591,7 +267,7 @@
     "reservation_required": false,
     "genre": null,
     "note": "3,300円/回",
-    "instructor_id": "i794"
+    "instructor_id": "i777"
   },
   {
     "gym_id": "asurie",
@@ -627,7 +303,7 @@
     "reservation_required": false,
     "genre": null,
     "note": null,
-    "instructor_id": "i795"
+    "instructor_id": "i778"
   },
   {
     "gym_id": "asurie",
@@ -663,7 +339,7 @@
     "reservation_required": false,
     "genre": null,
     "note": null,
-    "instructor_id": "i795"
+    "instructor_id": "i778"
   },
   {
     "gym_id": "asurie",
@@ -681,7 +357,7 @@
     "reservation_required": false,
     "genre": null,
     "note": null,
-    "instructor_id": "i795"
+    "instructor_id": "i778"
   },
   {
     "gym_id": "asurie",
@@ -699,7 +375,7 @@
     "reservation_required": false,
     "genre": null,
     "note": null,
-    "instructor_id": "i794"
+    "instructor_id": "i777"
   },
   {
     "gym_id": "asurie",
@@ -717,7 +393,7 @@
     "reservation_required": false,
     "genre": null,
     "note": null,
-    "instructor_id": "i794"
+    "instructor_id": "i777"
   },
   {
     "gym_id": "asurie",
@@ -735,7 +411,7 @@
     "reservation_required": false,
     "genre": null,
     "note": null,
-    "instructor_id": "i791"
+    "instructor_id": "i779"
   },
   {
     "gym_id": "asurie",
@@ -753,7 +429,7 @@
     "reservation_required": false,
     "genre": null,
     "note": null,
-    "instructor_id": "i758"
+    "instructor_id": "i780"
   },
   {
     "gym_id": "asurie",
@@ -771,7 +447,7 @@
     "reservation_required": false,
     "genre": null,
     "note": null,
-    "instructor_id": "i791"
+    "instructor_id": "i779"
   },
   {
     "gym_id": "asurie",
@@ -789,7 +465,7 @@
     "reservation_required": false,
     "genre": null,
     "note": null,
-    "instructor_id": "i791"
+    "instructor_id": "i779"
   },
   {
     "gym_id": "asurie",
@@ -861,7 +537,7 @@
     "reservation_required": false,
     "genre": null,
     "note": null,
-    "instructor_id": "i796"
+    "instructor_id": "i781"
   },
   {
     "gym_id": "asurie",
@@ -879,7 +555,7 @@
     "reservation_required": false,
     "genre": null,
     "note": null,
-    "instructor_id": "i796"
+    "instructor_id": "i781"
   },
   {
     "gym_id": "asurie",
@@ -897,7 +573,7 @@
     "reservation_required": true,
     "genre": null,
     "note": null,
-    "instructor_id": "i791"
+    "instructor_id": "i779"
   },
   {
     "gym_id": "asurie",
@@ -915,7 +591,7 @@
     "reservation_required": true,
     "genre": null,
     "note": null,
-    "instructor_id": "i791"
+    "instructor_id": "i779"
   },
   {
     "gym_id": "asurie",
@@ -933,7 +609,7 @@
     "reservation_required": true,
     "genre": null,
     "note": null,
-    "instructor_id": "i797"
+    "instructor_id": "i782"
   },
   {
     "gym_id": "asurie",
@@ -951,7 +627,7 @@
     "reservation_required": false,
     "genre": null,
     "note": null,
-    "instructor_id": "i792"
+    "instructor_id": "i783"
   },
   {
     "gym_id": "asurie",
@@ -1023,7 +699,7 @@
     "reservation_required": true,
     "genre": null,
     "note": null,
-    "instructor_id": "i758"
+    "instructor_id": "i780"
   },
   {
     "gym_id": "asurie",
@@ -1041,7 +717,7 @@
     "reservation_required": true,
     "genre": null,
     "note": null,
-    "instructor_id": "i795"
+    "instructor_id": "i778"
   },
   {
     "gym_id": "asurie",
@@ -1059,7 +735,7 @@
     "reservation_required": true,
     "genre": null,
     "note": null,
-    "instructor_id": "i795"
+    "instructor_id": "i778"
   },
   {
     "gym_id": "asurie",
@@ -1077,7 +753,7 @@
     "reservation_required": false,
     "genre": null,
     "note": null,
-    "instructor_id": "i752"
+    "instructor_id": "i741"
   },
   {
     "gym_id": "asurie",
@@ -1113,7 +789,7 @@
     "reservation_required": false,
     "genre": null,
     "note": null,
-    "instructor_id": "i792"
+    "instructor_id": "i783"
   },
   {
     "gym_id": "asurie",
@@ -1131,7 +807,7 @@
     "reservation_required": true,
     "genre": null,
     "note": null,
-    "instructor_id": "i789"
+    "instructor_id": "i784"
   },
   {
     "gym_id": "asurie",
@@ -1221,7 +897,7 @@
     "reservation_required": true,
     "genre": null,
     "note": null,
-    "instructor_id": "i798"
+    "instructor_id": "i785"
   },
   {
     "gym_id": "asurie",
@@ -1239,7 +915,7 @@
     "reservation_required": true,
     "genre": null,
     "note": null,
-    "instructor_id": "i798"
+    "instructor_id": "i785"
   },
   {
     "gym_id": "asurie",
@@ -1257,7 +933,7 @@
     "reservation_required": true,
     "genre": null,
     "note": null,
-    "instructor_id": "i789"
+    "instructor_id": "i784"
   },
   {
     "gym_id": "asurie",
@@ -1311,7 +987,7 @@
     "reservation_required": false,
     "genre": null,
     "note": null,
-    "instructor_id": "i799"
+    "instructor_id": "i786"
   },
   {
     "gym_id": "asurie",
@@ -1347,7 +1023,7 @@
     "reservation_required": false,
     "genre": null,
     "note": null,
-    "instructor_id": "i800"
+    "instructor_id": "i787"
   },
   {
     "gym_id": "asurie",
@@ -1365,7 +1041,7 @@
     "reservation_required": true,
     "genre": null,
     "note": "3,850円/回",
-    "instructor_id": "i801"
+    "instructor_id": "i788"
   },
   {
     "gym_id": "asurie",
@@ -1383,7 +1059,7 @@
     "reservation_required": true,
     "genre": null,
     "note": "初級",
-    "instructor_id": "i801"
+    "instructor_id": "i788"
   },
   {
     "gym_id": "asurie",
@@ -1401,7 +1077,7 @@
     "reservation_required": true,
     "genre": null,
     "note": "3,850円/回",
-    "instructor_id": "i801"
+    "instructor_id": "i788"
   },
   {
     "gym_id": "asurie",
@@ -1419,7 +1095,7 @@
     "reservation_required": true,
     "genre": null,
     "note": "3,850円/回",
-    "instructor_id": "i801"
+    "instructor_id": "i788"
   },
   {
     "gym_id": "asurie",
@@ -1437,7 +1113,7 @@
     "reservation_required": true,
     "genre": null,
     "note": "3,850円/回",
-    "instructor_id": "i801"
+    "instructor_id": "i788"
   },
   {
     "gym_id": "asurie",
@@ -1455,7 +1131,7 @@
     "reservation_required": true,
     "genre": null,
     "note": null,
-    "instructor_id": "i748"
+    "instructor_id": "i760"
   },
   {
     "gym_id": "asurie",
@@ -1473,7 +1149,7 @@
     "reservation_required": true,
     "genre": null,
     "note": null,
-    "instructor_id": "i748"
+    "instructor_id": "i760"
   },
   {
     "gym_id": "asurie",
@@ -1491,7 +1167,7 @@
     "reservation_required": true,
     "genre": null,
     "note": null,
-    "instructor_id": "i795"
+    "instructor_id": "i778"
   },
   {
     "gym_id": "asurie",
@@ -1509,7 +1185,7 @@
     "reservation_required": true,
     "genre": null,
     "note": "3,850円/回",
-    "instructor_id": "i801"
+    "instructor_id": "i788"
   },
   {
     "gym_id": "asurie",
@@ -1527,7 +1203,7 @@
     "reservation_required": true,
     "genre": null,
     "note": "3,850円/回",
-    "instructor_id": "i801"
+    "instructor_id": "i788"
   },
   {
     "gym_id": "asurie",
@@ -1545,7 +1221,7 @@
     "reservation_required": true,
     "genre": null,
     "note": null,
-    "instructor_id": "i752"
+    "instructor_id": "i741"
   },
   {
     "gym_id": "asurie",
@@ -1563,7 +1239,7 @@
     "reservation_required": true,
     "genre": null,
     "note": "初級",
-    "instructor_id": "i801"
+    "instructor_id": "i788"
   },
   {
     "gym_id": "asurie",
@@ -1581,7 +1257,7 @@
     "reservation_required": true,
     "genre": null,
     "note": "3,850円/回",
-    "instructor_id": "i801"
+    "instructor_id": "i788"
   },
   {
     "gym_id": "asurie",
@@ -1617,7 +1293,7 @@
     "reservation_required": false,
     "genre": null,
     "note": null,
-    "instructor_id": "i802"
+    "instructor_id": "i789"
   },
   {
     "gym_id": "asurie",
@@ -1725,7 +1401,7 @@
     "reservation_required": false,
     "genre": null,
     "note": null,
-    "instructor_id": "i695"
+    "instructor_id": "i688"
   },
   {
     "gym_id": "asurie",
@@ -1743,7 +1419,7 @@
     "reservation_required": false,
     "genre": null,
     "note": null,
-    "instructor_id": "i760"
+    "instructor_id": "i790"
   },
   {
     "gym_id": "asurie",
@@ -1761,7 +1437,7 @@
     "reservation_required": false,
     "genre": null,
     "note": null,
-    "instructor_id": "i760"
+    "instructor_id": "i790"
   },
   {
     "gym_id": "asurie",
@@ -1779,7 +1455,7 @@
     "reservation_required": false,
     "genre": null,
     "note": null,
-    "instructor_id": "i760"
+    "instructor_id": "i790"
   },
   {
     "gym_id": "asurie",
@@ -1797,7 +1473,7 @@
     "reservation_required": false,
     "genre": null,
     "note": null,
-    "instructor_id": "i793"
+    "instructor_id": "i776"
   },
   {
     "gym_id": "asurie",
@@ -1833,7 +1509,7 @@
     "reservation_required": false,
     "genre": null,
     "note": null,
-    "instructor_id": "i803"
+    "instructor_id": "i791"
   },
   {
     "gym_id": "asurie",
@@ -1851,7 +1527,7 @@
     "reservation_required": false,
     "genre": null,
     "note": null,
-    "instructor_id": "i752"
+    "instructor_id": "i741"
   },
   {
     "gym_id": "asurie",
@@ -1905,7 +1581,7 @@
     "reservation_required": false,
     "genre": null,
     "note": null,
-    "instructor_id": "i789"
+    "instructor_id": "i784"
   },
   {
     "gym_id": "asurie",
@@ -1923,7 +1599,25 @@
     "reservation_required": false,
     "genre": null,
     "note": null,
-    "instructor_id": "i754"
+    "instructor_id": "i767"
+  },
+  {
+    "gym_id": "asurie",
+    "store_id": "kumagaya",
+    "store": "スポーツスパ アスリエ熊谷",
+    "region": "関東",
+    "prefecture": "埼玉県",
+    "day": "日",
+    "start": "11:35",
+    "end": "12:35",
+    "class_name": "ヨガ",
+    "category": "YOGA",
+    "instructor": "中川昇",
+    "studio": "プールビュースタジオ",
+    "reservation_required": false,
+    "genre": null,
+    "note": null,
+    "instructor_id": "i767"
   },
   {
     "gym_id": "asurie",
@@ -1941,7 +1635,25 @@
     "reservation_required": false,
     "genre": null,
     "note": null,
-    "instructor_id": "i758"
+    "instructor_id": "i780"
+  },
+  {
+    "gym_id": "asurie",
+    "store_id": "kumagaya",
+    "store": "スポーツスパ アスリエ熊谷",
+    "region": "関東",
+    "prefecture": "埼玉県",
+    "day": "日",
+    "start": "14:15",
+    "end": "15:15",
+    "class_name": "ダンスフィット",
+    "category": "JAZZ DANCE",
+    "instructor": "山崎愛留",
+    "studio": "プールビュースタジオ",
+    "reservation_required": false,
+    "genre": null,
+    "note": null,
+    "instructor_id": "i780"
   },
   {
     "gym_id": "asurie",
@@ -1959,7 +1671,7 @@
     "reservation_required": false,
     "genre": null,
     "note": null,
-    "instructor_id": "i790"
+    "instructor_id": "i775"
   },
   {
     "gym_id": "asurie",
@@ -1977,7 +1689,7 @@
     "reservation_required": false,
     "genre": null,
     "note": null,
-    "instructor_id": "i790"
+    "instructor_id": "i775"
   },
   {
     "gym_id": "asurie",
@@ -1995,7 +1707,7 @@
     "reservation_required": false,
     "genre": null,
     "note": "5/5のみ時間が違います",
-    "instructor_id": "i752"
+    "instructor_id": "i741"
   },
   {
     "gym_id": "asurie",
@@ -2013,7 +1725,7 @@
     "reservation_required": false,
     "genre": null,
     "note": null,
-    "instructor_id": "i752"
+    "instructor_id": "i741"
   },
   {
     "gym_id": "asurie",
@@ -2031,7 +1743,7 @@
     "reservation_required": false,
     "genre": null,
     "note": null,
-    "instructor_id": "i793"
+    "instructor_id": "i776"
   },
   {
     "gym_id": "asurie",
@@ -2049,7 +1761,7 @@
     "reservation_required": false,
     "genre": null,
     "note": null,
-    "instructor_id": "i793"
+    "instructor_id": "i776"
   },
   {
     "gym_id": "asurie",
@@ -2067,7 +1779,7 @@
     "reservation_required": false,
     "genre": null,
     "note": null,
-    "instructor_id": "i804"
+    "instructor_id": "i792"
   },
   {
     "gym_id": "asurie",
@@ -2085,7 +1797,7 @@
     "reservation_required": false,
     "genre": null,
     "note": null,
-    "instructor_id": "i804"
+    "instructor_id": "i792"
   },
   {
     "gym_id": "asurie",
@@ -2103,7 +1815,7 @@
     "reservation_required": false,
     "genre": null,
     "note": null,
-    "instructor_id": "i804"
+    "instructor_id": "i792"
   },
   {
     "gym_id": "asurie",
@@ -2121,7 +1833,7 @@
     "reservation_required": false,
     "genre": null,
     "note": null,
-    "instructor_id": "i804"
+    "instructor_id": "i792"
   },
   {
     "gym_id": "asurie",
@@ -2139,7 +1851,7 @@
     "reservation_required": false,
     "genre": null,
     "note": null,
-    "instructor_id": "i804"
+    "instructor_id": "i792"
   },
   {
     "gym_id": "asurie",
@@ -2157,7 +1869,7 @@
     "reservation_required": false,
     "genre": null,
     "note": null,
-    "instructor_id": "i804"
+    "instructor_id": "i792"
   },
   {
     "gym_id": "asurie",
@@ -2175,7 +1887,7 @@
     "reservation_required": false,
     "genre": null,
     "note": null,
-    "instructor_id": "i804"
+    "instructor_id": "i792"
   },
   {
     "gym_id": "asurie",
@@ -2193,7 +1905,7 @@
     "reservation_required": false,
     "genre": null,
     "note": null,
-    "instructor_id": "i804"
+    "instructor_id": "i792"
   },
   {
     "gym_id": "asurie",
@@ -2265,7 +1977,7 @@
     "reservation_required": false,
     "genre": null,
     "note": null,
-    "instructor_id": "i792"
+    "instructor_id": "i783"
   },
   {
     "gym_id": "asurie",
@@ -2283,7 +1995,7 @@
     "reservation_required": false,
     "genre": null,
     "note": null,
-    "instructor_id": "i792"
+    "instructor_id": "i783"
   },
   {
     "gym_id": "asurie",
@@ -2301,7 +2013,7 @@
     "reservation_required": false,
     "genre": null,
     "note": null,
-    "instructor_id": "i699"
+    "instructor_id": "i694"
   },
   {
     "gym_id": "asurie",
@@ -2319,7 +2031,7 @@
     "reservation_required": false,
     "genre": null,
     "note": null,
-    "instructor_id": "i789"
+    "instructor_id": "i784"
   },
   {
     "gym_id": "asurie",
@@ -2337,7 +2049,7 @@
     "reservation_required": false,
     "genre": null,
     "note": null,
-    "instructor_id": "i789"
+    "instructor_id": "i784"
   },
   {
     "gym_id": "asurie",
@@ -2355,7 +2067,7 @@
     "reservation_required": false,
     "genre": null,
     "note": null,
-    "instructor_id": "i789"
+    "instructor_id": "i784"
   },
   {
     "gym_id": "asurie",
@@ -2463,7 +2175,7 @@
     "reservation_required": true,
     "genre": null,
     "note": null,
-    "instructor_id": "i745"
+    "instructor_id": "i758"
   },
   {
     "gym_id": "asurie",
@@ -2499,7 +2211,7 @@
     "reservation_required": true,
     "genre": null,
     "note": "定員24名",
-    "instructor_id": "i805"
+    "instructor_id": "i793"
   },
   {
     "gym_id": "asurie",
@@ -2553,7 +2265,7 @@
     "reservation_required": false,
     "genre": null,
     "note": null,
-    "instructor_id": "i745"
+    "instructor_id": "i758"
   },
   {
     "gym_id": "asurie",
@@ -2571,7 +2283,7 @@
     "reservation_required": false,
     "genre": null,
     "note": null,
-    "instructor_id": "i745"
+    "instructor_id": "i758"
   },
   {
     "gym_id": "asurie",
@@ -2607,7 +2319,7 @@
     "reservation_required": true,
     "genre": null,
     "note": "定員20名",
-    "instructor_id": "i793"
+    "instructor_id": "i776"
   },
   {
     "gym_id": "asurie",
@@ -2625,7 +2337,7 @@
     "reservation_required": false,
     "genre": null,
     "note": null,
-    "instructor_id": "i793"
+    "instructor_id": "i776"
   },
   {
     "gym_id": "asurie",
@@ -2661,7 +2373,7 @@
     "reservation_required": false,
     "genre": null,
     "note": null,
-    "instructor_id": "i794"
+    "instructor_id": "i777"
   },
   {
     "gym_id": "asurie",
@@ -2679,7 +2391,7 @@
     "reservation_required": false,
     "genre": null,
     "note": null,
-    "instructor_id": "i794"
+    "instructor_id": "i777"
   },
   {
     "gym_id": "asurie",
@@ -2697,7 +2409,7 @@
     "reservation_required": false,
     "genre": null,
     "note": null,
-    "instructor_id": "i745"
+    "instructor_id": "i758"
   },
   {
     "gym_id": "asurie",
@@ -2769,7 +2481,7 @@
     "reservation_required": false,
     "genre": null,
     "note": null,
-    "instructor_id": "i745"
+    "instructor_id": "i758"
   },
   {
     "gym_id": "asurie",
@@ -2787,7 +2499,7 @@
     "reservation_required": false,
     "genre": null,
     "note": null,
-    "instructor_id": "i791"
+    "instructor_id": "i779"
   },
   {
     "gym_id": "asurie",
@@ -2805,7 +2517,7 @@
     "reservation_required": false,
     "genre": null,
     "note": null,
-    "instructor_id": "i791"
+    "instructor_id": "i779"
   },
   {
     "gym_id": "asurie",
@@ -2823,7 +2535,7 @@
     "reservation_required": false,
     "genre": null,
     "note": null,
-    "instructor_id": "i791"
+    "instructor_id": "i779"
   },
   {
     "gym_id": "asurie",
@@ -2931,7 +2643,7 @@
     "reservation_required": true,
     "genre": null,
     "note": null,
-    "instructor_id": "i791"
+    "instructor_id": "i779"
   },
   {
     "gym_id": "asurie",
@@ -2949,7 +2661,7 @@
     "reservation_required": true,
     "genre": null,
     "note": null,
-    "instructor_id": "i791"
+    "instructor_id": "i779"
   },
   {
     "gym_id": "asurie",
@@ -2985,7 +2697,7 @@
     "reservation_required": true,
     "genre": null,
     "note": null,
-    "instructor_id": "i792"
+    "instructor_id": "i783"
   },
   {
     "gym_id": "asurie",
@@ -3111,7 +2823,7 @@
     "reservation_required": true,
     "genre": null,
     "note": null,
-    "instructor_id": "i789"
+    "instructor_id": "i784"
   },
   {
     "gym_id": "asurie",
@@ -3147,7 +2859,7 @@
     "reservation_required": true,
     "genre": null,
     "note": null,
-    "instructor_id": "i789"
+    "instructor_id": "i784"
   },
   {
     "gym_id": "asurie",
@@ -3165,7 +2877,7 @@
     "reservation_required": true,
     "genre": null,
     "note": null,
-    "instructor_id": "i789"
+    "instructor_id": "i784"
   },
   {
     "gym_id": "asurie",
@@ -3219,7 +2931,7 @@
     "reservation_required": true,
     "genre": null,
     "note": null,
-    "instructor_id": "i760"
+    "instructor_id": "i790"
   },
   {
     "gym_id": "asurie",
@@ -3237,7 +2949,7 @@
     "reservation_required": true,
     "genre": null,
     "note": null,
-    "instructor_id": "i789"
+    "instructor_id": "i784"
   },
   {
     "gym_id": "asurie",
@@ -3255,7 +2967,7 @@
     "reservation_required": true,
     "genre": null,
     "note": null,
-    "instructor_id": "i788"
+    "instructor_id": "i774"
   },
   {
     "gym_id": "asurie",
@@ -3309,7 +3021,7 @@
     "reservation_required": true,
     "genre": null,
     "note": null,
-    "instructor_id": "i758"
+    "instructor_id": "i780"
   },
   {
     "gym_id": "asurie",
@@ -3345,6 +3057,6 @@
     "reservation_required": true,
     "genre": null,
     "note": "実施",
-    "instructor_id": "i752"
+    "instructor_id": "i741"
   }
 ]

@@ -15,7 +15,7 @@
     "reservation_required": false,
     "genre": null,
     "note": null,
-    "instructor_id": "i6003"
+    "instructor_id": "i5982"
   },
   {
     "gym_id": "copan",
@@ -33,7 +33,7 @@
     "reservation_required": false,
     "genre": null,
     "note": null,
-    "instructor_id": "i6188"
+    "instructor_id": "i6195"
   },
   {
     "gym_id": "copan",
@@ -51,61 +51,7 @@
     "reservation_required": false,
     "genre": null,
     "note": null,
-    "instructor_id": "i5984"
-  },
-  {
-    "gym_id": "copan",
-    "store_id": "mizuho",
-    "store": "コパンスポーツクラブ瑞穂",
-    "region": "中部・北陸",
-    "prefecture": "岐阜県",
-    "day": "木",
-    "start": "11:30",
-    "end": "12:15",
-    "class_name": "ピラティス",
-    "category": "PILATES",
-    "instructor": "馬淵静香",
-    "studio": "スタジオ",
-    "reservation_required": false,
-    "genre": null,
-    "note": null,
-    "instructor_id": "i6003"
-  },
-  {
-    "gym_id": "copan",
-    "store_id": "mizuho",
-    "store": "コパンスポーツクラブ瑞穂",
-    "region": "中部・北陸",
-    "prefecture": "岐阜県",
-    "day": "金",
-    "start": "11:15",
-    "end": "12:00",
-    "class_name": "Q-ren",
-    "category": "OTHER",
-    "instructor": "松本典子",
-    "studio": "スタジオ",
-    "reservation_required": false,
-    "genre": null,
-    "note": null,
-    "instructor_id": "i6188"
-  },
-  {
-    "gym_id": "copan",
-    "store_id": "mizuho",
-    "store": "コパンスポーツクラブ瑞穂",
-    "region": "中部・北陸",
-    "prefecture": "岐阜県",
-    "day": "土",
-    "start": "11:30",
-    "end": "12:15",
-    "class_name": "リンパーボディ",
-    "category": "OTHER",
-    "instructor": "松葉",
-    "studio": "スタジオ",
-    "reservation_required": false,
-    "genre": null,
-    "note": null,
-    "instructor_id": "i5984"
+    "instructor_id": "i5965"
   },
   {
     "gym_id": "copan",
@@ -123,7 +69,7 @@
     "reservation_required": false,
     "genre": null,
     "note": null,
-    "instructor_id": "i6134"
+    "instructor_id": "i6131"
   },
   {
     "gym_id": "copan",
@@ -136,12 +82,12 @@
     "end": "12:00",
     "class_name": "リラックスヨガ",
     "category": "YOGA",
-    "instructor": "浅尾",
+    "instructor": "北川由美",
     "studio": "スタジオ",
     "reservation_required": false,
     "genre": null,
     "note": null,
-    "instructor_id": "i5993"
+    "instructor_id": "i5974"
   },
   {
     "gym_id": "copan",
@@ -150,16 +96,16 @@
     "region": "中部・北陸",
     "prefecture": "岐阜県",
     "day": "木",
-    "start": "12:30",
-    "end": "13:15",
-    "class_name": "初級エアロ",
-    "category": "AEROBICS",
-    "instructor": "内海",
+    "start": "11:30",
+    "end": "12:15",
+    "class_name": "ピラティス",
+    "category": "PILATES",
+    "instructor": "馬淵静香",
     "studio": "スタジオ",
     "reservation_required": false,
     "genre": null,
     "note": null,
-    "instructor_id": "i1113"
+    "instructor_id": "i5982"
   },
   {
     "gym_id": "copan",
@@ -168,16 +114,16 @@
     "region": "中部・北陸",
     "prefecture": "岐阜県",
     "day": "金",
-    "start": "12:30",
-    "end": "13:15",
-    "class_name": "サルセ―ション",
+    "start": "11:15",
+    "end": "12:00",
+    "class_name": "Q-ren",
     "category": "OTHER",
-    "instructor": "大橋良美",
+    "instructor": "松本典子",
     "studio": "スタジオ",
     "reservation_required": false,
     "genre": null,
     "note": null,
-    "instructor_id": "i1102"
+    "instructor_id": "i6195"
   },
   {
     "gym_id": "copan",
@@ -186,16 +132,16 @@
     "region": "中部・北陸",
     "prefecture": "岐阜県",
     "day": "土",
-    "start": "12:30",
-    "end": "13:15",
-    "class_name": "ヨガ",
-    "category": "YOGA",
-    "instructor": "sugi",
+    "start": "11:30",
+    "end": "12:15",
+    "class_name": "リンパーボディ",
+    "category": "OTHER",
+    "instructor": "松葉",
     "studio": "スタジオ",
     "reservation_required": false,
     "genre": null,
     "note": null,
-    "instructor_id": "i5985"
+    "instructor_id": "i5965"
   },
   {
     "gym_id": "copan",
@@ -213,7 +159,7 @@
     "reservation_required": false,
     "genre": null,
     "note": null,
-    "instructor_id": "i6134"
+    "instructor_id": "i6131"
   },
   {
     "gym_id": "copan",
@@ -231,7 +177,7 @@
     "reservation_required": false,
     "genre": null,
     "note": null,
-    "instructor_id": "i6188"
+    "instructor_id": "i6195"
   },
   {
     "gym_id": "copan",
@@ -240,16 +186,16 @@
     "region": "中部・北陸",
     "prefecture": "岐阜県",
     "day": "木",
-    "start": "13:30",
-    "end": "14:15",
-    "class_name": "ヨガ",
-    "category": "YOGA",
-    "instructor": "sugi",
+    "start": "12:30",
+    "end": "13:15",
+    "class_name": "初級エアロ",
+    "category": "AEROBICS",
+    "instructor": "内海",
     "studio": "スタジオ",
     "reservation_required": false,
     "genre": null,
     "note": null,
-    "instructor_id": "i5985"
+    "instructor_id": "i5969"
   },
   {
     "gym_id": "copan",
@@ -258,16 +204,16 @@
     "region": "中部・北陸",
     "prefecture": "岐阜県",
     "day": "金",
-    "start": "13:30",
-    "end": "14:15",
-    "class_name": "ZUMBA",
-    "category": "ZUMBA",
-    "instructor": "忍麻里",
+    "start": "12:30",
+    "end": "13:15",
+    "class_name": "サルセ―ション",
+    "category": "OTHER",
+    "instructor": "大橋良美",
     "studio": "スタジオ",
     "reservation_required": false,
     "genre": null,
     "note": null,
-    "instructor_id": "i5991"
+    "instructor_id": "i1089"
   },
   {
     "gym_id": "copan",
@@ -276,16 +222,16 @@
     "region": "中部・北陸",
     "prefecture": "岐阜県",
     "day": "土",
-    "start": "13:30",
-    "end": "14:15",
-    "class_name": "初中級ステップ",
-    "category": "STEP",
-    "instructor": "堀田眞奈美",
+    "start": "12:30",
+    "end": "13:15",
+    "class_name": "シェイプアップベリー",
+    "category": "BELLY DANCE",
+    "instructor": "大野ゆかり",
     "studio": "スタジオ",
     "reservation_required": false,
     "genre": null,
     "note": null,
-    "instructor_id": "i6131"
+    "instructor_id": "i5967"
   },
   {
     "gym_id": "copan",
@@ -303,7 +249,7 @@
     "reservation_required": false,
     "genre": null,
     "note": null,
-    "instructor_id": "i5991"
+    "instructor_id": "i5972"
   },
   {
     "gym_id": "copan",
@@ -321,7 +267,61 @@
     "reservation_required": false,
     "genre": null,
     "note": null,
-    "instructor_id": "i1102"
+    "instructor_id": "i1089"
+  },
+  {
+    "gym_id": "copan",
+    "store_id": "mizuho",
+    "store": "コパンスポーツクラブ瑞穂",
+    "region": "中部・北陸",
+    "prefecture": "岐阜県",
+    "day": "木",
+    "start": "13:30",
+    "end": "14:15",
+    "class_name": "ヨガ",
+    "category": "YOGA",
+    "instructor": "RIKA",
+    "studio": "スタジオ",
+    "reservation_required": false,
+    "genre": null,
+    "note": null,
+    "instructor_id": "i6196"
+  },
+  {
+    "gym_id": "copan",
+    "store_id": "mizuho",
+    "store": "コパンスポーツクラブ瑞穂",
+    "region": "中部・北陸",
+    "prefecture": "岐阜県",
+    "day": "金",
+    "start": "13:30",
+    "end": "14:15",
+    "class_name": "ZUMBA",
+    "category": "ZUMBA",
+    "instructor": "忍麻里",
+    "studio": "スタジオ",
+    "reservation_required": false,
+    "genre": null,
+    "note": null,
+    "instructor_id": "i5972"
+  },
+  {
+    "gym_id": "copan",
+    "store_id": "mizuho",
+    "store": "コパンスポーツクラブ瑞穂",
+    "region": "中部・北陸",
+    "prefecture": "岐阜県",
+    "day": "土",
+    "start": "13:30",
+    "end": "14:15",
+    "class_name": "初中級ステップ",
+    "category": "STEP",
+    "instructor": "堀田眞奈美",
+    "studio": "スタジオ",
+    "reservation_required": false,
+    "genre": null,
+    "note": null,
+    "instructor_id": "i6128"
   },
   {
     "gym_id": "copan",
@@ -339,61 +339,7 @@
     "reservation_required": false,
     "genre": null,
     "note": null,
-    "instructor_id": "i5990"
-  },
-  {
-    "gym_id": "copan",
-    "store_id": "mizuho",
-    "store": "コパンスポーツクラブ瑞穂",
-    "region": "中部・北陸",
-    "prefecture": "岐阜県",
-    "day": "木",
-    "start": "19:30",
-    "end": "20:15",
-    "class_name": "ボディメンテナンス",
-    "category": "OTHER",
-    "instructor": "中島有加",
-    "studio": "スタジオ",
-    "reservation_required": false,
-    "genre": null,
-    "note": null,
-    "instructor_id": "i6006"
-  },
-  {
-    "gym_id": "copan",
-    "store_id": "mizuho",
-    "store": "コパンスポーツクラブ瑞穂",
-    "region": "中部・北陸",
-    "prefecture": "岐阜県",
-    "day": "金",
-    "start": "19:30",
-    "end": "20:15",
-    "class_name": "RITMOS",
-    "category": "RITMOS",
-    "instructor": "反中",
-    "studio": "スタジオ",
-    "reservation_required": false,
-    "genre": null,
-    "note": null,
-    "instructor_id": "i6134"
-  },
-  {
-    "gym_id": "copan",
-    "store_id": "mizuho",
-    "store": "コパンスポーツクラブ瑞穂",
-    "region": "中部・北陸",
-    "prefecture": "岐阜県",
-    "day": "土",
-    "start": "19:45",
-    "end": "20:30",
-    "class_name": "ZUMBA",
-    "category": "ZUMBA",
-    "instructor": "内海",
-    "studio": "スタジオ",
-    "reservation_required": false,
-    "genre": null,
-    "note": null,
-    "instructor_id": "i1113"
+    "instructor_id": "i5971"
   },
   {
     "gym_id": "copan",
@@ -411,7 +357,7 @@
     "reservation_required": false,
     "genre": null,
     "note": null,
-    "instructor_id": "i6189"
+    "instructor_id": "i6196"
   },
   {
     "gym_id": "copan",
@@ -429,7 +375,7 @@
     "reservation_required": false,
     "genre": null,
     "note": null,
-    "instructor_id": "i6131"
+    "instructor_id": "i6128"
   },
   {
     "gym_id": "copan",
@@ -438,16 +384,16 @@
     "region": "中部・北陸",
     "prefecture": "岐阜県",
     "day": "木",
-    "start": "20:30",
-    "end": "21:15",
-    "class_name": "ZUMBA",
-    "category": "ZUMBA",
+    "start": "19:30",
+    "end": "20:15",
+    "class_name": "ボディメンテナンス",
+    "category": "OTHER",
     "instructor": "中島有加",
     "studio": "スタジオ",
     "reservation_required": false,
     "genre": null,
     "note": null,
-    "instructor_id": "i6006"
+    "instructor_id": "i5988"
   },
   {
     "gym_id": "copan",
@@ -456,16 +402,34 @@
     "region": "中部・北陸",
     "prefecture": "岐阜県",
     "day": "金",
-    "start": "20:30",
-    "end": "21:15",
-    "class_name": "SALSATION",
-    "category": "SALSATION",
-    "instructor": "忍麻里",
+    "start": "19:30",
+    "end": "20:15",
+    "class_name": "RITMOS",
+    "category": "RITMOS",
+    "instructor": "反中",
     "studio": "スタジオ",
     "reservation_required": false,
     "genre": null,
     "note": null,
-    "instructor_id": "i5991"
+    "instructor_id": "i6131"
+  },
+  {
+    "gym_id": "copan",
+    "store_id": "mizuho",
+    "store": "コパンスポーツクラブ瑞穂",
+    "region": "中部・北陸",
+    "prefecture": "岐阜県",
+    "day": "土",
+    "start": "19:45",
+    "end": "20:30",
+    "class_name": "ZUMBA",
+    "category": "ZUMBA",
+    "instructor": "内海",
+    "studio": "スタジオ",
+    "reservation_required": false,
+    "genre": null,
+    "note": null,
+    "instructor_id": "i5969"
   },
   {
     "gym_id": "copan",
@@ -483,7 +447,7 @@
     "reservation_required": false,
     "genre": null,
     "note": null,
-    "instructor_id": "i6189"
+    "instructor_id": "i6196"
   },
   {
     "gym_id": "copan",
@@ -501,7 +465,7 @@
     "reservation_required": false,
     "genre": null,
     "note": null,
-    "instructor_id": "i6131"
+    "instructor_id": "i6128"
   },
   {
     "gym_id": "copan",
@@ -510,16 +474,34 @@
     "region": "中部・北陸",
     "prefecture": "岐阜県",
     "day": "木",
-    "start": "21:25",
-    "end": "22:10",
-    "class_name": "RITMOS",
-    "category": "RITMOS",
+    "start": "20:30",
+    "end": "21:15",
+    "class_name": "ZUMBA",
+    "category": "ZUMBA",
     "instructor": "中島有加",
     "studio": "スタジオ",
     "reservation_required": false,
     "genre": null,
     "note": null,
-    "instructor_id": "i6006"
+    "instructor_id": "i5988"
+  },
+  {
+    "gym_id": "copan",
+    "store_id": "mizuho",
+    "store": "コパンスポーツクラブ瑞穂",
+    "region": "中部・北陸",
+    "prefecture": "岐阜県",
+    "day": "金",
+    "start": "20:30",
+    "end": "21:15",
+    "class_name": "SALSATION",
+    "category": "SALSATION",
+    "instructor": "忍麻里",
+    "studio": "スタジオ",
+    "reservation_required": false,
+    "genre": null,
+    "note": null,
+    "instructor_id": "i5972"
   },
   {
     "gym_id": "copan",
@@ -537,6 +519,24 @@
     "reservation_required": false,
     "genre": null,
     "note": null,
-    "instructor_id": "i6189"
+    "instructor_id": "i6196"
+  },
+  {
+    "gym_id": "copan",
+    "store_id": "mizuho",
+    "store": "コパンスポーツクラブ瑞穂",
+    "region": "中部・北陸",
+    "prefecture": "岐阜県",
+    "day": "木",
+    "start": "21:25",
+    "end": "22:10",
+    "class_name": "RITMOS",
+    "category": "RITMOS",
+    "instructor": "中島有加",
+    "studio": "スタジオ",
+    "reservation_required": false,
+    "genre": null,
+    "note": null,
+    "instructor_id": "i5988"
   }
 ]

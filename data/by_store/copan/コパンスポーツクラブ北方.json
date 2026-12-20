@@ -15,7 +15,7 @@
     "reservation_required": false,
     "genre": null,
     "note": null,
-    "instructor_id": "i1108"
+    "instructor_id": "i1095"
   },
   {
     "gym_id": "copan",
@@ -33,7 +33,7 @@
     "reservation_required": false,
     "genre": null,
     "note": null,
-    "instructor_id": "i6143"
+    "instructor_id": "i6141"
   },
   {
     "gym_id": "copan",
@@ -51,25 +51,7 @@
     "reservation_required": false,
     "genre": null,
     "note": null,
-    "instructor_id": "i6003"
-  },
-  {
-    "gym_id": "copan",
-    "store_id": "kitagata",
-    "store": "コパンスポーツクラブ北方",
-    "region": "中部・北陸",
-    "prefecture": "岐阜県",
-    "day": "水",
-    "start": "11:15",
-    "end": "12:00",
-    "class_name": "やさしいステップ",
-    "category": "STEP",
-    "instructor": "馬淵静香",
-    "studio": "スタジオ",
-    "reservation_required": false,
-    "genre": null,
-    "note": null,
-    "instructor_id": "i6003"
+    "instructor_id": "i5982"
   },
   {
     "gym_id": "copan",
@@ -87,7 +69,7 @@
     "reservation_required": false,
     "genre": null,
     "note": null,
-    "instructor_id": "i6144"
+    "instructor_id": "i6142"
   },
   {
     "gym_id": "copan",
@@ -104,8 +86,8 @@
     "studio": "スタジオ",
     "reservation_required": false,
     "genre": null,
-    "note": "12日、26日のみ開催",
-    "instructor_id": "i1232"
+    "note": "13日、27日のみ開催",
+    "instructor_id": "i1219"
   },
   {
     "gym_id": "copan",
@@ -123,25 +105,7 @@
     "reservation_required": false,
     "genre": null,
     "note": null,
-    "instructor_id": "i6145"
-  },
-  {
-    "gym_id": "copan",
-    "store_id": "kitagata",
-    "store": "コパンスポーツクラブ北方",
-    "region": "中部・北陸",
-    "prefecture": "岐阜県",
-    "day": "土",
-    "start": "12:15",
-    "end": "13:00",
-    "class_name": "Q-Ren",
-    "category": "OTHER",
-    "instructor": "間下美知子",
-    "studio": "スタジオ",
-    "reservation_required": false,
-    "genre": null,
-    "note": null,
-    "instructor_id": "i6145"
+    "instructor_id": "i6143"
   },
   {
     "gym_id": "copan",
@@ -159,7 +123,7 @@
     "reservation_required": false,
     "genre": null,
     "note": null,
-    "instructor_id": "i6143"
+    "instructor_id": "i6141"
   },
   {
     "gym_id": "copan",
@@ -167,17 +131,17 @@
     "store": "コパンスポーツクラブ北方",
     "region": "中部・北陸",
     "prefecture": "岐阜県",
-    "day": "金",
-    "start": "13:00",
-    "end": "14:00",
-    "class_name": "ヨガ",
-    "category": "YOGA",
+    "day": "土",
+    "start": "12:15",
+    "end": "13:00",
+    "class_name": "Q-Ren",
+    "category": "OTHER",
     "instructor": "間下美知子",
     "studio": "スタジオ",
     "reservation_required": false,
     "genre": null,
     "note": null,
-    "instructor_id": "i6145"
+    "instructor_id": "i6143"
   },
   {
     "gym_id": "copan",
@@ -195,25 +159,7 @@
     "reservation_required": false,
     "genre": null,
     "note": null,
-    "instructor_id": "i6146"
-  },
-  {
-    "gym_id": "copan",
-    "store_id": "kitagata",
-    "store": "コパンスポーツクラブ北方",
-    "region": "中部・北陸",
-    "prefecture": "岐阜県",
-    "day": "木",
-    "start": "14:30",
-    "end": "15:15",
-    "class_name": "ハタヨガ",
-    "category": "YOGA",
-    "instructor": "木山祥子",
-    "studio": "スタジオ",
-    "reservation_required": false,
-    "genre": null,
-    "note": null,
-    "instructor_id": "i6146"
+    "instructor_id": "i6144"
   },
   {
     "gym_id": "copan",
@@ -222,16 +168,16 @@
     "region": "中部・北陸",
     "prefecture": "岐阜県",
     "day": "金",
-    "start": "14:20",
-    "end": "15:10",
-    "class_name": "はじめての太極拳",
-    "category": "KUNG FU",
-    "instructor": "棚橋弘美",
+    "start": "13:00",
+    "end": "14:00",
+    "class_name": "ヨガ",
+    "category": "YOGA",
+    "instructor": "間下美知子",
     "studio": "スタジオ",
     "reservation_required": false,
     "genre": null,
     "note": null,
-    "instructor_id": "i6147"
+    "instructor_id": "i6143"
   },
   {
     "gym_id": "copan",
@@ -249,7 +195,7 @@
     "reservation_required": false,
     "genre": null,
     "note": null,
-    "instructor_id": "i6003"
+    "instructor_id": "i5982"
   },
   {
     "gym_id": "copan",
@@ -257,17 +203,17 @@
     "store": "コパンスポーツクラブ北方",
     "region": "中部・北陸",
     "prefecture": "岐阜県",
-    "day": "土",
-    "start": "18:25",
-    "end": "19:10",
-    "class_name": "ZUMBA",
-    "category": "ZUMBA",
-    "instructor": "内海可子",
+    "day": "木",
+    "start": "14:30",
+    "end": "15:15",
+    "class_name": "ハタヨガ",
+    "category": "YOGA",
+    "instructor": "木山祥子",
     "studio": "スタジオ",
     "reservation_required": false,
     "genre": null,
     "note": null,
-    "instructor_id": "i1113"
+    "instructor_id": "i6144"
   },
   {
     "gym_id": "copan",
@@ -275,12 +221,12 @@
     "store": "コパンスポーツクラブ北方",
     "region": "中部・北陸",
     "prefecture": "岐阜県",
-    "day": "水",
-    "start": "19:25",
-    "end": "20:10",
-    "class_name": "シェイプアップヨガ",
-    "category": "YOGA",
-    "instructor": "間下美知子",
+    "day": "金",
+    "start": "14:20",
+    "end": "15:10",
+    "class_name": "はじめての太極拳",
+    "category": "KUNG FU",
+    "instructor": "棚橋弘美",
     "studio": "スタジオ",
     "reservation_required": false,
     "genre": null,
@@ -293,17 +239,17 @@
     "store": "コパンスポーツクラブ北方",
     "region": "中部・北陸",
     "prefecture": "岐阜県",
-    "day": "木",
-    "start": "19:45",
-    "end": "20:30",
+    "day": "土",
+    "start": "18:25",
+    "end": "19:10",
     "class_name": "ZUMBA",
     "category": "ZUMBA",
-    "instructor": "宮崎利江子",
+    "instructor": "内海",
     "studio": "スタジオ",
     "reservation_required": false,
     "genre": null,
     "note": null,
-    "instructor_id": "i6148"
+    "instructor_id": "i5969"
   },
   {
     "gym_id": "copan",
@@ -321,7 +267,7 @@
     "reservation_required": false,
     "genre": null,
     "note": null,
-    "instructor_id": "i6148"
+    "instructor_id": "i6146"
   },
   {
     "gym_id": "copan",
@@ -330,16 +276,16 @@
     "region": "中部・北陸",
     "prefecture": "岐阜県",
     "day": "水",
-    "start": "20:25",
-    "end": "21:10",
-    "class_name": "かんたんエアロ",
-    "category": "AEROBICS",
-    "instructor": "大野ゆかり",
+    "start": "19:25",
+    "end": "20:10",
+    "class_name": "シェイプアップヨガ",
+    "category": "YOGA",
+    "instructor": "間下美知子",
     "studio": "スタジオ",
     "reservation_required": false,
     "genre": null,
     "note": null,
-    "instructor_id": "i6004"
+    "instructor_id": "i6143"
   },
   {
     "gym_id": "copan",
@@ -348,34 +294,16 @@
     "region": "中部・北陸",
     "prefecture": "岐阜県",
     "day": "木",
-    "start": "20:45",
-    "end": "21:25",
-    "class_name": "ピラティス",
-    "category": "PILATES",
+    "start": "19:45",
+    "end": "20:30",
+    "class_name": "ZUMBA",
+    "category": "ZUMBA",
     "instructor": "宮崎利江子",
     "studio": "スタジオ",
     "reservation_required": false,
     "genre": null,
     "note": null,
-    "instructor_id": "i6148"
-  },
-  {
-    "gym_id": "copan",
-    "store_id": "kitagata",
-    "store": "コパンスポーツクラブ北方",
-    "region": "中部・北陸",
-    "prefecture": "岐阜県",
-    "day": "金",
-    "start": "20:00",
-    "end": "21:00",
-    "class_name": "ヨガ&ピラティス",
-    "category": "PILATES",
-    "instructor": "間下美知子",
-    "studio": "スタジオ",
-    "reservation_required": false,
-    "genre": null,
-    "note": null,
-    "instructor_id": "i6145"
+    "instructor_id": "i6146"
   },
   {
     "gym_id": "copan",
@@ -393,6 +321,60 @@
     "reservation_required": false,
     "genre": null,
     "note": null,
-    "instructor_id": "i6144"
+    "instructor_id": "i6142"
+  },
+  {
+    "gym_id": "copan",
+    "store_id": "kitagata",
+    "store": "コパンスポーツクラブ北方",
+    "region": "中部・北陸",
+    "prefecture": "岐阜県",
+    "day": "水",
+    "start": "20:25",
+    "end": "21:10",
+    "class_name": "かんたんエアロ",
+    "category": "AEROBICS",
+    "instructor": "大野ゆかり",
+    "studio": "スタジオ",
+    "reservation_required": false,
+    "genre": null,
+    "note": null,
+    "instructor_id": "i5967"
+  },
+  {
+    "gym_id": "copan",
+    "store_id": "kitagata",
+    "store": "コパンスポーツクラブ北方",
+    "region": "中部・北陸",
+    "prefecture": "岐阜県",
+    "day": "木",
+    "start": "20:45",
+    "end": "21:25",
+    "class_name": "ピラティス",
+    "category": "PILATES",
+    "instructor": "宮崎利江子",
+    "studio": "スタジオ",
+    "reservation_required": false,
+    "genre": null,
+    "note": null,
+    "instructor_id": "i6146"
+  },
+  {
+    "gym_id": "copan",
+    "store_id": "kitagata",
+    "store": "コパンスポーツクラブ北方",
+    "region": "中部・北陸",
+    "prefecture": "岐阜県",
+    "day": "金",
+    "start": "20:00",
+    "end": "21:00",
+    "class_name": "ヨガ&ピラティス",
+    "category": "PILATES",
+    "instructor": "間下美知子",
+    "studio": "スタジオ",
+    "reservation_required": false,
+    "genre": null,
+    "note": null,
+    "instructor_id": "i6143"
   }
 ]

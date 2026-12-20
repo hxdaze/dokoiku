@@ -15,7 +15,7 @@
     "reservation_required": false,
     "genre": null,
     "note": null,
-    "instructor_id": "i6225"
+    "instructor_id": "i6233"
   },
   {
     "gym_id": "copan",
@@ -33,43 +33,7 @@
     "reservation_required": false,
     "genre": null,
     "note": null,
-    "instructor_id": "i6004"
-  },
-  {
-    "gym_id": "copan",
-    "store_id": "ohgaki",
-    "store": "コパンスポーツクラブ大垣",
-    "region": "中部・北陸",
-    "prefecture": "岐阜県",
-    "day": "金",
-    "start": "11:15",
-    "end": "12:00",
-    "class_name": "太極拳",
-    "category": "KUNG FU",
-    "instructor": "川瀬春美",
-    "studio": "スタジオ",
-    "reservation_required": false,
-    "genre": null,
-    "note": null,
-    "instructor_id": "i5995"
-  },
-  {
-    "gym_id": "copan",
-    "store_id": "ohgaki",
-    "store": "コパンスポーツクラブ大垣",
-    "region": "中部・北陸",
-    "prefecture": "岐阜県",
-    "day": "土",
-    "start": "11:15",
-    "end": "12:15",
-    "class_name": "リラックスヨガ",
-    "category": "YOGA",
-    "instructor": "緒方智恵",
-    "studio": "スタジオ",
-    "reservation_required": false,
-    "genre": null,
-    "note": null,
-    "instructor_id": "i6226"
+    "instructor_id": "i5967"
   },
   {
     "gym_id": "copan",
@@ -87,7 +51,7 @@
     "reservation_required": false,
     "genre": null,
     "note": null,
-    "instructor_id": "i6131"
+    "instructor_id": "i6128"
   },
   {
     "gym_id": "copan",
@@ -96,16 +60,16 @@
     "region": "中部・北陸",
     "prefecture": "岐阜県",
     "day": "金",
-    "start": "12:15",
-    "end": "13:00",
-    "class_name": "ステップ45",
-    "category": "STEP",
-    "instructor": "馬淵静香",
+    "start": "11:15",
+    "end": "12:00",
+    "class_name": "太極拳",
+    "category": "KUNG FU",
+    "instructor": "川瀬春美",
     "studio": "スタジオ",
     "reservation_required": false,
     "genre": null,
     "note": null,
-    "instructor_id": "i6003"
+    "instructor_id": "i5978"
   },
   {
     "gym_id": "copan",
@@ -114,16 +78,16 @@
     "region": "中部・北陸",
     "prefecture": "岐阜県",
     "day": "土",
-    "start": "12:30",
-    "end": "13:15",
-    "class_name": "ステップ45",
-    "category": "STEP",
+    "start": "11:15",
+    "end": "12:15",
+    "class_name": "リラックスヨガ",
+    "category": "YOGA",
     "instructor": "緒方智恵",
     "studio": "スタジオ",
     "reservation_required": false,
     "genre": null,
     "note": null,
-    "instructor_id": "i6226"
+    "instructor_id": "i6234"
   },
   {
     "gym_id": "copan",
@@ -141,61 +105,7 @@
     "reservation_required": false,
     "genre": null,
     "note": null,
-    "instructor_id": "i6227"
-  },
-  {
-    "gym_id": "copan",
-    "store_id": "ohgaki",
-    "store": "コパンスポーツクラブ大垣",
-    "region": "中部・北陸",
-    "prefecture": "岐阜県",
-    "day": "水",
-    "start": "13:15",
-    "end": "14:00",
-    "class_name": "初中級エアロ",
-    "category": "AEROBICS",
-    "instructor": "川瀬春美",
-    "studio": "スタジオ",
-    "reservation_required": false,
-    "genre": null,
-    "note": null,
-    "instructor_id": "i5995"
-  },
-  {
-    "gym_id": "copan",
-    "store_id": "ohgaki",
-    "store": "コパンスポーツクラブ大垣",
-    "region": "中部・北陸",
-    "prefecture": "岐阜県",
-    "day": "木",
-    "start": "13:00",
-    "end": "13:30",
-    "class_name": "ピラティス",
-    "category": "PILATES",
-    "instructor": "野村明日美",
-    "studio": "スタジオ",
-    "reservation_required": false,
-    "genre": null,
-    "note": null,
-    "instructor_id": "i6228"
-  },
-  {
-    "gym_id": "copan",
-    "store_id": "ohgaki",
-    "store": "コパンスポーツクラブ大垣",
-    "region": "中部・北陸",
-    "prefecture": "岐阜県",
-    "day": "木",
-    "start": "13:45",
-    "end": "14:30",
-    "class_name": "バレトン",
-    "category": "BALLET",
-    "instructor": "野村明日美",
-    "studio": "スタジオ",
-    "reservation_required": false,
-    "genre": null,
-    "note": null,
-    "instructor_id": "i6228"
+    "instructor_id": "i6235"
   },
   {
     "gym_id": "copan",
@@ -204,16 +114,34 @@
     "region": "中部・北陸",
     "prefecture": "岐阜県",
     "day": "金",
-    "start": "13:15",
-    "end": "14:00",
-    "class_name": "リラックスヨガ",
-    "category": "YOGA",
+    "start": "12:15",
+    "end": "13:00",
+    "class_name": "ステップ45",
+    "category": "STEP",
     "instructor": "馬淵静香",
     "studio": "スタジオ",
     "reservation_required": false,
     "genre": null,
     "note": null,
-    "instructor_id": "i6003"
+    "instructor_id": "i5982"
+  },
+  {
+    "gym_id": "copan",
+    "store_id": "ohgaki",
+    "store": "コパンスポーツクラブ大垣",
+    "region": "中部・北陸",
+    "prefecture": "岐阜県",
+    "day": "土",
+    "start": "12:30",
+    "end": "13:15",
+    "class_name": "ステップ45",
+    "category": "STEP",
+    "instructor": "緒方智恵",
+    "studio": "スタジオ",
+    "reservation_required": false,
+    "genre": null,
+    "note": null,
+    "instructor_id": "i6234"
   },
   {
     "gym_id": "copan",
@@ -231,7 +159,79 @@
     "reservation_required": false,
     "genre": null,
     "note": null,
-    "instructor_id": "i6229"
+    "instructor_id": "i6236"
+  },
+  {
+    "gym_id": "copan",
+    "store_id": "ohgaki",
+    "store": "コパンスポーツクラブ大垣",
+    "region": "中部・北陸",
+    "prefecture": "岐阜県",
+    "day": "水",
+    "start": "13:15",
+    "end": "14:00",
+    "class_name": "初中級エアロ",
+    "category": "AEROBICS",
+    "instructor": "川瀬春美",
+    "studio": "スタジオ",
+    "reservation_required": false,
+    "genre": null,
+    "note": null,
+    "instructor_id": "i5978"
+  },
+  {
+    "gym_id": "copan",
+    "store_id": "ohgaki",
+    "store": "コパンスポーツクラブ大垣",
+    "region": "中部・北陸",
+    "prefecture": "岐阜県",
+    "day": "木",
+    "start": "13:00",
+    "end": "13:30",
+    "class_name": "ピラティス",
+    "category": "PILATES",
+    "instructor": "野村明日美",
+    "studio": "スタジオ",
+    "reservation_required": false,
+    "genre": null,
+    "note": null,
+    "instructor_id": "i6237"
+  },
+  {
+    "gym_id": "copan",
+    "store_id": "ohgaki",
+    "store": "コパンスポーツクラブ大垣",
+    "region": "中部・北陸",
+    "prefecture": "岐阜県",
+    "day": "木",
+    "start": "13:45",
+    "end": "14:30",
+    "class_name": "バレトン",
+    "category": "BALLET",
+    "instructor": "野村明日美",
+    "studio": "スタジオ",
+    "reservation_required": false,
+    "genre": null,
+    "note": null,
+    "instructor_id": "i6237"
+  },
+  {
+    "gym_id": "copan",
+    "store_id": "ohgaki",
+    "store": "コパンスポーツクラブ大垣",
+    "region": "中部・北陸",
+    "prefecture": "岐阜県",
+    "day": "金",
+    "start": "13:15",
+    "end": "14:00",
+    "class_name": "リラックスヨガ",
+    "category": "YOGA",
+    "instructor": "馬淵静香",
+    "studio": "スタジオ",
+    "reservation_required": false,
+    "genre": null,
+    "note": null,
+    "instructor_id": "i5982"
   },
   {
     "gym_id": "copan",
@@ -249,7 +249,7 @@
     "reservation_required": false,
     "genre": null,
     "note": null,
-    "instructor_id": "i6134"
+    "instructor_id": "i6131"
   },
   {
     "gym_id": "copan",
@@ -311,6 +311,24 @@
     "store": "コパンスポーツクラブ大垣",
     "region": "中部・北陸",
     "prefecture": "岐阜県",
+    "day": "火",
+    "start": "19:30",
+    "end": "20:15",
+    "class_name": "初中級エアロ",
+    "category": "AEROBICS",
+    "instructor": "川瀬春美",
+    "studio": "スタジオ",
+    "reservation_required": false,
+    "genre": null,
+    "note": null,
+    "instructor_id": "i5978"
+  },
+  {
+    "gym_id": "copan",
+    "store_id": "ohgaki",
+    "store": "コパンスポーツクラブ大垣",
+    "region": "中部・北陸",
+    "prefecture": "岐阜県",
     "day": "木",
     "start": "19:45",
     "end": "20:30",
@@ -321,7 +339,7 @@
     "reservation_required": false,
     "genre": null,
     "note": null,
-    "instructor_id": "i6131"
+    "instructor_id": "i6128"
   },
   {
     "gym_id": "copan",
@@ -339,25 +357,7 @@
     "reservation_required": false,
     "genre": null,
     "note": null,
-    "instructor_id": "i6002"
-  },
-  {
-    "gym_id": "copan",
-    "store_id": "ohgaki",
-    "store": "コパンスポーツクラブ大垣",
-    "region": "中部・北陸",
-    "prefecture": "岐阜県",
-    "day": "火",
-    "start": "19:30",
-    "end": "20:15",
-    "class_name": "初中級エアロ",
-    "category": "AEROBICS",
-    "instructor": "川瀬春美",
-    "studio": "スタジオ",
-    "reservation_required": false,
-    "genre": null,
-    "note": null,
-    "instructor_id": "i5995"
+    "instructor_id": "i5985"
   },
   {
     "gym_id": "copan",
@@ -375,7 +375,7 @@
     "reservation_required": false,
     "genre": null,
     "note": null,
-    "instructor_id": "i6002"
+    "instructor_id": "i5985"
   },
   {
     "gym_id": "copan",
@@ -393,6 +393,6 @@
     "reservation_required": false,
     "genre": null,
     "note": null,
-    "instructor_id": "i6131"
+    "instructor_id": "i6128"
   }
 ]

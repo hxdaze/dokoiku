@@ -15,7 +15,7 @@
     "reservation_required": false,
     "genre": null,
     "note": null,
-    "instructor_id": "i3088"
+    "instructor_id": "i3020"
   },
   {
     "gym_id": "central",
@@ -33,7 +33,7 @@
     "reservation_required": false,
     "genre": null,
     "note": null,
-    "instructor_id": "i3088"
+    "instructor_id": "i3020"
   },
   {
     "gym_id": "central",
@@ -51,7 +51,7 @@
     "reservation_required": false,
     "genre": null,
     "note": null,
-    "instructor_id": "i3088"
+    "instructor_id": "i3020"
   },
   {
     "gym_id": "central",
@@ -69,7 +69,7 @@
     "reservation_required": false,
     "genre": null,
     "note": null,
-    "instructor_id": "i3088"
+    "instructor_id": "i3020"
   },
   {
     "gym_id": "central",
@@ -80,8 +80,8 @@
     "day": "月",
     "start": "09:30",
     "end": "09:50",
-    "class_name": "メディカルフィットネス/腰痛予防・改善",
-    "category": "STRETCH & RELAX",
+    "class_name": "メディカルフィットネス/足底バランス改善",
+    "category": "RUNNING",
     "instructor": null,
     "studio": "スタジオ２",
     "reservation_required": false,
@@ -104,8 +104,8 @@
     "studio": "スタジオ１",
     "reservation_required": false,
     "genre": null,
-    "note": "ｼﾞﾑｽﾓ",
-    "instructor_id": "i1466"
+    "note": "ジムスモ",
+    "instructor_id": "i1453"
   },
   {
     "gym_id": "central",
@@ -116,8 +116,8 @@
     "day": "木",
     "start": "09:30",
     "end": "09:50",
-    "class_name": "メディカルF/骨粗しょう症予防・改善",
-    "category": "OTHER",
+    "class_name": "メディカルフィットネス/ロコモ予防・改善",
+    "category": "WELLNESS",
     "instructor": null,
     "studio": "スタジオ２",
     "reservation_required": false,
@@ -158,8 +158,26 @@
     "studio": "スタジオ１",
     "reservation_required": false,
     "genre": null,
-    "note": "ｼﾞﾑｽﾓ",
-    "instructor_id": "i3089"
+    "note": "ジムスモ",
+    "instructor_id": "i3021"
+  },
+  {
+    "gym_id": "central",
+    "store_id": "cf-kiyosu",
+    "store": "セントラルフィットネスクラブ 清洲",
+    "region": "中部・北陸",
+    "prefecture": "愛知県",
+    "day": "月",
+    "start": "09:55",
+    "end": "10:05",
+    "class_name": "かんたんストレッチ",
+    "category": "STRETCH & RELAX",
+    "instructor": null,
+    "studio": "ジム",
+    "reservation_required": false,
+    "genre": null,
+    "note": "ジムスモ",
+    "instructor_id": null
   },
   {
     "gym_id": "central",
@@ -177,7 +195,7 @@
     "reservation_required": false,
     "genre": null,
     "note": null,
-    "instructor_id": "i3090"
+    "instructor_id": "i3022"
   },
   {
     "gym_id": "central",
@@ -213,7 +231,7 @@
     "reservation_required": false,
     "genre": null,
     "note": null,
-    "instructor_id": "i3091"
+    "instructor_id": "i3023"
   },
   {
     "gym_id": "central",
@@ -231,7 +249,7 @@
     "reservation_required": false,
     "genre": null,
     "note": null,
-    "instructor_id": "i1806"
+    "instructor_id": "i1794"
   },
   {
     "gym_id": "central",
@@ -267,7 +285,7 @@
     "reservation_required": false,
     "genre": null,
     "note": null,
-    "instructor_id": "i3092"
+    "instructor_id": "i3024"
   },
   {
     "gym_id": "central",
@@ -339,7 +357,7 @@
     "reservation_required": false,
     "genre": null,
     "note": null,
-    "instructor_id": "i3092"
+    "instructor_id": "i3024"
   },
   {
     "gym_id": "central",
@@ -357,43 +375,7 @@
     "reservation_required": false,
     "genre": null,
     "note": "R",
-    "instructor_id": "i3093"
-  },
-  {
-    "gym_id": "central",
-    "store_id": "cf-kiyosu",
-    "store": "セントラルフィットネスクラブ 清洲",
-    "region": "中部・北陸",
-    "prefecture": "愛知県",
-    "day": "月",
-    "start": "10:15",
-    "end": "10:25",
-    "class_name": "肩こり予防・改善",
-    "category": "STRETCH & RELAX",
-    "instructor": "竹山",
-    "studio": "ジム",
-    "reservation_required": false,
-    "genre": null,
-    "note": "ｼﾞﾑｽﾓ",
-    "instructor_id": "i3094"
-  },
-  {
-    "gym_id": "central",
-    "store_id": "cf-kiyosu",
-    "store": "セントラルフィットネスクラブ 清洲",
-    "region": "中部・北陸",
-    "prefecture": "愛知県",
-    "day": "火",
-    "start": "10:15",
-    "end": "10:25",
-    "class_name": "お腹引き締め",
-    "category": "STRENGTH & CORE",
-    "instructor": "高橋",
-    "studio": "ジム",
-    "reservation_required": false,
-    "genre": null,
-    "note": "ｼﾞﾑｽﾓ",
-    "instructor_id": "i497"
+    "instructor_id": "i3025"
   },
   {
     "gym_id": "central",
@@ -404,14 +386,14 @@
     "day": "木",
     "start": "10:15",
     "end": "10:25",
-    "class_name": "肩こり予防・改善",
+    "class_name": "かんたんストレッチ",
     "category": "STRETCH & RELAX",
-    "instructor": "阿南",
+    "instructor": null,
     "studio": "ジム",
     "reservation_required": false,
     "genre": null,
-    "note": "ｼﾞﾑｽﾓ",
-    "instructor_id": "i3089"
+    "note": "ジムスモ",
+    "instructor_id": null
   },
   {
     "gym_id": "central",
@@ -422,14 +404,14 @@
     "day": "金",
     "start": "10:15",
     "end": "10:25",
-    "class_name": "脚&お尻引き締め",
+    "class_name": "かんたん筋トレ",
     "category": "STRENGTH & CORE",
-    "instructor": "阿南",
+    "instructor": null,
     "studio": "ジム",
     "reservation_required": false,
     "genre": null,
-    "note": "ｼﾞﾑｽﾓ",
-    "instructor_id": "i3089"
+    "note": "ジムスモ",
+    "instructor_id": null
   },
   {
     "gym_id": "central",
@@ -448,6 +430,24 @@
     "genre": null,
     "note": null,
     "instructor_id": "i49"
+  },
+  {
+    "gym_id": "central",
+    "store_id": "cf-kiyosu",
+    "store": "セントラルフィットネスクラブ 清洲",
+    "region": "中部・北陸",
+    "prefecture": "愛知県",
+    "day": "火",
+    "start": "10:40",
+    "end": "10:50",
+    "class_name": "肩こり予防・改善",
+    "category": "STRETCH & RELAX",
+    "instructor": null,
+    "studio": "ジム",
+    "reservation_required": false,
+    "genre": null,
+    "note": "ジムスモ",
+    "instructor_id": null
   },
   {
     "gym_id": "central",
@@ -483,7 +483,7 @@
     "reservation_required": false,
     "genre": null,
     "note": null,
-    "instructor_id": "i3095"
+    "instructor_id": "i3026"
   },
   {
     "gym_id": "central",
@@ -519,7 +519,7 @@
     "reservation_required": false,
     "genre": null,
     "note": null,
-    "instructor_id": "i1369"
+    "instructor_id": "i1356"
   },
   {
     "gym_id": "central",
@@ -532,12 +532,12 @@
     "end": "11:40",
     "class_name": "AQUA SPLASH",
     "category": "AQUA",
-    "instructor": "竹山",
+    "instructor": "石井",
     "studio": null,
     "reservation_required": false,
     "genre": null,
     "note": null,
-    "instructor_id": "i3094"
+    "instructor_id": "i1794"
   },
   {
     "gym_id": "central",
@@ -555,7 +555,7 @@
     "reservation_required": false,
     "genre": null,
     "note": null,
-    "instructor_id": "i3093"
+    "instructor_id": "i3025"
   },
   {
     "gym_id": "central",
@@ -581,53 +581,17 @@
     "store": "セントラルフィットネスクラブ 清洲",
     "region": "中部・北陸",
     "prefecture": "愛知県",
-    "day": "月",
-    "start": "11:15",
-    "end": "11:25",
-    "class_name": "脚&お尻引き締め",
-    "category": "STRENGTH & CORE",
-    "instructor": "阿南",
-    "studio": "ジム",
-    "reservation_required": false,
-    "genre": null,
-    "note": "ｼﾞﾑｽﾓ",
-    "instructor_id": "i3089"
-  },
-  {
-    "gym_id": "central",
-    "store_id": "cf-kiyosu",
-    "store": "セントラルフィットネスクラブ 清洲",
-    "region": "中部・北陸",
-    "prefecture": "愛知県",
-    "day": "火",
-    "start": "11:15",
-    "end": "11:25",
-    "class_name": "肩こり予防・改善",
-    "category": "STRETCH & RELAX",
-    "instructor": "石井",
-    "studio": "ジム",
-    "reservation_required": false,
-    "genre": null,
-    "note": "ｼﾞﾑｽﾓ",
-    "instructor_id": "i1806"
-  },
-  {
-    "gym_id": "central",
-    "store_id": "cf-kiyosu",
-    "store": "セントラルフィットネスクラブ 清洲",
-    "region": "中部・北陸",
-    "prefecture": "愛知県",
     "day": "木",
     "start": "11:15",
     "end": "11:25",
     "class_name": "バランスボール",
     "category": "RUNNING",
-    "instructor": "石井",
+    "instructor": null,
     "studio": "ジム",
     "reservation_required": false,
     "genre": null,
-    "note": "ｼﾞﾑｽﾓ",
-    "instructor_id": "i1806"
+    "note": "ジムスモ",
+    "instructor_id": null
   },
   {
     "gym_id": "central",
@@ -638,50 +602,14 @@
     "day": "金",
     "start": "11:15",
     "end": "11:25",
-    "class_name": "肩こり予防・改善",
-    "category": "STRETCH & RELAX",
-    "instructor": "阿南",
-    "studio": "ジム",
-    "reservation_required": false,
-    "genre": null,
-    "note": "ｼﾞﾑｽﾓ",
-    "instructor_id": "i3089"
-  },
-  {
-    "gym_id": "central",
-    "store_id": "cf-kiyosu",
-    "store": "セントラルフィットネスクラブ 清洲",
-    "region": "中部・北陸",
-    "prefecture": "愛知県",
-    "day": "土",
-    "start": "11:15",
-    "end": "11:25",
     "class_name": "かんたんストレッチ",
     "category": "STRETCH & RELAX",
-    "instructor": "田中",
+    "instructor": null,
     "studio": "ジム",
     "reservation_required": false,
     "genre": null,
-    "note": "ｼﾞﾑｽﾓ",
-    "instructor_id": "i494"
-  },
-  {
-    "gym_id": "central",
-    "store_id": "cf-kiyosu",
-    "store": "セントラルフィットネスクラブ 清洲",
-    "region": "中部・北陸",
-    "prefecture": "愛知県",
-    "day": "日",
-    "start": "11:15",
-    "end": "11:25",
-    "class_name": "かんたんストレッチ",
-    "category": "STRETCH & RELAX",
-    "instructor": "平野",
-    "studio": "ジム",
-    "reservation_required": false,
-    "genre": null,
-    "note": "ｼﾞﾑｽﾓ",
-    "instructor_id": "i3096"
+    "note": "ジムスモ",
+    "instructor_id": null
   },
   {
     "gym_id": "central",
@@ -717,7 +645,7 @@
     "reservation_required": false,
     "genre": null,
     "note": null,
-    "instructor_id": "i3093"
+    "instructor_id": "i3025"
   },
   {
     "gym_id": "central",
@@ -735,7 +663,7 @@
     "reservation_required": false,
     "genre": null,
     "note": null,
-    "instructor_id": "i3092"
+    "instructor_id": "i3024"
   },
   {
     "gym_id": "central",
@@ -753,7 +681,25 @@
     "reservation_required": false,
     "genre": null,
     "note": null,
-    "instructor_id": "i1472"
+    "instructor_id": "i1459"
+  },
+  {
+    "gym_id": "central",
+    "store_id": "cf-kiyosu",
+    "store": "セントラルフィットネスクラブ 清洲",
+    "region": "中部・北陸",
+    "prefecture": "愛知県",
+    "day": "月",
+    "start": "11:45",
+    "end": "11:55",
+    "class_name": "かんたん筋トレ",
+    "category": "STRENGTH & CORE",
+    "instructor": null,
+    "studio": "ジム",
+    "reservation_required": false,
+    "genre": null,
+    "note": "ジムスモ",
+    "instructor_id": null
   },
   {
     "gym_id": "central",
@@ -771,7 +717,7 @@
     "reservation_required": false,
     "genre": null,
     "note": "R",
-    "instructor_id": "i1369"
+    "instructor_id": "i1356"
   },
   {
     "gym_id": "central",
@@ -787,9 +733,9 @@
     "instructor": "村川",
     "studio": "スタジオ２",
     "reservation_required": false,
-    "genre": null,
+    "genre": "有料",
     "note": null,
-    "instructor_id": "i3097"
+    "instructor_id": "i3027"
   },
   {
     "gym_id": "central",
@@ -825,7 +771,7 @@
     "reservation_required": false,
     "genre": null,
     "note": null,
-    "instructor_id": "i3091"
+    "instructor_id": "i3023"
   },
   {
     "gym_id": "central",
@@ -843,7 +789,7 @@
     "reservation_required": false,
     "genre": null,
     "note": null,
-    "instructor_id": "i1806"
+    "instructor_id": "i1794"
   },
   {
     "gym_id": "central",
@@ -861,7 +807,7 @@
     "reservation_required": false,
     "genre": null,
     "note": null,
-    "instructor_id": "i3098"
+    "instructor_id": "i3028"
   },
   {
     "gym_id": "central",
@@ -872,14 +818,14 @@
     "day": "土",
     "start": "12:10",
     "end": "12:40",
-    "class_name": "アクアダンス",
-    "category": "JAZZ DANCE",
-    "instructor": "竹山",
+    "class_name": "アクアアタック",
+    "category": "MARTIAL ARTS",
+    "instructor": "阿南",
     "studio": null,
     "reservation_required": false,
     "genre": null,
     "note": null,
-    "instructor_id": "i3094"
+    "instructor_id": "i3021"
   },
   {
     "gym_id": "central",
@@ -892,12 +838,30 @@
     "end": "12:40",
     "class_name": "アクアウォーク&トレーニング",
     "category": "AQUA",
-    "instructor": "高橋",
+    "instructor": null,
     "studio": null,
     "reservation_required": false,
     "genre": null,
     "note": null,
-    "instructor_id": "i497"
+    "instructor_id": null
+  },
+  {
+    "gym_id": "central",
+    "store_id": "cf-kiyosu",
+    "store": "セントラルフィットネスクラブ 清洲",
+    "region": "中部・北陸",
+    "prefecture": "愛知県",
+    "day": "日",
+    "start": "12:10",
+    "end": "12:40",
+    "class_name": "アクアウォーク&トレーニング",
+    "category": "AQUA",
+    "instructor": null,
+    "studio": null,
+    "reservation_required": false,
+    "genre": null,
+    "note": null,
+    "instructor_id": null
   },
   {
     "gym_id": "central",
@@ -910,12 +874,12 @@
     "end": "12:25",
     "class_name": "ジムライド",
     "category": "CYCLING",
-    "instructor": "阿南",
+    "instructor": null,
     "studio": "ジム",
     "reservation_required": false,
     "genre": null,
-    "note": "ｼﾞﾑｽﾓ",
-    "instructor_id": "i3089"
+    "note": "ジムスモ",
+    "instructor_id": null
   },
   {
     "gym_id": "central",
@@ -923,17 +887,17 @@
     "store": "セントラルフィットネスクラブ 清洲",
     "region": "中部・北陸",
     "prefecture": "愛知県",
-    "day": "土",
+    "day": "木",
     "start": "12:15",
     "end": "12:45",
-    "class_name": "X−CORE FIGHTING",
-    "category": "MARTIAL ARTS",
-    "instructor": null,
+    "class_name": "EXCITE-CORE",
+    "category": "STRENGTH & CORE",
+    "instructor": "石田",
     "studio": "スタジオ２",
     "reservation_required": false,
     "genre": null,
-    "note": "CSLive",
-    "instructor_id": null
+    "note": null,
+    "instructor_id": "i3029"
   },
   {
     "gym_id": "central",
@@ -944,7 +908,7 @@
     "day": "日",
     "start": "12:15",
     "end": "12:55",
-    "class_name": "エアサイクルフィットネス/パワーライド",
+    "class_name": "エアサイクルフィットネス パワーライド",
     "category": "CYCLING",
     "instructor": null,
     "studio": "スタジオ２",
@@ -969,7 +933,7 @@
     "reservation_required": false,
     "genre": null,
     "note": null,
-    "instructor_id": "i3093"
+    "instructor_id": "i3025"
   },
   {
     "gym_id": "central",
@@ -987,7 +951,7 @@
     "reservation_required": false,
     "genre": null,
     "note": null,
-    "instructor_id": "i3092"
+    "instructor_id": "i3024"
   },
   {
     "gym_id": "central",
@@ -995,17 +959,17 @@
     "store": "セントラルフィットネスクラブ 清洲",
     "region": "中部・北陸",
     "prefecture": "愛知県",
-    "day": "木",
-    "start": "12:30",
+    "day": "土",
+    "start": "12:20",
     "end": "13:00",
-    "class_name": "EXCITE-CORE",
-    "category": "STRENGTH & CORE",
-    "instructor": "石田",
+    "class_name": "Pilates Shape",
+    "category": "PILATES",
+    "instructor": null,
     "studio": "スタジオ２",
     "reservation_required": false,
     "genre": null,
-    "note": null,
-    "instructor_id": "i3099"
+    "note": "CSLive",
+    "instructor_id": null
   },
   {
     "gym_id": "central",
@@ -1023,7 +987,7 @@
     "reservation_required": false,
     "genre": null,
     "note": null,
-    "instructor_id": "i1667"
+    "instructor_id": "i1654"
   },
   {
     "gym_id": "central",
@@ -1041,7 +1005,7 @@
     "reservation_required": false,
     "genre": null,
     "note": null,
-    "instructor_id": "i1806"
+    "instructor_id": "i1794"
   },
   {
     "gym_id": "central",
@@ -1054,12 +1018,12 @@
     "end": "14:00",
     "class_name": "成人スイミングスクール",
     "category": "SWIMMING",
-    "instructor": "竹山",
+    "instructor": "高橋",
     "studio": null,
     "reservation_required": false,
     "genre": "有料",
     "note": null,
-    "instructor_id": "i3094"
+    "instructor_id": "i497"
   },
   {
     "gym_id": "central",
@@ -1078,24 +1042,6 @@
     "genre": "有料",
     "note": null,
     "instructor_id": "i497"
-  },
-  {
-    "gym_id": "central",
-    "store_id": "cf-kiyosu",
-    "store": "セントラルフィットネスクラブ 清洲",
-    "region": "中部・北陸",
-    "prefecture": "愛知県",
-    "day": "土",
-    "start": "13:00",
-    "end": "13:40",
-    "class_name": "ヨガ",
-    "category": "YOGA",
-    "instructor": null,
-    "studio": "スタジオ２",
-    "reservation_required": false,
-    "genre": null,
-    "note": "CSLive",
-    "instructor_id": null
   },
   {
     "gym_id": "central",
@@ -1149,7 +1095,7 @@
     "reservation_required": false,
     "genre": null,
     "note": null,
-    "instructor_id": "i3092"
+    "instructor_id": "i3024"
   },
   {
     "gym_id": "central",
@@ -1167,7 +1113,43 @@
     "reservation_required": false,
     "genre": null,
     "note": "R",
-    "instructor_id": "i3089"
+    "instructor_id": "i3021"
+  },
+  {
+    "gym_id": "central",
+    "store_id": "cf-kiyosu",
+    "store": "セントラルフィットネスクラブ 清洲",
+    "region": "中部・北陸",
+    "prefecture": "愛知県",
+    "day": "木",
+    "start": "13:15",
+    "end": "13:45",
+    "class_name": "シェイプパンプ",
+    "category": "STRENGTH & CORE",
+    "instructor": "石田",
+    "studio": "スタジオ１",
+    "reservation_required": false,
+    "genre": null,
+    "note": null,
+    "instructor_id": "i3029"
+  },
+  {
+    "gym_id": "central",
+    "store_id": "cf-kiyosu",
+    "store": "セントラルフィットネスクラブ 清洲",
+    "region": "中部・北陸",
+    "prefecture": "愛知県",
+    "day": "土",
+    "start": "13:15",
+    "end": "13:55",
+    "class_name": "ヨガ",
+    "category": "YOGA",
+    "instructor": null,
+    "studio": "スタジオ２",
+    "reservation_required": false,
+    "genre": null,
+    "note": "CSLive",
+    "instructor_id": null
   },
   {
     "gym_id": "central",
@@ -1185,7 +1167,7 @@
     "reservation_required": false,
     "genre": null,
     "note": "R",
-    "instructor_id": "i3100"
+    "instructor_id": "i3030"
   },
   {
     "gym_id": "central",
@@ -1203,43 +1185,7 @@
     "reservation_required": false,
     "genre": null,
     "note": null,
-    "instructor_id": "i3098"
-  },
-  {
-    "gym_id": "central",
-    "store_id": "cf-kiyosu",
-    "store": "セントラルフィットネスクラブ 清洲",
-    "region": "中部・北陸",
-    "prefecture": "愛知県",
-    "day": "木",
-    "start": "13:25",
-    "end": "13:55",
-    "class_name": "シェイプパンプ",
-    "category": "STRENGTH & CORE",
-    "instructor": "石田",
-    "studio": "スタジオ１",
-    "reservation_required": false,
-    "genre": null,
-    "note": null,
-    "instructor_id": "i3099"
-  },
-  {
-    "gym_id": "central",
-    "store_id": "cf-kiyosu",
-    "store": "セントラルフィットネスクラブ 清洲",
-    "region": "中部・北陸",
-    "prefecture": "愛知県",
-    "day": "金",
-    "start": "13:30",
-    "end": "14:10",
-    "class_name": "ファイトアタックBEAT",
-    "category": "MARTIAL ARTS",
-    "instructor": null,
-    "studio": "スタジオ２",
-    "reservation_required": false,
-    "genre": null,
-    "note": "CSLive",
-    "instructor_id": null
+    "instructor_id": "i3028"
   },
   {
     "gym_id": "central",
@@ -1257,25 +1203,7 @@
     "reservation_required": false,
     "genre": null,
     "note": null,
-    "instructor_id": "i1806"
-  },
-  {
-    "gym_id": "central",
-    "store_id": "cf-kiyosu",
-    "store": "セントラルフィットネスクラブ 清洲",
-    "region": "中部・北陸",
-    "prefecture": "愛知県",
-    "day": "日",
-    "start": "14:00",
-    "end": "15:00",
-    "class_name": "ダイビング練習会",
-    "category": "SWIMMING",
-    "instructor": null,
-    "studio": null,
-    "reservation_required": true,
-    "genre": null,
-    "note": null,
-    "instructor_id": null
+    "instructor_id": "i1794"
   },
   {
     "gym_id": "central",
@@ -1286,7 +1214,7 @@
     "day": "日",
     "start": "14:05",
     "end": "14:45",
-    "class_name": "ZenYoga",
+    "class_name": "ヨガ",
     "category": "YOGA",
     "instructor": null,
     "studio": "スタジオ２",
@@ -1303,15 +1231,15 @@
     "prefecture": "愛知県",
     "day": "木",
     "start": "14:10",
-    "end": "14:40",
-    "class_name": "ポールde健康体操",
-    "category": "WELLNESS",
-    "instructor": "阿南",
+    "end": "14:50",
+    "class_name": "フィールピラティス",
+    "category": "PILATES",
+    "instructor": "石井",
     "studio": "スタジオ２",
     "reservation_required": false,
     "genre": null,
     "note": null,
-    "instructor_id": "i3089"
+    "instructor_id": "i1794"
   },
   {
     "gym_id": "central",
@@ -1324,12 +1252,12 @@
     "end": "14:50",
     "class_name": "ファイトアタックBEAT",
     "category": "MARTIAL ARTS",
-    "instructor": "竹山",
+    "instructor": "阿南",
     "studio": "スタジオ１",
     "reservation_required": false,
     "genre": null,
     "note": null,
-    "instructor_id": "i3094"
+    "instructor_id": "i3021"
   },
   {
     "gym_id": "central",
@@ -1347,7 +1275,7 @@
     "reservation_required": false,
     "genre": null,
     "note": null,
-    "instructor_id": "i1359"
+    "instructor_id": "i1346"
   },
   {
     "gym_id": "central",
@@ -1365,7 +1293,7 @@
     "reservation_required": false,
     "genre": null,
     "note": null,
-    "instructor_id": "i3099"
+    "instructor_id": "i3029"
   },
   {
     "gym_id": "central",
@@ -1376,7 +1304,7 @@
     "day": "金",
     "start": "14:15",
     "end": "14:55",
-    "class_name": "シェイプパンプ40",
+    "class_name": "シェイプパンプ",
     "category": "STRENGTH & CORE",
     "instructor": "池田",
     "studio": "スタジオ１",
@@ -1473,25 +1401,7 @@
     "reservation_required": false,
     "genre": null,
     "note": null,
-    "instructor_id": "i1806"
-  },
-  {
-    "gym_id": "central",
-    "store_id": "cf-kiyosu",
-    "store": "セントラルフィットネスクラブ 清洲",
-    "region": "中部・北陸",
-    "prefecture": "愛知県",
-    "day": "金",
-    "start": "14:20",
-    "end": "14:50",
-    "class_name": "エアロサーキット",
-    "category": "STRENGTH & CORE",
-    "instructor": null,
-    "studio": "スタジオ２",
-    "reservation_required": false,
-    "genre": null,
-    "note": "CSLive",
-    "instructor_id": null
+    "instructor_id": "i1794"
   },
   {
     "gym_id": "central",
@@ -1502,7 +1412,7 @@
     "day": "月",
     "start": "14:30",
     "end": "15:10",
-    "class_name": "ZenYoga",
+    "class_name": "ヨガ",
     "category": "YOGA",
     "instructor": null,
     "studio": "スタジオ２",
@@ -1527,7 +1437,7 @@
     "reservation_required": false,
     "genre": null,
     "note": null,
-    "instructor_id": "i1806"
+    "instructor_id": "i1794"
   },
   {
     "gym_id": "central",
@@ -1545,7 +1455,25 @@
     "reservation_required": false,
     "genre": null,
     "note": "R / *ｸﾗﾌﾞ限定",
-    "instructor_id": "i3100"
+    "instructor_id": "i3030"
+  },
+  {
+    "gym_id": "central",
+    "store_id": "cf-kiyosu",
+    "store": "セントラルフィットネスクラブ 清洲",
+    "region": "中部・北陸",
+    "prefecture": "愛知県",
+    "day": "金",
+    "start": "14:30",
+    "end": "15:00",
+    "class_name": "エアロサーキット",
+    "category": "STRENGTH & CORE",
+    "instructor": null,
+    "studio": "スタジオ２",
+    "reservation_required": false,
+    "genre": null,
+    "note": "CSLive",
+    "instructor_id": null
   },
   {
     "gym_id": "central",
@@ -1563,7 +1491,7 @@
     "reservation_required": false,
     "genre": null,
     "note": null,
-    "instructor_id": "i3101"
+    "instructor_id": "i3031"
   },
   {
     "gym_id": "central",
@@ -1599,25 +1527,7 @@
     "reservation_required": false,
     "genre": null,
     "note": null,
-    "instructor_id": "i1466"
-  },
-  {
-    "gym_id": "central",
-    "store_id": "cf-kiyosu",
-    "store": "セントラルフィットネスクラブ 清洲",
-    "region": "中部・北陸",
-    "prefecture": "愛知県",
-    "day": "日",
-    "start": "15:10",
-    "end": "15:20",
-    "class_name": "お腹引き締め",
-    "category": "STRENGTH & CORE",
-    "instructor": "吉田",
-    "studio": "ジム",
-    "reservation_required": false,
-    "genre": null,
-    "note": "ｼﾞﾑｽﾓ",
-    "instructor_id": "i52"
+    "instructor_id": "i1453"
   },
   {
     "gym_id": "central",
@@ -1635,7 +1545,7 @@
     "reservation_required": false,
     "genre": null,
     "note": null,
-    "instructor_id": "i1806"
+    "instructor_id": "i1794"
   },
   {
     "gym_id": "central",
@@ -1653,7 +1563,7 @@
     "reservation_required": false,
     "genre": null,
     "note": null,
-    "instructor_id": "i3099"
+    "instructor_id": "i3029"
   },
   {
     "gym_id": "central",
@@ -1671,25 +1581,7 @@
     "reservation_required": false,
     "genre": null,
     "note": null,
-    "instructor_id": "i3090"
-  },
-  {
-    "gym_id": "central",
-    "store_id": "cf-kiyosu",
-    "store": "セントラルフィットネスクラブ 清洲",
-    "region": "中部・北陸",
-    "prefecture": "愛知県",
-    "day": "日",
-    "start": "16:10",
-    "end": "16:20",
-    "class_name": "ジムライド",
-    "category": "CYCLING",
-    "instructor": "石田",
-    "studio": "ジム",
-    "reservation_required": false,
-    "genre": null,
-    "note": "ｼﾞﾑｽﾓ",
-    "instructor_id": "i3099"
+    "instructor_id": "i3022"
   },
   {
     "gym_id": "central",
@@ -1715,17 +1607,17 @@
     "store": "セントラルフィットネスクラブ 清洲",
     "region": "中部・北陸",
     "prefecture": "愛知県",
-    "day": "日",
-    "start": "17:10",
-    "end": "17:20",
-    "class_name": "肩こり予防・改善",
-    "category": "STRETCH & RELAX",
-    "instructor": "吉田",
+    "day": "土",
+    "start": "17:30",
+    "end": "17:40",
+    "class_name": "ジムライド",
+    "category": "CYCLING",
+    "instructor": null,
     "studio": "ジム",
     "reservation_required": false,
     "genre": null,
-    "note": "ｼﾞﾑｽﾓ",
-    "instructor_id": "i52"
+    "note": "ジムスモ",
+    "instructor_id": null
   },
   {
     "gym_id": "central",
@@ -1761,25 +1653,7 @@
     "reservation_required": false,
     "genre": null,
     "note": null,
-    "instructor_id": "i3089"
-  },
-  {
-    "gym_id": "central",
-    "store_id": "cf-kiyosu",
-    "store": "セントラルフィットネスクラブ 清洲",
-    "region": "中部・北陸",
-    "prefecture": "愛知県",
-    "day": "土",
-    "start": "18:10",
-    "end": "18:20",
-    "class_name": "ジムライド",
-    "category": "CYCLING",
-    "instructor": "小澤",
-    "studio": "ジム",
-    "reservation_required": false,
-    "genre": null,
-    "note": "ｼﾞﾑｽﾓ",
-    "instructor_id": "i3102"
+    "instructor_id": "i3021"
   },
   {
     "gym_id": "central",
@@ -1815,7 +1689,7 @@
     "reservation_required": false,
     "genre": null,
     "note": null,
-    "instructor_id": "i1359"
+    "instructor_id": "i1346"
   },
   {
     "gym_id": "central",
@@ -1828,12 +1702,12 @@
     "end": "19:30",
     "class_name": "ジムライド",
     "category": "CYCLING",
-    "instructor": "中川",
+    "instructor": null,
     "studio": "ジム",
     "reservation_required": false,
     "genre": null,
-    "note": "ｼﾞﾑｽﾓ",
-    "instructor_id": "i55"
+    "note": "ジムスモ",
+    "instructor_id": null
   },
   {
     "gym_id": "central",
@@ -1842,34 +1716,16 @@
     "region": "中部・北陸",
     "prefecture": "愛知県",
     "day": "月",
-    "start": "19:30",
-    "end": "19:40",
-    "class_name": "かんたんストレッチ",
-    "category": "STRETCH & RELAX",
-    "instructor": "吉田",
+    "start": "19:25",
+    "end": "19:35",
+    "class_name": "ジムライド",
+    "category": "CYCLING",
+    "instructor": null,
     "studio": "ジム",
     "reservation_required": false,
     "genre": null,
-    "note": "ｼﾞﾑｽﾓ",
-    "instructor_id": "i52"
-  },
-  {
-    "gym_id": "central",
-    "store_id": "cf-kiyosu",
-    "store": "セントラルフィットネスクラブ 清洲",
-    "region": "中部・北陸",
-    "prefecture": "愛知県",
-    "day": "火",
-    "start": "19:30",
-    "end": "19:40",
-    "class_name": "バランスボール",
-    "category": "RUNNING",
-    "instructor": "鈴木",
-    "studio": "ジム",
-    "reservation_required": false,
-    "genre": null,
-    "note": "ｼﾞﾑｽﾓ",
-    "instructor_id": "i64"
+    "note": "ジムスモ",
+    "instructor_id": null
   },
   {
     "gym_id": "central",
@@ -1880,14 +1736,14 @@
     "day": "木",
     "start": "19:30",
     "end": "19:40",
-    "class_name": "脚&お尻引き締め",
+    "class_name": "かんたん筋トレ",
     "category": "STRENGTH & CORE",
-    "instructor": "小林",
+    "instructor": null,
     "studio": "ジム",
     "reservation_required": false,
     "genre": null,
-    "note": "ｼﾞﾑｽﾓ",
-    "instructor_id": "i3103"
+    "note": "ジムスモ",
+    "instructor_id": null
   },
   {
     "gym_id": "central",
@@ -1905,7 +1761,7 @@
     "reservation_required": false,
     "genre": "有料",
     "note": null,
-    "instructor_id": "i3104"
+    "instructor_id": "i3032"
   },
   {
     "gym_id": "central",
@@ -1949,6 +1805,24 @@
     "store": "セントラルフィットネスクラブ 清洲",
     "region": "中部・北陸",
     "prefecture": "愛知県",
+    "day": "木",
+    "start": "19:40",
+    "end": "20:20",
+    "class_name": "シェイプパンプ",
+    "category": "STRENGTH & CORE",
+    "instructor": "江藤",
+    "studio": "スタジオ１",
+    "reservation_required": false,
+    "genre": null,
+    "note": null,
+    "instructor_id": "i3033"
+  },
+  {
+    "gym_id": "central",
+    "store_id": "cf-kiyosu",
+    "store": "セントラルフィットネスクラブ 清洲",
+    "region": "中部・北陸",
+    "prefecture": "愛知県",
     "day": "金",
     "start": "19:40",
     "end": "20:20",
@@ -1959,7 +1833,7 @@
     "reservation_required": false,
     "genre": null,
     "note": null,
-    "instructor_id": "i1806"
+    "instructor_id": "i1794"
   },
   {
     "gym_id": "central",
@@ -1970,7 +1844,7 @@
     "day": "月",
     "start": "19:50",
     "end": "20:30",
-    "class_name": "パワーヨガ",
+    "class_name": "ヨガ",
     "category": "YOGA",
     "instructor": null,
     "studio": "スタジオ２",
@@ -1995,7 +1869,7 @@
     "reservation_required": false,
     "genre": null,
     "note": null,
-    "instructor_id": "i1806"
+    "instructor_id": "i1794"
   },
   {
     "gym_id": "central",
@@ -2005,33 +1879,15 @@
     "prefecture": "愛知県",
     "day": "火",
     "start": "19:50",
-    "end": "20:20",
-    "class_name": "ストレッチ",
-    "category": "STRETCH & RELAX",
+    "end": "20:00",
+    "class_name": "かんたん筋トレ",
+    "category": "STRENGTH & CORE",
     "instructor": "石田",
     "studio": "スタジオ１",
     "reservation_required": false,
     "genre": null,
-    "note": null,
-    "instructor_id": "i3099"
-  },
-  {
-    "gym_id": "central",
-    "store_id": "cf-kiyosu",
-    "store": "セントラルフィットネスクラブ 清洲",
-    "region": "中部・北陸",
-    "prefecture": "愛知県",
-    "day": "木",
-    "start": "19:50",
-    "end": "20:30",
-    "class_name": "ZUMBA",
-    "category": "ZUMBA",
-    "instructor": "阿南",
-    "studio": "スタジオ１",
-    "reservation_required": false,
-    "genre": null,
-    "note": "R",
-    "instructor_id": "i3089"
+    "note": "ジムスモ",
+    "instructor_id": "i3029"
   },
   {
     "gym_id": "central",
@@ -2049,7 +1905,7 @@
     "reservation_required": false,
     "genre": null,
     "note": null,
-    "instructor_id": "i3103"
+    "instructor_id": "i3034"
   },
   {
     "gym_id": "central",
@@ -2075,53 +1931,17 @@
     "store": "セントラルフィットネスクラブ 清洲",
     "region": "中部・北陸",
     "prefecture": "愛知県",
-    "day": "月",
-    "start": "20:25",
-    "end": "20:35",
-    "class_name": "ジムライド",
-    "category": "CYCLING",
-    "instructor": "長崎",
-    "studio": "ジム",
-    "reservation_required": false,
-    "genre": null,
-    "note": "ｼﾞﾑｽﾓ",
-    "instructor_id": "i3105"
-  },
-  {
-    "gym_id": "central",
-    "store_id": "cf-kiyosu",
-    "store": "セントラルフィットネスクラブ 清洲",
-    "region": "中部・北陸",
-    "prefecture": "愛知県",
     "day": "火",
-    "start": "20:25",
+    "start": "20:05",
     "end": "20:35",
-    "class_name": "肩こり予防・改善",
+    "class_name": "ストレッチ",
     "category": "STRETCH & RELAX",
     "instructor": "石田",
-    "studio": "ジム",
+    "studio": "スタジオ１",
     "reservation_required": false,
     "genre": null,
-    "note": "ｼﾞﾑｽﾓ",
-    "instructor_id": "i3099"
-  },
-  {
-    "gym_id": "central",
-    "store_id": "cf-kiyosu",
-    "store": "セントラルフィットネスクラブ 清洲",
-    "region": "中部・北陸",
-    "prefecture": "愛知県",
-    "day": "金",
-    "start": "20:25",
-    "end": "20:35",
-    "class_name": "かんたんストレッチ",
-    "category": "STRETCH & RELAX",
-    "instructor": "吉田",
-    "studio": "ジム",
-    "reservation_required": false,
-    "genre": null,
-    "note": "ｼﾞﾑｽﾓ",
-    "instructor_id": "i52"
+    "note": null,
+    "instructor_id": "i3029"
   },
   {
     "gym_id": "central",
@@ -2134,12 +1954,12 @@
     "end": "20:35",
     "class_name": "かんたん筋トレ",
     "category": "STRENGTH & CORE",
-    "instructor": "阿南",
-    "studio": "スタジオ１",
+    "instructor": "石田",
+    "studio": "ジム",
     "reservation_required": false,
     "genre": null,
-    "note": "ｼﾞﾑｽﾓ",
-    "instructor_id": "i3089"
+    "note": "ジムスモ",
+    "instructor_id": "i3029"
   },
   {
     "gym_id": "central",
@@ -2147,16 +1967,16 @@
     "store": "セントラルフィットネスクラブ 清洲",
     "region": "中部・北陸",
     "prefecture": "愛知県",
-    "day": "火",
-    "start": "20:30",
-    "end": "21:30",
-    "class_name": "ダイビングスクール",
-    "category": "SWIMMING",
+    "day": "金",
+    "start": "20:25",
+    "end": "20:35",
+    "class_name": "かんたんストレッチ",
+    "category": "STRETCH & RELAX",
     "instructor": null,
-    "studio": null,
-    "reservation_required": true,
-    "genre": "有料",
-    "note": null,
+    "studio": "ジム",
+    "reservation_required": false,
+    "genre": null,
+    "note": "ジムスモ",
     "instructor_id": null
   },
   {
@@ -2175,25 +1995,7 @@
     "reservation_required": false,
     "genre": null,
     "note": null,
-    "instructor_id": "i3103"
-  },
-  {
-    "gym_id": "central",
-    "store_id": "cf-kiyosu",
-    "store": "セントラルフィットネスクラブ 清洲",
-    "region": "中部・北陸",
-    "prefecture": "愛知県",
-    "day": "金",
-    "start": "20:30",
-    "end": "21:30",
-    "class_name": "ダイビング練習会",
-    "category": "SWIMMING",
-    "instructor": null,
-    "studio": null,
-    "reservation_required": true,
-    "genre": null,
-    "note": null,
-    "instructor_id": null
+    "instructor_id": "i3034"
   },
   {
     "gym_id": "central",
@@ -2219,28 +2021,10 @@
     "store": "セントラルフィットネスクラブ 清洲",
     "region": "中部・北陸",
     "prefecture": "愛知県",
-    "day": "木",
-    "start": "20:35",
-    "end": "20:45",
-    "class_name": "バランスボール",
-    "category": "RUNNING",
-    "instructor": "石田",
-    "studio": "ジム",
-    "reservation_required": false,
-    "genre": null,
-    "note": "ｼﾞﾑｽﾓ",
-    "instructor_id": "i3099"
-  },
-  {
-    "gym_id": "central",
-    "store_id": "cf-kiyosu",
-    "store": "セントラルフィットネスクラブ 清洲",
-    "region": "中部・北陸",
-    "prefecture": "愛知県",
     "day": "月",
     "start": "20:40",
     "end": "21:20",
-    "class_name": "ピラティス",
+    "class_name": "Pilates Shape",
     "category": "PILATES",
     "instructor": null,
     "studio": "スタジオ２",
@@ -2265,7 +2049,7 @@
     "reservation_required": false,
     "genre": null,
     "note": null,
-    "instructor_id": "i3103"
+    "instructor_id": "i3034"
   },
   {
     "gym_id": "central",
@@ -2276,7 +2060,7 @@
     "day": "月",
     "start": "20:40",
     "end": "21:20",
-    "class_name": "シェイプパンプ40",
+    "class_name": "シェイプパンプ",
     "category": "STRENGTH & CORE",
     "instructor": "池田",
     "studio": "スタジオ１",
@@ -2301,7 +2085,7 @@
     "reservation_required": false,
     "genre": null,
     "note": null,
-    "instructor_id": "i1806"
+    "instructor_id": "i1794"
   },
   {
     "gym_id": "central",
@@ -2312,14 +2096,32 @@
     "day": "木",
     "start": "20:45",
     "end": "21:25",
-    "class_name": "シェイプパンプ",
-    "category": "STRENGTH & CORE",
-    "instructor": "竹山",
+    "class_name": "パワーヨガ",
+    "category": "YOGA",
+    "instructor": null,
+    "studio": "スタジオ２",
+    "reservation_required": false,
+    "genre": null,
+    "note": "CSLive",
+    "instructor_id": null
+  },
+  {
+    "gym_id": "central",
+    "store_id": "cf-kiyosu",
+    "store": "セントラルフィットネスクラブ 清洲",
+    "region": "中部・北陸",
+    "prefecture": "愛知県",
+    "day": "木",
+    "start": "20:45",
+    "end": "21:25",
+    "class_name": "ZUMBA",
+    "category": "ZUMBA",
+    "instructor": "阿南",
     "studio": "スタジオ１",
     "reservation_required": false,
     "genre": null,
-    "note": null,
-    "instructor_id": "i3094"
+    "note": "R",
+    "instructor_id": "i3021"
   },
   {
     "gym_id": "central",
@@ -2356,95 +2158,5 @@
     "genre": null,
     "note": null,
     "instructor_id": "i58"
-  },
-  {
-    "gym_id": "central",
-    "store_id": "cf-kiyosu",
-    "store": "セントラルフィットネスクラブ 清洲",
-    "region": "中部・北陸",
-    "prefecture": "愛知県",
-    "day": "木",
-    "start": "20:50",
-    "end": "21:20",
-    "class_name": "X-CORE RIDING",
-    "category": "STRENGTH & CORE",
-    "instructor": null,
-    "studio": "スタジオ２",
-    "reservation_required": false,
-    "genre": null,
-    "note": "CSLive",
-    "instructor_id": null
-  },
-  {
-    "gym_id": "central",
-    "store_id": "cf-kiyosu",
-    "store": "セントラルフィットネスクラブ 清洲",
-    "region": "中部・北陸",
-    "prefecture": "愛知県",
-    "day": "月",
-    "start": "21:20",
-    "end": "21:30",
-    "class_name": "脚&お尻引き締め",
-    "category": "STRENGTH & CORE",
-    "instructor": "吉田",
-    "studio": "ジム",
-    "reservation_required": false,
-    "genre": null,
-    "note": "ｼﾞﾑｽﾓ",
-    "instructor_id": "i52"
-  },
-  {
-    "gym_id": "central",
-    "store_id": "cf-kiyosu",
-    "store": "セントラルフィットネスクラブ 清洲",
-    "region": "中部・北陸",
-    "prefecture": "愛知県",
-    "day": "火",
-    "start": "21:20",
-    "end": "21:30",
-    "class_name": "お腹引き締め",
-    "category": "STRENGTH & CORE",
-    "instructor": "鈴木",
-    "studio": "ジム",
-    "reservation_required": false,
-    "genre": null,
-    "note": "ｼﾞﾑｽﾓ",
-    "instructor_id": "i64"
-  },
-  {
-    "gym_id": "central",
-    "store_id": "cf-kiyosu",
-    "store": "セントラルフィットネスクラブ 清洲",
-    "region": "中部・北陸",
-    "prefecture": "愛知県",
-    "day": "木",
-    "start": "21:20",
-    "end": "21:30",
-    "class_name": "肩こり予防・改善",
-    "category": "STRETCH & RELAX",
-    "instructor": "大原",
-    "studio": "ジム",
-    "reservation_required": false,
-    "genre": null,
-    "note": "ｼﾞﾑｽﾓ",
-    "instructor_id": "i3106"
-  },
-  {
-    "gym_id": "central",
-    "store_id": "cf-kiyosu",
-    "store": "セントラルフィットネスクラブ 清洲",
-    "region": "中部・北陸",
-    "prefecture": "愛知県",
-    "day": "金",
-    "start": "21:20",
-    "end": "21:30",
-    "class_name": "お腹引き締め",
-    "category": "STRENGTH & CORE",
-    "instructor": "中川",
-    "studio": "ジム",
-    "reservation_required": false,
-    "genre": null,
-    "note": "ｼﾞﾑｽﾓ",
-    "instructor_id": "i55"
   }
 ]

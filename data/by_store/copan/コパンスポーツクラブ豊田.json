@@ -5,60 +5,6 @@
     "store": "コパンスポーツクラブ豊田",
     "region": "中部・北陸",
     "prefecture": "愛知県",
-    "day": "水",
-    "start": "10:30",
-    "end": "11:15",
-    "class_name": "ボディコンバット",
-    "category": "MARTIAL ARTS",
-    "instructor": "me",
-    "studio": "スタジオ",
-    "reservation_required": false,
-    "genre": null,
-    "note": null,
-    "instructor_id": "i141"
-  },
-  {
-    "gym_id": "copan",
-    "store_id": "toyota",
-    "store": "コパンスポーツクラブ豊田",
-    "region": "中部・北陸",
-    "prefecture": "愛知県",
-    "day": "木",
-    "start": "10:30",
-    "end": "11:15",
-    "class_name": "エアロビクス",
-    "category": "AEROBICS",
-    "instructor": "黒木",
-    "studio": "スタジオ",
-    "reservation_required": false,
-    "genre": null,
-    "note": null,
-    "instructor_id": "i6409"
-  },
-  {
-    "gym_id": "copan",
-    "store_id": "toyota",
-    "store": "コパンスポーツクラブ豊田",
-    "region": "中部・北陸",
-    "prefecture": "愛知県",
-    "day": "土",
-    "start": "10:30",
-    "end": "11:15",
-    "class_name": "ビートボクシング",
-    "category": "BOXING",
-    "instructor": "和田",
-    "studio": "スタジオ",
-    "reservation_required": false,
-    "genre": null,
-    "note": null,
-    "instructor_id": "i6410"
-  },
-  {
-    "gym_id": "copan",
-    "store_id": "toyota",
-    "store": "コパンスポーツクラブ豊田",
-    "region": "中部・北陸",
-    "prefecture": "愛知県",
     "day": "日",
     "start": "10:30",
     "end": "11:15",
@@ -69,7 +15,7 @@
     "reservation_required": false,
     "genre": null,
     "note": null,
-    "instructor_id": "i1841"
+    "instructor_id": "i1829"
   },
   {
     "gym_id": "copan",
@@ -87,7 +33,7 @@
     "reservation_required": false,
     "genre": null,
     "note": null,
-    "instructor_id": "i1841"
+    "instructor_id": "i1829"
   },
   {
     "gym_id": "copan",
@@ -105,7 +51,7 @@
     "reservation_required": false,
     "genre": null,
     "note": null,
-    "instructor_id": "i6411"
+    "instructor_id": "i6429"
   },
   {
     "gym_id": "copan",
@@ -114,16 +60,16 @@
     "region": "中部・北陸",
     "prefecture": "愛知県",
     "day": "水",
-    "start": "11:30",
-    "end": "12:15",
-    "class_name": "ボディパンプ",
-    "category": "STRENGTH & CORE",
-    "instructor": "me",
+    "start": "10:30",
+    "end": "11:15",
+    "class_name": "ボディコンバット",
+    "category": "MARTIAL ARTS",
+    "instructor": "NAMI",
     "studio": "スタジオ",
     "reservation_required": false,
     "genre": null,
     "note": null,
-    "instructor_id": "i141"
+    "instructor_id": "i6430"
   },
   {
     "gym_id": "copan",
@@ -132,16 +78,16 @@
     "region": "中部・北陸",
     "prefecture": "愛知県",
     "day": "木",
-    "start": "11:30",
-    "end": "12:15",
-    "class_name": "ヨガ",
-    "category": "YOGA",
+    "start": "10:30",
+    "end": "11:15",
+    "class_name": "エアロビクス",
+    "category": "AEROBICS",
     "instructor": "黒木",
     "studio": "スタジオ",
     "reservation_required": false,
     "genre": null,
     "note": null,
-    "instructor_id": "i6409"
+    "instructor_id": "i6431"
   },
   {
     "gym_id": "copan",
@@ -150,16 +96,16 @@
     "region": "中部・北陸",
     "prefecture": "愛知県",
     "day": "土",
-    "start": "11:30",
-    "end": "12:15",
-    "class_name": "エアロビクス",
-    "category": "AEROBICS",
-    "instructor": "RIKA",
+    "start": "10:30",
+    "end": "11:15",
+    "class_name": "ZUMBA",
+    "category": "ZUMBA",
+    "instructor": "ゆうき",
     "studio": "スタジオ",
     "reservation_required": false,
     "genre": null,
     "note": null,
-    "instructor_id": "i6189"
+    "instructor_id": "i1829"
   },
   {
     "gym_id": "copan",
@@ -170,14 +116,14 @@
     "day": "日",
     "start": "11:30",
     "end": "12:15",
-    "class_name": "ピラティス",
-    "category": "PILATES",
-    "instructor": "RIKA",
+    "class_name": "ボディバランス",
+    "category": "RUNNING",
+    "instructor": "NAMI",
     "studio": "スタジオ",
     "reservation_required": false,
     "genre": null,
     "note": null,
-    "instructor_id": "i6189"
+    "instructor_id": "i6430"
   },
   {
     "gym_id": "copan",
@@ -195,7 +141,7 @@
     "reservation_required": false,
     "genre": null,
     "note": null,
-    "instructor_id": "i1841"
+    "instructor_id": "i1829"
   },
   {
     "gym_id": "copan",
@@ -222,16 +168,16 @@
     "region": "中部・北陸",
     "prefecture": "愛知県",
     "day": "水",
-    "start": "12:30",
-    "end": "13:15",
-    "class_name": "エアロビクス",
-    "category": "AEROBICS",
-    "instructor": "RIKA",
+    "start": "11:30",
+    "end": "12:15",
+    "class_name": "ボディパンプ",
+    "category": "STRENGTH & CORE",
+    "instructor": "NAMI",
     "studio": "スタジオ",
     "reservation_required": false,
     "genre": null,
     "note": null,
-    "instructor_id": "i6189"
+    "instructor_id": "i6430"
   },
   {
     "gym_id": "copan",
@@ -240,16 +186,16 @@
     "region": "中部・北陸",
     "prefecture": "愛知県",
     "day": "木",
-    "start": "12:30",
-    "end": "13:15",
-    "class_name": "ZUMBA",
-    "category": "ZUMBA",
-    "instructor": "me",
+    "start": "11:30",
+    "end": "12:15",
+    "class_name": "ヨガ",
+    "category": "YOGA",
+    "instructor": "黒木",
     "studio": "スタジオ",
     "reservation_required": false,
     "genre": null,
     "note": null,
-    "instructor_id": "i141"
+    "instructor_id": "i6431"
   },
   {
     "gym_id": "copan",
@@ -258,16 +204,16 @@
     "region": "中部・北陸",
     "prefecture": "愛知県",
     "day": "土",
-    "start": "12:30",
-    "end": "13:15",
-    "class_name": "ヨガ",
-    "category": "YOGA",
+    "start": "11:30",
+    "end": "12:15",
+    "class_name": "エアロビクス",
+    "category": "AEROBICS",
     "instructor": "RIKA",
     "studio": "スタジオ",
     "reservation_required": false,
     "genre": null,
     "note": null,
-    "instructor_id": "i6189"
+    "instructor_id": "i6196"
   },
   {
     "gym_id": "copan",
@@ -285,7 +231,7 @@
     "reservation_required": false,
     "genre": null,
     "note": null,
-    "instructor_id": "i6217"
+    "instructor_id": "i6432"
   },
   {
     "gym_id": "copan",
@@ -303,7 +249,7 @@
     "reservation_required": false,
     "genre": null,
     "note": null,
-    "instructor_id": "i6412"
+    "instructor_id": "i6433"
   },
   {
     "gym_id": "copan",
@@ -330,16 +276,34 @@
     "region": "中部・北陸",
     "prefecture": "愛知県",
     "day": "水",
-    "start": "13:30",
-    "end": "14:15",
-    "class_name": "ZUMBA",
-    "category": "ZUMBA",
-    "instructor": "じゅんな",
+    "start": "12:30",
+    "end": "13:15",
+    "class_name": "ボディバランス",
+    "category": "RUNNING",
+    "instructor": "NAMI",
     "studio": "スタジオ",
     "reservation_required": false,
     "genre": null,
     "note": null,
-    "instructor_id": "i6217"
+    "instructor_id": "i6430"
+  },
+  {
+    "gym_id": "copan",
+    "store_id": "toyota",
+    "store": "コパンスポーツクラブ豊田",
+    "region": "中部・北陸",
+    "prefecture": "愛知県",
+    "day": "木",
+    "start": "12:30",
+    "end": "13:15",
+    "class_name": "ZUMBA",
+    "category": "ZUMBA",
+    "instructor": "me",
+    "studio": "スタジオ",
+    "reservation_required": false,
+    "genre": null,
+    "note": null,
+    "instructor_id": "i141"
   },
   {
     "gym_id": "copan",
@@ -348,16 +312,16 @@
     "region": "中部・北陸",
     "prefecture": "愛知県",
     "day": "土",
-    "start": "13:30",
-    "end": "14:15",
-    "class_name": "ボディパンプ",
-    "category": "STRENGTH & CORE",
-    "instructor": "NAMI",
+    "start": "12:30",
+    "end": "13:15",
+    "class_name": "ヨガ",
+    "category": "YOGA",
+    "instructor": "RIKA",
     "studio": "スタジオ",
     "reservation_required": false,
     "genre": null,
     "note": null,
-    "instructor_id": "i6413"
+    "instructor_id": "i6196"
   },
   {
     "gym_id": "copan",
@@ -375,7 +339,7 @@
     "reservation_required": false,
     "genre": null,
     "note": null,
-    "instructor_id": "i6217"
+    "instructor_id": "i6432"
   },
   {
     "gym_id": "copan",
@@ -393,7 +357,7 @@
     "reservation_required": false,
     "genre": null,
     "note": null,
-    "instructor_id": "i6217"
+    "instructor_id": "i6432"
   },
   {
     "gym_id": "copan",
@@ -404,14 +368,32 @@
     "day": "火",
     "start": "13:15",
     "end": "14:00",
-    "class_name": "ボディバランス",
-    "category": "RUNNING",
+    "class_name": "ボディコンバット",
+    "category": "MARTIAL ARTS",
     "instructor": "NAMI",
     "studio": "スタジオ",
     "reservation_required": false,
     "genre": null,
     "note": null,
-    "instructor_id": "i6413"
+    "instructor_id": "i6430"
+  },
+  {
+    "gym_id": "copan",
+    "store_id": "toyota",
+    "store": "コパンスポーツクラブ豊田",
+    "region": "中部・北陸",
+    "prefecture": "愛知県",
+    "day": "水",
+    "start": "13:30",
+    "end": "14:15",
+    "class_name": "ZUMBA",
+    "category": "ZUMBA",
+    "instructor": "じゅんな",
+    "studio": "スタジオ",
+    "reservation_required": false,
+    "genre": null,
+    "note": null,
+    "instructor_id": "i6432"
   },
   {
     "gym_id": "copan",
@@ -420,16 +402,16 @@
     "region": "中部・北陸",
     "prefecture": "愛知県",
     "day": "土",
-    "start": "14:30",
-    "end": "15:15",
-    "class_name": "ZUMBA",
-    "category": "ZUMBA",
-    "instructor": "ゆうき",
+    "start": "13:30",
+    "end": "14:15",
+    "class_name": "ボディパンプ",
+    "category": "STRENGTH & CORE",
+    "instructor": "NAMI",
     "studio": "スタジオ",
     "reservation_required": false,
     "genre": null,
     "note": null,
-    "instructor_id": "i1841"
+    "instructor_id": "i6430"
   },
   {
     "gym_id": "copan",
@@ -447,7 +429,7 @@
     "reservation_required": false,
     "genre": null,
     "note": null,
-    "instructor_id": "i6217"
+    "instructor_id": "i6432"
   },
   {
     "gym_id": "copan",
@@ -455,35 +437,17 @@
     "store": "コパンスポーツクラブ豊田",
     "region": "中部・北陸",
     "prefecture": "愛知県",
-    "day": "水",
-    "start": "19:30",
-    "end": "20:15",
-    "class_name": "ヨガ",
-    "category": "YOGA",
-    "instructor": "RIKA",
+    "day": "土",
+    "start": "14:30",
+    "end": "15:15",
+    "class_name": "ZUMBA",
+    "category": "ZUMBA",
+    "instructor": "ゆうき",
     "studio": "スタジオ",
     "reservation_required": false,
     "genre": null,
     "note": null,
-    "instructor_id": "i6189"
-  },
-  {
-    "gym_id": "copan",
-    "store_id": "toyota",
-    "store": "コパンスポーツクラブ豊田",
-    "region": "中部・北陸",
-    "prefecture": "愛知県",
-    "day": "木",
-    "start": "19:30",
-    "end": "20:15",
-    "class_name": "ダンスレッスン",
-    "category": "JAZZ DANCE",
-    "instructor": "じゅんな",
-    "studio": "スタジオ",
-    "reservation_required": false,
-    "genre": null,
-    "note": null,
-    "instructor_id": "i6217"
+    "instructor_id": "i1829"
   },
   {
     "gym_id": "copan",
@@ -500,8 +464,8 @@
     "studio": "スタジオ",
     "reservation_required": false,
     "genre": null,
-    "note": "11月までの期間限定予定",
-    "instructor_id": "i1841"
+    "note": null,
+    "instructor_id": "i1829"
   },
   {
     "gym_id": "copan",
@@ -519,7 +483,7 @@
     "reservation_required": false,
     "genre": null,
     "note": null,
-    "instructor_id": "i6414"
+    "instructor_id": "i6434"
   },
   {
     "gym_id": "copan",
@@ -528,16 +492,16 @@
     "region": "中部・北陸",
     "prefecture": "愛知県",
     "day": "水",
-    "start": "20:30",
-    "end": "21:15",
-    "class_name": "ビートボクシング",
-    "category": "BOXING",
-    "instructor": "Mitsu",
+    "start": "19:30",
+    "end": "20:15",
+    "class_name": "ヨガ",
+    "category": "YOGA",
+    "instructor": "RIKA",
     "studio": "スタジオ",
     "reservation_required": false,
     "genre": null,
     "note": null,
-    "instructor_id": "i6415"
+    "instructor_id": "i6196"
   },
   {
     "gym_id": "copan",
@@ -546,16 +510,16 @@
     "region": "中部・北陸",
     "prefecture": "愛知県",
     "day": "木",
-    "start": "20:30",
-    "end": "21:15",
-    "class_name": "ZUMBA",
-    "category": "ZUMBA",
+    "start": "19:30",
+    "end": "20:15",
+    "class_name": "ダンスレッスン",
+    "category": "JAZZ DANCE",
     "instructor": "じゅんな",
     "studio": "スタジオ",
     "reservation_required": false,
     "genre": null,
     "note": null,
-    "instructor_id": "i6217"
+    "instructor_id": "i6432"
   },
   {
     "gym_id": "copan",
@@ -573,7 +537,7 @@
     "reservation_required": false,
     "genre": null,
     "note": null,
-    "instructor_id": "i6217"
+    "instructor_id": "i6432"
   },
   {
     "gym_id": "copan",
@@ -591,7 +555,7 @@
     "reservation_required": false,
     "genre": null,
     "note": null,
-    "instructor_id": "i6414"
+    "instructor_id": "i6434"
   },
   {
     "gym_id": "copan",
@@ -600,16 +564,16 @@
     "region": "中部・北陸",
     "prefecture": "愛知県",
     "day": "水",
-    "start": "21:30",
-    "end": "22:15",
-    "class_name": "ZUMBA",
-    "category": "ZUMBA",
-    "instructor": "Mitsu",
+    "start": "20:30",
+    "end": "21:15",
+    "class_name": "ピラティス",
+    "category": "PILATES",
+    "instructor": "keico",
     "studio": "スタジオ",
     "reservation_required": false,
     "genre": null,
     "note": null,
-    "instructor_id": "i6415"
+    "instructor_id": "i6435"
   },
   {
     "gym_id": "copan",
@@ -618,16 +582,16 @@
     "region": "中部・北陸",
     "prefecture": "愛知県",
     "day": "木",
-    "start": "21:30",
-    "end": "22:15",
-    "class_name": "ピラティス",
-    "category": "PILATES",
-    "instructor": "RIKA",
+    "start": "20:30",
+    "end": "21:15",
+    "class_name": "ZUMBA",
+    "category": "ZUMBA",
+    "instructor": "じゅんな",
     "studio": "スタジオ",
     "reservation_required": false,
     "genre": null,
     "note": null,
-    "instructor_id": "i6189"
+    "instructor_id": "i6432"
   },
   {
     "gym_id": "copan",
@@ -645,6 +609,42 @@
     "reservation_required": false,
     "genre": null,
     "note": null,
-    "instructor_id": "i6217"
+    "instructor_id": "i6432"
+  },
+  {
+    "gym_id": "copan",
+    "store_id": "toyota",
+    "store": "コパンスポーツクラブ豊田",
+    "region": "中部・北陸",
+    "prefecture": "愛知県",
+    "day": "水",
+    "start": "21:30",
+    "end": "22:15",
+    "class_name": "ZUMBA",
+    "category": "ZUMBA",
+    "instructor": "Mitsu",
+    "studio": "スタジオ",
+    "reservation_required": false,
+    "genre": null,
+    "note": null,
+    "instructor_id": "i6436"
+  },
+  {
+    "gym_id": "copan",
+    "store_id": "toyota",
+    "store": "コパンスポーツクラブ豊田",
+    "region": "中部・北陸",
+    "prefecture": "愛知県",
+    "day": "木",
+    "start": "21:30",
+    "end": "22:15",
+    "class_name": "ピラティス",
+    "category": "PILATES",
+    "instructor": "RIKA",
+    "studio": "スタジオ",
+    "reservation_required": false,
+    "genre": null,
+    "note": null,
+    "instructor_id": "i6196"
   }
 ]

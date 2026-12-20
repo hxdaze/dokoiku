@@ -15,7 +15,7 @@
     "reservation_required": false,
     "genre": null,
     "note": null,
-    "instructor_id": "i14380"
+    "instructor_id": "i14449"
   },
   {
     "gym_id": "konami",
@@ -26,14 +26,14 @@
     "day": "月",
     "start": "10:15",
     "end": "11:00",
-    "class_name": "背泳ぎ",
+    "class_name": "クロール",
     "category": "SWIMMING",
     "instructor": "上田志乃歩",
     "studio": "プール",
     "reservation_required": false,
     "genre": null,
     "note": "中級",
-    "instructor_id": "i14381"
+    "instructor_id": "i14450"
   },
   {
     "gym_id": "konami",
@@ -44,14 +44,14 @@
     "day": "月",
     "start": "13:15",
     "end": "13:45",
-    "class_name": "平泳ぎ",
-    "category": "SWIMMING",
+    "class_name": "バタフライ",
+    "category": "HULA",
     "instructor": "榊原寛子",
     "studio": "プール",
     "reservation_required": false,
     "genre": null,
     "note": "初級",
-    "instructor_id": "i14382"
+    "instructor_id": "i14451"
   },
   {
     "gym_id": "konami",
@@ -69,7 +69,7 @@
     "reservation_required": false,
     "genre": null,
     "note": "エンジョイ",
-    "instructor_id": "i13288"
+    "instructor_id": "i13355"
   },
   {
     "gym_id": "konami",
@@ -87,7 +87,7 @@
     "reservation_required": false,
     "genre": null,
     "note": null,
-    "instructor_id": "i14383"
+    "instructor_id": "i12782"
   },
   {
     "gym_id": "konami",
@@ -105,7 +105,7 @@
     "reservation_required": true,
     "genre": null,
     "note": null,
-    "instructor_id": "i14383"
+    "instructor_id": "i12782"
   },
   {
     "gym_id": "konami",
@@ -123,7 +123,7 @@
     "reservation_required": false,
     "genre": null,
     "note": null,
-    "instructor_id": "i14380"
+    "instructor_id": "i14449"
   },
   {
     "gym_id": "konami",
@@ -141,7 +141,7 @@
     "reservation_required": false,
     "genre": null,
     "note": "エンジョイ",
-    "instructor_id": "i14384"
+    "instructor_id": "i14452"
   },
   {
     "gym_id": "konami",
@@ -177,7 +177,7 @@
     "reservation_required": false,
     "genre": null,
     "note": null,
-    "instructor_id": "i14385"
+    "instructor_id": "i14453"
   },
   {
     "gym_id": "konami",
@@ -195,7 +195,7 @@
     "reservation_required": false,
     "genre": null,
     "note": null,
-    "instructor_id": "i14381"
+    "instructor_id": "i14450"
   },
   {
     "gym_id": "konami",
@@ -206,14 +206,14 @@
     "day": "木",
     "start": "13:15",
     "end": "13:45",
-    "class_name": "バタフライ",
-    "category": "HULA",
+    "class_name": "平泳ぎ",
+    "category": "SWIMMING",
     "instructor": "因田満子",
     "studio": "プール",
     "reservation_required": false,
     "genre": null,
     "note": "初級",
-    "instructor_id": "i14386"
+    "instructor_id": "i14454"
   },
   {
     "gym_id": "konami",
@@ -231,7 +231,7 @@
     "reservation_required": false,
     "genre": null,
     "note": "体",
-    "instructor_id": "i14387"
+    "instructor_id": "i14455"
   },
   {
     "gym_id": "konami",
@@ -249,7 +249,7 @@
     "reservation_required": false,
     "genre": null,
     "note": null,
-    "instructor_id": "i14387"
+    "instructor_id": "i14455"
   },
   {
     "gym_id": "konami",
@@ -267,7 +267,7 @@
     "reservation_required": false,
     "genre": null,
     "note": "中級",
-    "instructor_id": "i14381"
+    "instructor_id": "i14450"
   },
   {
     "gym_id": "konami",
@@ -285,7 +285,7 @@
     "reservation_required": false,
     "genre": null,
     "note": "エンジョイ",
-    "instructor_id": "i14381"
+    "instructor_id": "i14450"
   },
   {
     "gym_id": "konami",
@@ -303,6 +303,6 @@
     "reservation_required": true,
     "genre": null,
     "note": "初級",
-    "instructor_id": "i14382"
+    "instructor_id": "i14451"
   }
 ]

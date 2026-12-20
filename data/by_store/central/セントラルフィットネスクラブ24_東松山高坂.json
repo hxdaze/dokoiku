@@ -61,7 +61,7 @@
     "prefecture": "埼玉県",
     "day": "金",
     "start": "09:40",
-    "end": "09:44",
+    "end": "09:45",
     "class_name": "みんなで体操",
     "category": "WELLNESS",
     "instructor": null,
@@ -80,8 +80,8 @@
     "day": "月",
     "start": "10:00",
     "end": "10:40",
-    "class_name": "ZenYoga",
-    "category": "YOGA",
+    "class_name": "ピラティス",
+    "category": "PILATES",
     "instructor": null,
     "studio": "スタジオ",
     "reservation_required": false,
@@ -105,7 +105,7 @@
     "reservation_required": false,
     "genre": null,
     "note": null,
-    "instructor_id": "i3051"
+    "instructor_id": "i2981"
   },
   {
     "gym_id": "central",
@@ -123,7 +123,7 @@
     "reservation_required": false,
     "genre": null,
     "note": null,
-    "instructor_id": "i3052"
+    "instructor_id": "i2982"
   },
   {
     "gym_id": "central",
@@ -134,8 +134,8 @@
     "day": "土",
     "start": "10:00",
     "end": "10:20",
-    "class_name": "メディカルフィットネス/糖尿病予防・改善",
-    "category": "OTHER",
+    "class_name": "メディカルフィットネス/ロコモ予防・改善",
+    "category": "WELLNESS",
     "instructor": null,
     "studio": "スタジオ",
     "reservation_required": false,
@@ -149,16 +149,16 @@
     "store": "セントラルフィットネスクラブ24 東松山高坂",
     "region": "関東",
     "prefecture": "埼玉県",
-    "day": "月",
+    "day": "日",
     "start": "10:10",
     "end": "10:20",
-    "class_name": "ファンクショナルサーキット",
+    "class_name": "二の腕&胸引き締め",
     "category": "STRENGTH & CORE",
     "instructor": null,
-    "studio": "ジムエリア",
+    "studio": null,
     "reservation_required": false,
     "genre": null,
-    "note": "ｼﾞﾑｽﾓ",
+    "note": "ジムスモ",
     "instructor_id": null
   },
   {
@@ -167,16 +167,16 @@
     "store": "セントラルフィットネスクラブ24 東松山高坂",
     "region": "関東",
     "prefecture": "埼玉県",
-    "day": "火",
+    "day": "月",
     "start": "10:10",
     "end": "10:20",
-    "class_name": "ファンクショナルサーキット",
+    "class_name": "二の腕&胸引き締め",
     "category": "STRENGTH & CORE",
     "instructor": null,
     "studio": "ジムエリア",
     "reservation_required": false,
     "genre": null,
-    "note": "ｼﾞﾑｽﾓ",
+    "note": "ジムスモ",
     "instructor_id": null
   },
   {
@@ -188,13 +188,31 @@
     "day": "水",
     "start": "10:10",
     "end": "10:20",
-    "class_name": "ファンクショナルサーキット",
-    "category": "STRENGTH & CORE",
+    "class_name": "かんたんストレッチ",
+    "category": "STRETCH & RELAX",
     "instructor": null,
     "studio": "ジムエリア",
     "reservation_required": false,
     "genre": null,
-    "note": "ｼﾞﾑｽﾓ",
+    "note": "ジムスモ",
+    "instructor_id": null
+  },
+  {
+    "gym_id": "central",
+    "store_id": "cf-higashimatsuyama",
+    "store": "セントラルフィットネスクラブ24 東松山高坂",
+    "region": "関東",
+    "prefecture": "埼玉県",
+    "day": "金",
+    "start": "10:10",
+    "end": "10:20",
+    "class_name": "かんたんストレッチ",
+    "category": "STRETCH & RELAX",
+    "instructor": null,
+    "studio": "ジムエリア",
+    "reservation_required": false,
+    "genre": null,
+    "note": "ジムスモ",
     "instructor_id": null
   },
   {
@@ -206,32 +224,14 @@
     "day": "火",
     "start": "10:10",
     "end": "10:40",
-    "class_name": "STEP jam",
+    "class_name": "シンプルステップ",
     "category": "STEP",
     "instructor": "水本",
     "studio": "スタジオ",
     "reservation_required": false,
     "genre": null,
     "note": null,
-    "instructor_id": "i3053"
-  },
-  {
-    "gym_id": "central",
-    "store_id": "cf-higashimatsuyama",
-    "store": "セントラルフィットネスクラブ24 東松山高坂",
-    "region": "関東",
-    "prefecture": "埼玉県",
-    "day": "金",
-    "start": "10:10",
-    "end": "10:20",
-    "class_name": "みんなでストレッチ",
-    "category": "STRETCH & RELAX",
-    "instructor": null,
-    "studio": "ジムエリア",
-    "reservation_required": false,
-    "genre": null,
-    "note": "ｼﾞﾑｽﾓ",
-    "instructor_id": null
+    "instructor_id": "i2983"
   },
   {
     "gym_id": "central",
@@ -249,7 +249,7 @@
     "reservation_required": false,
     "genre": null,
     "note": null,
-    "instructor_id": "i3054"
+    "instructor_id": "i2984"
   },
   {
     "gym_id": "central",
@@ -267,7 +267,7 @@
     "reservation_required": false,
     "genre": null,
     "note": null,
-    "instructor_id": "i3055"
+    "instructor_id": "i2985"
   },
   {
     "gym_id": "central",
@@ -285,7 +285,7 @@
     "reservation_required": false,
     "genre": null,
     "note": "R",
-    "instructor_id": "i3056"
+    "instructor_id": "i2986"
   },
   {
     "gym_id": "central",
@@ -303,7 +303,7 @@
     "reservation_required": false,
     "genre": null,
     "note": null,
-    "instructor_id": "i3057"
+    "instructor_id": "i2987"
   },
   {
     "gym_id": "central",
@@ -321,7 +321,7 @@
     "reservation_required": false,
     "genre": null,
     "note": null,
-    "instructor_id": "i3058"
+    "instructor_id": "i2988"
   },
   {
     "gym_id": "central",
@@ -339,7 +339,7 @@
     "reservation_required": false,
     "genre": null,
     "note": "CSLive",
-    "instructor_id": "i3059"
+    "instructor_id": "i2989"
   },
   {
     "gym_id": "central",
@@ -350,31 +350,13 @@
     "day": "月",
     "start": "11:10",
     "end": "11:20",
-    "class_name": "みんなでストレッチ",
-    "category": "STRETCH & RELAX",
+    "class_name": "お腹引き締め",
+    "category": "STRENGTH & CORE",
     "instructor": null,
     "studio": "ジムエリア",
     "reservation_required": false,
     "genre": null,
-    "note": "ｼﾞﾑｽﾓ",
-    "instructor_id": null
-  },
-  {
-    "gym_id": "central",
-    "store_id": "cf-higashimatsuyama",
-    "store": "セントラルフィットネスクラブ24 東松山高坂",
-    "region": "関東",
-    "prefecture": "埼玉県",
-    "day": "火",
-    "start": "11:10",
-    "end": "11:20",
-    "class_name": "みんなでストレッチ",
-    "category": "STRETCH & RELAX",
-    "instructor": null,
-    "studio": "ジムエリア",
-    "reservation_required": false,
-    "genre": null,
-    "note": "ｼﾞﾑｽﾓ",
+    "note": "ジムスモ",
     "instructor_id": null
   },
   {
@@ -386,13 +368,13 @@
     "day": "水",
     "start": "11:10",
     "end": "11:20",
-    "class_name": "ファンクショナルサーキット",
+    "class_name": "お腹引き締め",
     "category": "STRENGTH & CORE",
     "instructor": null,
     "studio": "ジムエリア",
     "reservation_required": false,
     "genre": null,
-    "note": "ｼﾞﾑｽﾓ",
+    "note": "ジムスモ",
     "instructor_id": null
   },
   {
@@ -404,13 +386,13 @@
     "day": "金",
     "start": "11:10",
     "end": "11:20",
-    "class_name": "ファンクショナルサーキット",
+    "class_name": "二の腕&胸引き締め",
     "category": "STRENGTH & CORE",
     "instructor": null,
     "studio": "ジムエリア",
     "reservation_required": false,
     "genre": null,
-    "note": "ｼﾞﾑｽﾓ",
+    "note": "ジムスモ",
     "instructor_id": null
   },
   {
@@ -422,14 +404,14 @@
     "day": "土",
     "start": "11:20",
     "end": "12:00",
-    "class_name": "ファイトアタックPRO",
-    "category": "MARTIAL ARTS",
+    "class_name": "エアサイクルフィットネス/パワーライド",
+    "category": "CYCLING",
     "instructor": "森川",
     "studio": "スタジオ",
     "reservation_required": false,
     "genre": null,
     "note": null,
-    "instructor_id": "i3060"
+    "instructor_id": "i2990"
   },
   {
     "gym_id": "central",
@@ -447,7 +429,7 @@
     "reservation_required": false,
     "genre": null,
     "note": null,
-    "instructor_id": "i3057"
+    "instructor_id": "i2987"
   },
   {
     "gym_id": "central",
@@ -465,7 +447,7 @@
     "reservation_required": false,
     "genre": null,
     "note": null,
-    "instructor_id": "i3053"
+    "instructor_id": "i2983"
   },
   {
     "gym_id": "central",
@@ -483,7 +465,7 @@
     "reservation_required": false,
     "genre": null,
     "note": null,
-    "instructor_id": "i3061"
+    "instructor_id": "i2991"
   },
   {
     "gym_id": "central",
@@ -501,7 +483,7 @@
     "reservation_required": false,
     "genre": null,
     "note": "R / *ｸﾗﾌﾞ限定",
-    "instructor_id": "i3056"
+    "instructor_id": "i2986"
   },
   {
     "gym_id": "central",
@@ -512,14 +494,14 @@
     "day": "火",
     "start": "12:00",
     "end": "12:40",
-    "class_name": "シェイプパンプ",
-    "category": "STRENGTH & CORE",
-    "instructor": "森川",
+    "class_name": "ヨガ",
+    "category": "YOGA",
+    "instructor": null,
     "studio": "スタジオ",
     "reservation_required": false,
     "genre": null,
-    "note": null,
-    "instructor_id": "i3060"
+    "note": "CSLive",
+    "instructor_id": null
   },
   {
     "gym_id": "central",
@@ -537,7 +519,7 @@
     "reservation_required": false,
     "genre": null,
     "note": null,
-    "instructor_id": "i3062"
+    "instructor_id": "i2992"
   },
   {
     "gym_id": "central",
@@ -555,7 +537,7 @@
     "reservation_required": false,
     "genre": null,
     "note": null,
-    "instructor_id": "i3063"
+    "instructor_id": "i2993"
   },
   {
     "gym_id": "central",
@@ -563,52 +545,16 @@
     "store": "セントラルフィットネスクラブ24 東松山高坂",
     "region": "関東",
     "prefecture": "埼玉県",
-    "day": "火",
+    "day": "月",
     "start": "12:10",
     "end": "12:20",
-    "class_name": "みんなでストレッチ",
+    "class_name": "かんたんストレッチ",
     "category": "STRETCH & RELAX",
     "instructor": null,
     "studio": "ジムエリア",
     "reservation_required": false,
     "genre": null,
-    "note": "ｼﾞﾑｽﾓ",
-    "instructor_id": null
-  },
-  {
-    "gym_id": "central",
-    "store_id": "cf-higashimatsuyama",
-    "store": "セントラルフィットネスクラブ24 東松山高坂",
-    "region": "関東",
-    "prefecture": "埼玉県",
-    "day": "水",
-    "start": "12:10",
-    "end": "12:20",
-    "class_name": "みんなでストレッチ",
-    "category": "STRETCH & RELAX",
-    "instructor": null,
-    "studio": "ジムエリア",
-    "reservation_required": false,
-    "genre": null,
-    "note": "ｼﾞﾑｽﾓ",
-    "instructor_id": null
-  },
-  {
-    "gym_id": "central",
-    "store_id": "cf-higashimatsuyama",
-    "store": "セントラルフィットネスクラブ24 東松山高坂",
-    "region": "関東",
-    "prefecture": "埼玉県",
-    "day": "金",
-    "start": "12:10",
-    "end": "12:20",
-    "class_name": "みんなでストレッチ",
-    "category": "STRETCH & RELAX",
-    "instructor": null,
-    "studio": "ジムエリア",
-    "reservation_required": false,
-    "genre": null,
-    "note": "ｼﾞﾑｽﾓ",
+    "note": "ジムスモ",
     "instructor_id": null
   },
   {
@@ -627,7 +573,7 @@
     "reservation_required": false,
     "genre": null,
     "note": null,
-    "instructor_id": "i3064"
+    "instructor_id": "i2994"
   },
   {
     "gym_id": "central",
@@ -645,7 +591,7 @@
     "reservation_required": false,
     "genre": null,
     "note": "R",
-    "instructor_id": "i3052"
+    "instructor_id": "i2982"
   },
   {
     "gym_id": "central",
@@ -673,15 +619,15 @@
     "prefecture": "埼玉県",
     "day": "日",
     "start": "12:30",
-    "end": "13:10",
-    "class_name": "エアサイクルフィットネス/パワーライド",
-    "category": "CYCLING",
-    "instructor": "西山",
+    "end": "13:00",
+    "class_name": "シェイプパンプ",
+    "category": "STRENGTH & CORE",
+    "instructor": "佐藤",
     "studio": "スタジオ",
     "reservation_required": false,
     "genre": null,
     "note": null,
-    "instructor_id": "i3052"
+    "instructor_id": "i31"
   },
   {
     "gym_id": "central",
@@ -699,7 +645,7 @@
     "reservation_required": false,
     "genre": null,
     "note": null,
-    "instructor_id": "i3063"
+    "instructor_id": "i2993"
   },
   {
     "gym_id": "central",
@@ -735,7 +681,7 @@
     "reservation_required": false,
     "genre": null,
     "note": null,
-    "instructor_id": "i3061"
+    "instructor_id": "i2991"
   },
   {
     "gym_id": "central",
@@ -745,15 +691,15 @@
     "prefecture": "埼玉県",
     "day": "火",
     "start": "13:00",
-    "end": "13:30",
-    "class_name": "Down-Up Core",
-    "category": "STRENGTH & CORE",
-    "instructor": "田中",
+    "end": "13:40",
+    "class_name": "ダンスWAVE",
+    "category": "JAZZ DANCE",
+    "instructor": "西山",
     "studio": "スタジオ",
     "reservation_required": false,
     "genre": null,
     "note": null,
-    "instructor_id": "i3065"
+    "instructor_id": "i2982"
   },
   {
     "gym_id": "central",
@@ -764,14 +710,14 @@
     "day": "水",
     "start": "13:00",
     "end": "13:40",
-    "class_name": "エアサイクルフィットネス/パワーライド",
-    "category": "CYCLING",
-    "instructor": "森川",
+    "class_name": "シンプルステップ",
+    "category": "STEP",
+    "instructor": "田中",
     "studio": "スタジオ",
     "reservation_required": false,
     "genre": null,
     "note": null,
-    "instructor_id": "i3060"
+    "instructor_id": "i2995"
   },
   {
     "gym_id": "central",
@@ -782,14 +728,32 @@
     "day": "金",
     "start": "13:00",
     "end": "13:40",
-    "class_name": "ボッチャ",
-    "category": "OTHER",
-    "instructor": null,
+    "class_name": "シェイプパンプ",
+    "category": "STRENGTH & CORE",
+    "instructor": "武中",
     "studio": "スタジオ",
     "reservation_required": false,
     "genre": null,
     "note": null,
-    "instructor_id": null
+    "instructor_id": "i2996"
+  },
+  {
+    "gym_id": "central",
+    "store_id": "cf-higashimatsuyama",
+    "store": "セントラルフィットネスクラブ24 東松山高坂",
+    "region": "関東",
+    "prefecture": "埼玉県",
+    "day": "日",
+    "start": "13:20",
+    "end": "14:00",
+    "class_name": "ファイトアタックPRO",
+    "category": "MARTIAL ARTS",
+    "instructor": "西山",
+    "studio": "スタジオ",
+    "reservation_required": false,
+    "genre": null,
+    "note": null,
+    "instructor_id": "i2982"
   },
   {
     "gym_id": "central",
@@ -807,25 +771,7 @@
     "reservation_required": false,
     "genre": null,
     "note": null,
-    "instructor_id": "i3066"
-  },
-  {
-    "gym_id": "central",
-    "store_id": "cf-higashimatsuyama",
-    "store": "セントラルフィットネスクラブ24 東松山高坂",
-    "region": "関東",
-    "prefecture": "埼玉県",
-    "day": "日",
-    "start": "13:30",
-    "end": "14:00",
-    "class_name": "シェイプパンプ",
-    "category": "STRENGTH & CORE",
-    "instructor": "佐藤",
-    "studio": "スタジオ",
-    "reservation_required": false,
-    "genre": null,
-    "note": null,
-    "instructor_id": "i31"
+    "instructor_id": "i2997"
   },
   {
     "gym_id": "central",
@@ -836,14 +782,14 @@
     "day": "月",
     "start": "14:00",
     "end": "14:40",
-    "class_name": "有料セッション/ボディトレーニング",
-    "category": "STRENGTH & CORE",
+    "class_name": "有料セッション",
+    "category": "OTHER",
     "instructor": "望月",
     "studio": "スタジオ",
     "reservation_required": true,
-    "genre": null,
+    "genre": "有料",
     "note": null,
-    "instructor_id": "i3061"
+    "instructor_id": "i2991"
   },
   {
     "gym_id": "central",
@@ -859,9 +805,9 @@
     "instructor": "砂川",
     "studio": "スタジオ",
     "reservation_required": true,
-    "genre": null,
+    "genre": "有料",
     "note": null,
-    "instructor_id": "i3062"
+    "instructor_id": "i2992"
   },
   {
     "gym_id": "central",
@@ -871,27 +817,9 @@
     "prefecture": "埼玉県",
     "day": "水",
     "start": "14:00",
-    "end": "14:30",
-    "class_name": "ストレッチ",
-    "category": "STRETCH & RELAX",
-    "instructor": "森川",
-    "studio": "スタジオ",
-    "reservation_required": false,
-    "genre": null,
-    "note": null,
-    "instructor_id": "i3060"
-  },
-  {
-    "gym_id": "central",
-    "store_id": "cf-higashimatsuyama",
-    "store": "セントラルフィットネスクラブ24 東松山高坂",
-    "region": "関東",
-    "prefecture": "埼玉県",
-    "day": "金",
-    "start": "14:00",
-    "end": "14:30",
-    "class_name": "エアサイクルフィットネス/リズムライド",
-    "category": "JAZZ DANCE",
+    "end": "14:40",
+    "class_name": "エアサイクルフィットネス パワーライド",
+    "category": "CYCLING",
     "instructor": null,
     "studio": "スタジオ",
     "reservation_required": false,
@@ -905,16 +833,16 @@
     "store": "セントラルフィットネスクラブ24 東松山高坂",
     "region": "関東",
     "prefecture": "埼玉県",
-    "day": "水",
-    "start": "14:10",
-    "end": "14:20",
-    "class_name": "ファンクショナルサーキット",
-    "category": "STRENGTH & CORE",
+    "day": "金",
+    "start": "14:00",
+    "end": "14:40",
+    "class_name": "ボッチャ",
+    "category": "OTHER",
     "instructor": null,
-    "studio": "ジムエリア",
+    "studio": "スタジオ",
     "reservation_required": false,
     "genre": null,
-    "note": "ｼﾞﾑｽﾓ",
+    "note": null,
     "instructor_id": null
   },
   {
@@ -933,7 +861,7 @@
     "reservation_required": false,
     "genre": null,
     "note": null,
-    "instructor_id": "i3067"
+    "instructor_id": "i2998"
   },
   {
     "gym_id": "central",
@@ -959,24 +887,6 @@
     "store": "セントラルフィットネスクラブ24 東松山高坂",
     "region": "関東",
     "prefecture": "埼玉県",
-    "day": "火",
-    "start": "14:50",
-    "end": "15:00",
-    "class_name": "ファンクショナルサーキット",
-    "category": "STRENGTH & CORE",
-    "instructor": null,
-    "studio": "ジムエリア",
-    "reservation_required": false,
-    "genre": null,
-    "note": "ｼﾞﾑｽﾓ",
-    "instructor_id": null
-  },
-  {
-    "gym_id": "central",
-    "store_id": "cf-higashimatsuyama",
-    "store": "セントラルフィットネスクラブ24 東松山高坂",
-    "region": "関東",
-    "prefecture": "埼玉県",
     "day": "日",
     "start": "15:00",
     "end": "15:40",
@@ -987,7 +897,7 @@
     "reservation_required": false,
     "genre": null,
     "note": "R",
-    "instructor_id": "i3056"
+    "instructor_id": "i2986"
   },
   {
     "gym_id": "central",
@@ -1003,9 +913,9 @@
     "instructor": "川俣",
     "studio": "スタジオ",
     "reservation_required": true,
-    "genre": null,
+    "genre": "有料",
     "note": "*ｸﾗﾌﾞ限定",
-    "instructor_id": "i3056"
+    "instructor_id": "i2986"
   },
   {
     "gym_id": "central",
@@ -1016,13 +926,49 @@
     "day": "日",
     "start": "17:00",
     "end": "17:40",
-    "class_name": "スムース&ヒーリング",
-    "category": "OTHER",
+    "class_name": "ヨガ",
+    "category": "YOGA",
     "instructor": null,
     "studio": "スタジオ",
     "reservation_required": false,
     "genre": null,
     "note": "CSLive",
+    "instructor_id": null
+  },
+  {
+    "gym_id": "central",
+    "store_id": "cf-higashimatsuyama",
+    "store": "セントラルフィットネスクラブ24 東松山高坂",
+    "region": "関東",
+    "prefecture": "埼玉県",
+    "day": "土",
+    "start": "17:10",
+    "end": "17:20",
+    "class_name": "フリーウェイト利用説明",
+    "category": "OTHER",
+    "instructor": null,
+    "studio": null,
+    "reservation_required": false,
+    "genre": null,
+    "note": null,
+    "instructor_id": null
+  },
+  {
+    "gym_id": "central",
+    "store_id": "cf-higashimatsuyama",
+    "store": "セントラルフィットネスクラブ24 東松山高坂",
+    "region": "関東",
+    "prefecture": "埼玉県",
+    "day": "日",
+    "start": "17:10",
+    "end": "17:20",
+    "class_name": "フリーウェイト利用説明",
+    "category": "OTHER",
+    "instructor": null,
+    "studio": null,
+    "reservation_required": false,
+    "genre": null,
+    "note": null,
     "instructor_id": null
   },
   {
@@ -1041,7 +987,7 @@
     "reservation_required": false,
     "genre": null,
     "note": null,
-    "instructor_id": "i3068"
+    "instructor_id": "i2999"
   },
   {
     "gym_id": "central",
@@ -1059,7 +1005,43 @@
     "reservation_required": false,
     "genre": null,
     "note": "R",
-    "instructor_id": "i3069"
+    "instructor_id": "i3000"
+  },
+  {
+    "gym_id": "central",
+    "store_id": "cf-higashimatsuyama",
+    "store": "セントラルフィットネスクラブ24 東松山高坂",
+    "region": "関東",
+    "prefecture": "埼玉県",
+    "day": "月",
+    "start": "19:10",
+    "end": "19:20",
+    "class_name": "ビューティ ボディアレンジ上半身美トレ",
+    "category": "OTHER",
+    "instructor": null,
+    "studio": null,
+    "reservation_required": false,
+    "genre": null,
+    "note": "ジムスモ",
+    "instructor_id": null
+  },
+  {
+    "gym_id": "central",
+    "store_id": "cf-higashimatsuyama",
+    "store": "セントラルフィットネスクラブ24 東松山高坂",
+    "region": "関東",
+    "prefecture": "埼玉県",
+    "day": "火",
+    "start": "19:10",
+    "end": "19:20",
+    "class_name": "フリーウェイト利用説明",
+    "category": "OTHER",
+    "instructor": null,
+    "studio": null,
+    "reservation_required": false,
+    "genre": null,
+    "note": null,
+    "instructor_id": null
   },
   {
     "gym_id": "central",
@@ -1069,15 +1051,33 @@
     "prefecture": "埼玉県",
     "day": "水",
     "start": "19:10",
-    "end": "19:40",
-    "class_name": "シェイプパンプ",
-    "category": "STRENGTH & CORE",
-    "instructor": "佐藤",
-    "studio": "スタジオ",
+    "end": "19:20",
+    "class_name": "ビューティ ボディアレンジ下半身美トレ",
+    "category": "OTHER",
+    "instructor": null,
+    "studio": null,
+    "reservation_required": false,
+    "genre": null,
+    "note": "ジムスモ",
+    "instructor_id": null
+  },
+  {
+    "gym_id": "central",
+    "store_id": "cf-higashimatsuyama",
+    "store": "セントラルフィットネスクラブ24 東松山高坂",
+    "region": "関東",
+    "prefecture": "埼玉県",
+    "day": "金",
+    "start": "19:10",
+    "end": "19:20",
+    "class_name": "フリーウェイト利用説明",
+    "category": "OTHER",
+    "instructor": null,
+    "studio": null,
     "reservation_required": false,
     "genre": null,
     "note": null,
-    "instructor_id": "i31"
+    "instructor_id": null
   },
   {
     "gym_id": "central",
@@ -1090,12 +1090,30 @@
     "end": "20:10",
     "class_name": "シェイプパンプ",
     "category": "STRENGTH & CORE",
-    "instructor": "梅澤亮子",
+    "instructor": "梅澤",
     "studio": "スタジオ",
     "reservation_required": false,
     "genre": null,
     "note": null,
-    "instructor_id": "i3070"
+    "instructor_id": "i3001"
+  },
+  {
+    "gym_id": "central",
+    "store_id": "cf-higashimatsuyama",
+    "store": "セントラルフィットネスクラブ24 東松山高坂",
+    "region": "関東",
+    "prefecture": "埼玉県",
+    "day": "水",
+    "start": "19:30",
+    "end": "20:10",
+    "class_name": "シェイプパンプ",
+    "category": "STRENGTH & CORE",
+    "instructor": "佐藤",
+    "studio": "スタジオ",
+    "reservation_required": false,
+    "genre": null,
+    "note": null,
+    "instructor_id": "i31"
   },
   {
     "gym_id": "central",
@@ -1113,7 +1131,7 @@
     "reservation_required": false,
     "genre": null,
     "note": null,
-    "instructor_id": "i3057"
+    "instructor_id": "i2987"
   },
   {
     "gym_id": "central",
@@ -1149,25 +1167,7 @@
     "reservation_required": false,
     "genre": null,
     "note": null,
-    "instructor_id": "i3068"
-  },
-  {
-    "gym_id": "central",
-    "store_id": "cf-higashimatsuyama",
-    "store": "セントラルフィットネスクラブ24 東松山高坂",
-    "region": "関東",
-    "prefecture": "埼玉県",
-    "day": "水",
-    "start": "20:00",
-    "end": "20:40",
-    "class_name": "ファイトアタックPRO",
-    "category": "MARTIAL ARTS",
-    "instructor": null,
-    "studio": "スタジオ",
-    "reservation_required": false,
-    "genre": null,
-    "note": "CSLive",
-    "instructor_id": null
+    "instructor_id": "i2999"
   },
   {
     "gym_id": "central",
@@ -1178,14 +1178,86 @@
     "day": "金",
     "start": "20:00",
     "end": "20:40",
-    "class_name": "エアサイクルフィットネス/パワーライド",
+    "class_name": "エアサイクルフィットネス パワーライド",
     "category": "CYCLING",
     "instructor": "LIVE配信",
     "studio": "スタジオ",
     "reservation_required": false,
     "genre": null,
     "note": "CSLive",
-    "instructor_id": "i3059"
+    "instructor_id": "i2989"
+  },
+  {
+    "gym_id": "central",
+    "store_id": "cf-higashimatsuyama",
+    "store": "セントラルフィットネスクラブ24 東松山高坂",
+    "region": "関東",
+    "prefecture": "埼玉県",
+    "day": "月",
+    "start": "20:10",
+    "end": "20:20",
+    "class_name": "フリーウェイト利用説明",
+    "category": "OTHER",
+    "instructor": null,
+    "studio": null,
+    "reservation_required": false,
+    "genre": null,
+    "note": null,
+    "instructor_id": null
+  },
+  {
+    "gym_id": "central",
+    "store_id": "cf-higashimatsuyama",
+    "store": "セントラルフィットネスクラブ24 東松山高坂",
+    "region": "関東",
+    "prefecture": "埼玉県",
+    "day": "火",
+    "start": "20:10",
+    "end": "20:20",
+    "class_name": "ビューティ ボディアレンジ上半身美トレ",
+    "category": "OTHER",
+    "instructor": null,
+    "studio": null,
+    "reservation_required": false,
+    "genre": null,
+    "note": "ジムスモ",
+    "instructor_id": null
+  },
+  {
+    "gym_id": "central",
+    "store_id": "cf-higashimatsuyama",
+    "store": "セントラルフィットネスクラブ24 東松山高坂",
+    "region": "関東",
+    "prefecture": "埼玉県",
+    "day": "水",
+    "start": "20:10",
+    "end": "20:20",
+    "class_name": "フリーウェイト利用説明",
+    "category": "OTHER",
+    "instructor": null,
+    "studio": null,
+    "reservation_required": false,
+    "genre": null,
+    "note": null,
+    "instructor_id": null
+  },
+  {
+    "gym_id": "central",
+    "store_id": "cf-higashimatsuyama",
+    "store": "セントラルフィットネスクラブ24 東松山高坂",
+    "region": "関東",
+    "prefecture": "埼玉県",
+    "day": "金",
+    "start": "20:10",
+    "end": "20:20",
+    "class_name": "ビューティ ボディアレンジ下半身美トレ",
+    "category": "OTHER",
+    "instructor": null,
+    "studio": null,
+    "reservation_required": false,
+    "genre": null,
+    "note": "ジムスモ",
+    "instructor_id": null
   },
   {
     "gym_id": "central",
@@ -1198,12 +1270,30 @@
     "end": "21:10",
     "class_name": "ファイトアタックBEAT",
     "category": "MARTIAL ARTS",
-    "instructor": "梅澤亮子",
+    "instructor": "梅澤",
     "studio": "スタジオ",
     "reservation_required": false,
     "genre": null,
     "note": null,
-    "instructor_id": "i3070"
+    "instructor_id": "i3001"
+  },
+  {
+    "gym_id": "central",
+    "store_id": "cf-higashimatsuyama",
+    "store": "セントラルフィットネスクラブ24 東松山高坂",
+    "region": "関東",
+    "prefecture": "埼玉県",
+    "day": "水",
+    "start": "20:30",
+    "end": "21:10",
+    "class_name": "Pilates Shape",
+    "category": "PILATES",
+    "instructor": null,
+    "studio": "スタジオ",
+    "reservation_required": false,
+    "genre": null,
+    "note": "CSLive",
+    "instructor_id": null
   },
   {
     "gym_id": "central",
@@ -1221,7 +1311,7 @@
     "reservation_required": false,
     "genre": null,
     "note": null,
-    "instructor_id": "i3052"
+    "instructor_id": "i2982"
   },
   {
     "gym_id": "central",
@@ -1232,31 +1322,13 @@
     "day": "金",
     "start": "20:55",
     "end": "21:35",
-    "class_name": "ヨガ",
-    "category": "YOGA",
+    "class_name": "HOTヨガ",
+    "category": "HOT YOGA",
     "instructor": "山口",
     "studio": "スタジオ",
     "reservation_required": false,
     "genre": null,
     "note": null,
-    "instructor_id": "i3071"
-  },
-  {
-    "gym_id": "central",
-    "store_id": "cf-higashimatsuyama",
-    "store": "セントラルフィットネスクラブ24 東松山高坂",
-    "region": "関東",
-    "prefecture": "埼玉県",
-    "day": "水",
-    "start": "21:00",
-    "end": "21:30",
-    "class_name": "X-CORE TRAINING",
-    "category": "STRENGTH & CORE",
-    "instructor": null,
-    "studio": "スタジオ",
-    "reservation_required": false,
-    "genre": null,
-    "note": "CSLive",
-    "instructor_id": null
+    "instructor_id": "i3002"
   }
 ]

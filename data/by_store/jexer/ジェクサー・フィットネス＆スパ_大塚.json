@@ -15,7 +15,7 @@
     "reservation_required": true,
     "genre": null,
     "note": null,
-    "instructor_id": "i10800"
+    "instructor_id": "i10819"
   },
   {
     "gym_id": "jexer",
@@ -33,7 +33,7 @@
     "reservation_required": true,
     "genre": null,
     "note": null,
-    "instructor_id": "i10847"
+    "instructor_id": "i10870"
   },
   {
     "gym_id": "jexer",
@@ -51,7 +51,7 @@
     "reservation_required": true,
     "genre": null,
     "note": null,
-    "instructor_id": "i10813"
+    "instructor_id": "i10832"
   },
   {
     "gym_id": "jexer",
@@ -69,7 +69,7 @@
     "reservation_required": true,
     "genre": null,
     "note": null,
-    "instructor_id": "i10909"
+    "instructor_id": "i10930"
   },
   {
     "gym_id": "jexer",
@@ -82,12 +82,12 @@
     "end": "14:25",
     "class_name": "BODYBALANCE45",
     "category": "WELLNESS",
-    "instructor": "Ruri",
+    "instructor": "福川竣祐",
     "studio": "Studio Natural",
     "reservation_required": true,
     "genre": null,
     "note": null,
-    "instructor_id": "i10910"
+    "instructor_id": "i10931"
   },
   {
     "gym_id": "jexer",
@@ -105,7 +105,7 @@
     "reservation_required": true,
     "genre": null,
     "note": null,
-    "instructor_id": "i6979"
+    "instructor_id": "i7014"
   },
   {
     "gym_id": "jexer",
@@ -114,26 +114,8 @@
     "region": "関東",
     "prefecture": "東京都",
     "day": "月",
-    "start": "17:50",
-    "end": "18:20",
-    "class_name": "BODYATTACK30",
-    "category": "MARTIAL ARTS",
-    "instructor": "Ruri",
-    "studio": "Studio Natural",
-    "reservation_required": true,
-    "genre": null,
-    "note": null,
-    "instructor_id": "i10910"
-  },
-  {
-    "gym_id": "jexer",
-    "store_id": "fitness_32",
-    "store": "ジェクサー・フィットネス＆スパ 大塚",
-    "region": "関東",
-    "prefecture": "東京都",
-    "day": "月",
-    "start": "18:40",
-    "end": "19:25",
+    "start": "18:50",
+    "end": "19:35",
     "class_name": "ZUMBA",
     "category": "ZUMBA",
     "instructor": "尾島真理",
@@ -141,7 +123,7 @@
     "reservation_required": true,
     "genre": null,
     "note": null,
-    "instructor_id": "i10879"
+    "instructor_id": "i10902"
   },
   {
     "gym_id": "jexer",
@@ -150,8 +132,8 @@
     "region": "関東",
     "prefecture": "東京都",
     "day": "月",
-    "start": "19:45",
-    "end": "20:30",
+    "start": "19:55",
+    "end": "20:40",
     "class_name": "BODYPUMP45",
     "category": "STRENGTH & CORE",
     "instructor": "福川竣祐",
@@ -159,7 +141,7 @@
     "reservation_required": true,
     "genre": null,
     "note": null,
-    "instructor_id": "i10911"
+    "instructor_id": "i10931"
   },
   {
     "gym_id": "jexer",
@@ -168,8 +150,8 @@
     "region": "関東",
     "prefecture": "東京都",
     "day": "月",
-    "start": "20:50",
-    "end": "21:35",
+    "start": "21:00",
+    "end": "21:45",
     "class_name": "BODYCOMBAT45",
     "category": "MARTIAL ARTS",
     "instructor": "福川竣祐",
@@ -177,7 +159,7 @@
     "reservation_required": true,
     "genre": null,
     "note": null,
-    "instructor_id": "i10911"
+    "instructor_id": "i10931"
   },
   {
     "gym_id": "jexer",
@@ -195,7 +177,7 @@
     "reservation_required": true,
     "genre": null,
     "note": "ホット",
-    "instructor_id": "i10912"
+    "instructor_id": "i10932"
   },
   {
     "gym_id": "jexer",
@@ -205,7 +187,7 @@
     "prefecture": "東京都",
     "day": "月",
     "start": "08:45",
-    "end": "09:30",
+    "end": "09:45",
     "class_name": "岩盤浴 Free Time",
     "category": "OTHER",
     "instructor": null,
@@ -224,14 +206,14 @@
     "day": "月",
     "start": "10:15",
     "end": "11:00",
-    "class_name": "VolcanoYoga リフレッシュ",
+    "class_name": "VolcanoYoga ビギナー",
     "category": "YOGA",
-    "instructor": "KANA",
+    "instructor": "星宏美",
     "studio": "Studio Volcano",
     "reservation_required": true,
     "genre": null,
     "note": "ホット",
-    "instructor_id": "i3938"
+    "instructor_id": "i10933"
   },
   {
     "gym_id": "jexer",
@@ -242,14 +224,14 @@
     "day": "月",
     "start": "11:30",
     "end": "12:15",
-    "class_name": "VolcanoYoga ビギナー",
+    "class_name": "VolcanoYoga デトックス",
     "category": "YOGA",
-    "instructor": "mio",
+    "instructor": "KANA",
     "studio": "Studio Volcano",
     "reservation_required": true,
     "genre": null,
     "note": "ホット",
-    "instructor_id": "i2599"
+    "instructor_id": "i3878"
   },
   {
     "gym_id": "jexer",
@@ -267,7 +249,7 @@
     "reservation_required": true,
     "genre": null,
     "note": "ホット",
-    "instructor_id": "i10873"
+    "instructor_id": "i10897"
   },
   {
     "gym_id": "jexer",
@@ -285,7 +267,7 @@
     "reservation_required": true,
     "genre": null,
     "note": "ホット",
-    "instructor_id": "i10873"
+    "instructor_id": "i10897"
   },
   {
     "gym_id": "jexer",
@@ -294,8 +276,8 @@
     "region": "関東",
     "prefecture": "東京都",
     "day": "月",
-    "start": "15:50",
-    "end": "16:50",
+    "start": "15:35",
+    "end": "17:10",
     "class_name": "岩盤浴 Free Time",
     "category": "OTHER",
     "instructor": null,
@@ -314,14 +296,14 @@
     "day": "月",
     "start": "17:40",
     "end": "18:25",
-    "class_name": "VolcanoYoga ~骨盤調整~",
+    "class_name": "VolcanoYoga 骨盤調整",
     "category": "YOGA",
     "instructor": "モリーニョユミコ",
     "studio": "Studio Volcano",
     "reservation_required": true,
     "genre": null,
     "note": "ホット",
-    "instructor_id": "i10907"
+    "instructor_id": "i10928"
   },
   {
     "gym_id": "jexer",
@@ -339,7 +321,7 @@
     "reservation_required": true,
     "genre": null,
     "note": "ホット",
-    "instructor_id": "i5613"
+    "instructor_id": "i5589"
   },
   {
     "gym_id": "jexer",
@@ -350,14 +332,14 @@
     "day": "月",
     "start": "20:00",
     "end": "20:45",
-    "class_name": "VolcanoYogaミドル ~骨盤調整~",
+    "class_name": "VolcanoYoga ミドル ~骨盤調整~",
     "category": "YOGA",
     "instructor": "尾島真理",
     "studio": "Studio Volcano",
     "reservation_required": true,
     "genre": null,
     "note": "ホット",
-    "instructor_id": "i10879"
+    "instructor_id": "i10902"
   },
   {
     "gym_id": "jexer",
@@ -370,12 +352,12 @@
     "end": "08:10",
     "class_name": "BODYPUMP45",
     "category": "STRENGTH & CORE",
-    "instructor": "Ruri",
+    "instructor": "鎌倉忠司",
     "studio": "Studio Natural",
     "reservation_required": true,
     "genre": null,
     "note": null,
-    "instructor_id": "i10910"
+    "instructor_id": "i10934"
   },
   {
     "gym_id": "jexer",
@@ -393,7 +375,7 @@
     "reservation_required": true,
     "genre": null,
     "note": null,
-    "instructor_id": "i3938"
+    "instructor_id": "i3878"
   },
   {
     "gym_id": "jexer",
@@ -411,7 +393,7 @@
     "reservation_required": true,
     "genre": null,
     "note": null,
-    "instructor_id": "i8116"
+    "instructor_id": "i8151"
   },
   {
     "gym_id": "jexer",
@@ -429,7 +411,7 @@
     "reservation_required": true,
     "genre": null,
     "note": null,
-    "instructor_id": "i10913"
+    "instructor_id": "i10935"
   },
   {
     "gym_id": "jexer",
@@ -447,7 +429,7 @@
     "reservation_required": true,
     "genre": null,
     "note": null,
-    "instructor_id": "i10914"
+    "instructor_id": "i10936"
   },
   {
     "gym_id": "jexer",
@@ -465,7 +447,7 @@
     "reservation_required": true,
     "genre": null,
     "note": null,
-    "instructor_id": "i10914"
+    "instructor_id": "i10936"
   },
   {
     "gym_id": "jexer",
@@ -483,7 +465,7 @@
     "reservation_required": true,
     "genre": null,
     "note": null,
-    "instructor_id": "i8090"
+    "instructor_id": "i8125"
   },
   {
     "gym_id": "jexer",
@@ -494,14 +476,14 @@
     "day": "火",
     "start": "19:30",
     "end": "20:15",
-    "class_name": "LESMILLS DANCE",
-    "category": "JAZZ DANCE",
-    "instructor": "AMI",
+    "class_name": "WOW!HIP",
+    "category": "OTHER",
+    "instructor": "kaho",
     "studio": "Studio Natural",
     "reservation_required": true,
     "genre": null,
     "note": null,
-    "instructor_id": "i1013"
+    "instructor_id": "i10937"
   },
   {
     "gym_id": "jexer",
@@ -512,14 +494,14 @@
     "day": "火",
     "start": "20:35",
     "end": "21:20",
-    "class_name": "UBOUND45",
-    "category": "CYCLING",
-    "instructor": "chiho",
+    "class_name": "BODYATTACK45",
+    "category": "MARTIAL ARTS",
+    "instructor": "石田智裕",
     "studio": "Studio Natural",
     "reservation_required": true,
     "genre": null,
     "note": null,
-    "instructor_id": "i10915"
+    "instructor_id": "i10880"
   },
   {
     "gym_id": "jexer",
@@ -528,9 +510,9 @@
     "region": "関東",
     "prefecture": "東京都",
     "day": "火",
-    "start": "07:20",
-    "end": "08:05",
-    "class_name": "岩盤浴~warm~ Free Time",
+    "start": "07:10",
+    "end": "08:00",
+    "class_name": "岩盤浴 Free Time ~Warm~",
     "category": "OTHER",
     "instructor": null,
     "studio": "Studio Volcano",
@@ -555,7 +537,7 @@
     "reservation_required": true,
     "genre": null,
     "note": null,
-    "instructor_id": "i3938"
+    "instructor_id": "i3878"
   },
   {
     "gym_id": "jexer",
@@ -566,14 +548,14 @@
     "day": "火",
     "start": "09:50",
     "end": "10:35",
-    "class_name": "美軸ラインストレッチ ~Warm~",
+    "class_name": "美軸ライン ストレッチ ~Warm~",
     "category": "STRETCH & RELAX",
     "instructor": "香取知里",
     "studio": "Studio Volcano",
     "reservation_required": true,
     "genre": null,
     "note": null,
-    "instructor_id": "i8116"
+    "instructor_id": "i8151"
   },
   {
     "gym_id": "jexer",
@@ -591,7 +573,7 @@
     "reservation_required": true,
     "genre": null,
     "note": null,
-    "instructor_id": "i1670"
+    "instructor_id": "i1657"
   },
   {
     "gym_id": "jexer",
@@ -609,7 +591,7 @@
     "reservation_required": true,
     "genre": null,
     "note": null,
-    "instructor_id": "i3938"
+    "instructor_id": "i3878"
   },
   {
     "gym_id": "jexer",
@@ -618,16 +600,16 @@
     "region": "関東",
     "prefecture": "東京都",
     "day": "火",
-    "start": "13:45",
-    "end": "14:15",
-    "class_name": "筋膜リリース",
-    "category": "STRENGTH & CORE",
-    "instructor": "Ruri",
+    "start": "13:40",
+    "end": "14:25",
+    "class_name": "ピラティス ~Warm~",
+    "category": "PILATES",
+    "instructor": "美馬らん",
     "studio": "Studio Volcano",
     "reservation_required": true,
     "genre": null,
     "note": null,
-    "instructor_id": "i10910"
+    "instructor_id": "i10938"
   },
   {
     "gym_id": "jexer",
@@ -636,7 +618,7 @@
     "region": "関東",
     "prefecture": "東京都",
     "day": "火",
-    "start": "15:00",
+    "start": "14:55",
     "end": "17:00",
     "class_name": "岩盤浴 Free Time",
     "category": "OTHER",
@@ -656,14 +638,14 @@
     "day": "火",
     "start": "17:30",
     "end": "18:15",
-    "class_name": "VolcanoYoga ビギナー",
+    "class_name": "VolcanoYoga リフレッシュ",
     "category": "YOGA",
-    "instructor": "Mirei",
+    "instructor": "松成広子",
     "studio": "Studio Volcano",
     "reservation_required": true,
     "genre": null,
     "note": "ホット",
-    "instructor_id": "i10916"
+    "instructor_id": "i10891"
   },
   {
     "gym_id": "jexer",
@@ -676,12 +658,12 @@
     "end": "19:20",
     "class_name": "VolcanoYoga 骨盤調整",
     "category": "YOGA",
-    "instructor": "Mirei",
+    "instructor": "増本佑里",
     "studio": "Studio Volcano",
     "reservation_required": true,
     "genre": null,
     "note": "ホット",
-    "instructor_id": "i10916"
+    "instructor_id": "i10939"
   },
   {
     "gym_id": "jexer",
@@ -690,8 +672,8 @@
     "region": "関東",
     "prefecture": "東京都",
     "day": "火",
-    "start": "19:40",
-    "end": "20:25",
+    "start": "19:45",
+    "end": "20:30",
     "class_name": "BODYBALANCE45",
     "category": "WELLNESS",
     "instructor": "Rie",
@@ -699,7 +681,7 @@
     "reservation_required": true,
     "genre": null,
     "note": "ホット",
-    "instructor_id": "i8090"
+    "instructor_id": "i8125"
   },
   {
     "gym_id": "jexer",
@@ -717,7 +699,7 @@
     "reservation_required": true,
     "genre": null,
     "note": "ホット",
-    "instructor_id": "i10917"
+    "instructor_id": "i10940"
   },
   {
     "gym_id": "jexer",
@@ -726,8 +708,8 @@
     "region": "関東",
     "prefecture": "東京都",
     "day": "水",
-    "start": "10:20",
-    "end": "11:05",
+    "start": "09:30",
+    "end": "10:15",
     "class_name": "BODYCOMBAT45",
     "category": "MARTIAL ARTS",
     "instructor": "福川竣祐",
@@ -735,7 +717,7 @@
     "reservation_required": true,
     "genre": null,
     "note": null,
-    "instructor_id": "i10911"
+    "instructor_id": "i10931"
   },
   {
     "gym_id": "jexer",
@@ -744,16 +726,34 @@
     "region": "関東",
     "prefecture": "東京都",
     "day": "水",
-    "start": "11:35",
-    "end": "12:20",
-    "class_name": "BODYPUMP45",
-    "category": "STRENGTH & CORE",
-    "instructor": "Ruri",
+    "start": "10:40",
+    "end": "11:25",
+    "class_name": "BODYBALANCE45",
+    "category": "WELLNESS",
+    "instructor": "福川竣祐",
     "studio": "Studio Natural",
     "reservation_required": true,
     "genre": null,
     "note": null,
-    "instructor_id": "i10910"
+    "instructor_id": "i10931"
+  },
+  {
+    "gym_id": "jexer",
+    "store_id": "fitness_32",
+    "store": "ジェクサー・フィットネス＆スパ 大塚",
+    "region": "関東",
+    "prefecture": "東京都",
+    "day": "水",
+    "start": "11:45",
+    "end": "12:30",
+    "class_name": "BODYPUMP45",
+    "category": "STRENGTH & CORE",
+    "instructor": "猪股愛美",
+    "studio": "Studio Natural",
+    "reservation_required": true,
+    "genre": null,
+    "note": null,
+    "instructor_id": "i10941"
   },
   {
     "gym_id": "jexer",
@@ -766,12 +766,12 @@
     "end": "13:35",
     "class_name": "BODYATTACK45",
     "category": "MARTIAL ARTS",
-    "instructor": "Ruri",
+    "instructor": "猪股愛美",
     "studio": "Studio Natural",
     "reservation_required": true,
     "genre": null,
     "note": null,
-    "instructor_id": "i10910"
+    "instructor_id": "i10941"
   },
   {
     "gym_id": "jexer",
@@ -789,7 +789,7 @@
     "reservation_required": true,
     "genre": null,
     "note": null,
-    "instructor_id": "i8058"
+    "instructor_id": "i8093"
   },
   {
     "gym_id": "jexer",
@@ -807,7 +807,25 @@
     "reservation_required": true,
     "genre": null,
     "note": null,
-    "instructor_id": "i8058"
+    "instructor_id": "i8093"
+  },
+  {
+    "gym_id": "jexer",
+    "store_id": "fitness_32",
+    "store": "ジェクサー・フィットネス＆スパ 大塚",
+    "region": "関東",
+    "prefecture": "東京都",
+    "day": "水",
+    "start": "16:15",
+    "end": "17:30",
+    "class_name": "AJDF短期スクール ジャズファンク",
+    "category": "JAZZ DANCE",
+    "instructor": "高橋奈津",
+    "studio": "Studio Natural",
+    "reservation_required": false,
+    "genre": null,
+    "note": null,
+    "instructor_id": "i8093"
   },
   {
     "gym_id": "jexer",
@@ -825,7 +843,7 @@
     "reservation_required": true,
     "genre": null,
     "note": null,
-    "instructor_id": "i10918"
+    "instructor_id": "i10942"
   },
   {
     "gym_id": "jexer",
@@ -843,7 +861,7 @@
     "reservation_required": true,
     "genre": null,
     "note": null,
-    "instructor_id": "i10918"
+    "instructor_id": "i10942"
   },
   {
     "gym_id": "jexer",
@@ -856,12 +874,12 @@
     "end": "20:35",
     "class_name": "UBOUND45",
     "category": "CYCLING",
-    "instructor": "chiho",
+    "instructor": "kaho",
     "studio": "Studio Natural",
     "reservation_required": true,
     "genre": null,
     "note": null,
-    "instructor_id": "i10915"
+    "instructor_id": "i10937"
   },
   {
     "gym_id": "jexer",
@@ -874,12 +892,12 @@
     "end": "21:45",
     "class_name": "BODYCOMBAT45",
     "category": "MARTIAL ARTS",
-    "instructor": "互太朗",
+    "instructor": "あかり",
     "studio": "Studio Natural",
     "reservation_required": true,
     "genre": null,
     "note": null,
-    "instructor_id": "i10919"
+    "instructor_id": "i10943"
   },
   {
     "gym_id": "jexer",
@@ -890,14 +908,14 @@
     "day": "水",
     "start": "07:30",
     "end": "08:15",
-    "class_name": "VolcanoYogaミドル ~骨盤調整~",
+    "class_name": "VolcanoYoga ミドル ~骨盤調整~",
     "category": "YOGA",
     "instructor": "尾島真理",
     "studio": "Studio Volcano",
     "reservation_required": true,
     "genre": null,
     "note": "ホット",
-    "instructor_id": "i10879"
+    "instructor_id": "i10902"
   },
   {
     "gym_id": "jexer",
@@ -907,7 +925,7 @@
     "prefecture": "東京都",
     "day": "水",
     "start": "08:45",
-    "end": "09:30",
+    "end": "10:05",
     "class_name": "岩盤浴 Free Time",
     "category": "OTHER",
     "instructor": null,
@@ -933,7 +951,7 @@
     "reservation_required": true,
     "genre": null,
     "note": "ホット",
-    "instructor_id": "i10869"
+    "instructor_id": "i10892"
   },
   {
     "gym_id": "jexer",
@@ -946,12 +964,12 @@
     "end": "12:25",
     "class_name": "VolcanoYoga デトックス",
     "category": "YOGA",
-    "instructor": "KANA",
+    "instructor": "MARI",
     "studio": "Studio Volcano",
     "reservation_required": true,
     "genre": null,
     "note": "ホット",
-    "instructor_id": "i3938"
+    "instructor_id": "i1668"
   },
   {
     "gym_id": "jexer",
@@ -962,14 +980,14 @@
     "day": "水",
     "start": "13:10",
     "end": "13:55",
-    "class_name": "美軸ラインストレッチ ~Warm~",
+    "class_name": "美軸ライン ストレッチ ~Warm~",
     "category": "STRETCH & RELAX",
     "instructor": "yuka",
     "studio": "Studio Volcano",
     "reservation_required": true,
     "genre": null,
     "note": null,
-    "instructor_id": "i2183"
+    "instructor_id": "i2169"
   },
   {
     "gym_id": "jexer",
@@ -987,7 +1005,7 @@
     "reservation_required": true,
     "genre": null,
     "note": null,
-    "instructor_id": "i2183"
+    "instructor_id": "i2169"
   },
   {
     "gym_id": "jexer",
@@ -996,8 +1014,8 @@
     "region": "関東",
     "prefecture": "東京都",
     "day": "水",
-    "start": "15:50",
-    "end": "16:50",
+    "start": "15:30",
+    "end": "17:05",
     "class_name": "岩盤浴 Free Time",
     "category": "OTHER",
     "instructor": null,
@@ -1023,7 +1041,7 @@
     "reservation_required": true,
     "genre": null,
     "note": "ホット",
-    "instructor_id": "i10873"
+    "instructor_id": "i10897"
   },
   {
     "gym_id": "jexer",
@@ -1041,7 +1059,7 @@
     "reservation_required": true,
     "genre": null,
     "note": "ホット",
-    "instructor_id": "i10891"
+    "instructor_id": "i10915"
   },
   {
     "gym_id": "jexer",
@@ -1059,7 +1077,7 @@
     "reservation_required": true,
     "genre": null,
     "note": "ホット / 女性専用クラス",
-    "instructor_id": "i10891"
+    "instructor_id": "i10915"
   },
   {
     "gym_id": "jexer",
@@ -1077,7 +1095,7 @@
     "reservation_required": true,
     "genre": null,
     "note": "ホット",
-    "instructor_id": "i10848"
+    "instructor_id": "i10871"
   },
   {
     "gym_id": "jexer",
@@ -1090,12 +1108,12 @@
     "end": "08:10",
     "class_name": "BODYCOMBAT45",
     "category": "MARTIAL ARTS",
-    "instructor": "互太朗",
+    "instructor": "山崎舞子",
     "studio": "Studio Natural",
     "reservation_required": true,
     "genre": null,
     "note": null,
-    "instructor_id": "i10919"
+    "instructor_id": "i10944"
   },
   {
     "gym_id": "jexer",
@@ -1113,7 +1131,7 @@
     "reservation_required": true,
     "genre": null,
     "note": null,
-    "instructor_id": "i10920"
+    "instructor_id": "i10945"
   },
   {
     "gym_id": "jexer",
@@ -1131,7 +1149,7 @@
     "reservation_required": true,
     "genre": null,
     "note": null,
-    "instructor_id": "i883"
+    "instructor_id": "i870"
   },
   {
     "gym_id": "jexer",
@@ -1149,7 +1167,7 @@
     "reservation_required": true,
     "genre": null,
     "note": null,
-    "instructor_id": "i10921"
+    "instructor_id": "i10946"
   },
   {
     "gym_id": "jexer",
@@ -1160,14 +1178,14 @@
     "day": "金",
     "start": "13:40",
     "end": "14:25",
-    "class_name": "BODYATTACK45",
-    "category": "MARTIAL ARTS",
-    "instructor": "互太朗",
+    "class_name": "LESMILLS DANCE",
+    "category": "JAZZ DANCE",
+    "instructor": "AMI",
     "studio": "Studio Natural",
     "reservation_required": true,
     "genre": null,
     "note": null,
-    "instructor_id": "i10919"
+    "instructor_id": "i1000"
   },
   {
     "gym_id": "jexer",
@@ -1185,7 +1203,7 @@
     "reservation_required": true,
     "genre": null,
     "note": null,
-    "instructor_id": "i3938"
+    "instructor_id": "i3878"
   },
   {
     "gym_id": "jexer",
@@ -1203,7 +1221,7 @@
     "reservation_required": true,
     "genre": null,
     "note": null,
-    "instructor_id": "i3938"
+    "instructor_id": "i3878"
   },
   {
     "gym_id": "jexer",
@@ -1221,7 +1239,7 @@
     "reservation_required": true,
     "genre": null,
     "note": null,
-    "instructor_id": "i8090"
+    "instructor_id": "i8125"
   },
   {
     "gym_id": "jexer",
@@ -1239,7 +1257,7 @@
     "reservation_required": true,
     "genre": null,
     "note": null,
-    "instructor_id": "i8090"
+    "instructor_id": "i8125"
   },
   {
     "gym_id": "jexer",
@@ -1250,14 +1268,14 @@
     "day": "金",
     "start": "20:05",
     "end": "20:35",
-    "class_name": "BODYATTACK30",
-    "category": "MARTIAL ARTS",
-    "instructor": "てっぺー",
+    "class_name": "UBOUND30",
+    "category": "CYCLING",
+    "instructor": "kaho",
     "studio": "Studio Natural",
     "reservation_required": true,
     "genre": null,
     "note": null,
-    "instructor_id": "i10922"
+    "instructor_id": "i10937"
   },
   {
     "gym_id": "jexer",
@@ -1275,7 +1293,7 @@
     "reservation_required": true,
     "genre": null,
     "note": null,
-    "instructor_id": "i10809"
+    "instructor_id": "i10828"
   },
   {
     "gym_id": "jexer",
@@ -1284,9 +1302,9 @@
     "region": "関東",
     "prefecture": "東京都",
     "day": "金",
-    "start": "07:30",
+    "start": "07:10",
     "end": "09:30",
-    "class_name": "岩盤浴~warm~ Free Time",
+    "class_name": "岩盤浴 Free Time ~Warm~",
     "category": "OTHER",
     "instructor": null,
     "studio": "Studio Volcano",
@@ -1304,14 +1322,14 @@
     "day": "金",
     "start": "10:00",
     "end": "10:45",
-    "class_name": "骨格トレーニング Re:style Focus~Warm~",
+    "class_name": "骨格トレーニング Re:style Focus ~Warm~",
     "category": "STRENGTH & CORE",
     "instructor": "マリコ",
     "studio": "Studio Volcano",
     "reservation_required": true,
     "genre": null,
     "note": null,
-    "instructor_id": "i10923"
+    "instructor_id": "i10947"
   },
   {
     "gym_id": "jexer",
@@ -1322,14 +1340,14 @@
     "day": "金",
     "start": "11:10",
     "end": "11:55",
-    "class_name": "ペルビックストレッチ ~Warm~",
+    "class_name": "ペルビック ストレッチ ~Warm~",
     "category": "STRETCH & RELAX",
     "instructor": "ユキ",
     "studio": "Studio Volcano",
     "reservation_required": true,
     "genre": null,
     "note": null,
-    "instructor_id": "i10890"
+    "instructor_id": "i10914"
   },
   {
     "gym_id": "jexer",
@@ -1347,7 +1365,7 @@
     "reservation_required": true,
     "genre": null,
     "note": null,
-    "instructor_id": "i10890"
+    "instructor_id": "i10914"
   },
   {
     "gym_id": "jexer",
@@ -1356,16 +1374,16 @@
     "region": "関東",
     "prefecture": "東京都",
     "day": "金",
-    "start": "13:50",
-    "end": "14:35",
-    "class_name": "リラックスヨガ ~Warm~",
+    "start": "13:20",
+    "end": "14:05",
+    "class_name": "リラックスヨガ ~全身調整Warm~",
     "category": "YOGA",
     "instructor": "小松渚",
     "studio": "Studio Volcano",
     "reservation_required": true,
     "genre": null,
     "note": null,
-    "instructor_id": "i10873"
+    "instructor_id": "i10897"
   },
   {
     "gym_id": "jexer",
@@ -1374,15 +1392,33 @@
     "region": "関東",
     "prefecture": "東京都",
     "day": "金",
-    "start": "15:00",
-    "end": "16:00",
-    "class_name": "岩盤浴 Free Time",
-    "category": "OTHER",
-    "instructor": null,
+    "start": "14:25",
+    "end": "14:55",
+    "class_name": "筋膜リリース",
+    "category": "STRENGTH & CORE",
+    "instructor": "Lucas",
     "studio": "Studio Volcano",
     "reservation_required": true,
     "genre": null,
     "note": null,
+    "instructor_id": "i10948"
+  },
+  {
+    "gym_id": "jexer",
+    "store_id": "fitness_32",
+    "store": "ジェクサー・フィットネス＆スパ 大塚",
+    "region": "関東",
+    "prefecture": "東京都",
+    "day": "金",
+    "start": "15:25",
+    "end": "16:05",
+    "class_name": "岩盤浴 Free Time",
+    "category": "OTHER",
+    "instructor": null,
+    "studio": "Studio Volcano",
+    "reservation_required": false,
+    "genre": null,
+    "note": "ホット",
     "instructor_id": null
   },
   {
@@ -1394,14 +1430,14 @@
     "day": "金",
     "start": "16:35",
     "end": "17:20",
-    "class_name": "Volcano Yoga リンパフロー",
+    "class_name": "VolcanoYoga リンパフロー",
     "category": "YOGA",
     "instructor": "阿部理佳子",
     "studio": "Studio Volcano",
-    "reservation_required": false,
+    "reservation_required": true,
     "genre": null,
     "note": "ホット",
-    "instructor_id": "i10924"
+    "instructor_id": "i10949"
   },
   {
     "gym_id": "jexer",
@@ -1412,14 +1448,14 @@
     "day": "金",
     "start": "17:40",
     "end": "18:25",
-    "class_name": "Volcano Yoga ビギナー",
+    "class_name": "VolcanoYoga ビギナー",
     "category": "YOGA",
     "instructor": "倉又由紀子",
     "studio": "Studio Volcano",
     "reservation_required": true,
     "genre": null,
     "note": "ホット",
-    "instructor_id": "i10872"
+    "instructor_id": "i10896"
   },
   {
     "gym_id": "jexer",
@@ -1430,14 +1466,14 @@
     "day": "金",
     "start": "18:55",
     "end": "19:40",
-    "class_name": "Volcano Yoga デトックス",
+    "class_name": "VolcanoYoga デトックス",
     "category": "YOGA",
     "instructor": "Tomoko",
     "studio": "Studio Volcano",
     "reservation_required": true,
     "genre": null,
     "note": "ホット",
-    "instructor_id": "i2418"
+    "instructor_id": "i2395"
   },
   {
     "gym_id": "jexer",
@@ -1448,14 +1484,14 @@
     "day": "金",
     "start": "20:00",
     "end": "20:45",
-    "class_name": "Volcano Yoga リンパフロー",
+    "class_name": "VolcanoYoga リンパフロー",
     "category": "YOGA",
     "instructor": "Tomoko",
     "studio": "Studio Volcano",
     "reservation_required": true,
     "genre": null,
     "note": "ホット",
-    "instructor_id": "i2418"
+    "instructor_id": "i2395"
   },
   {
     "gym_id": "jexer",
@@ -1473,7 +1509,7 @@
     "reservation_required": true,
     "genre": null,
     "note": "ホット",
-    "instructor_id": "i4487"
+    "instructor_id": "i4435"
   },
   {
     "gym_id": "jexer",
@@ -1482,16 +1518,16 @@
     "region": "関東",
     "prefecture": "東京都",
     "day": "土",
-    "start": "09:40",
-    "end": "10:25",
+    "start": "09:35",
+    "end": "10:20",
     "class_name": "BODYPUMP45",
     "category": "STRENGTH & CORE",
-    "instructor": "Ruri",
+    "instructor": "志乃",
     "studio": "Studio Natural",
     "reservation_required": true,
     "genre": null,
     "note": null,
-    "instructor_id": "i10910"
+    "instructor_id": "i8718"
   },
   {
     "gym_id": "jexer",
@@ -1509,7 +1545,7 @@
     "reservation_required": true,
     "genre": null,
     "note": null,
-    "instructor_id": "i10925"
+    "instructor_id": "i10950"
   },
   {
     "gym_id": "jexer",
@@ -1527,7 +1563,7 @@
     "reservation_required": true,
     "genre": null,
     "note": null,
-    "instructor_id": "i8684"
+    "instructor_id": "i6079"
   },
   {
     "gym_id": "jexer",
@@ -1545,7 +1581,7 @@
     "reservation_required": true,
     "genre": null,
     "note": null,
-    "instructor_id": "i8684"
+    "instructor_id": "i6079"
   },
   {
     "gym_id": "jexer",
@@ -1563,7 +1599,7 @@
     "reservation_required": true,
     "genre": null,
     "note": null,
-    "instructor_id": "i8042"
+    "instructor_id": "i8077"
   },
   {
     "gym_id": "jexer",
@@ -1581,7 +1617,7 @@
     "reservation_required": true,
     "genre": null,
     "note": null,
-    "instructor_id": "i10926"
+    "instructor_id": "i10951"
   },
   {
     "gym_id": "jexer",
@@ -1594,12 +1630,12 @@
     "end": "17:20",
     "class_name": "BODYATTACK45",
     "category": "MARTIAL ARTS",
-    "instructor": "Ruri",
+    "instructor": "松村真里",
     "studio": "Studio Natural",
     "reservation_required": true,
     "genre": null,
     "note": null,
-    "instructor_id": "i10910"
+    "instructor_id": "i10952"
   },
   {
     "gym_id": "jexer",
@@ -1617,7 +1653,7 @@
     "reservation_required": true,
     "genre": null,
     "note": null,
-    "instructor_id": "i10927"
+    "instructor_id": "i10953"
   },
   {
     "gym_id": "jexer",
@@ -1635,7 +1671,7 @@
     "reservation_required": true,
     "genre": null,
     "note": null,
-    "instructor_id": "i10927"
+    "instructor_id": "i10953"
   },
   {
     "gym_id": "jexer",
@@ -1644,8 +1680,8 @@
     "region": "関東",
     "prefecture": "東京都",
     "day": "土",
-    "start": "08:15",
-    "end": "09:15",
+    "start": "08:10",
+    "end": "09:10",
     "class_name": "岩盤浴 Free Time ~Warm~",
     "category": "OTHER",
     "instructor": null,
@@ -1664,14 +1700,14 @@
     "day": "土",
     "start": "09:40",
     "end": "10:25",
-    "class_name": "ペルビックストレッチ ~Warm~",
+    "class_name": "ペルビック ストレッチ ~Warm~",
     "category": "STRETCH & RELAX",
     "instructor": "桂井由佳里",
     "studio": "Studio Volcano",
     "reservation_required": true,
     "genre": null,
     "note": null,
-    "instructor_id": "i10928"
+    "instructor_id": "i10954"
   },
   {
     "gym_id": "jexer",
@@ -1689,7 +1725,7 @@
     "reservation_required": true,
     "genre": null,
     "note": null,
-    "instructor_id": "i10825"
+    "instructor_id": "i10847"
   },
   {
     "gym_id": "jexer",
@@ -1707,7 +1743,7 @@
     "reservation_required": true,
     "genre": null,
     "note": null,
-    "instructor_id": "i10929"
+    "instructor_id": "i10955"
   },
   {
     "gym_id": "jexer",
@@ -1716,16 +1752,16 @@
     "region": "関東",
     "prefecture": "東京都",
     "day": "土",
-    "start": "13:30",
-    "end": "14:15",
-    "class_name": "BODYBALANCE45 ~FLEXIBILITY~",
+    "start": "13:20",
+    "end": "14:05",
+    "class_name": "BODYBALANCE45~FLEXIBILITY~",
     "category": "WELLNESS",
-    "instructor": "Ruri",
+    "instructor": "Rie",
     "studio": "Studio Volcano",
     "reservation_required": true,
     "genre": null,
     "note": null,
-    "instructor_id": "i10910"
+    "instructor_id": "i8125"
   },
   {
     "gym_id": "jexer",
@@ -1734,16 +1770,16 @@
     "region": "関東",
     "prefecture": "東京都",
     "day": "土",
-    "start": "14:35",
-    "end": "15:20",
-    "class_name": "WOW!HIP~Warm~",
+    "start": "14:30",
+    "end": "15:15",
+    "class_name": "WOW!HIP ~Warm~ 昇温中",
     "category": "OTHER",
     "instructor": "Rie",
     "studio": "Studio Volcano",
     "reservation_required": true,
     "genre": null,
     "note": null,
-    "instructor_id": "i8090"
+    "instructor_id": "i8125"
   },
   {
     "gym_id": "jexer",
@@ -1752,8 +1788,8 @@
     "region": "関東",
     "prefecture": "東京都",
     "day": "土",
-    "start": "16:00",
-    "end": "16:45",
+    "start": "15:35",
+    "end": "16:20",
     "class_name": "VolcanoYoga デトックス",
     "category": "YOGA",
     "instructor": "Rie",
@@ -1761,7 +1797,7 @@
     "reservation_required": true,
     "genre": null,
     "note": "ホット",
-    "instructor_id": "i8090"
+    "instructor_id": "i8125"
   },
   {
     "gym_id": "jexer",
@@ -1770,8 +1806,26 @@
     "region": "関東",
     "prefecture": "東京都",
     "day": "土",
-    "start": "17:30",
-    "end": "18:15",
+    "start": "16:40",
+    "end": "17:25",
+    "class_name": "Seasonal Flow Yoga",
+    "category": "YOGA",
+    "instructor": "KANA",
+    "studio": "Studio Volcano",
+    "reservation_required": true,
+    "genre": null,
+    "note": "ホット",
+    "instructor_id": "i3878"
+  },
+  {
+    "gym_id": "jexer",
+    "store_id": "fitness_32",
+    "store": "ジェクサー・フィットネス＆スパ 大塚",
+    "region": "関東",
+    "prefecture": "東京都",
+    "day": "土",
+    "start": "17:45",
+    "end": "18:30",
     "class_name": "VolcanoYoga ビギナー",
     "category": "YOGA",
     "instructor": "菅野有希",
@@ -1779,7 +1833,7 @@
     "reservation_required": true,
     "genre": null,
     "note": "ホット",
-    "instructor_id": "i10930"
+    "instructor_id": "i10956"
   },
   {
     "gym_id": "jexer",
@@ -1788,8 +1842,8 @@
     "region": "関東",
     "prefecture": "東京都",
     "day": "土",
-    "start": "18:45",
-    "end": "19:30",
+    "start": "18:50",
+    "end": "19:35",
     "class_name": "VolcanoYoga ミドル",
     "category": "YOGA",
     "instructor": "菅野有希",
@@ -1797,7 +1851,7 @@
     "reservation_required": true,
     "genre": null,
     "note": "ホット",
-    "instructor_id": "i10930"
+    "instructor_id": "i10956"
   },
   {
     "gym_id": "jexer",
@@ -1815,7 +1869,7 @@
     "reservation_required": true,
     "genre": null,
     "note": null,
-    "instructor_id": "i10879"
+    "instructor_id": "i10902"
   },
   {
     "gym_id": "jexer",
@@ -1833,7 +1887,7 @@
     "reservation_required": true,
     "genre": null,
     "note": null,
-    "instructor_id": "i10920"
+    "instructor_id": "i10945"
   },
   {
     "gym_id": "jexer",
@@ -1844,14 +1898,14 @@
     "day": "日",
     "start": "11:40",
     "end": "12:25",
-    "class_name": "エアロビクスオリジナル",
+    "class_name": "エアロビクス オリジナル",
     "category": "AEROBICS",
     "instructor": "廣田茂子",
     "studio": "Studio Natural",
     "reservation_required": true,
     "genre": null,
     "note": null,
-    "instructor_id": "i883"
+    "instructor_id": "i870"
   },
   {
     "gym_id": "jexer",
@@ -1862,14 +1916,14 @@
     "day": "日",
     "start": "12:45",
     "end": "13:30",
-    "class_name": "BODYPUMP45",
+    "class_name": "BODYPUMP HEAVY45",
     "category": "STRENGTH & CORE",
-    "instructor": "山下璃久",
+    "instructor": "福川竣祐",
     "studio": "Studio Natural",
     "reservation_required": true,
     "genre": null,
     "note": null,
-    "instructor_id": "i2299"
+    "instructor_id": "i10931"
   },
   {
     "gym_id": "jexer",
@@ -1882,12 +1936,12 @@
     "end": "14:35",
     "class_name": "BODYCOMBAT45",
     "category": "MARTIAL ARTS",
-    "instructor": "山下璃久",
+    "instructor": "福川竣祐",
     "studio": "Studio Natural",
     "reservation_required": true,
     "genre": null,
     "note": null,
-    "instructor_id": "i2299"
+    "instructor_id": "i10931"
   },
   {
     "gym_id": "jexer",
@@ -1905,7 +1959,7 @@
     "reservation_required": true,
     "genre": null,
     "note": null,
-    "instructor_id": "i5613"
+    "instructor_id": "i5589"
   },
   {
     "gym_id": "jexer",
@@ -1923,7 +1977,7 @@
     "reservation_required": true,
     "genre": null,
     "note": null,
-    "instructor_id": "i8090"
+    "instructor_id": "i8125"
   },
   {
     "gym_id": "jexer",
@@ -1934,14 +1988,14 @@
     "day": "日",
     "start": "17:05",
     "end": "17:50",
-    "class_name": "BODYATTACK45",
-    "category": "MARTIAL ARTS",
-    "instructor": "互太朗",
+    "class_name": "BODYPUMP45",
+    "category": "STRENGTH & CORE",
+    "instructor": "Rie",
     "studio": "Studio Natural",
     "reservation_required": true,
     "genre": null,
     "note": null,
-    "instructor_id": "i10919"
+    "instructor_id": "i8125"
   },
   {
     "gym_id": "jexer",
@@ -1950,7 +2004,7 @@
     "region": "関東",
     "prefecture": "東京都",
     "day": "日",
-    "start": "08:30",
+    "start": "08:10",
     "end": "09:30",
     "class_name": "岩盤浴 Free Time",
     "category": "OTHER",
@@ -1977,7 +2031,7 @@
     "reservation_required": true,
     "genre": null,
     "note": "ホット",
-    "instructor_id": "i10931"
+    "instructor_id": "i10957"
   },
   {
     "gym_id": "jexer",
@@ -1995,7 +2049,7 @@
     "reservation_required": true,
     "genre": null,
     "note": "ホット",
-    "instructor_id": "i2418"
+    "instructor_id": "i2395"
   },
   {
     "gym_id": "jexer",
@@ -2006,14 +2060,14 @@
     "day": "日",
     "start": "12:30",
     "end": "13:15",
-    "class_name": "VolcanoYoga リフレッシュ",
+    "class_name": "VolcanoYoga デトックス",
     "category": "YOGA",
     "instructor": "Chika",
     "studio": "Studio Volcano",
     "reservation_required": true,
     "genre": null,
     "note": "ホット",
-    "instructor_id": "i5613"
+    "instructor_id": "i5589"
   },
   {
     "gym_id": "jexer",
@@ -2024,14 +2078,14 @@
     "day": "日",
     "start": "13:45",
     "end": "14:30",
-    "class_name": "VolcanoYogaミドル ~歪み調整~",
+    "class_name": "VolcanoYoga ミドル ~歪み調整~",
     "category": "YOGA",
     "instructor": "YUMIYAN",
     "studio": "Studio Volcano",
     "reservation_required": true,
     "genre": null,
     "note": "ホット",
-    "instructor_id": "i10893"
+    "instructor_id": "i10917"
   },
   {
     "gym_id": "jexer",
@@ -2049,7 +2103,7 @@
     "reservation_required": true,
     "genre": null,
     "note": "ホット",
-    "instructor_id": "i10893"
+    "instructor_id": "i10917"
   },
   {
     "gym_id": "jexer",
@@ -2067,7 +2121,7 @@
     "reservation_required": true,
     "genre": null,
     "note": "ホット",
-    "instructor_id": "i10879"
+    "instructor_id": "i10902"
   },
   {
     "gym_id": "jexer",
@@ -2080,11 +2134,11 @@
     "end": "18:05",
     "class_name": "VolcanoYoga リフレッシュ",
     "category": "YOGA",
-    "instructor": "Rie",
+    "instructor": "kaho",
     "studio": "Studio Volcano",
     "reservation_required": true,
     "genre": null,
     "note": "ホット",
-    "instructor_id": "i8090"
+    "instructor_id": "i10937"
   }
 ]

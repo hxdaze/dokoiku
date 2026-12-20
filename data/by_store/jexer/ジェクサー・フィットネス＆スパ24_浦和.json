@@ -44,14 +44,14 @@
     "day": "月",
     "start": "10:15",
     "end": "11:00",
-    "class_name": "チョアチョアフィット",
-    "category": "OTHER",
-    "instructor": "Maki",
+    "class_name": "BODYPUMP",
+    "category": "STRENGTH & CORE",
+    "instructor": "昆直毅",
     "studio": "5F BLUE Studio",
     "reservation_required": true,
     "genre": null,
-    "note": "定員42名",
-    "instructor_id": "i2538"
+    "note": "備品制限あり / 定員42名",
+    "instructor_id": "i11005"
   },
   {
     "gym_id": "jexer",
@@ -69,7 +69,7 @@
     "reservation_required": true,
     "genre": null,
     "note": "備品制限あり / 定員42名",
-    "instructor_id": "i10977"
+    "instructor_id": "i11006"
   },
   {
     "gym_id": "jexer",
@@ -87,7 +87,7 @@
     "reservation_required": true,
     "genre": null,
     "note": "定員42名",
-    "instructor_id": "i10978"
+    "instructor_id": "i11007"
   },
   {
     "gym_id": "jexer",
@@ -105,7 +105,7 @@
     "reservation_required": true,
     "genre": null,
     "note": "定員42名",
-    "instructor_id": "i10979"
+    "instructor_id": "i11008"
   },
   {
     "gym_id": "jexer",
@@ -141,7 +141,7 @@
     "reservation_required": true,
     "genre": null,
     "note": "定員42名",
-    "instructor_id": "i7652"
+    "instructor_id": "i7687"
   },
   {
     "gym_id": "jexer",
@@ -152,14 +152,14 @@
     "day": "月",
     "start": "19:55",
     "end": "20:25",
-    "class_name": "WOW!HIP",
-    "category": "OTHER",
-    "instructor": "MISUZU",
+    "class_name": "BODYPUMP",
+    "category": "STRENGTH & CORE",
+    "instructor": "堀江雄太",
     "studio": "5F BLUE Studio",
     "reservation_required": true,
     "genre": null,
     "note": "備品制限あり / 定員42名",
-    "instructor_id": "i10980"
+    "instructor_id": "i11009"
   },
   {
     "gym_id": "jexer",
@@ -172,12 +172,12 @@
     "end": "21:30",
     "class_name": "BODY COMBAT",
     "category": "MARTIAL ARTS",
-    "instructor": "MISUZU",
+    "instructor": "YUHI",
     "studio": "5F BLUE Studio",
     "reservation_required": true,
     "genre": null,
     "note": "定員42名",
-    "instructor_id": "i10980"
+    "instructor_id": "i11010"
   },
   {
     "gym_id": "jexer",
@@ -231,7 +231,25 @@
     "reservation_required": true,
     "genre": null,
     "note": "備品制限あり / 定員28名",
-    "instructor_id": "i10981"
+    "instructor_id": "i11011"
+  },
+  {
+    "gym_id": "jexer",
+    "store_id": "fitness_45",
+    "store": "ジェクサー・フィットネス＆スパ24 浦和",
+    "region": "関東",
+    "prefecture": "埼玉県",
+    "day": "月",
+    "start": "11:20",
+    "end": "12:05",
+    "class_name": "K-POPCHOA",
+    "category": "STREET DANCE",
+    "instructor": "Maki",
+    "studio": "6F RED Studio",
+    "reservation_required": true,
+    "genre": null,
+    "note": "定員28名",
+    "instructor_id": "i2506"
   },
   {
     "gym_id": "jexer",
@@ -249,7 +267,7 @@
     "reservation_required": true,
     "genre": null,
     "note": "備品制限あり / 定員28名",
-    "instructor_id": "i10977"
+    "instructor_id": "i11006"
   },
   {
     "gym_id": "jexer",
@@ -267,7 +285,7 @@
     "reservation_required": true,
     "genre": null,
     "note": "備品制限あり / 定員28名",
-    "instructor_id": "i10982"
+    "instructor_id": "i11012"
   },
   {
     "gym_id": "jexer",
@@ -285,7 +303,7 @@
     "reservation_required": true,
     "genre": null,
     "note": "定員28名",
-    "instructor_id": "i2629"
+    "instructor_id": "i2582"
   },
   {
     "gym_id": "jexer",
@@ -314,14 +332,14 @@
     "day": "月",
     "start": "19:40",
     "end": "20:25",
-    "class_name": "BODYATTACK",
-    "category": "MARTIAL ARTS",
-    "instructor": "岸本滉平",
+    "class_name": "LesMills DANCE",
+    "category": "JAZZ DANCE",
+    "instructor": "柴田有里江",
     "studio": "6F RED Studio",
     "reservation_required": true,
     "genre": null,
-    "note": null,
-    "instructor_id": "i10983"
+    "note": "定員28名",
+    "instructor_id": "i11013"
   },
   {
     "gym_id": "jexer",
@@ -339,7 +357,7 @@
     "reservation_required": true,
     "genre": null,
     "note": "定員28名",
-    "instructor_id": "i10984"
+    "instructor_id": "i11014"
   },
   {
     "gym_id": "jexer",
@@ -375,7 +393,7 @@
     "reservation_required": true,
     "genre": null,
     "note": "ホット・備品制限あり / 定員40名 / 女性限定",
-    "instructor_id": "i10985"
+    "instructor_id": "i11015"
   },
   {
     "gym_id": "jexer",
@@ -393,7 +411,7 @@
     "reservation_required": true,
     "genre": null,
     "note": "ホット・備品制限あり / 定員40名",
-    "instructor_id": "i10986"
+    "instructor_id": "i11016"
   },
   {
     "gym_id": "jexer",
@@ -404,14 +422,14 @@
     "day": "月",
     "start": "13:00",
     "end": "13:45",
-    "class_name": "ZENSEE~陽~ ~warm~",
+    "class_name": "ZENSEEサウンドフローヨガ45 ~warm~",
     "category": "YOGA",
     "instructor": "仲間真紀",
     "studio": "7F Volcano Studio",
     "reservation_required": true,
     "genre": null,
     "note": "ホット・備品制限あり / 定員40名",
-    "instructor_id": "i10987"
+    "instructor_id": "i11017"
   },
   {
     "gym_id": "jexer",
@@ -447,7 +465,7 @@
     "reservation_required": true,
     "genre": null,
     "note": "ホット・備品制限あり / 定員40名",
-    "instructor_id": "i10988"
+    "instructor_id": "i11018"
   },
   {
     "gym_id": "jexer",
@@ -465,7 +483,7 @@
     "reservation_required": true,
     "genre": null,
     "note": "ホット・備品制限あり / 定員40名",
-    "instructor_id": "i10988"
+    "instructor_id": "i11018"
   },
   {
     "gym_id": "jexer",
@@ -717,7 +735,7 @@
     "reservation_required": true,
     "genre": null,
     "note": "定員42名",
-    "instructor_id": "i8680"
+    "instructor_id": "i8716"
   },
   {
     "gym_id": "jexer",
@@ -735,7 +753,7 @@
     "reservation_required": true,
     "genre": null,
     "note": "定員42名",
-    "instructor_id": "i8147"
+    "instructor_id": "i8183"
   },
   {
     "gym_id": "jexer",
@@ -753,7 +771,7 @@
     "reservation_required": true,
     "genre": null,
     "note": "備品制限あり / 定員42名",
-    "instructor_id": "i10989"
+    "instructor_id": "i11019"
   },
   {
     "gym_id": "jexer",
@@ -766,12 +784,12 @@
     "end": "14:30",
     "class_name": "ピラティス",
     "category": "PILATES",
-    "instructor": "長谷川由里恵",
+    "instructor": "Yurie",
     "studio": "5F BLUE Studio",
     "reservation_required": true,
     "genre": null,
     "note": "備品制限あり / 定員42名",
-    "instructor_id": "i10903"
+    "instructor_id": "i5552"
   },
   {
     "gym_id": "jexer",
@@ -807,7 +825,7 @@
     "reservation_required": true,
     "genre": null,
     "note": "定員42名",
-    "instructor_id": "i10977"
+    "instructor_id": "i11006"
   },
   {
     "gym_id": "jexer",
@@ -820,12 +838,12 @@
     "end": "21:10",
     "class_name": "BODYCOMBAT",
     "category": "MARTIAL ARTS",
-    "instructor": "目黒俊裕",
+    "instructor": "服部朋晃",
     "studio": "5F BLUE Studio",
     "reservation_required": true,
     "genre": null,
     "note": "定員42名",
-    "instructor_id": "i10990"
+    "instructor_id": "i11020"
   },
   {
     "gym_id": "jexer",
@@ -879,7 +897,7 @@
     "reservation_required": true,
     "genre": null,
     "note": "定員28名",
-    "instructor_id": "i10991"
+    "instructor_id": "i11021"
   },
   {
     "gym_id": "jexer",
@@ -896,8 +914,8 @@
     "studio": "6F RED Studio",
     "reservation_required": true,
     "genre": null,
-    "note": "備品制限あり / 定員28名",
-    "instructor_id": "i8680"
+    "note": "定員28名",
+    "instructor_id": "i8716"
   },
   {
     "gym_id": "jexer",
@@ -907,15 +925,15 @@
     "prefecture": "埼玉県",
     "day": "火",
     "start": "12:30",
-    "end": "13:15",
-    "class_name": "BODY COMBAT",
-    "category": "MARTIAL ARTS",
-    "instructor": "井上暁斗",
+    "end": "13:00",
+    "class_name": "WOW!HIP",
+    "category": "OTHER",
+    "instructor": "MISUZU",
     "studio": "6F RED Studio",
     "reservation_required": true,
     "genre": null,
-    "note": "定員28名",
-    "instructor_id": "i10992"
+    "note": "備品制限あり / 定員28名",
+    "instructor_id": "i11022"
   },
   {
     "gym_id": "jexer",
@@ -950,8 +968,8 @@
     "studio": "6F RED Studio",
     "reservation_required": true,
     "genre": null,
-    "note": "備品制限あり",
-    "instructor_id": "i10993"
+    "note": "備品制限あり / 定員28名",
+    "instructor_id": "i10938"
   },
   {
     "gym_id": "jexer",
@@ -962,14 +980,14 @@
     "day": "火",
     "start": "20:30",
     "end": "21:00",
-    "class_name": "WOW!CORE",
-    "category": "STRENGTH & CORE",
-    "instructor": "矢内麻美",
+    "class_name": "ZENSEEサウンドバス30~仮眠ストレッチ~",
+    "category": "YOGA",
+    "instructor": "出口真理安",
     "studio": "6F RED Studio",
     "reservation_required": true,
     "genre": null,
     "note": "備品制限あり / 定員28名",
-    "instructor_id": "i10977"
+    "instructor_id": "i11023"
   },
   {
     "gym_id": "jexer",
@@ -1005,7 +1023,7 @@
     "reservation_required": true,
     "genre": null,
     "note": "ホット・備品制限あり / 定員40名 / 女性限定",
-    "instructor_id": "i10871"
+    "instructor_id": "i10895"
   },
   {
     "gym_id": "jexer",
@@ -1016,14 +1034,14 @@
     "day": "火",
     "start": "12:00",
     "end": "12:45",
-    "class_name": "Volcano シーズナルフローヨガ",
+    "class_name": "VolcanoYoga デトックス",
     "category": "YOGA",
-    "instructor": "出口真理安",
+    "instructor": "Sayaka",
     "studio": "7F Volcano Studio",
     "reservation_required": true,
     "genre": null,
-    "note": "ホット・備品制限あり / 定員40名 / 女性限定",
-    "instructor_id": "i10994"
+    "note": "ホット・備品制限あり / 定員40名",
+    "instructor_id": "i5710"
   },
   {
     "gym_id": "jexer",
@@ -1034,14 +1052,14 @@
     "day": "火",
     "start": "13:15",
     "end": "14:00",
-    "class_name": "VolcanoYoga デトックス",
+    "class_name": "シーズナルフローヨガ warm",
     "category": "YOGA",
-    "instructor": "Sayaka",
+    "instructor": "出口真理安",
     "studio": "7F Volcano Studio",
     "reservation_required": true,
     "genre": null,
     "note": "ホット・備品制限あり / 定員40名",
-    "instructor_id": "i5733"
+    "instructor_id": "i11023"
   },
   {
     "gym_id": "jexer",
@@ -1077,7 +1095,7 @@
     "reservation_required": true,
     "genre": null,
     "note": "ホット・備品制限あり / 定員40名 / 女性限定",
-    "instructor_id": "i9025"
+    "instructor_id": "i9058"
   },
   {
     "gym_id": "jexer",
@@ -1095,7 +1113,7 @@
     "reservation_required": true,
     "genre": null,
     "note": "ホット・備品制限あり / 定員40名 / 有料",
-    "instructor_id": "i10985"
+    "instructor_id": "i11015"
   },
   {
     "gym_id": "jexer",
@@ -1365,7 +1383,7 @@
     "reservation_required": true,
     "genre": null,
     "note": "備品制限あり / 定員42名",
-    "instructor_id": "i10995"
+    "instructor_id": "i11024"
   },
   {
     "gym_id": "jexer",
@@ -1383,7 +1401,7 @@
     "reservation_required": true,
     "genre": null,
     "note": "定員42名",
-    "instructor_id": "i10826"
+    "instructor_id": "i10848"
   },
   {
     "gym_id": "jexer",
@@ -1401,7 +1419,7 @@
     "reservation_required": true,
     "genre": null,
     "note": "備品制限あり / 定員42名",
-    "instructor_id": "i10996"
+    "instructor_id": "i11025"
   },
   {
     "gym_id": "jexer",
@@ -1419,7 +1437,7 @@
     "reservation_required": true,
     "genre": null,
     "note": "定員42名",
-    "instructor_id": "i10997"
+    "instructor_id": "i11026"
   },
   {
     "gym_id": "jexer",
@@ -1455,7 +1473,7 @@
     "reservation_required": true,
     "genre": null,
     "note": "定員42名",
-    "instructor_id": "i10992"
+    "instructor_id": "i11027"
   },
   {
     "gym_id": "jexer",
@@ -1466,14 +1484,14 @@
     "day": "水",
     "start": "19:55",
     "end": "20:25",
-    "class_name": "BODY PUMP",
+    "class_name": "BODY PUMP HEAVY",
     "category": "STRENGTH & CORE",
     "instructor": "井上暁斗",
     "studio": "5F BLUE Studio",
     "reservation_required": true,
     "genre": null,
     "note": "備品制限あり / 定員42名",
-    "instructor_id": "i10992"
+    "instructor_id": "i11027"
   },
   {
     "gym_id": "jexer",
@@ -1486,12 +1504,12 @@
     "end": "21:30",
     "class_name": "BODY ATTACK",
     "category": "MARTIAL ARTS",
-    "instructor": "服部朋晃",
+    "instructor": "岸本滉平",
     "studio": "5F BLUE Studio",
     "reservation_required": true,
     "genre": null,
     "note": "定員42名",
-    "instructor_id": "i10998"
+    "instructor_id": "i11028"
   },
   {
     "gym_id": "jexer",
@@ -1545,7 +1563,7 @@
     "reservation_required": true,
     "genre": null,
     "note": "備品制限あり / 定員28名",
-    "instructor_id": "i10908"
+    "instructor_id": "i10929"
   },
   {
     "gym_id": "jexer",
@@ -1563,7 +1581,7 @@
     "reservation_required": true,
     "genre": null,
     "note": "備品制限あり / 定員28名",
-    "instructor_id": "i10994"
+    "instructor_id": "i11023"
   },
   {
     "gym_id": "jexer",
@@ -1581,7 +1599,7 @@
     "reservation_required": false,
     "genre": null,
     "note": null,
-    "instructor_id": "i10997"
+    "instructor_id": "i11026"
   },
   {
     "gym_id": "jexer",
@@ -1599,7 +1617,7 @@
     "reservation_required": true,
     "genre": null,
     "note": "定員28名",
-    "instructor_id": "i10999"
+    "instructor_id": "i11029"
   },
   {
     "gym_id": "jexer",
@@ -1617,7 +1635,7 @@
     "reservation_required": true,
     "genre": null,
     "note": "備品制限あり / 定員28名",
-    "instructor_id": "i11000"
+    "instructor_id": "i11030"
   },
   {
     "gym_id": "jexer",
@@ -1635,7 +1653,7 @@
     "reservation_required": true,
     "genre": null,
     "note": "備品制限あり / 定員28名",
-    "instructor_id": "i10977"
+    "instructor_id": "i11006"
   },
   {
     "gym_id": "jexer",
@@ -1653,7 +1671,7 @@
     "reservation_required": true,
     "genre": null,
     "note": "備品制限あり / 定員28名",
-    "instructor_id": "i10977"
+    "instructor_id": "i11006"
   },
   {
     "gym_id": "jexer",
@@ -1689,7 +1707,7 @@
     "reservation_required": true,
     "genre": null,
     "note": "ホット・備品制限あり / 定員40名",
-    "instructor_id": "i11001"
+    "instructor_id": "i11031"
   },
   {
     "gym_id": "jexer",
@@ -1707,7 +1725,7 @@
     "reservation_required": true,
     "genre": null,
     "note": "ホット・備品制限あり / 定員40名 / 女性限定",
-    "instructor_id": "i11001"
+    "instructor_id": "i11031"
   },
   {
     "gym_id": "jexer",
@@ -1718,14 +1736,14 @@
     "day": "水",
     "start": "13:00",
     "end": "13:45",
-    "class_name": "ZENSEE~陽~warm シンギングボウル",
+    "class_name": "ZENSEEサウンドバスヨガ45~音浴~",
     "category": "YOGA",
     "instructor": "出口真理安",
     "studio": "7F Volcano Studio",
     "reservation_required": true,
     "genre": null,
-    "note": "ホット・備品制限あり / 定員40名",
-    "instructor_id": "i10994"
+    "note": "ホット・備品制限あり / warm / 定員40名",
+    "instructor_id": "i11023"
   },
   {
     "gym_id": "jexer",
@@ -1754,14 +1772,14 @@
     "day": "水",
     "start": "18:00",
     "end": "18:45",
-    "class_name": "VolcanoYoga 筋膜リリース",
+    "class_name": "VolcanoYoga リフレッシュ",
     "category": "YOGA",
-    "instructor": "MISUZU",
+    "instructor": "前田恵",
     "studio": "7F Volcano Studio",
     "reservation_required": true,
     "genre": null,
     "note": "ホット・備品制限あり / 定員40名",
-    "instructor_id": "i10980"
+    "instructor_id": "i11016"
   },
   {
     "gym_id": "jexer",
@@ -1772,14 +1790,14 @@
     "day": "水",
     "start": "19:05",
     "end": "19:50",
-    "class_name": "VolcanoYoga リフレッシュ",
+    "class_name": "VolcanoYoga リンパフロー",
     "category": "YOGA",
-    "instructor": "前田恵",
+    "instructor": "松成広子",
     "studio": "7F Volcano Studio",
     "reservation_required": true,
     "genre": null,
     "note": "ホット・備品制限あり / 定員40名",
-    "instructor_id": "i10986"
+    "instructor_id": "i10891"
   },
   {
     "gym_id": "jexer",
@@ -1797,7 +1815,7 @@
     "reservation_required": true,
     "genre": null,
     "note": "ホット・備品制限あり / 定員40名",
-    "instructor_id": "i11002"
+    "instructor_id": "i11032"
   },
   {
     "gym_id": "jexer",
@@ -2049,7 +2067,7 @@
     "reservation_required": true,
     "genre": null,
     "note": "定員42名",
-    "instructor_id": "i11003"
+    "instructor_id": "i11033"
   },
   {
     "gym_id": "jexer",
@@ -2067,7 +2085,7 @@
     "reservation_required": true,
     "genre": null,
     "note": "定員42名",
-    "instructor_id": "i10887"
+    "instructor_id": "i10911"
   },
   {
     "gym_id": "jexer",
@@ -2103,7 +2121,7 @@
     "reservation_required": true,
     "genre": null,
     "note": "備品制限あり / 定員42名",
-    "instructor_id": "i10994"
+    "instructor_id": "i11023"
   },
   {
     "gym_id": "jexer",
@@ -2139,7 +2157,7 @@
     "reservation_required": true,
     "genre": null,
     "note": "備品制限あり / 定員42名",
-    "instructor_id": "i10992"
+    "instructor_id": "i11027"
   },
   {
     "gym_id": "jexer",
@@ -2157,7 +2175,7 @@
     "reservation_required": true,
     "genre": null,
     "note": "定員42名",
-    "instructor_id": "i10980"
+    "instructor_id": "i11022"
   },
   {
     "gym_id": "jexer",
@@ -2175,7 +2193,7 @@
     "reservation_required": true,
     "genre": null,
     "note": "定員42名",
-    "instructor_id": "i10980"
+    "instructor_id": "i11022"
   },
   {
     "gym_id": "jexer",
@@ -2229,7 +2247,7 @@
     "reservation_required": true,
     "genre": null,
     "note": "備品制限あり / 定員28名",
-    "instructor_id": "i10981"
+    "instructor_id": "i11011"
   },
   {
     "gym_id": "jexer",
@@ -2247,7 +2265,7 @@
     "reservation_required": true,
     "genre": null,
     "note": "備品制限あり / 定員28名",
-    "instructor_id": "i11004"
+    "instructor_id": "i11034"
   },
   {
     "gym_id": "jexer",
@@ -2265,7 +2283,7 @@
     "reservation_required": true,
     "genre": null,
     "note": "定員28名",
-    "instructor_id": "i10996"
+    "instructor_id": "i11025"
   },
   {
     "gym_id": "jexer",
@@ -2283,7 +2301,7 @@
     "reservation_required": false,
     "genre": null,
     "note": null,
-    "instructor_id": "i10979"
+    "instructor_id": "i11008"
   },
   {
     "gym_id": "jexer",
@@ -2328,16 +2346,16 @@
     "region": "関東",
     "prefecture": "埼玉県",
     "day": "木",
-    "start": "20:00",
-    "end": "20:30",
-    "class_name": "LesMills DANCE",
-    "category": "JAZZ DANCE",
-    "instructor": "出口真理安",
+    "start": "20:15",
+    "end": "20:45",
+    "class_name": "UBOUND",
+    "category": "CYCLING",
+    "instructor": "井上暁斗",
     "studio": "6F RED Studio",
     "reservation_required": true,
     "genre": null,
-    "note": "定員28名",
-    "instructor_id": "i10994"
+    "note": "備品制限あり / 定員28名",
+    "instructor_id": "i11027"
   },
   {
     "gym_id": "jexer",
@@ -2346,16 +2364,16 @@
     "region": "関東",
     "prefecture": "埼玉県",
     "day": "木",
-    "start": "20:50",
-    "end": "21:35",
-    "class_name": "UBOUND",
-    "category": "CYCLING",
-    "instructor": "caho",
+    "start": "21:05",
+    "end": "21:50",
+    "class_name": "スリムフローヨガ",
+    "category": "YOGA",
+    "instructor": "Marina",
     "studio": "6F RED Studio",
     "reservation_required": true,
     "genre": null,
     "note": "備品制限あり / 定員28名",
-    "instructor_id": "i11005"
+    "instructor_id": "i11035"
   },
   {
     "gym_id": "jexer",
@@ -2391,7 +2409,7 @@
     "reservation_required": true,
     "genre": null,
     "note": "ホット・備品制限あり / 定員40名 / 女性限定",
-    "instructor_id": "i10893"
+    "instructor_id": "i10917"
   },
   {
     "gym_id": "jexer",
@@ -2409,7 +2427,7 @@
     "reservation_required": true,
     "genre": null,
     "note": "ホット・備品制限あり / 定員40名 / 女性限定",
-    "instructor_id": "i10871"
+    "instructor_id": "i10895"
   },
   {
     "gym_id": "jexer",
@@ -2427,7 +2445,7 @@
     "reservation_required": true,
     "genre": null,
     "note": "ホット・備品制限あり / 定員40名",
-    "instructor_id": "i11006"
+    "instructor_id": "i11036"
   },
   {
     "gym_id": "jexer",
@@ -2463,7 +2481,7 @@
     "reservation_required": true,
     "genre": null,
     "note": "ホット・備品制限あり / 定員40名 / 女性限定",
-    "instructor_id": "i10985"
+    "instructor_id": "i11015"
   },
   {
     "gym_id": "jexer",
@@ -2481,7 +2499,7 @@
     "reservation_required": true,
     "genre": null,
     "note": "ホット・備品制限あり / 定員40名",
-    "instructor_id": "i10985"
+    "instructor_id": "i11015"
   },
   {
     "gym_id": "jexer",
@@ -2733,7 +2751,7 @@
     "reservation_required": true,
     "genre": null,
     "note": "定員42名",
-    "instructor_id": "i775"
+    "instructor_id": "i757"
   },
   {
     "gym_id": "jexer",
@@ -2751,7 +2769,7 @@
     "reservation_required": true,
     "genre": null,
     "note": "備品制限あり / 定員42名",
-    "instructor_id": "i10994"
+    "instructor_id": "i11023"
   },
   {
     "gym_id": "jexer",
@@ -2769,7 +2787,7 @@
     "reservation_required": true,
     "genre": null,
     "note": "定員42名",
-    "instructor_id": "i6979"
+    "instructor_id": "i7014"
   },
   {
     "gym_id": "jexer",
@@ -2787,7 +2805,7 @@
     "reservation_required": true,
     "genre": null,
     "note": "備品制限あり / 定員42名",
-    "instructor_id": "i10988"
+    "instructor_id": "i11018"
   },
   {
     "gym_id": "jexer",
@@ -2805,7 +2823,7 @@
     "reservation_required": true,
     "genre": null,
     "note": "定員42名",
-    "instructor_id": "i10994"
+    "instructor_id": "i11023"
   },
   {
     "gym_id": "jexer",
@@ -2816,14 +2834,14 @@
     "day": "土",
     "start": "16:10",
     "end": "16:55",
-    "class_name": "BODY PUMP",
-    "category": "STRENGTH & CORE",
+    "class_name": "BODY COMBAT",
+    "category": "MARTIAL ARTS",
     "instructor": "原田悠茉",
     "studio": "5F BLUE Studio",
     "reservation_required": true,
     "genre": null,
-    "note": "備品制限あり / 定員42名",
-    "instructor_id": "i8680"
+    "note": "定員42名",
+    "instructor_id": "i8716"
   },
   {
     "gym_id": "jexer",
@@ -2841,7 +2859,7 @@
     "reservation_required": true,
     "genre": null,
     "note": "定員42名",
-    "instructor_id": "i8680"
+    "instructor_id": "i8716"
   },
   {
     "gym_id": "jexer",
@@ -2877,7 +2895,7 @@
     "reservation_required": true,
     "genre": null,
     "note": "備品制限あり / 定員28名",
-    "instructor_id": "i11007"
+    "instructor_id": "i11013"
   },
   {
     "gym_id": "jexer",
@@ -2895,7 +2913,7 @@
     "reservation_required": true,
     "genre": null,
     "note": "定員28名",
-    "instructor_id": "i1929"
+    "instructor_id": "i1917"
   },
   {
     "gym_id": "jexer",
@@ -2913,7 +2931,7 @@
     "reservation_required": true,
     "genre": null,
     "note": "備品制限あり / 定員28名",
-    "instructor_id": "i10988"
+    "instructor_id": "i11018"
   },
   {
     "gym_id": "jexer",
@@ -2931,7 +2949,7 @@
     "reservation_required": true,
     "genre": null,
     "note": "備品制限あり",
-    "instructor_id": "i11008"
+    "instructor_id": "i11037"
   },
   {
     "gym_id": "jexer",
@@ -2949,7 +2967,7 @@
     "reservation_required": true,
     "genre": null,
     "note": "定員28名",
-    "instructor_id": "i11008"
+    "instructor_id": "i11037"
   },
   {
     "gym_id": "jexer",
@@ -2985,7 +3003,7 @@
     "reservation_required": true,
     "genre": null,
     "note": "ホット・備品制限あり / 定員40名 / 女性限定",
-    "instructor_id": "i10868"
+    "instructor_id": "i10891"
   },
   {
     "gym_id": "jexer",
@@ -3003,7 +3021,7 @@
     "reservation_required": true,
     "genre": null,
     "note": "ホット・備品制限あり / 定員40名 / 有料",
-    "instructor_id": "i10891"
+    "instructor_id": "i10915"
   },
   {
     "gym_id": "jexer",
@@ -3021,7 +3039,7 @@
     "reservation_required": true,
     "genre": null,
     "note": "ホット・備品制限あり / 定員40名 / 女性限定",
-    "instructor_id": "i775"
+    "instructor_id": "i757"
   },
   {
     "gym_id": "jexer",
@@ -3057,7 +3075,7 @@
     "reservation_required": true,
     "genre": null,
     "note": "ホット・備品制限あり / 定員40名",
-    "instructor_id": "i10912"
+    "instructor_id": "i10932"
   },
   {
     "gym_id": "jexer",
@@ -3075,7 +3093,7 @@
     "reservation_required": true,
     "genre": null,
     "note": "ホット・備品制限あり / 定員40名",
-    "instructor_id": "i4794"
+    "instructor_id": "i11038"
   },
   {
     "gym_id": "jexer",
@@ -3093,7 +3111,7 @@
     "reservation_required": true,
     "genre": null,
     "note": "ホット・備品制限あり / 定員40名 / 女性限定",
-    "instructor_id": "i4794"
+    "instructor_id": "i11038"
   },
   {
     "gym_id": "jexer",
@@ -3322,12 +3340,12 @@
     "end": "11:00",
     "class_name": "BODY PUMP",
     "category": "STRENGTH & CORE",
-    "instructor": "小曽根厚仁",
+    "instructor": "井上暁斗",
     "studio": "5F BLUE Studio",
     "reservation_required": true,
     "genre": null,
     "note": "備品制限あり / 定員42名",
-    "instructor_id": "i10996"
+    "instructor_id": "i11027"
   },
   {
     "gym_id": "jexer",
@@ -3345,7 +3363,7 @@
     "reservation_required": true,
     "genre": null,
     "note": "定員42名",
-    "instructor_id": "i10961"
+    "instructor_id": "i10989"
   },
   {
     "gym_id": "jexer",
@@ -3363,7 +3381,7 @@
     "reservation_required": true,
     "genre": null,
     "note": "定員42名",
-    "instructor_id": "i11009"
+    "instructor_id": "i11039"
   },
   {
     "gym_id": "jexer",
@@ -3381,7 +3399,7 @@
     "reservation_required": true,
     "genre": null,
     "note": "備品制限あり / 定員42名",
-    "instructor_id": "i10977"
+    "instructor_id": "i11006"
   },
   {
     "gym_id": "jexer",
@@ -3399,7 +3417,7 @@
     "reservation_required": true,
     "genre": null,
     "note": "備品制限あり / 定員42名",
-    "instructor_id": "i10977"
+    "instructor_id": "i11006"
   },
   {
     "gym_id": "jexer",
@@ -3417,7 +3435,7 @@
     "reservation_required": true,
     "genre": null,
     "note": "備品制限あり / 定員42名",
-    "instructor_id": "i11010"
+    "instructor_id": "i11040"
   },
   {
     "gym_id": "jexer",
@@ -3435,7 +3453,7 @@
     "reservation_required": true,
     "genre": null,
     "note": "定員42名",
-    "instructor_id": "i10810"
+    "instructor_id": "i10829"
   },
   {
     "gym_id": "jexer",
@@ -3453,7 +3471,7 @@
     "reservation_required": true,
     "genre": null,
     "note": "定員42名",
-    "instructor_id": "i10810"
+    "instructor_id": "i10829"
   },
   {
     "gym_id": "jexer",
@@ -3489,7 +3507,7 @@
     "reservation_required": true,
     "genre": null,
     "note": "定員28名",
-    "instructor_id": "i11011"
+    "instructor_id": "i11041"
   },
   {
     "gym_id": "jexer",
@@ -3507,7 +3525,7 @@
     "reservation_required": true,
     "genre": null,
     "note": "備品制限あり / 定員28名",
-    "instructor_id": "i10868"
+    "instructor_id": "i10891"
   },
   {
     "gym_id": "jexer",
@@ -3525,7 +3543,7 @@
     "reservation_required": true,
     "genre": null,
     "note": "定員28名",
-    "instructor_id": "i11012"
+    "instructor_id": "i11042"
   },
   {
     "gym_id": "jexer",
@@ -3538,12 +3556,12 @@
     "end": "14:25",
     "class_name": "BODY COMBAT",
     "category": "MARTIAL ARTS",
-    "instructor": "井上暁斗",
+    "instructor": "MISUZU",
     "studio": "6F RED Studio",
     "reservation_required": true,
     "genre": null,
     "note": "定員28名",
-    "instructor_id": "i10992"
+    "instructor_id": "i11022"
   },
   {
     "gym_id": "jexer",
@@ -3561,7 +3579,7 @@
     "reservation_required": true,
     "genre": null,
     "note": "備品制限あり / 定員28名",
-    "instructor_id": "i10992"
+    "instructor_id": "i11027"
   },
   {
     "gym_id": "jexer",
@@ -3579,7 +3597,7 @@
     "reservation_required": true,
     "genre": null,
     "note": "定員28名",
-    "instructor_id": "i10826"
+    "instructor_id": "i10848"
   },
   {
     "gym_id": "jexer",
@@ -3597,7 +3615,7 @@
     "reservation_required": true,
     "genre": null,
     "note": "備品制限あり / 定員28名",
-    "instructor_id": "i10826"
+    "instructor_id": "i10848"
   },
   {
     "gym_id": "jexer",
@@ -3633,7 +3651,7 @@
     "reservation_required": true,
     "genre": null,
     "note": "ホット・備品制限あり / 定員40名 / 女性限定",
-    "instructor_id": "i11013"
+    "instructor_id": "i10894"
   },
   {
     "gym_id": "jexer",
@@ -3651,7 +3669,7 @@
     "reservation_required": true,
     "genre": null,
     "note": "ホット・備品制限あり / 定員40名 / 女性限定",
-    "instructor_id": "i11013"
+    "instructor_id": "i10894"
   },
   {
     "gym_id": "jexer",
@@ -3669,7 +3687,7 @@
     "reservation_required": true,
     "genre": null,
     "note": "ホット・備品制限あり / 定員40名",
-    "instructor_id": "i10868"
+    "instructor_id": "i10891"
   },
   {
     "gym_id": "jexer",
@@ -3680,14 +3698,14 @@
     "day": "日",
     "start": "14:00",
     "end": "14:45",
-    "class_name": "ZENSEE~陽~",
+    "class_name": "Volcano Yoga リフレッシュ",
     "category": "YOGA",
-    "instructor": "仲間真紀",
+    "instructor": "綱島美智子",
     "studio": "7F Volcano Studio",
     "reservation_required": true,
     "genre": null,
     "note": "ホット・備品制限あり / 定員40名",
-    "instructor_id": "i10987"
+    "instructor_id": "i11036"
   },
   {
     "gym_id": "jexer",
@@ -3698,14 +3716,14 @@
     "day": "日",
     "start": "15:15",
     "end": "16:00",
-    "class_name": "Volcano Yoga リフレッシュ",
+    "class_name": "Volcano Yoga デトックス",
     "category": "YOGA",
     "instructor": "仲間真紀",
     "studio": "7F Volcano Studio",
     "reservation_required": true,
     "genre": null,
     "note": "ホット・備品制限あり / 定員40名",
-    "instructor_id": "i10987"
+    "instructor_id": "i11017"
   },
   {
     "gym_id": "jexer",
@@ -3741,7 +3759,7 @@
     "reservation_required": true,
     "genre": null,
     "note": "ホット・備品制限あり / 定員40名",
-    "instructor_id": "i10930"
+    "instructor_id": "i10956"
   },
   {
     "gym_id": "jexer",

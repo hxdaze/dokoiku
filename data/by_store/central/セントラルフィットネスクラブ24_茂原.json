@@ -15,7 +15,7 @@
     "reservation_required": false,
     "genre": null,
     "note": null,
-    "instructor_id": "i3164"
+    "instructor_id": "i3094"
   },
   {
     "gym_id": "central",
@@ -33,7 +33,7 @@
     "reservation_required": false,
     "genre": null,
     "note": null,
-    "instructor_id": "i3165"
+    "instructor_id": "i3095"
   },
   {
     "gym_id": "central",
@@ -44,14 +44,14 @@
     "day": "木",
     "start": "10:10",
     "end": "10:40",
-    "class_name": "ピラティス",
+    "class_name": "Pilates Shape",
     "category": "PILATES",
     "instructor": "木村",
     "studio": "スタジオ",
     "reservation_required": false,
     "genre": null,
     "note": null,
-    "instructor_id": "i3165"
+    "instructor_id": "i3095"
   },
   {
     "gym_id": "central",
@@ -69,7 +69,25 @@
     "reservation_required": false,
     "genre": null,
     "note": null,
-    "instructor_id": "i3166"
+    "instructor_id": "i3096"
+  },
+  {
+    "gym_id": "central",
+    "store_id": "cf-mobara",
+    "store": "セントラルフィットネスクラブ24 茂原",
+    "region": "関東",
+    "prefecture": "千葉県",
+    "day": "月",
+    "start": "11:00",
+    "end": "11:30",
+    "class_name": "アクアダンス",
+    "category": "JAZZ DANCE",
+    "instructor": "高品",
+    "studio": null,
+    "reservation_required": false,
+    "genre": null,
+    "note": null,
+    "instructor_id": "i3097"
   },
   {
     "gym_id": "central",
@@ -95,24 +113,6 @@
     "store": "セントラルフィットネスクラブ24 茂原",
     "region": "関東",
     "prefecture": "千葉県",
-    "day": "木",
-    "start": "11:00",
-    "end": "11:30",
-    "class_name": "アクアビクス",
-    "category": "AQUA",
-    "instructor": "是川",
-    "studio": null,
-    "reservation_required": false,
-    "genre": null,
-    "note": null,
-    "instructor_id": "i3167"
-  },
-  {
-    "gym_id": "central",
-    "store_id": "cf-mobara",
-    "store": "セントラルフィットネスクラブ24 茂原",
-    "region": "関東",
-    "prefecture": "千葉県",
     "day": "水",
     "start": "11:00",
     "end": "11:30",
@@ -123,7 +123,25 @@
     "reservation_required": false,
     "genre": null,
     "note": "R",
-    "instructor_id": "i3168"
+    "instructor_id": "i3098"
+  },
+  {
+    "gym_id": "central",
+    "store_id": "cf-mobara",
+    "store": "セントラルフィットネスクラブ24 茂原",
+    "region": "関東",
+    "prefecture": "千葉県",
+    "day": "木",
+    "start": "11:00",
+    "end": "11:30",
+    "class_name": "アクアビクス",
+    "category": "AQUA",
+    "instructor": "是川",
+    "studio": null,
+    "reservation_required": false,
+    "genre": null,
+    "note": null,
+    "instructor_id": "i3099"
   },
   {
     "gym_id": "central",
@@ -141,7 +159,7 @@
     "reservation_required": false,
     "genre": null,
     "note": null,
-    "instructor_id": "i3166"
+    "instructor_id": "i3096"
   },
   {
     "gym_id": "central",
@@ -150,15 +168,15 @@
     "region": "関東",
     "prefecture": "千葉県",
     "day": "木",
-    "start": "11:00",
-    "end": "11:30",
-    "class_name": "リズムCAMP",
-    "category": "JAZZ DANCE",
+    "start": "11:10",
+    "end": "11:40",
+    "class_name": "シェイプパンプ",
+    "category": "STRENGTH & CORE",
     "instructor": null,
     "studio": "スタジオ",
     "reservation_required": false,
     "genre": null,
-    "note": "CSLive",
+    "note": null,
     "instructor_id": null
   },
   {
@@ -168,16 +186,16 @@
     "region": "関東",
     "prefecture": "千葉県",
     "day": "金",
-    "start": "11:00",
-    "end": "11:30",
-    "class_name": "シェイプパンプ",
-    "category": "STRENGTH & CORE",
-    "instructor": "高品",
+    "start": "11:10",
+    "end": "11:40",
+    "class_name": "エアサイクルフィットネス/リズムライド",
+    "category": "JAZZ DANCE",
+    "instructor": "谷川",
     "studio": "スタジオ",
     "reservation_required": false,
     "genre": null,
     "note": null,
-    "instructor_id": "i3169"
+    "instructor_id": "i3100"
   },
   {
     "gym_id": "central",
@@ -261,6 +279,24 @@
     "start": "11:40",
     "end": "11:50",
     "class_name": "みんなでストレッチ",
+    "category": "STRETCH & RELAX",
+    "instructor": null,
+    "studio": "ジム",
+    "reservation_required": false,
+    "genre": null,
+    "note": "ｼﾞﾑｽﾓ",
+    "instructor_id": null
+  },
+  {
+    "gym_id": "central",
+    "store_id": "cf-mobara",
+    "store": "セントラルフィットネスクラブ24 茂原",
+    "region": "関東",
+    "prefecture": "千葉県",
+    "day": "日",
+    "start": "11:40",
+    "end": "11:50",
+    "class_name": "かんたんストレッチ",
     "category": "STRETCH & RELAX",
     "instructor": null,
     "studio": "ジム",
@@ -278,32 +314,14 @@
     "day": "木",
     "start": "11:40",
     "end": "12:10",
-    "class_name": "中級スイムトレーニング",
+    "class_name": "初級スイムトレーニング",
     "category": "SWIMMING",
     "instructor": "岡澤",
     "studio": null,
     "reservation_required": false,
     "genre": null,
     "note": null,
-    "instructor_id": "i3170"
-  },
-  {
-    "gym_id": "central",
-    "store_id": "cf-mobara",
-    "store": "セントラルフィットネスクラブ24 茂原",
-    "region": "関東",
-    "prefecture": "千葉県",
-    "day": "日",
-    "start": "11:40",
-    "end": "11:50",
-    "class_name": "かんたんストレッチ",
-    "category": "STRETCH & RELAX",
-    "instructor": null,
-    "studio": "ジム",
-    "reservation_required": false,
-    "genre": null,
-    "note": "ｼﾞﾑｽﾓ",
-    "instructor_id": null
+    "instructor_id": "i3101"
   },
   {
     "gym_id": "central",
@@ -316,12 +334,12 @@
     "end": "12:20",
     "class_name": "インストラクターと泳ごう",
     "category": "OTHER",
-    "instructor": "礒野",
+    "instructor": "奥野",
     "studio": null,
     "reservation_required": false,
     "genre": null,
     "note": null,
-    "instructor_id": "i3171"
+    "instructor_id": "i3102"
   },
   {
     "gym_id": "central",
@@ -339,7 +357,7 @@
     "reservation_required": false,
     "genre": null,
     "note": null,
-    "instructor_id": "i3172"
+    "instructor_id": "i3103"
   },
   {
     "gym_id": "central",
@@ -357,7 +375,7 @@
     "reservation_required": false,
     "genre": null,
     "note": null,
-    "instructor_id": "i3166"
+    "instructor_id": "i3096"
   },
   {
     "gym_id": "central",
@@ -375,7 +393,7 @@
     "reservation_required": false,
     "genre": null,
     "note": null,
-    "instructor_id": "i3167"
+    "instructor_id": "i3099"
   },
   {
     "gym_id": "central",
@@ -393,7 +411,7 @@
     "reservation_required": false,
     "genre": null,
     "note": null,
-    "instructor_id": "i3173"
+    "instructor_id": "i3104"
   },
   {
     "gym_id": "central",
@@ -404,14 +422,14 @@
     "day": "水",
     "start": "12:10",
     "end": "12:40",
-    "class_name": "初級背泳ぎ",
+    "class_name": "初級平泳ぎ",
     "category": "SWIMMING",
     "instructor": "岡澤",
     "studio": null,
     "reservation_required": false,
     "genre": null,
     "note": null,
-    "instructor_id": "i3170"
+    "instructor_id": "i3101"
   },
   {
     "gym_id": "central",
@@ -429,7 +447,7 @@
     "reservation_required": false,
     "genre": null,
     "note": null,
-    "instructor_id": "i3174"
+    "instructor_id": "i3105"
   },
   {
     "gym_id": "central",
@@ -447,7 +465,7 @@
     "reservation_required": false,
     "genre": null,
     "note": null,
-    "instructor_id": "i3170"
+    "instructor_id": "i3101"
   },
   {
     "gym_id": "central",
@@ -465,7 +483,7 @@
     "reservation_required": false,
     "genre": null,
     "note": null,
-    "instructor_id": "i3164"
+    "instructor_id": "i3094"
   },
   {
     "gym_id": "central",
@@ -494,24 +512,6 @@
     "day": "水",
     "start": "12:40",
     "end": "12:50",
-    "class_name": "コアポールエクササイズ",
-    "category": "STRENGTH & CORE",
-    "instructor": null,
-    "studio": "ジム",
-    "reservation_required": false,
-    "genre": null,
-    "note": "ジムスモ",
-    "instructor_id": null
-  },
-  {
-    "gym_id": "central",
-    "store_id": "cf-mobara",
-    "store": "セントラルフィットネスクラブ24 茂原",
-    "region": "関東",
-    "prefecture": "千葉県",
-    "day": "木",
-    "start": "12:40",
-    "end": "12:50",
     "class_name": "腰痛予防",
     "category": "STRETCH & RELAX",
     "instructor": null,
@@ -527,11 +527,29 @@
     "store": "セントラルフィットネスクラブ24 茂原",
     "region": "関東",
     "prefecture": "千葉県",
+    "day": "木",
+    "start": "12:40",
+    "end": "12:50",
+    "class_name": "コアポールエクササイズ",
+    "category": "STRENGTH & CORE",
+    "instructor": null,
+    "studio": "ジム",
+    "reservation_required": false,
+    "genre": null,
+    "note": "ジムスモ",
+    "instructor_id": null
+  },
+  {
+    "gym_id": "central",
+    "store_id": "cf-mobara",
+    "store": "セントラルフィットネスクラブ24 茂原",
+    "region": "関東",
+    "prefecture": "千葉県",
     "day": "金",
     "start": "12:40",
     "end": "12:50",
-    "class_name": "ジムライド",
-    "category": "CYCLING",
+    "class_name": "腰痛予防",
+    "category": "STRETCH & RELAX",
     "instructor": null,
     "studio": "ジム",
     "reservation_required": false,
@@ -566,8 +584,8 @@
     "day": "日",
     "start": "12:40",
     "end": "12:50",
-    "class_name": "二の腕&バスト",
-    "category": "STRENGTH & CORE",
+    "class_name": "ジムライド",
+    "category": "CYCLING",
     "instructor": null,
     "studio": "ジム",
     "reservation_required": false,
@@ -591,7 +609,7 @@
     "reservation_required": false,
     "genre": null,
     "note": null,
-    "instructor_id": "i3173"
+    "instructor_id": "i3104"
   },
   {
     "gym_id": "central",
@@ -609,7 +627,7 @@
     "reservation_required": false,
     "genre": null,
     "note": null,
-    "instructor_id": "i3167"
+    "instructor_id": "i3099"
   },
   {
     "gym_id": "central",
@@ -620,14 +638,14 @@
     "day": "月",
     "start": "13:00",
     "end": "13:30",
-    "class_name": "中級バタフライ",
-    "category": "HULA",
+    "class_name": "クロール",
+    "category": "SWIMMING",
     "instructor": "岡澤",
     "studio": null,
     "reservation_required": false,
     "genre": null,
     "note": null,
-    "instructor_id": "i3170"
+    "instructor_id": "i3101"
   },
   {
     "gym_id": "central",
@@ -638,14 +656,14 @@
     "day": "水",
     "start": "13:00",
     "end": "13:30",
-    "class_name": "アクアウォーク&トレーニング",
-    "category": "AQUA",
+    "class_name": "AQUA ZUMBA",
+    "category": "ZUMBA",
     "instructor": "永野",
     "studio": null,
     "reservation_required": false,
     "genre": null,
-    "note": null,
-    "instructor_id": "i3168"
+    "note": "R / *ｸﾗﾌﾞ限定",
+    "instructor_id": "i3098"
   },
   {
     "gym_id": "central",
@@ -663,7 +681,7 @@
     "reservation_required": false,
     "genre": null,
     "note": null,
-    "instructor_id": "i3166"
+    "instructor_id": "i3096"
   },
   {
     "gym_id": "central",
@@ -681,7 +699,7 @@
     "reservation_required": false,
     "genre": null,
     "note": null,
-    "instructor_id": "i3174"
+    "instructor_id": "i3105"
   },
   {
     "gym_id": "central",
@@ -699,7 +717,7 @@
     "reservation_required": false,
     "genre": null,
     "note": null,
-    "instructor_id": "i3166"
+    "instructor_id": "i3096"
   },
   {
     "gym_id": "central",
@@ -735,7 +753,7 @@
     "reservation_required": false,
     "genre": null,
     "note": "*ｸﾗﾌﾞ限定",
-    "instructor_id": "i3164"
+    "instructor_id": "i3094"
   },
   {
     "gym_id": "central",
@@ -746,14 +764,14 @@
     "day": "日",
     "start": "13:30",
     "end": "14:10",
-    "class_name": "ファイトアタックBEAT",
+    "class_name": "ファイトアタックPRO",
     "category": "MARTIAL ARTS",
     "instructor": "奥野",
     "studio": "スタジオ",
     "reservation_required": false,
     "genre": null,
     "note": null,
-    "instructor_id": "i3175"
+    "instructor_id": "i3102"
   },
   {
     "gym_id": "central",
@@ -764,7 +782,7 @@
     "day": "日",
     "start": "13:40",
     "end": "13:50",
-    "class_name": "腰痛予防",
+    "class_name": "かんたんストレッチ",
     "category": "STRETCH & RELAX",
     "instructor": null,
     "studio": "ジム",
@@ -789,7 +807,7 @@
     "reservation_required": false,
     "genre": null,
     "note": null,
-    "instructor_id": "i3167"
+    "instructor_id": "i3099"
   },
   {
     "gym_id": "central",
@@ -800,8 +818,8 @@
     "day": "土",
     "start": "14:30",
     "end": "15:10",
-    "class_name": "シェイプパンプ",
-    "category": "STRENGTH & CORE",
+    "class_name": "ファイトアタックBEAT",
+    "category": "MARTIAL ARTS",
     "instructor": null,
     "studio": "スタジオ",
     "reservation_required": false,
@@ -820,30 +838,12 @@
     "end": "15:10",
     "class_name": "エアサイクルフィットネス/パワーライド",
     "category": "CYCLING",
-    "instructor": "平山",
+    "instructor": "奥野",
     "studio": "スタジオ",
     "reservation_required": false,
     "genre": null,
     "note": null,
-    "instructor_id": "i3176"
-  },
-  {
-    "gym_id": "central",
-    "store_id": "cf-mobara",
-    "store": "セントラルフィットネスクラブ24 茂原",
-    "region": "関東",
-    "prefecture": "千葉県",
-    "day": "日",
-    "start": "15:40",
-    "end": "15:50",
-    "class_name": "かんたんストレッチ",
-    "category": "STRETCH & RELAX",
-    "instructor": null,
-    "studio": "ジム",
-    "reservation_required": false,
-    "genre": null,
-    "note": "ｼﾞﾑｽﾓ",
-    "instructor_id": null
+    "instructor_id": "i3102"
   },
   {
     "gym_id": "central",
@@ -861,7 +861,7 @@
     "reservation_required": false,
     "genre": null,
     "note": null,
-    "instructor_id": "i3166"
+    "instructor_id": "i3096"
   },
   {
     "gym_id": "central",
@@ -924,16 +924,16 @@
     "region": "関東",
     "prefecture": "千葉県",
     "day": "土",
-    "start": "16:50",
-    "end": "17:30",
-    "class_name": "ファイトアタックPRO",
-    "category": "MARTIAL ARTS",
+    "start": "17:00",
+    "end": "17:40",
+    "class_name": "シェイプパンプ",
+    "category": "STRENGTH & CORE",
     "instructor": "奥野",
     "studio": "スタジオ",
     "reservation_required": false,
     "genre": null,
     "note": null,
-    "instructor_id": "i3175"
+    "instructor_id": "i3102"
   },
   {
     "gym_id": "central",
@@ -942,16 +942,16 @@
     "region": "関東",
     "prefecture": "千葉県",
     "day": "土",
-    "start": "17:50",
-    "end": "18:30",
-    "class_name": "エアサイクルフィットネス/リズムライド",
-    "category": "JAZZ DANCE",
-    "instructor": "奥野",
+    "start": "18:00",
+    "end": "18:40",
+    "class_name": "エアサイクルフィットネス/パワーライド",
+    "category": "CYCLING",
+    "instructor": null,
     "studio": "スタジオ",
     "reservation_required": false,
     "genre": null,
-    "note": null,
-    "instructor_id": "i3175"
+    "note": "CSLive",
+    "instructor_id": null
   },
   {
     "gym_id": "central",
@@ -962,13 +962,13 @@
     "day": "月",
     "start": "18:40",
     "end": "18:50",
-    "class_name": "コアポールエクササイズ",
-    "category": "STRENGTH & CORE",
+    "class_name": "腰痛予防",
+    "category": "STRETCH & RELAX",
     "instructor": null,
     "studio": "ジム",
     "reservation_required": false,
     "genre": null,
-    "note": "ジムスモ",
+    "note": "ｼﾞﾑｽﾓ",
     "instructor_id": null
   },
   {
@@ -998,14 +998,50 @@
     "day": "月",
     "start": "19:00",
     "end": "19:30",
-    "class_name": "シンプルエアロ",
-    "category": "AEROBICS",
+    "class_name": "初級バタフライ",
+    "category": "HULA",
     "instructor": "奥野",
+    "studio": null,
+    "reservation_required": false,
+    "genre": null,
+    "note": null,
+    "instructor_id": "i3102"
+  },
+  {
+    "gym_id": "central",
+    "store_id": "cf-mobara",
+    "store": "セントラルフィットネスクラブ24 茂原",
+    "region": "関東",
+    "prefecture": "千葉県",
+    "day": "月",
+    "start": "19:00",
+    "end": "19:30",
+    "class_name": "ピラティス",
+    "category": "PILATES",
+    "instructor": null,
+    "studio": "スタジオ",
+    "reservation_required": false,
+    "genre": null,
+    "note": "CSLive",
+    "instructor_id": null
+  },
+  {
+    "gym_id": "central",
+    "store_id": "cf-mobara",
+    "store": "セントラルフィットネスクラブ24 茂原",
+    "region": "関東",
+    "prefecture": "千葉県",
+    "day": "水",
+    "start": "19:00",
+    "end": "19:40",
+    "class_name": "シェイプパンプ",
+    "category": "STRENGTH & CORE",
+    "instructor": "工藤",
     "studio": "スタジオ",
     "reservation_required": false,
     "genre": null,
     "note": null,
-    "instructor_id": "i3175"
+    "instructor_id": "i3106"
   },
   {
     "gym_id": "central",
@@ -1016,32 +1052,14 @@
     "day": "木",
     "start": "19:00",
     "end": "19:30",
-    "class_name": "初級クロール",
-    "category": "SWIMMING",
-    "instructor": "岡澤",
+    "class_name": "アクアダンス",
+    "category": "JAZZ DANCE",
+    "instructor": "深作",
     "studio": null,
     "reservation_required": false,
     "genre": null,
     "note": null,
-    "instructor_id": "i3170"
-  },
-  {
-    "gym_id": "central",
-    "store_id": "cf-mobara",
-    "store": "セントラルフィットネスクラブ24 茂原",
-    "region": "関東",
-    "prefecture": "千葉県",
-    "day": "木",
-    "start": "19:00",
-    "end": "19:40",
-    "class_name": "シェイプパンプ",
-    "category": "STRENGTH & CORE",
-    "instructor": "深作",
-    "studio": "スタジオ",
-    "reservation_required": false,
-    "genre": null,
-    "note": null,
-    "instructor_id": "i3177"
+    "instructor_id": "i3107"
   },
   {
     "gym_id": "central",
@@ -1059,79 +1077,7 @@
     "reservation_required": false,
     "genre": null,
     "note": null,
-    "instructor_id": "i3178"
-  },
-  {
-    "gym_id": "central",
-    "store_id": "cf-mobara",
-    "store": "セントラルフィットネスクラブ24 茂原",
-    "region": "関東",
-    "prefecture": "千葉県",
-    "day": "水",
-    "start": "19:10",
-    "end": "19:40",
-    "class_name": "エアサイクルフィットネス/リズムライド",
-    "category": "JAZZ DANCE",
-    "instructor": "礒野",
-    "studio": "スタジオ",
-    "reservation_required": false,
-    "genre": null,
-    "note": null,
-    "instructor_id": "i3171"
-  },
-  {
-    "gym_id": "central",
-    "store_id": "cf-mobara",
-    "store": "セントラルフィットネスクラブ24 茂原",
-    "region": "関東",
-    "prefecture": "千葉県",
-    "day": "月",
-    "start": "19:40",
-    "end": "19:50",
-    "class_name": "かんたんストレッチ",
-    "category": "STRETCH & RELAX",
-    "instructor": null,
-    "studio": "ジム",
-    "reservation_required": false,
-    "genre": null,
-    "note": "ｼﾞﾑｽﾓ",
-    "instructor_id": null
-  },
-  {
-    "gym_id": "central",
-    "store_id": "cf-mobara",
-    "store": "セントラルフィットネスクラブ24 茂原",
-    "region": "関東",
-    "prefecture": "千葉県",
-    "day": "月",
-    "start": "19:40",
-    "end": "20:20",
-    "class_name": "中級スイムトレーニング",
-    "category": "SWIMMING",
-    "instructor": "岡澤",
-    "studio": null,
-    "reservation_required": false,
-    "genre": null,
-    "note": null,
-    "instructor_id": "i3170"
-  },
-  {
-    "gym_id": "central",
-    "store_id": "cf-mobara",
-    "store": "セントラルフィットネスクラブ24 茂原",
-    "region": "関東",
-    "prefecture": "千葉県",
-    "day": "水",
-    "start": "19:40",
-    "end": "19:50",
-    "class_name": "ボディメイクトレーニング",
-    "category": "STRENGTH & CORE",
-    "instructor": null,
-    "studio": "ジム",
-    "reservation_required": false,
-    "genre": null,
-    "note": null,
-    "instructor_id": null
+    "instructor_id": "i3108"
   },
   {
     "gym_id": "central",
@@ -1140,10 +1086,28 @@
     "region": "関東",
     "prefecture": "千葉県",
     "day": "木",
+    "start": "19:10",
+    "end": "19:40",
+    "class_name": "エアサイクルフィットネス/リズムライド",
+    "category": "JAZZ DANCE",
+    "instructor": null,
+    "studio": "スタジオ",
+    "reservation_required": false,
+    "genre": null,
+    "note": "CSLive",
+    "instructor_id": null
+  },
+  {
+    "gym_id": "central",
+    "store_id": "cf-mobara",
+    "store": "セントラルフィットネスクラブ24 茂原",
+    "region": "関東",
+    "prefecture": "千葉県",
+    "day": "月",
     "start": "19:40",
     "end": "19:50",
-    "class_name": "二の腕&バスト",
-    "category": "STRENGTH & CORE",
+    "class_name": "ジムライド",
+    "category": "CYCLING",
     "instructor": null,
     "studio": "ジム",
     "reservation_required": false,
@@ -1157,7 +1121,7 @@
     "store": "セントラルフィットネスクラブ24 茂原",
     "region": "関東",
     "prefecture": "千葉県",
-    "day": "金",
+    "day": "水",
     "start": "19:40",
     "end": "19:50",
     "class_name": "コアポールエクササイズ",
@@ -1176,16 +1140,70 @@
     "region": "関東",
     "prefecture": "千葉県",
     "day": "月",
-    "start": "19:50",
-    "end": "20:30",
-    "class_name": "シェイプパンプ",
-    "category": "STRENGTH & CORE",
-    "instructor": "奥野",
-    "studio": "スタジオ",
+    "start": "19:40",
+    "end": "20:20",
+    "class_name": "スイムトレーニング",
+    "category": "SWIMMING",
+    "instructor": "岡澤",
+    "studio": null,
     "reservation_required": false,
     "genre": null,
     "note": null,
-    "instructor_id": "i3175"
+    "instructor_id": "i3101"
+  },
+  {
+    "gym_id": "central",
+    "store_id": "cf-mobara",
+    "store": "セントラルフィットネスクラブ24 茂原",
+    "region": "関東",
+    "prefecture": "千葉県",
+    "day": "木",
+    "start": "19:40",
+    "end": "19:50",
+    "class_name": "ファットバーニング 脂肪燃焼",
+    "category": "BALLET",
+    "instructor": null,
+    "studio": "ジム",
+    "reservation_required": false,
+    "genre": null,
+    "note": "ｼﾞﾑｽﾓ",
+    "instructor_id": null
+  },
+  {
+    "gym_id": "central",
+    "store_id": "cf-mobara",
+    "store": "セントラルフィットネスクラブ24 茂原",
+    "region": "関東",
+    "prefecture": "千葉県",
+    "day": "金",
+    "start": "19:40",
+    "end": "19:50",
+    "class_name": "チューブエクササイズ",
+    "category": "OTHER",
+    "instructor": null,
+    "studio": "ジム",
+    "reservation_required": false,
+    "genre": null,
+    "note": "ｼﾞﾑｽﾓ",
+    "instructor_id": null
+  },
+  {
+    "gym_id": "central",
+    "store_id": "cf-mobara",
+    "store": "セントラルフィットネスクラブ24 茂原",
+    "region": "関東",
+    "prefecture": "千葉県",
+    "day": "木",
+    "start": "19:50",
+    "end": "20:20",
+    "class_name": "初級背泳ぎ",
+    "category": "SWIMMING",
+    "instructor": "岡澤",
+    "studio": null,
+    "reservation_required": false,
+    "genre": null,
+    "note": null,
+    "instructor_id": "i3101"
   },
   {
     "gym_id": "central",
@@ -1195,15 +1213,33 @@
     "prefecture": "千葉県",
     "day": "金",
     "start": "19:50",
-    "end": "20:30",
-    "class_name": "ピラティス",
-    "category": "PILATES",
-    "instructor": "木村",
+    "end": "20:20",
+    "class_name": "X-CORE TRAINING",
+    "category": "STRENGTH & CORE",
+    "instructor": null,
+    "studio": "スタジオ",
+    "reservation_required": false,
+    "genre": null,
+    "note": "CSLive",
+    "instructor_id": null
+  },
+  {
+    "gym_id": "central",
+    "store_id": "cf-mobara",
+    "store": "セントラルフィットネスクラブ24 茂原",
+    "region": "関東",
+    "prefecture": "千葉県",
+    "day": "月",
+    "start": "20:00",
+    "end": "20:40",
+    "class_name": "シンプルエアロ",
+    "category": "AEROBICS",
+    "instructor": "奥野",
     "studio": "スタジオ",
     "reservation_required": false,
     "genre": null,
     "note": null,
-    "instructor_id": "i3165"
+    "instructor_id": "i3102"
   },
   {
     "gym_id": "central",
@@ -1221,7 +1257,25 @@
     "reservation_required": false,
     "genre": null,
     "note": null,
-    "instructor_id": "i3166"
+    "instructor_id": "i3096"
+  },
+  {
+    "gym_id": "central",
+    "store_id": "cf-mobara",
+    "store": "セントラルフィットネスクラブ24 茂原",
+    "region": "関東",
+    "prefecture": "千葉県",
+    "day": "水",
+    "start": "20:00",
+    "end": "20:30",
+    "class_name": "X−CORE FIGHTING",
+    "category": "MARTIAL ARTS",
+    "instructor": null,
+    "studio": "スタジオ",
+    "reservation_required": false,
+    "genre": null,
+    "note": "CSLive",
+    "instructor_id": null
   },
   {
     "gym_id": "central",
@@ -1239,25 +1293,7 @@
     "reservation_required": false,
     "genre": null,
     "note": "R",
-    "instructor_id": "i3177"
-  },
-  {
-    "gym_id": "central",
-    "store_id": "cf-mobara",
-    "store": "セントラルフィットネスクラブ24 茂原",
-    "region": "関東",
-    "prefecture": "千葉県",
-    "day": "水",
-    "start": "20:10",
-    "end": "20:40",
-    "class_name": "X−CORE FIGHTING",
-    "category": "MARTIAL ARTS",
-    "instructor": null,
-    "studio": "スタジオ",
-    "reservation_required": false,
-    "genre": null,
-    "note": "CSLive",
-    "instructor_id": null
+    "instructor_id": "i3107"
   },
   {
     "gym_id": "central",
@@ -1275,25 +1311,7 @@
     "reservation_required": false,
     "genre": null,
     "note": null,
-    "instructor_id": "i3170"
-  },
-  {
-    "gym_id": "central",
-    "store_id": "cf-mobara",
-    "store": "セントラルフィットネスクラブ24 茂原",
-    "region": "関東",
-    "prefecture": "千葉県",
-    "day": "月",
-    "start": "20:50",
-    "end": "21:30",
-    "class_name": "ファイトアタックPRO",
-    "category": "MARTIAL ARTS",
-    "instructor": "平山",
-    "studio": "スタジオ",
-    "reservation_required": false,
-    "genre": null,
-    "note": null,
-    "instructor_id": "i3176"
+    "instructor_id": "i3101"
   },
   {
     "gym_id": "central",
@@ -1302,8 +1320,8 @@
     "region": "関東",
     "prefecture": "千葉県",
     "day": "金",
-    "start": "20:50",
-    "end": "21:30",
+    "start": "20:40",
+    "end": "21:20",
     "class_name": "HOTヨガ",
     "category": "HOT YOGA",
     "instructor": "岩瀬",
@@ -1311,7 +1329,25 @@
     "reservation_required": false,
     "genre": null,
     "note": null,
-    "instructor_id": "i3164"
+    "instructor_id": "i3094"
+  },
+  {
+    "gym_id": "central",
+    "store_id": "cf-mobara",
+    "store": "セントラルフィットネスクラブ24 茂原",
+    "region": "関東",
+    "prefecture": "千葉県",
+    "day": "月",
+    "start": "21:00",
+    "end": "21:30",
+    "class_name": "リズムCAMP",
+    "category": "JAZZ DANCE",
+    "instructor": null,
+    "studio": "スタジオ",
+    "reservation_required": false,
+    "genre": null,
+    "note": "CSLive",
+    "instructor_id": null
   },
   {
     "gym_id": "central",
@@ -1322,13 +1358,13 @@
     "day": "木",
     "start": "21:00",
     "end": "21:30",
-    "class_name": "エアサイクルフィットネス/リズムライド",
-    "category": "JAZZ DANCE",
-    "instructor": "平山",
+    "class_name": "シェイプパンプ",
+    "category": "STRENGTH & CORE",
+    "instructor": "深作",
     "studio": "スタジオ",
     "reservation_required": false,
     "genre": null,
     "note": null,
-    "instructor_id": "i3176"
+    "instructor_id": "i3107"
   }
 ]

@@ -33,7 +33,7 @@
     "reservation_required": false,
     "genre": "ヨガ",
     "note": null,
-    "instructor_id": "i9006"
+    "instructor_id": "i9031"
   },
   {
     "gym_id": "goldsgym",
@@ -51,7 +51,7 @@
     "reservation_required": false,
     "genre": "コンディショニング・調整",
     "note": null,
-    "instructor_id": "i9002"
+    "instructor_id": "i9032"
   },
   {
     "gym_id": "goldsgym",
@@ -69,7 +69,7 @@
     "reservation_required": false,
     "genre": "コンディショニング・調整",
     "note": null,
-    "instructor_id": "i8998"
+    "instructor_id": "i9024"
   },
   {
     "gym_id": "goldsgym",
@@ -87,7 +87,7 @@
     "reservation_required": false,
     "genre": "コンディショニング・調整",
     "note": null,
-    "instructor_id": "i9007"
+    "instructor_id": "i9033"
   },
   {
     "gym_id": "goldsgym",
@@ -141,7 +141,115 @@
     "reservation_required": false,
     "genre": "ビギナーエアロ",
     "note": null,
-    "instructor_id": "i2550"
+    "instructor_id": "i2510"
+  },
+  {
+    "gym_id": "goldsgym",
+    "store_id": "4110",
+    "store": "仙台サンプラザ",
+    "region": "北海道・東北",
+    "prefecture": "宮城県",
+    "day": "月",
+    "start": "10:10",
+    "end": "10:55",
+    "class_name": "ピラティス",
+    "category": "PILATES",
+    "instructor": "早坂由美子",
+    "studio": "仙台宮城",
+    "reservation_required": false,
+    "genre": "コンディショニング・調整",
+    "note": null,
+    "instructor_id": "i2700"
+  },
+  {
+    "gym_id": "goldsgym",
+    "store_id": "4110",
+    "store": "仙台サンプラザ",
+    "region": "北海道・東北",
+    "prefecture": "宮城県",
+    "day": "月",
+    "start": "11:05",
+    "end": "11:50",
+    "class_name": "ボディシェイプ",
+    "category": "STRENGTH & CORE",
+    "instructor": "早坂由美子",
+    "studio": "仙台宮城",
+    "reservation_required": false,
+    "genre": "コンディショニング・調整",
+    "note": null,
+    "instructor_id": "i2700"
+  },
+  {
+    "gym_id": "goldsgym",
+    "store_id": "4110",
+    "store": "仙台サンプラザ",
+    "region": "北海道・東北",
+    "prefecture": "宮城県",
+    "day": "月",
+    "start": "12:50",
+    "end": "13:35",
+    "class_name": "ZUMBA",
+    "category": "ZUMBA",
+    "instructor": "石井映治郎",
+    "studio": "仙台宮城",
+    "reservation_required": false,
+    "genre": "ビギナーエアロ",
+    "note": null,
+    "instructor_id": "i9020"
+  },
+  {
+    "gym_id": "goldsgym",
+    "store_id": "4110",
+    "store": "仙台サンプラザ",
+    "region": "北海道・東北",
+    "prefecture": "宮城県",
+    "day": "月",
+    "start": "14:00",
+    "end": "14:45",
+    "class_name": "GroupCentergy45",
+    "category": "YOGA",
+    "instructor": "大戸千佐乃",
+    "studio": "仙台宮城",
+    "reservation_required": false,
+    "genre": "コンディショニング・調整",
+    "note": null,
+    "instructor_id": "i9021"
+  },
+  {
+    "gym_id": "goldsgym",
+    "store_id": "4110",
+    "store": "仙台サンプラザ",
+    "region": "北海道・東北",
+    "prefecture": "宮城県",
+    "day": "月",
+    "start": "15:00",
+    "end": "15:45",
+    "class_name": "ヨガ",
+    "category": "YOGA",
+    "instructor": "佐藤希見恵",
+    "studio": "仙台宮城",
+    "reservation_required": false,
+    "genre": "ヨガ",
+    "note": null,
+    "instructor_id": "i2697"
+  },
+  {
+    "gym_id": "goldsgym",
+    "store_id": "4110",
+    "store": "仙台サンプラザ",
+    "region": "北海道・東北",
+    "prefecture": "宮城県",
+    "day": "月",
+    "start": "19:30",
+    "end": "20:15",
+    "class_name": "週替わり",
+    "category": "OTHER",
+    "instructor": "小野寺ゆきの",
+    "studio": "仙台宮城",
+    "reservation_required": false,
+    "genre": "ダンス",
+    "note": null,
+    "instructor_id": "i9022"
   },
   {
     "gym_id": "goldsgym",
@@ -159,7 +267,7 @@
     "reservation_required": false,
     "genre": "コンディショニング・調整",
     "note": null,
-    "instructor_id": "i8991"
+    "instructor_id": "i9034"
   },
   {
     "gym_id": "goldsgym",
@@ -177,7 +285,7 @@
     "reservation_required": false,
     "genre": null,
     "note": null,
-    "instructor_id": "i8988"
+    "instructor_id": "i9020"
   },
   {
     "gym_id": "goldsgym",
@@ -213,7 +321,7 @@
     "reservation_required": false,
     "genre": "コンディショニング・調整",
     "note": null,
-    "instructor_id": "i8992"
+    "instructor_id": "i9035"
   },
   {
     "gym_id": "goldsgym",
@@ -231,7 +339,7 @@
     "reservation_required": false,
     "genre": "コンディショニング・調整",
     "note": "(奇数週) / 偶数週",
-    "instructor_id": "i2550"
+    "instructor_id": "i2510"
   },
   {
     "gym_id": "goldsgym",
@@ -249,7 +357,7 @@
     "reservation_required": false,
     "genre": "ビギナーエアロ",
     "note": null,
-    "instructor_id": "i9008"
+    "instructor_id": "i9036"
   },
   {
     "gym_id": "goldsgym",
@@ -267,7 +375,7 @@
     "reservation_required": false,
     "genre": "コンディショニング・調整",
     "note": null,
-    "instructor_id": "i8992"
+    "instructor_id": "i9035"
   },
   {
     "gym_id": "goldsgym",
@@ -285,7 +393,7 @@
     "reservation_required": false,
     "genre": "ヨガ",
     "note": null,
-    "instructor_id": "i9009"
+    "instructor_id": "i9037"
   },
   {
     "gym_id": "goldsgym",
@@ -303,7 +411,7 @@
     "reservation_required": false,
     "genre": "コンディショニング・調整",
     "note": null,
-    "instructor_id": "i9010"
+    "instructor_id": "i9038"
   },
   {
     "gym_id": "goldsgym",
@@ -321,7 +429,7 @@
     "reservation_required": false,
     "genre": "ヨガ",
     "note": null,
-    "instructor_id": "i9011"
+    "instructor_id": "i9039"
   },
   {
     "gym_id": "goldsgym",
@@ -357,7 +465,7 @@
     "reservation_required": false,
     "genre": "ビギナーエアロ",
     "note": null,
-    "instructor_id": "i8993"
+    "instructor_id": "i9026"
   },
   {
     "gym_id": "goldsgym",
@@ -375,7 +483,97 @@
     "reservation_required": false,
     "genre": "ビギナーエアロ",
     "note": null,
-    "instructor_id": "i8994"
+    "instructor_id": "i9027"
+  },
+  {
+    "gym_id": "goldsgym",
+    "store_id": "4110",
+    "store": "仙台サンプラザ",
+    "region": "北海道・東北",
+    "prefecture": "宮城県",
+    "day": "火",
+    "start": "11:15",
+    "end": "12:00",
+    "class_name": "佐々木 敏子",
+    "category": "OTHER",
+    "instructor": null,
+    "studio": "仙台宮城",
+    "reservation_required": false,
+    "genre": "ビギナーエアロ",
+    "note": null,
+    "instructor_id": null
+  },
+  {
+    "gym_id": "goldsgym",
+    "store_id": "4110",
+    "store": "仙台サンプラザ",
+    "region": "北海道・東北",
+    "prefecture": "宮城県",
+    "day": "火",
+    "start": "13:00",
+    "end": "13:45",
+    "class_name": "週替わりバレトン",
+    "category": "BALLET",
+    "instructor": "早坂まなみ",
+    "studio": "仙台宮城",
+    "reservation_required": false,
+    "genre": "コンディショニング・調整",
+    "note": null,
+    "instructor_id": "i9023"
+  },
+  {
+    "gym_id": "goldsgym",
+    "store_id": "4110",
+    "store": "仙台サンプラザ",
+    "region": "北海道・東北",
+    "prefecture": "宮城県",
+    "day": "火",
+    "start": "17:00",
+    "end": "18:00",
+    "class_name": "エイベックス",
+    "category": "OTHER",
+    "instructor": null,
+    "studio": "仙台宮城",
+    "reservation_required": false,
+    "genre": "有料スクール",
+    "note": null,
+    "instructor_id": null
+  },
+  {
+    "gym_id": "goldsgym",
+    "store_id": "4110",
+    "store": "仙台サンプラザ",
+    "region": "北海道・東北",
+    "prefecture": "宮城県",
+    "day": "火",
+    "start": "20:15",
+    "end": "21:00",
+    "class_name": "ヨガ",
+    "category": "YOGA",
+    "instructor": "石井映治郎",
+    "studio": "仙台宮城",
+    "reservation_required": false,
+    "genre": "ヨガ",
+    "note": null,
+    "instructor_id": "i9020"
+  },
+  {
+    "gym_id": "goldsgym",
+    "store_id": "4110",
+    "store": "仙台サンプラザ",
+    "region": "北海道・東北",
+    "prefecture": "宮城県",
+    "day": "火",
+    "start": "9:30",
+    "end": "10:15",
+    "class_name": "ZUMBA",
+    "category": "ZUMBA",
+    "instructor": "石井映治郎",
+    "studio": "仙台宮城",
+    "reservation_required": false,
+    "genre": "ビギナーエアロ",
+    "note": null,
+    "instructor_id": "i9020"
   },
   {
     "gym_id": "goldsgym",
@@ -393,7 +591,7 @@
     "reservation_required": false,
     "genre": null,
     "note": null,
-    "instructor_id": "i8996"
+    "instructor_id": "i9040"
   },
   {
     "gym_id": "goldsgym",
@@ -411,7 +609,7 @@
     "reservation_required": false,
     "genre": "ビギナーエアロ",
     "note": null,
-    "instructor_id": "i8997"
+    "instructor_id": "i9041"
   },
   {
     "gym_id": "goldsgym",
@@ -429,7 +627,7 @@
     "reservation_required": false,
     "genre": "コンディショニング・調整",
     "note": null,
-    "instructor_id": "i9012"
+    "instructor_id": "i9042"
   },
   {
     "gym_id": "goldsgym",
@@ -447,7 +645,7 @@
     "reservation_required": false,
     "genre": "コンディショニング・調整",
     "note": null,
-    "instructor_id": "i8998"
+    "instructor_id": "i9024"
   },
   {
     "gym_id": "goldsgym",
@@ -465,7 +663,7 @@
     "reservation_required": false,
     "genre": "コンディショニング・調整",
     "note": null,
-    "instructor_id": "i9011"
+    "instructor_id": "i9039"
   },
   {
     "gym_id": "goldsgym",
@@ -483,7 +681,7 @@
     "reservation_required": false,
     "genre": "ビギナーエアロ",
     "note": null,
-    "instructor_id": "i9003"
+    "instructor_id": "i9030"
   },
   {
     "gym_id": "goldsgym",
@@ -501,7 +699,7 @@
     "reservation_required": false,
     "genre": "ビギナーエアロ",
     "note": null,
-    "instructor_id": "i9005"
+    "instructor_id": "i2090"
   },
   {
     "gym_id": "goldsgym",
@@ -528,6 +726,78 @@
     "region": "北海道・東北",
     "prefecture": "宮城県",
     "day": "水",
+    "start": "11:15",
+    "end": "12:00",
+    "class_name": "ヨガ",
+    "category": "YOGA",
+    "instructor": "小野寺ゆきの",
+    "studio": "仙台宮城",
+    "reservation_required": false,
+    "genre": "ヨガ",
+    "note": null,
+    "instructor_id": "i9022"
+  },
+  {
+    "gym_id": "goldsgym",
+    "store_id": "4110",
+    "store": "仙台サンプラザ",
+    "region": "北海道・東北",
+    "prefecture": "宮城県",
+    "day": "水",
+    "start": "12:15",
+    "end": "12:45",
+    "class_name": "スタッフ",
+    "category": "OTHER",
+    "instructor": null,
+    "studio": "仙台宮城",
+    "reservation_required": false,
+    "genre": "コンディショニング・調整",
+    "note": null,
+    "instructor_id": null
+  },
+  {
+    "gym_id": "goldsgym",
+    "store_id": "4110",
+    "store": "仙台サンプラザ",
+    "region": "北海道・東北",
+    "prefecture": "宮城県",
+    "day": "水",
+    "start": "14:00",
+    "end": "14:45",
+    "class_name": "週替わり",
+    "category": "OTHER",
+    "instructor": "内藤朋子",
+    "studio": "仙台宮城",
+    "reservation_required": false,
+    "genre": "ビギナーエアロ",
+    "note": null,
+    "instructor_id": "i9024"
+  },
+  {
+    "gym_id": "goldsgym",
+    "store_id": "4110",
+    "store": "仙台サンプラザ",
+    "region": "北海道・東北",
+    "prefecture": "宮城県",
+    "day": "水",
+    "start": "19:30",
+    "end": "20:15",
+    "class_name": "ヨガ",
+    "category": "YOGA",
+    "instructor": "mika",
+    "studio": "仙台宮城",
+    "reservation_required": false,
+    "genre": "ヨガ",
+    "note": null,
+    "instructor_id": "i285"
+  },
+  {
+    "gym_id": "goldsgym",
+    "store_id": "4110",
+    "store": "仙台サンプラザ",
+    "region": "北海道・東北",
+    "prefecture": "宮城県",
+    "day": "水",
     "start": "13:00",
     "end": "13:45",
     "class_name": "バレトン大友",
@@ -537,7 +807,7 @@
     "reservation_required": false,
     "genre": "コンディショニング・調整",
     "note": null,
-    "instructor_id": "i8999"
+    "instructor_id": "i9043"
   },
   {
     "gym_id": "goldsgym",
@@ -591,7 +861,7 @@
     "reservation_required": false,
     "genre": "コンディショニング・調整",
     "note": null,
-    "instructor_id": "i8988"
+    "instructor_id": "i9020"
   },
   {
     "gym_id": "goldsgym",
@@ -627,7 +897,7 @@
     "reservation_required": false,
     "genre": "コンディショニング・調整",
     "note": null,
-    "instructor_id": "i9013"
+    "instructor_id": "i9044"
   },
   {
     "gym_id": "goldsgym",
@@ -645,7 +915,7 @@
     "reservation_required": false,
     "genre": "ヨガ",
     "note": "(奇数週)",
-    "instructor_id": "i8995"
+    "instructor_id": "i9023"
   },
   {
     "gym_id": "goldsgym",
@@ -681,7 +951,7 @@
     "reservation_required": false,
     "genre": "ダンス",
     "note": null,
-    "instructor_id": "i9014"
+    "instructor_id": "i9045"
   },
   {
     "gym_id": "goldsgym",
@@ -735,7 +1005,7 @@
     "reservation_required": false,
     "genre": "ビギナーエアロ",
     "note": null,
-    "instructor_id": "i9015"
+    "instructor_id": "i9046"
   },
   {
     "gym_id": "goldsgym",
@@ -753,7 +1023,7 @@
     "reservation_required": false,
     "genre": "コンディショニング・調整",
     "note": null,
-    "instructor_id": "i9015"
+    "instructor_id": "i9046"
   },
   {
     "gym_id": "goldsgym",
@@ -771,7 +1041,133 @@
     "reservation_required": false,
     "genre": "ヨガ",
     "note": null,
-    "instructor_id": "i2755"
+    "instructor_id": "i9047"
+  },
+  {
+    "gym_id": "goldsgym",
+    "store_id": "4110",
+    "store": "仙台サンプラザ",
+    "region": "北海道・東北",
+    "prefecture": "宮城県",
+    "day": "木",
+    "start": "10:15",
+    "end": "11:15",
+    "class_name": "SALSATION",
+    "category": "SALSATION",
+    "instructor": "神山佳奈",
+    "studio": "仙台宮城",
+    "reservation_required": false,
+    "genre": "ビギナーエアロ",
+    "note": null,
+    "instructor_id": "i9025"
+  },
+  {
+    "gym_id": "goldsgym",
+    "store_id": "4110",
+    "store": "仙台サンプラザ",
+    "region": "北海道・東北",
+    "prefecture": "宮城県",
+    "day": "木",
+    "start": "11:30",
+    "end": "12:15",
+    "class_name": "ZUMBA",
+    "category": "ZUMBA",
+    "instructor": "佐藤秀樹",
+    "studio": "仙台宮城",
+    "reservation_required": false,
+    "genre": "ビギナーエアロ",
+    "note": null,
+    "instructor_id": "i9026"
+  },
+  {
+    "gym_id": "goldsgym",
+    "store_id": "4110",
+    "store": "仙台サンプラザ",
+    "region": "北海道・東北",
+    "prefecture": "宮城県",
+    "day": "木",
+    "start": "12:30",
+    "end": "13:15",
+    "class_name": "ファットバーン",
+    "category": "BALLET",
+    "instructor": "佐々木敏子",
+    "studio": "仙台宮城",
+    "reservation_required": false,
+    "genre": "ビギナーエアロ",
+    "note": null,
+    "instructor_id": "i9027"
+  },
+  {
+    "gym_id": "goldsgym",
+    "store_id": "4110",
+    "store": "仙台サンプラザ",
+    "region": "北海道・東北",
+    "prefecture": "宮城県",
+    "day": "木",
+    "start": "13:40",
+    "end": "14:25",
+    "class_name": "ZUMBA GOLD",
+    "category": "ZUMBA",
+    "instructor": "引地博美",
+    "studio": "仙台宮城",
+    "reservation_required": false,
+    "genre": "ビギナーエアロ",
+    "note": null,
+    "instructor_id": "i9028"
+  },
+  {
+    "gym_id": "goldsgym",
+    "store_id": "4110",
+    "store": "仙台サンプラザ",
+    "region": "北海道・東北",
+    "prefecture": "宮城県",
+    "day": "木",
+    "start": "14:45",
+    "end": "15:30",
+    "class_name": "ヨガ",
+    "category": "YOGA",
+    "instructor": "佐藤希見恵",
+    "studio": "仙台宮城",
+    "reservation_required": false,
+    "genre": "ヨガ",
+    "note": null,
+    "instructor_id": "i2697"
+  },
+  {
+    "gym_id": "goldsgym",
+    "store_id": "4110",
+    "store": "仙台サンプラザ",
+    "region": "北海道・東北",
+    "prefecture": "宮城県",
+    "day": "木",
+    "start": "19:00",
+    "end": "19:30",
+    "class_name": "スタッフ",
+    "category": "OTHER",
+    "instructor": null,
+    "studio": "仙台宮城",
+    "reservation_required": false,
+    "genre": "コンディショニング・調整",
+    "note": null,
+    "instructor_id": null
+  },
+  {
+    "gym_id": "goldsgym",
+    "store_id": "4110",
+    "store": "仙台サンプラザ",
+    "region": "北海道・東北",
+    "prefecture": "宮城県",
+    "day": "木",
+    "start": "20:00",
+    "end": "21:30",
+    "class_name": "チアダンス",
+    "category": "JAZZ DANCE",
+    "instructor": "佐々木敏子",
+    "studio": "仙台宮城",
+    "reservation_required": false,
+    "genre": "有料スクール",
+    "note": null,
+    "instructor_id": "i9027"
   },
   {
     "gym_id": "goldsgym",
@@ -807,7 +1203,7 @@
     "reservation_required": false,
     "genre": "コンディショニング・調整",
     "note": "(奇数週)",
-    "instructor_id": "i8995"
+    "instructor_id": "i9023"
   },
   {
     "gym_id": "goldsgym",
@@ -825,7 +1221,7 @@
     "reservation_required": false,
     "genre": "ヨガ",
     "note": null,
-    "instructor_id": "i9016"
+    "instructor_id": "i9048"
   },
   {
     "gym_id": "goldsgym",
@@ -861,7 +1257,7 @@
     "reservation_required": false,
     "genre": "ダンス",
     "note": null,
-    "instructor_id": "i1155"
+    "instructor_id": "i1142"
   },
   {
     "gym_id": "goldsgym",
@@ -879,7 +1275,7 @@
     "reservation_required": false,
     "genre": "コンディショニング・調整",
     "note": null,
-    "instructor_id": "i8998"
+    "instructor_id": "i9024"
   },
   {
     "gym_id": "goldsgym",
@@ -897,7 +1293,7 @@
     "reservation_required": false,
     "genre": "ビギナーエアロ",
     "note": null,
-    "instructor_id": "i8998"
+    "instructor_id": "i9024"
   },
   {
     "gym_id": "goldsgym",
@@ -916,6 +1312,78 @@
     "genre": "ヨガ",
     "note": null,
     "instructor_id": null
+  },
+  {
+    "gym_id": "goldsgym",
+    "store_id": "4110",
+    "store": "仙台サンプラザ",
+    "region": "北海道・東北",
+    "prefecture": "宮城県",
+    "day": "金",
+    "start": "11:45",
+    "end": "12:30",
+    "class_name": "週替わり",
+    "category": "OTHER",
+    "instructor": "高橋努",
+    "studio": "仙台宮城",
+    "reservation_required": false,
+    "genre": "ビギナーエアロ",
+    "note": null,
+    "instructor_id": "i9032"
+  },
+  {
+    "gym_id": "goldsgym",
+    "store_id": "4110",
+    "store": "仙台サンプラザ",
+    "region": "北海道・東北",
+    "prefecture": "宮城県",
+    "day": "金",
+    "start": "13:45",
+    "end": "14:30",
+    "class_name": "ファットバーン",
+    "category": "BALLET",
+    "instructor": "上野直美",
+    "studio": "仙台宮城",
+    "reservation_required": false,
+    "genre": "ビギナーエアロ",
+    "note": null,
+    "instructor_id": "i9030"
+  },
+  {
+    "gym_id": "goldsgym",
+    "store_id": "4110",
+    "store": "仙台サンプラザ",
+    "region": "北海道・東北",
+    "prefecture": "宮城県",
+    "day": "金",
+    "start": "15:00",
+    "end": "15:30",
+    "class_name": "GGX ストレッチ",
+    "category": "STRETCH & RELAX",
+    "instructor": null,
+    "studio": "仙台宮城",
+    "reservation_required": false,
+    "genre": "コンディショニング・調整",
+    "note": null,
+    "instructor_id": null
+  },
+  {
+    "gym_id": "goldsgym",
+    "store_id": "4110",
+    "store": "仙台サンプラザ",
+    "region": "北海道・東北",
+    "prefecture": "宮城県",
+    "day": "金",
+    "start": "18:00",
+    "end": "18:45",
+    "class_name": "オリジナルエアロ",
+    "category": "AEROBICS",
+    "instructor": "佐藤秀樹",
+    "studio": "仙台宮城",
+    "reservation_required": false,
+    "genre": "ビギナーエアロ",
+    "note": null,
+    "instructor_id": "i9026"
   },
   {
     "gym_id": "goldsgym",
@@ -951,7 +1419,7 @@
     "reservation_required": false,
     "genre": "ビギナーエアロ",
     "note": null,
-    "instructor_id": "i9004"
+    "instructor_id": "i9049"
   },
   {
     "gym_id": "goldsgym",
@@ -969,7 +1437,7 @@
     "reservation_required": false,
     "genre": "ビギナーエアロ",
     "note": null,
-    "instructor_id": "i9017"
+    "instructor_id": "i9050"
   },
   {
     "gym_id": "goldsgym",
@@ -987,7 +1455,7 @@
     "reservation_required": false,
     "genre": "ヨガ",
     "note": null,
-    "instructor_id": "i9010"
+    "instructor_id": "i9038"
   },
   {
     "gym_id": "goldsgym",
@@ -1005,7 +1473,7 @@
     "reservation_required": false,
     "genre": "ビギナーエアロ",
     "note": null,
-    "instructor_id": "i9001"
+    "instructor_id": "i9028"
   },
   {
     "gym_id": "goldsgym",
@@ -1041,7 +1509,7 @@
     "reservation_required": false,
     "genre": "ヨガ",
     "note": null,
-    "instructor_id": "i9018"
+    "instructor_id": "i9051"
   },
   {
     "gym_id": "goldsgym",
@@ -1095,7 +1563,61 @@
     "reservation_required": false,
     "genre": "ビギナーエアロ",
     "note": "ZUMBA",
-    "instructor_id": "i8989"
+    "instructor_id": "i9021"
+  },
+  {
+    "gym_id": "goldsgym",
+    "store_id": "4110",
+    "store": "仙台サンプラザ",
+    "region": "北海道・東北",
+    "prefecture": "宮城県",
+    "day": "土",
+    "start": "12:30",
+    "end": "13:15",
+    "class_name": "ビギナーエアロ",
+    "category": "AEROBICS",
+    "instructor": "上野直美",
+    "studio": "仙台宮城",
+    "reservation_required": false,
+    "genre": "ビギナーエアロ",
+    "note": null,
+    "instructor_id": "i9030"
+  },
+  {
+    "gym_id": "goldsgym",
+    "store_id": "4110",
+    "store": "仙台サンプラザ",
+    "region": "北海道・東北",
+    "prefecture": "宮城県",
+    "day": "土",
+    "start": "15:30",
+    "end": "16:30",
+    "class_name": "GGX 筋トレ",
+    "category": "STRENGTH & CORE",
+    "instructor": null,
+    "studio": "仙台宮城",
+    "reservation_required": false,
+    "genre": "コンディショニング・調整",
+    "note": null,
+    "instructor_id": null
+  },
+  {
+    "gym_id": "goldsgym",
+    "store_id": "4110",
+    "store": "仙台サンプラザ",
+    "region": "北海道・東北",
+    "prefecture": "宮城県",
+    "day": "土",
+    "start": "16:40",
+    "end": "17:40",
+    "class_name": "オリジナルエアロ",
+    "category": "AEROBICS",
+    "instructor": "佐々木敏子",
+    "studio": "仙台宮城",
+    "reservation_required": false,
+    "genre": "ビギナーエアロ",
+    "note": null,
+    "instructor_id": "i9027"
   },
   {
     "gym_id": "goldsgym",
@@ -1113,7 +1635,7 @@
     "reservation_required": false,
     "genre": "ビギナーエアロ",
     "note": null,
-    "instructor_id": "i8998"
+    "instructor_id": "i9024"
   },
   {
     "gym_id": "goldsgym",
@@ -1149,7 +1671,7 @@
     "reservation_required": false,
     "genre": "コンディショニング・調整",
     "note": null,
-    "instructor_id": "i9019"
+    "instructor_id": "i9052"
   },
   {
     "gym_id": "goldsgym",
@@ -1168,6 +1690,42 @@
     "genre": "ヨガ",
     "note": null,
     "instructor_id": "i285"
+  },
+  {
+    "gym_id": "goldsgym",
+    "store_id": "4110",
+    "store": "仙台サンプラザ",
+    "region": "北海道・東北",
+    "prefecture": "宮城県",
+    "day": "日",
+    "start": "13:30",
+    "end": "14:15",
+    "class_name": "情報をご確認",
+    "category": "OTHER",
+    "instructor": null,
+    "studio": "仙台宮城",
+    "reservation_required": false,
+    "genre": "ビギナーエアロ",
+    "note": "※内容、担当は代行",
+    "instructor_id": null
+  },
+  {
+    "gym_id": "goldsgym",
+    "store_id": "4110",
+    "store": "仙台サンプラザ",
+    "region": "北海道・東北",
+    "prefecture": "宮城県",
+    "day": "日",
+    "start": "14:30",
+    "end": "15:30",
+    "class_name": "SALSATION",
+    "category": "SALSATION",
+    "instructor": "SATOMI",
+    "studio": "仙台宮城",
+    "reservation_required": false,
+    "genre": "ビギナーエアロ",
+    "note": null,
+    "instructor_id": "i2090"
   },
   {
     "gym_id": "goldsgym",
@@ -1203,7 +1761,7 @@
     "reservation_required": false,
     "genre": "コンディショニング・調整",
     "note": null,
-    "instructor_id": "i8998"
+    "instructor_id": "i9024"
   },
   {
     "gym_id": "goldsgym",

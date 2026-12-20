@@ -15,7 +15,7 @@
     "reservation_required": false,
     "genre": null,
     "note": null,
-    "instructor_id": "i3730"
+    "instructor_id": "i3659"
   },
   {
     "gym_id": "central",
@@ -51,7 +51,7 @@
     "reservation_required": false,
     "genre": null,
     "note": null,
-    "instructor_id": "i3295"
+    "instructor_id": "i3225"
   },
   {
     "gym_id": "central",
@@ -69,7 +69,7 @@
     "reservation_required": false,
     "genre": "有料",
     "note": null,
-    "instructor_id": "i3730"
+    "instructor_id": "i3659"
   },
   {
     "gym_id": "central",
@@ -97,141 +97,15 @@
     "prefecture": "大阪府",
     "day": "日",
     "start": "10:20",
-    "end": "11:00",
-    "class_name": "カラダデトックス",
-    "category": "STRETCH & RELAX",
+    "end": "10:50",
+    "class_name": "からだアクティブ",
+    "category": "OTHER",
     "instructor": null,
     "studio": null,
     "reservation_required": false,
     "genre": null,
-    "note": null,
+    "note": "CSLive",
     "instructor_id": null
-  },
-  {
-    "gym_id": "central",
-    "store_id": "gatetower",
-    "store": "セントラルフィットネスクラブ りんくうタワー",
-    "region": "近畿",
-    "prefecture": "大阪府",
-    "day": "火",
-    "start": "10:30",
-    "end": null,
-    "class_name": "プライベートレッスン",
-    "category": "OTHER",
-    "instructor": "石川",
-    "studio": null,
-    "reservation_required": true,
-    "genre": null,
-    "note": null,
-    "instructor_id": "i3731"
-  },
-  {
-    "gym_id": "central",
-    "store_id": "gatetower",
-    "store": "セントラルフィットネスクラブ りんくうタワー",
-    "region": "近畿",
-    "prefecture": "大阪府",
-    "day": "水",
-    "start": "10:30",
-    "end": "13:30",
-    "class_name": "プライベートレッスン",
-    "category": "OTHER",
-    "instructor": "石川",
-    "studio": null,
-    "reservation_required": true,
-    "genre": null,
-    "note": null,
-    "instructor_id": "i3731"
-  },
-  {
-    "gym_id": "central",
-    "store_id": "gatetower",
-    "store": "セントラルフィットネスクラブ りんくうタワー",
-    "region": "近畿",
-    "prefecture": "大阪府",
-    "day": "木",
-    "start": "10:30",
-    "end": null,
-    "class_name": "プライベートレッスン",
-    "category": "OTHER",
-    "instructor": "石川",
-    "studio": null,
-    "reservation_required": true,
-    "genre": null,
-    "note": null,
-    "instructor_id": "i3731"
-  },
-  {
-    "gym_id": "central",
-    "store_id": "gatetower",
-    "store": "セントラルフィットネスクラブ りんくうタワー",
-    "region": "近畿",
-    "prefecture": "大阪府",
-    "day": "金",
-    "start": "10:30",
-    "end": "13:00",
-    "class_name": "プライベートレッスン",
-    "category": "OTHER",
-    "instructor": "石川",
-    "studio": null,
-    "reservation_required": true,
-    "genre": null,
-    "note": null,
-    "instructor_id": "i3731"
-  },
-  {
-    "gym_id": "central",
-    "store_id": "gatetower",
-    "store": "セントラルフィットネスクラブ りんくうタワー",
-    "region": "近畿",
-    "prefecture": "大阪府",
-    "day": "火",
-    "start": "11:00",
-    "end": "12:00",
-    "class_name": "プライベートレッスン",
-    "category": "OTHER",
-    "instructor": "早瀬",
-    "studio": null,
-    "reservation_required": true,
-    "genre": null,
-    "note": null,
-    "instructor_id": "i3732"
-  },
-  {
-    "gym_id": "central",
-    "store_id": "gatetower",
-    "store": "セントラルフィットネスクラブ りんくうタワー",
-    "region": "近畿",
-    "prefecture": "大阪府",
-    "day": "水",
-    "start": "11:00",
-    "end": "12:00",
-    "class_name": "プライベートレッスン",
-    "category": "OTHER",
-    "instructor": "早瀬",
-    "studio": null,
-    "reservation_required": true,
-    "genre": null,
-    "note": null,
-    "instructor_id": "i3732"
-  },
-  {
-    "gym_id": "central",
-    "store_id": "gatetower",
-    "store": "セントラルフィットネスクラブ りんくうタワー",
-    "region": "近畿",
-    "prefecture": "大阪府",
-    "day": "金",
-    "start": "11:00",
-    "end": "12:00",
-    "class_name": "プライベートレッスン",
-    "category": "OTHER",
-    "instructor": "早瀬",
-    "studio": null,
-    "reservation_required": true,
-    "genre": null,
-    "note": null,
-    "instructor_id": "i3732"
   },
   {
     "gym_id": "central",
@@ -257,24 +131,6 @@
     "store": "セントラルフィットネスクラブ りんくうタワー",
     "region": "近畿",
     "prefecture": "大阪府",
-    "day": "土",
-    "start": "11:00",
-    "end": "12:00",
-    "class_name": "プライベートレッスン",
-    "category": "OTHER",
-    "instructor": "早瀬",
-    "studio": null,
-    "reservation_required": true,
-    "genre": null,
-    "note": null,
-    "instructor_id": "i3732"
-  },
-  {
-    "gym_id": "central",
-    "store_id": "gatetower",
-    "store": "セントラルフィットネスクラブ りんくうタワー",
-    "region": "近畿",
-    "prefecture": "大阪府",
     "day": "水",
     "start": "11:10",
     "end": "11:50",
@@ -285,7 +141,7 @@
     "reservation_required": false,
     "genre": null,
     "note": null,
-    "instructor_id": "i3733"
+    "instructor_id": "i3660"
   },
   {
     "gym_id": "central",
@@ -321,7 +177,7 @@
     "reservation_required": false,
     "genre": null,
     "note": null,
-    "instructor_id": "i3283"
+    "instructor_id": "i3214"
   },
   {
     "gym_id": "central",
@@ -339,7 +195,7 @@
     "reservation_required": false,
     "genre": null,
     "note": null,
-    "instructor_id": "i3283"
+    "instructor_id": "i3214"
   },
   {
     "gym_id": "central",
@@ -357,25 +213,7 @@
     "reservation_required": false,
     "genre": null,
     "note": null,
-    "instructor_id": "i3731"
-  },
-  {
-    "gym_id": "central",
-    "store_id": "gatetower",
-    "store": "セントラルフィットネスクラブ りんくうタワー",
-    "region": "近畿",
-    "prefecture": "大阪府",
-    "day": "水",
-    "start": "12:00",
-    "end": null,
-    "class_name": "プライベートレッスン",
-    "category": "OTHER",
-    "instructor": "東",
-    "studio": null,
-    "reservation_required": true,
-    "genre": null,
-    "note": null,
-    "instructor_id": "i3734"
+    "instructor_id": "i3661"
   },
   {
     "gym_id": "central",
@@ -393,25 +231,7 @@
     "reservation_required": false,
     "genre": null,
     "note": "R",
-    "instructor_id": "i3735"
-  },
-  {
-    "gym_id": "central",
-    "store_id": "gatetower",
-    "store": "セントラルフィットネスクラブ りんくうタワー",
-    "region": "近畿",
-    "prefecture": "大阪府",
-    "day": "土",
-    "start": "12:00",
-    "end": "15:00",
-    "class_name": "プライベートレッスン",
-    "category": "OTHER",
-    "instructor": "石川",
-    "studio": null,
-    "reservation_required": true,
-    "genre": null,
-    "note": null,
-    "instructor_id": "i3731"
+    "instructor_id": "i3662"
   },
   {
     "gym_id": "central",
@@ -429,7 +249,7 @@
     "reservation_required": false,
     "genre": null,
     "note": null,
-    "instructor_id": "i3736"
+    "instructor_id": "i3663"
   },
   {
     "gym_id": "central",
@@ -447,7 +267,7 @@
     "reservation_required": false,
     "genre": null,
     "note": null,
-    "instructor_id": "i3730"
+    "instructor_id": "i3659"
   },
   {
     "gym_id": "central",
@@ -465,7 +285,7 @@
     "reservation_required": false,
     "genre": null,
     "note": null,
-    "instructor_id": "i3733"
+    "instructor_id": "i3660"
   },
   {
     "gym_id": "central",
@@ -478,12 +298,12 @@
     "end": "13:10",
     "class_name": "ファイトアタックBEAT",
     "category": "MARTIAL ARTS",
-    "instructor": "田窪",
+    "instructor": "中村",
     "studio": null,
     "reservation_required": false,
     "genre": null,
     "note": null,
-    "instructor_id": "i3737"
+    "instructor_id": "i3653"
   },
   {
     "gym_id": "central",
@@ -501,7 +321,7 @@
     "reservation_required": false,
     "genre": null,
     "note": "R",
-    "instructor_id": "i3731"
+    "instructor_id": "i3661"
   },
   {
     "gym_id": "central",
@@ -519,7 +339,7 @@
     "reservation_required": false,
     "genre": null,
     "note": null,
-    "instructor_id": "i3733"
+    "instructor_id": "i3660"
   },
   {
     "gym_id": "central",
@@ -548,8 +368,26 @@
     "day": "金",
     "start": "13:00",
     "end": "13:30",
-    "class_name": "X-CORE TRAINING",
+    "class_name": "X-CORE DANCING",
     "category": "STRENGTH & CORE",
+    "instructor": null,
+    "studio": null,
+    "reservation_required": false,
+    "genre": null,
+    "note": "CSLive",
+    "instructor_id": null
+  },
+  {
+    "gym_id": "central",
+    "store_id": "gatetower",
+    "store": "セントラルフィットネスクラブ りんくうタワー",
+    "region": "近畿",
+    "prefecture": "大阪府",
+    "day": "金",
+    "start": "13:00",
+    "end": "13:30",
+    "class_name": "X−CORE FIGHTING",
+    "category": "MARTIAL ARTS",
     "instructor": null,
     "studio": null,
     "reservation_required": false,
@@ -591,7 +429,7 @@
     "reservation_required": false,
     "genre": null,
     "note": "R",
-    "instructor_id": "i3738"
+    "instructor_id": "i3664"
   },
   {
     "gym_id": "central",
@@ -602,7 +440,7 @@
     "day": "日",
     "start": "13:30",
     "end": "14:00",
-    "class_name": "メディカルF/骨盤バランス改善・尿もれ予防",
+    "class_name": "メディカルフィットネス/骨盤バランス改善・尿もれ予防",
     "category": "RUNNING",
     "instructor": null,
     "studio": null,
@@ -645,7 +483,7 @@
     "reservation_required": false,
     "genre": null,
     "note": "R",
-    "instructor_id": "i3735"
+    "instructor_id": "i3662"
   },
   {
     "gym_id": "central",
@@ -655,33 +493,15 @@
     "prefecture": "大阪府",
     "day": "水",
     "start": "14:00",
-    "end": "14:40",
-    "class_name": "ダンスWAVE",
-    "category": "JAZZ DANCE",
+    "end": "14:30",
+    "class_name": "エアロサーキット",
+    "category": "STRENGTH & CORE",
     "instructor": null,
     "studio": null,
     "reservation_required": false,
     "genre": null,
     "note": "CSLive",
     "instructor_id": null
-  },
-  {
-    "gym_id": "central",
-    "store_id": "gatetower",
-    "store": "セントラルフィットネスクラブ りんくうタワー",
-    "region": "近畿",
-    "prefecture": "大阪府",
-    "day": "木",
-    "start": "14:00",
-    "end": "16:00",
-    "class_name": "プライベートレッスン",
-    "category": "OTHER",
-    "instructor": "東",
-    "studio": null,
-    "reservation_required": true,
-    "genre": null,
-    "note": null,
-    "instructor_id": "i3734"
   },
   {
     "gym_id": "central",
@@ -699,7 +519,7 @@
     "reservation_required": false,
     "genre": null,
     "note": null,
-    "instructor_id": "i3739"
+    "instructor_id": "i3665"
   },
   {
     "gym_id": "central",
@@ -717,7 +537,7 @@
     "reservation_required": false,
     "genre": null,
     "note": null,
-    "instructor_id": "i3736"
+    "instructor_id": "i3663"
   },
   {
     "gym_id": "central",
@@ -735,7 +555,7 @@
     "reservation_required": false,
     "genre": null,
     "note": null,
-    "instructor_id": "i3736"
+    "instructor_id": "i3663"
   },
   {
     "gym_id": "central",
@@ -751,9 +571,9 @@
     "instructor": "畝木",
     "studio": null,
     "reservation_required": true,
-    "genre": null,
+    "genre": "有料",
     "note": null,
-    "instructor_id": "i3740"
+    "instructor_id": "i3666"
   },
   {
     "gym_id": "central",
@@ -771,7 +591,7 @@
     "reservation_required": false,
     "genre": null,
     "note": null,
-    "instructor_id": "i3739"
+    "instructor_id": "i3665"
   },
   {
     "gym_id": "central",
@@ -781,9 +601,9 @@
     "prefecture": "大阪府",
     "day": "金",
     "start": "14:35",
-    "end": "15:15",
-    "class_name": "パワーヨガ",
-    "category": "YOGA",
+    "end": "14:55",
+    "class_name": "メディカルフィットネス/骨盤底筋群トレーニング",
+    "category": "STRENGTH & CORE",
     "instructor": null,
     "studio": null,
     "reservation_required": false,
@@ -800,7 +620,7 @@
     "day": "水",
     "start": "14:50",
     "end": "15:30",
-    "class_name": "ヨガ",
+    "class_name": "ZenYoga",
     "category": "YOGA",
     "instructor": null,
     "studio": null,
@@ -833,28 +653,10 @@
     "store": "セントラルフィットネスクラブ りんくうタワー",
     "region": "近畿",
     "prefecture": "大阪府",
-    "day": "金",
-    "start": "15:00",
-    "end": "17:00",
-    "class_name": "プライベートレッスン",
-    "category": "OTHER",
-    "instructor": "石川",
-    "studio": null,
-    "reservation_required": true,
-    "genre": null,
-    "note": null,
-    "instructor_id": "i3731"
-  },
-  {
-    "gym_id": "central",
-    "store_id": "gatetower",
-    "store": "セントラルフィットネスクラブ りんくうタワー",
-    "region": "近畿",
-    "prefecture": "大阪府",
     "day": "木",
     "start": "15:00",
     "end": "15:30",
-    "class_name": "メディカルF/心臓アンチエイジング",
+    "class_name": "メディカルフィットネス/心臓アンチエイジング",
     "category": "OTHER",
     "instructor": null,
     "studio": null,
@@ -872,7 +674,7 @@
     "day": "土",
     "start": "15:00",
     "end": "15:40",
-    "class_name": "ピラティス",
+    "class_name": "Pilates Shape",
     "category": "PILATES",
     "instructor": null,
     "studio": null,
@@ -880,24 +682,6 @@
     "genre": null,
     "note": "CSLive",
     "instructor_id": null
-  },
-  {
-    "gym_id": "central",
-    "store_id": "gatetower",
-    "store": "セントラルフィットネスクラブ りんくうタワー",
-    "region": "近畿",
-    "prefecture": "大阪府",
-    "day": "火",
-    "start": "16:00",
-    "end": "18:00",
-    "class_name": "プライベートレッスン",
-    "category": "OTHER",
-    "instructor": "石川",
-    "studio": null,
-    "reservation_required": true,
-    "genre": null,
-    "note": null,
-    "instructor_id": "i3731"
   },
   {
     "gym_id": "central",
@@ -913,27 +697,9 @@
     "instructor": "畝木",
     "studio": null,
     "reservation_required": true,
-    "genre": null,
+    "genre": "有料",
     "note": null,
-    "instructor_id": "i3740"
-  },
-  {
-    "gym_id": "central",
-    "store_id": "gatetower",
-    "store": "セントラルフィットネスクラブ りんくうタワー",
-    "region": "近畿",
-    "prefecture": "大阪府",
-    "day": "土",
-    "start": "16:00",
-    "end": "18:00",
-    "class_name": "プライベートレッスン",
-    "category": "OTHER",
-    "instructor": "石川",
-    "studio": null,
-    "reservation_required": true,
-    "genre": null,
-    "note": null,
-    "instructor_id": "i3731"
+    "instructor_id": "i3666"
   },
   {
     "gym_id": "central",
@@ -946,12 +712,12 @@
     "end": "16:40",
     "class_name": "シェイプパンプ",
     "category": "STRENGTH & CORE",
-    "instructor": "田窪",
+    "instructor": "中村",
     "studio": null,
     "reservation_required": false,
     "genre": null,
     "note": null,
-    "instructor_id": "i3737"
+    "instructor_id": "i3653"
   },
   {
     "gym_id": "central",
@@ -961,33 +727,15 @@
     "prefecture": "大阪府",
     "day": "土",
     "start": "16:50",
-    "end": "17:20",
+    "end": "17:30",
     "class_name": "ファイトアタックBEAT",
     "category": "MARTIAL ARTS",
-    "instructor": "田窪",
+    "instructor": "中村",
     "studio": null,
     "reservation_required": false,
     "genre": null,
     "note": null,
-    "instructor_id": "i3737"
-  },
-  {
-    "gym_id": "central",
-    "store_id": "gatetower",
-    "store": "セントラルフィットネスクラブ りんくうタワー",
-    "region": "近畿",
-    "prefecture": "大阪府",
-    "day": "金",
-    "start": "17:00",
-    "end": "20:00",
-    "class_name": "プライベートレッスン",
-    "category": "OTHER",
-    "instructor": "東",
-    "studio": null,
-    "reservation_required": true,
-    "genre": null,
-    "note": null,
-    "instructor_id": "i3734"
+    "instructor_id": "i3653"
   },
   {
     "gym_id": "central",
@@ -1003,9 +751,9 @@
     "instructor": "池田",
     "studio": null,
     "reservation_required": true,
-    "genre": null,
+    "genre": "有料",
     "note": null,
-    "instructor_id": "i3741"
+    "instructor_id": "i3667"
   },
   {
     "gym_id": "central",
@@ -1014,26 +762,8 @@
     "region": "近畿",
     "prefecture": "大阪府",
     "day": "土",
-    "start": "17:30",
-    "end": "18:30",
-    "class_name": "プライベートレッスン",
-    "category": "OTHER",
-    "instructor": "早瀬",
-    "studio": null,
-    "reservation_required": true,
-    "genre": null,
-    "note": null,
-    "instructor_id": "i3732"
-  },
-  {
-    "gym_id": "central",
-    "store_id": "gatetower",
-    "store": "セントラルフィットネスクラブ りんくうタワー",
-    "region": "近畿",
-    "prefecture": "大阪府",
-    "day": "土",
-    "start": "17:35",
-    "end": "17:55",
+    "start": "17:40",
+    "end": "18:00",
     "class_name": "メディカルフィットネス/足底バランス改善",
     "category": "RUNNING",
     "instructor": null,
@@ -1049,34 +779,16 @@
     "store": "セントラルフィットネスクラブ りんくうタワー",
     "region": "近畿",
     "prefecture": "大阪府",
-    "day": "木",
-    "start": "18:00",
-    "end": "20:00",
-    "class_name": "プライベートレッスン",
-    "category": "OTHER",
-    "instructor": "東",
-    "studio": null,
-    "reservation_required": true,
-    "genre": null,
-    "note": null,
-    "instructor_id": "i3734"
-  },
-  {
-    "gym_id": "central",
-    "store_id": "gatetower",
-    "store": "セントラルフィットネスクラブ りんくうタワー",
-    "region": "近畿",
-    "prefecture": "大阪府",
     "day": "水",
     "start": "18:05",
     "end": "18:45",
-    "class_name": "ZenYoga",
-    "category": "YOGA",
+    "class_name": "ファイトアタックBEAT",
+    "category": "MARTIAL ARTS",
     "instructor": null,
     "studio": null,
     "reservation_required": false,
     "genre": null,
-    "note": null,
+    "note": "CSLive",
     "instructor_id": null
   },
   {
@@ -1088,13 +800,31 @@
     "day": "木",
     "start": "18:15",
     "end": "18:45",
-    "class_name": "ビューティプロジェクト/SENAKA",
+    "class_name": "ビューティプロジェクト/KUBIRE",
     "category": "OTHER",
     "instructor": null,
     "studio": null,
     "reservation_required": false,
     "genre": null,
-    "note": null,
+    "note": "CSLive",
+    "instructor_id": null
+  },
+  {
+    "gym_id": "central",
+    "store_id": "gatetower",
+    "store": "セントラルフィットネスクラブ りんくうタワー",
+    "region": "近畿",
+    "prefecture": "大阪府",
+    "day": "木",
+    "start": "18:15",
+    "end": "18:45",
+    "class_name": "ビューティプロジェクト/アームス&バックライン",
+    "category": "STRENGTH & CORE",
+    "instructor": null,
+    "studio": null,
+    "reservation_required": false,
+    "genre": null,
+    "note": "CSLive",
     "instructor_id": null
   },
   {
@@ -1124,8 +854,8 @@
     "day": "火",
     "start": "18:30",
     "end": "19:00",
-    "class_name": "リズムCAMP",
-    "category": "JAZZ DANCE",
+    "class_name": "ボディメイクトレーニング",
+    "category": "STRENGTH & CORE",
     "instructor": null,
     "studio": null,
     "reservation_required": false,
@@ -1147,9 +877,9 @@
     "instructor": "畝木",
     "studio": null,
     "reservation_required": true,
-    "genre": null,
+    "genre": "有料",
     "note": null,
-    "instructor_id": "i3740"
+    "instructor_id": "i3666"
   },
   {
     "gym_id": "central",
@@ -1167,7 +897,7 @@
     "reservation_required": false,
     "genre": null,
     "note": null,
-    "instructor_id": "i3741"
+    "instructor_id": "i3667"
   },
   {
     "gym_id": "central",
@@ -1203,7 +933,7 @@
     "reservation_required": false,
     "genre": null,
     "note": null,
-    "instructor_id": "i3740"
+    "instructor_id": "i3666"
   },
   {
     "gym_id": "central",
@@ -1221,7 +951,7 @@
     "reservation_required": false,
     "genre": null,
     "note": null,
-    "instructor_id": "i3736"
+    "instructor_id": "i3663"
   },
   {
     "gym_id": "central",
@@ -1239,7 +969,7 @@
     "reservation_required": false,
     "genre": null,
     "note": "*ｸﾗﾌﾞ限定",
-    "instructor_id": "i3740"
+    "instructor_id": "i3666"
   },
   {
     "gym_id": "central",
@@ -1257,7 +987,7 @@
     "reservation_required": false,
     "genre": null,
     "note": null,
-    "instructor_id": "i3741"
+    "instructor_id": "i3667"
   },
   {
     "gym_id": "central",
@@ -1265,35 +995,17 @@
     "store": "セントラルフィットネスクラブ りんくうタワー",
     "region": "近畿",
     "prefecture": "大阪府",
-    "day": "火",
+    "day": "金",
     "start": "20:00",
-    "end": "21:00",
-    "class_name": "プライベートレッスン",
-    "category": "OTHER",
-    "instructor": "石川",
+    "end": "20:40",
+    "class_name": "ファイトアタックBEAT",
+    "category": "MARTIAL ARTS",
+    "instructor": null,
     "studio": null,
-    "reservation_required": true,
+    "reservation_required": false,
     "genre": null,
-    "note": null,
-    "instructor_id": "i3731"
-  },
-  {
-    "gym_id": "central",
-    "store_id": "gatetower",
-    "store": "セントラルフィットネスクラブ りんくうタワー",
-    "region": "近畿",
-    "prefecture": "大阪府",
-    "day": "火",
-    "start": "20:00",
-    "end": "21:00",
-    "class_name": "プライベートレッスン",
-    "category": "OTHER",
-    "instructor": "早瀬",
-    "studio": null,
-    "reservation_required": true,
-    "genre": null,
-    "note": null,
-    "instructor_id": "i3732"
+    "note": "CSLive",
+    "instructor_id": null
   },
   {
     "gym_id": "central",
@@ -1311,25 +1023,7 @@
     "reservation_required": false,
     "genre": null,
     "note": null,
-    "instructor_id": "i3742"
-  },
-  {
-    "gym_id": "central",
-    "store_id": "gatetower",
-    "store": "セントラルフィットネスクラブ りんくうタワー",
-    "region": "近畿",
-    "prefecture": "大阪府",
-    "day": "金",
-    "start": "20:00",
-    "end": "21:00",
-    "class_name": "プライベートレッスン",
-    "category": "OTHER",
-    "instructor": "早瀬",
-    "studio": null,
-    "reservation_required": true,
-    "genre": null,
-    "note": null,
-    "instructor_id": "i3732"
+    "instructor_id": "i3668"
   },
   {
     "gym_id": "central",
@@ -1363,9 +1057,9 @@
     "instructor": "池田",
     "studio": null,
     "reservation_required": true,
-    "genre": null,
+    "genre": "有料",
     "note": null,
-    "instructor_id": "i3741"
+    "instructor_id": "i3667"
   },
   {
     "gym_id": "central",
@@ -1399,8 +1093,8 @@
     "instructor": "畝木",
     "studio": null,
     "reservation_required": true,
-    "genre": null,
+    "genre": "有料",
     "note": null,
-    "instructor_id": "i3740"
+    "instructor_id": "i3666"
   }
 ]

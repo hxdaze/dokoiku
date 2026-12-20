@@ -15,7 +15,7 @@
     "reservation_required": false,
     "genre": null,
     "note": null,
-    "instructor_id": "i4009"
+    "instructor_id": "i3952"
   },
   {
     "gym_id": "central",
@@ -87,25 +87,7 @@
     "reservation_required": true,
     "genre": null,
     "note": null,
-    "instructor_id": "i4010"
-  },
-  {
-    "gym_id": "central",
-    "store_id": "hitachi",
-    "store": "セントラルフィットネスクラブ 日立",
-    "region": "関東",
-    "prefecture": "茨城県",
-    "day": "水",
-    "start": "10:15",
-    "end": "10:55",
-    "class_name": "パワーヨガ",
-    "category": "YOGA",
-    "instructor": null,
-    "studio": "第1スタジオ",
-    "reservation_required": true,
-    "genre": null,
-    "note": null,
-    "instructor_id": null
+    "instructor_id": "i3953"
   },
   {
     "gym_id": "central",
@@ -141,7 +123,7 @@
     "reservation_required": true,
     "genre": null,
     "note": null,
-    "instructor_id": "i4011"
+    "instructor_id": "i3954"
   },
   {
     "gym_id": "central",
@@ -159,7 +141,25 @@
     "reservation_required": true,
     "genre": null,
     "note": null,
-    "instructor_id": "i4010"
+    "instructor_id": "i3953"
+  },
+  {
+    "gym_id": "central",
+    "store_id": "hitachi",
+    "store": "セントラルフィットネスクラブ 日立",
+    "region": "関東",
+    "prefecture": "茨城県",
+    "day": "水",
+    "start": "10:20",
+    "end": "10:50",
+    "class_name": "リズムCAMP",
+    "category": "JAZZ DANCE",
+    "instructor": null,
+    "studio": "第1スタジオ",
+    "reservation_required": true,
+    "genre": null,
+    "note": "CSLive",
+    "instructor_id": null
   },
   {
     "gym_id": "central",
@@ -188,14 +188,14 @@
     "day": "金",
     "start": "10:20",
     "end": "10:50",
-    "class_name": "アクアダンス",
-    "category": "JAZZ DANCE",
-    "instructor": "上手",
+    "class_name": "アクアウォーク&トレーニング",
+    "category": "AQUA",
+    "instructor": "小堀",
     "studio": null,
     "reservation_required": false,
     "genre": null,
     "note": null,
-    "instructor_id": "i4012"
+    "instructor_id": "i3954"
   },
   {
     "gym_id": "central",
@@ -213,7 +213,7 @@
     "reservation_required": false,
     "genre": null,
     "note": null,
-    "instructor_id": "i4013"
+    "instructor_id": "i3955"
   },
   {
     "gym_id": "central",
@@ -249,7 +249,7 @@
     "reservation_required": false,
     "genre": null,
     "note": null,
-    "instructor_id": "i4011"
+    "instructor_id": "i3954"
   },
   {
     "gym_id": "central",
@@ -267,7 +267,7 @@
     "reservation_required": false,
     "genre": null,
     "note": null,
-    "instructor_id": "i4012"
+    "instructor_id": "i3956"
   },
   {
     "gym_id": "central",
@@ -278,14 +278,14 @@
     "day": "土",
     "start": "10:50",
     "end": "11:30",
-    "class_name": "シンプルエアロ",
-    "category": "AEROBICS",
-    "instructor": "山下",
+    "class_name": "ZUMBA",
+    "category": "ZUMBA",
+    "instructor": "渡邊",
     "studio": "第1スタジオ",
     "reservation_required": true,
     "genre": null,
-    "note": null,
-    "instructor_id": "i4014"
+    "note": "R",
+    "instructor_id": "i3957"
   },
   {
     "gym_id": "central",
@@ -296,14 +296,14 @@
     "day": "金",
     "start": "10:55",
     "end": "11:25",
-    "class_name": "アクアウォーク&トレーニング",
+    "class_name": "AQUA SPLASH",
     "category": "AQUA",
-    "instructor": "小堀",
+    "instructor": "片野",
     "studio": null,
     "reservation_required": false,
     "genre": null,
     "note": null,
-    "instructor_id": "i4011"
+    "instructor_id": "i3958"
   },
   {
     "gym_id": "central",
@@ -411,7 +411,7 @@
     "reservation_required": true,
     "genre": null,
     "note": null,
-    "instructor_id": "i4009"
+    "instructor_id": "i3952"
   },
   {
     "gym_id": "central",
@@ -424,12 +424,12 @@
     "end": "11:40",
     "class_name": "アクアウォーク",
     "category": "AQUA",
-    "instructor": "上手",
+    "instructor": "小野田",
     "studio": null,
     "reservation_required": false,
     "genre": null,
     "note": null,
-    "instructor_id": "i4012"
+    "instructor_id": "i3955"
   },
   {
     "gym_id": "central",
@@ -447,7 +447,7 @@
     "reservation_required": false,
     "genre": null,
     "note": null,
-    "instructor_id": "i4012"
+    "instructor_id": "i3956"
   },
   {
     "gym_id": "central",
@@ -460,12 +460,12 @@
     "end": "11:40",
     "class_name": "アクアウォーク",
     "category": "AQUA",
-    "instructor": "市場",
+    "instructor": "上手",
     "studio": null,
     "reservation_required": false,
     "genre": null,
     "note": null,
-    "instructor_id": "i4015"
+    "instructor_id": "i3956"
   },
   {
     "gym_id": "central",
@@ -483,7 +483,7 @@
     "reservation_required": false,
     "genre": null,
     "note": null,
-    "instructor_id": "i4016"
+    "instructor_id": "i3959"
   },
   {
     "gym_id": "central",
@@ -519,7 +519,7 @@
     "reservation_required": false,
     "genre": null,
     "note": null,
-    "instructor_id": "i4017"
+    "instructor_id": "i3960"
   },
   {
     "gym_id": "central",
@@ -537,7 +537,7 @@
     "reservation_required": true,
     "genre": null,
     "note": null,
-    "instructor_id": "i4009"
+    "instructor_id": "i3952"
   },
   {
     "gym_id": "central",
@@ -555,7 +555,7 @@
     "reservation_required": false,
     "genre": null,
     "note": null,
-    "instructor_id": "i4018"
+    "instructor_id": "i3961"
   },
   {
     "gym_id": "central",
@@ -572,8 +572,8 @@
     "studio": "5Fレセプション横ファンクショナルエリア",
     "reservation_required": false,
     "genre": null,
-    "note": "ｼﾞﾑｽﾓ",
-    "instructor_id": "i4019"
+    "note": "ジムスモ",
+    "instructor_id": "i3962"
   },
   {
     "gym_id": "central",
@@ -590,8 +590,8 @@
     "studio": "5Fレセプション横ファンクショナルエリア",
     "reservation_required": false,
     "genre": null,
-    "note": "ｼﾞﾑｽﾓ",
-    "instructor_id": "i4011"
+    "note": "ジムスモ",
+    "instructor_id": "i3954"
   },
   {
     "gym_id": "central",
@@ -609,7 +609,43 @@
     "reservation_required": false,
     "genre": null,
     "note": null,
-    "instructor_id": "i4012"
+    "instructor_id": "i3956"
+  },
+  {
+    "gym_id": "central",
+    "store_id": "hitachi",
+    "store": "セントラルフィットネスクラブ 日立",
+    "region": "関東",
+    "prefecture": "茨城県",
+    "day": "水",
+    "start": "11:45",
+    "end": "12:25",
+    "class_name": "ダンスファン",
+    "category": "JAZZ DANCE",
+    "instructor": "児山",
+    "studio": "第1スタジオ",
+    "reservation_required": true,
+    "genre": null,
+    "note": null,
+    "instructor_id": "i3952"
+  },
+  {
+    "gym_id": "central",
+    "store_id": "hitachi",
+    "store": "セントラルフィットネスクラブ 日立",
+    "region": "関東",
+    "prefecture": "茨城県",
+    "day": "火",
+    "start": "11:50",
+    "end": "12:30",
+    "class_name": "シェイプパンプ",
+    "category": "STRENGTH & CORE",
+    "instructor": "片野",
+    "studio": "第1スタジオ",
+    "reservation_required": true,
+    "genre": null,
+    "note": null,
+    "instructor_id": "i3958"
   },
   {
     "gym_id": "central",
@@ -640,30 +676,12 @@
     "end": "12:20",
     "class_name": "AQUA SPLASH",
     "category": "AQUA",
-    "instructor": "西海",
+    "instructor": "上手",
     "studio": null,
     "reservation_required": false,
     "genre": null,
     "note": null,
-    "instructor_id": "i4018"
-  },
-  {
-    "gym_id": "central",
-    "store_id": "hitachi",
-    "store": "セントラルフィットネスクラブ 日立",
-    "region": "関東",
-    "prefecture": "茨城県",
-    "day": "水",
-    "start": "11:50",
-    "end": "12:30",
-    "class_name": "ダンスファン",
-    "category": "JAZZ DANCE",
-    "instructor": "児山",
-    "studio": "第1スタジオ",
-    "reservation_required": true,
-    "genre": null,
-    "note": null,
-    "instructor_id": "i4009"
+    "instructor_id": "i3956"
   },
   {
     "gym_id": "central",
@@ -681,7 +699,7 @@
     "reservation_required": false,
     "genre": null,
     "note": null,
-    "instructor_id": "i4012"
+    "instructor_id": "i3956"
   },
   {
     "gym_id": "central",
@@ -699,25 +717,7 @@
     "reservation_required": true,
     "genre": null,
     "note": null,
-    "instructor_id": "i4020"
-  },
-  {
-    "gym_id": "central",
-    "store_id": "hitachi",
-    "store": "セントラルフィットネスクラブ 日立",
-    "region": "関東",
-    "prefecture": "茨城県",
-    "day": "木",
-    "start": "11:50",
-    "end": "12:20",
-    "class_name": "初級水泳",
-    "category": "SWIMMING",
-    "instructor": "市場",
-    "studio": null,
-    "reservation_required": false,
-    "genre": null,
-    "note": null,
-    "instructor_id": "i4015"
+    "instructor_id": "i3963"
   },
   {
     "gym_id": "central",
@@ -735,25 +735,7 @@
     "reservation_required": false,
     "genre": null,
     "note": null,
-    "instructor_id": "i4021"
-  },
-  {
-    "gym_id": "central",
-    "store_id": "hitachi",
-    "store": "セントラルフィットネスクラブ 日立",
-    "region": "関東",
-    "prefecture": "茨城県",
-    "day": "火",
-    "start": "11:55",
-    "end": "12:25",
-    "class_name": "エアサイクルフィットネス/リズムライド",
-    "category": "JAZZ DANCE",
-    "instructor": null,
-    "studio": "第1スタジオ",
-    "reservation_required": true,
-    "genre": null,
-    "note": null,
-    "instructor_id": null
+    "instructor_id": "i3964"
   },
   {
     "gym_id": "central",
@@ -763,15 +745,15 @@
     "prefecture": "茨城県",
     "day": "金",
     "start": "11:55",
-    "end": "12:35",
-    "class_name": "シェイプパンプ",
-    "category": "STRENGTH & CORE",
-    "instructor": "片野",
+    "end": "12:25",
+    "class_name": "エアサイクルフィットネス リズムライド",
+    "category": "JAZZ DANCE",
+    "instructor": null,
     "studio": "第1スタジオ",
     "reservation_required": true,
     "genre": null,
-    "note": null,
-    "instructor_id": "i4022"
+    "note": "CSLive",
+    "instructor_id": null
   },
   {
     "gym_id": "central",
@@ -789,7 +771,7 @@
     "reservation_required": false,
     "genre": null,
     "note": null,
-    "instructor_id": "i4014"
+    "instructor_id": "i3965"
   },
   {
     "gym_id": "central",
@@ -807,7 +789,7 @@
     "reservation_required": true,
     "genre": null,
     "note": "R",
-    "instructor_id": "i4016"
+    "instructor_id": "i3959"
   },
   {
     "gym_id": "central",
@@ -825,7 +807,7 @@
     "reservation_required": false,
     "genre": null,
     "note": null,
-    "instructor_id": "i4013"
+    "instructor_id": "i3955"
   },
   {
     "gym_id": "central",
@@ -861,7 +843,25 @@
     "reservation_required": true,
     "genre": null,
     "note": null,
-    "instructor_id": "i4015"
+    "instructor_id": "i3966"
+  },
+  {
+    "gym_id": "central",
+    "store_id": "hitachi",
+    "store": "セントラルフィットネスクラブ 日立",
+    "region": "関東",
+    "prefecture": "茨城県",
+    "day": "水",
+    "start": "12:40",
+    "end": "13:20",
+    "class_name": "Pilates Shape",
+    "category": "PILATES",
+    "instructor": null,
+    "studio": "第1スタジオ",
+    "reservation_required": true,
+    "genre": null,
+    "note": "CSLive",
+    "instructor_id": null
   },
   {
     "gym_id": "central",
@@ -879,25 +879,7 @@
     "reservation_required": true,
     "genre": null,
     "note": null,
-    "instructor_id": "i4023"
-  },
-  {
-    "gym_id": "central",
-    "store_id": "hitachi",
-    "store": "セントラルフィットネスクラブ 日立",
-    "region": "関東",
-    "prefecture": "茨城県",
-    "day": "水",
-    "start": "12:45",
-    "end": "13:15",
-    "class_name": "リズムCAMP",
-    "category": "JAZZ DANCE",
-    "instructor": null,
-    "studio": "第1スタジオ",
-    "reservation_required": true,
-    "genre": null,
-    "note": "CSLive",
-    "instructor_id": null
+    "instructor_id": "i3967"
   },
   {
     "gym_id": "central",
@@ -906,8 +888,8 @@
     "region": "関東",
     "prefecture": "茨城県",
     "day": "金",
-    "start": "12:50",
-    "end": "13:20",
+    "start": "12:40",
+    "end": "13:10",
     "class_name": "ポールde健康体操",
     "category": "WELLNESS",
     "instructor": "小堀",
@@ -915,7 +897,7 @@
     "reservation_required": true,
     "genre": null,
     "note": null,
-    "instructor_id": "i4011"
+    "instructor_id": "i3954"
   },
   {
     "gym_id": "central",
@@ -951,7 +933,25 @@
     "reservation_required": true,
     "genre": null,
     "note": null,
-    "instructor_id": "i4018"
+    "instructor_id": "i3961"
+  },
+  {
+    "gym_id": "central",
+    "store_id": "hitachi",
+    "store": "セントラルフィットネスクラブ 日立",
+    "region": "関東",
+    "prefecture": "茨城県",
+    "day": "金",
+    "start": "13:25",
+    "end": "14:05",
+    "class_name": "ZUMBA",
+    "category": "ZUMBA",
+    "instructor": "渡邊",
+    "studio": "第1スタジオ",
+    "reservation_required": true,
+    "genre": null,
+    "note": "R",
+    "instructor_id": "i3957"
   },
   {
     "gym_id": "central",
@@ -969,7 +969,7 @@
     "reservation_required": true,
     "genre": null,
     "note": null,
-    "instructor_id": "i4022"
+    "instructor_id": "i3958"
   },
   {
     "gym_id": "central",
@@ -1013,24 +1013,6 @@
     "store": "セントラルフィットネスクラブ 日立",
     "region": "関東",
     "prefecture": "茨城県",
-    "day": "金",
-    "start": "13:35",
-    "end": "14:15",
-    "class_name": "ZUMBA",
-    "category": "ZUMBA",
-    "instructor": "渡邊",
-    "studio": "第1スタジオ",
-    "reservation_required": true,
-    "genre": null,
-    "note": "R",
-    "instructor_id": "i4024"
-  },
-  {
-    "gym_id": "central",
-    "store_id": "hitachi",
-    "store": "セントラルフィットネスクラブ 日立",
-    "region": "関東",
-    "prefecture": "茨城県",
     "day": "土",
     "start": "14:00",
     "end": "14:40",
@@ -1041,7 +1023,7 @@
     "reservation_required": true,
     "genre": null,
     "note": null,
-    "instructor_id": "i4023"
+    "instructor_id": "i3967"
   },
   {
     "gym_id": "central",
@@ -1059,7 +1041,7 @@
     "reservation_required": true,
     "genre": null,
     "note": null,
-    "instructor_id": "i4025"
+    "instructor_id": "i3968"
   },
   {
     "gym_id": "central",
@@ -1095,7 +1077,7 @@
     "reservation_required": true,
     "genre": null,
     "note": null,
-    "instructor_id": "i3743"
+    "instructor_id": "i3669"
   },
   {
     "gym_id": "central",
@@ -1157,24 +1139,6 @@
     "store": "セントラルフィットネスクラブ 日立",
     "region": "関東",
     "prefecture": "茨城県",
-    "day": "火",
-    "start": "18:00",
-    "end": "18:40",
-    "class_name": "ファイトアタックBEAT",
-    "category": "MARTIAL ARTS",
-    "instructor": "片野",
-    "studio": "第1スタジオ",
-    "reservation_required": true,
-    "genre": null,
-    "note": null,
-    "instructor_id": "i4022"
-  },
-  {
-    "gym_id": "central",
-    "store_id": "hitachi",
-    "store": "セントラルフィットネスクラブ 日立",
-    "region": "関東",
-    "prefecture": "茨城県",
     "day": "金",
     "start": "18:00",
     "end": "18:40",
@@ -1185,7 +1149,25 @@
     "reservation_required": true,
     "genre": null,
     "note": null,
-    "instructor_id": "i4026"
+    "instructor_id": "i3969"
+  },
+  {
+    "gym_id": "central",
+    "store_id": "hitachi",
+    "store": "セントラルフィットネスクラブ 日立",
+    "region": "関東",
+    "prefecture": "茨城県",
+    "day": "火",
+    "start": "18:10",
+    "end": "18:40",
+    "class_name": "Fit Fun",
+    "category": "OTHER",
+    "instructor": "西海",
+    "studio": "第1スタジオ",
+    "reservation_required": true,
+    "genre": null,
+    "note": null,
+    "instructor_id": "i3961"
   },
   {
     "gym_id": "central",
@@ -1195,9 +1177,9 @@
     "prefecture": "茨城県",
     "day": "水",
     "start": "18:10",
-    "end": "18:50",
-    "class_name": "パワーヨガ",
-    "category": "YOGA",
+    "end": "18:40",
+    "class_name": "リズムCAMP",
+    "category": "JAZZ DANCE",
     "instructor": null,
     "studio": "第1スタジオ",
     "reservation_required": true,
@@ -1212,16 +1194,16 @@
     "region": "関東",
     "prefecture": "茨城県",
     "day": "木",
-    "start": "18:40",
-    "end": "19:20",
-    "class_name": "エアサイクルフィットネス/パワーライド",
-    "category": "CYCLING",
+    "start": "18:45",
+    "end": "19:15",
+    "class_name": "エアサイクルフィットネス リズムライド",
+    "category": "JAZZ DANCE",
     "instructor": "鶴見",
     "studio": "第1スタジオ",
     "reservation_required": true,
     "genre": null,
     "note": "CSLive",
-    "instructor_id": "i4025"
+    "instructor_id": "i3968"
   },
   {
     "gym_id": "central",
@@ -1239,7 +1221,7 @@
     "reservation_required": true,
     "genre": null,
     "note": null,
-    "instructor_id": "i4018"
+    "instructor_id": "i3961"
   },
   {
     "gym_id": "central",
@@ -1256,8 +1238,8 @@
     "studio": "5Fレセプション横ファンクショナルエリア",
     "reservation_required": false,
     "genre": null,
-    "note": "ｼﾞﾑｽﾓ",
-    "instructor_id": "i4011"
+    "note": "ジムスモ",
+    "instructor_id": "i3954"
   },
   {
     "gym_id": "central",
@@ -1275,7 +1257,7 @@
     "reservation_required": true,
     "genre": null,
     "note": "R",
-    "instructor_id": "i4016"
+    "instructor_id": "i3959"
   },
   {
     "gym_id": "central",
@@ -1293,7 +1275,7 @@
     "reservation_required": false,
     "genre": null,
     "note": "ジムスモ",
-    "instructor_id": "i4027"
+    "instructor_id": "i3970"
   },
   {
     "gym_id": "central",
@@ -1311,7 +1293,7 @@
     "reservation_required": true,
     "genre": null,
     "note": null,
-    "instructor_id": "i4023"
+    "instructor_id": "i3967"
   },
   {
     "gym_id": "central",
@@ -1347,7 +1329,7 @@
     "reservation_required": true,
     "genre": null,
     "note": null,
-    "instructor_id": "i4028"
+    "instructor_id": "i3971"
   },
   {
     "gym_id": "central",
@@ -1358,8 +1340,8 @@
     "day": "火",
     "start": "20:00",
     "end": "20:40",
-    "class_name": "X-CORE TRAINING",
-    "category": "STRENGTH & CORE",
+    "class_name": "フラエクササイズ",
+    "category": "HULA",
     "instructor": null,
     "studio": "第1スタジオ",
     "reservation_required": true,
@@ -1383,7 +1365,7 @@
     "reservation_required": false,
     "genre": null,
     "note": null,
-    "instructor_id": "i4019"
+    "instructor_id": "i3962"
   },
   {
     "gym_id": "central",

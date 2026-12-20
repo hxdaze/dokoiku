@@ -15,7 +15,7 @@
     "reservation_required": true,
     "genre": null,
     "note": "初心者向け",
-    "instructor_id": "i11196"
+    "instructor_id": "i11235"
   },
   {
     "gym_id": "jexer",
@@ -51,7 +51,7 @@
     "reservation_required": true,
     "genre": null,
     "note": null,
-    "instructor_id": "i11197"
+    "instructor_id": "i11236"
   },
   {
     "gym_id": "jexer",
@@ -69,7 +69,7 @@
     "reservation_required": true,
     "genre": null,
     "note": null,
-    "instructor_id": "i11198"
+    "instructor_id": "i11237"
   },
   {
     "gym_id": "jexer",
@@ -87,7 +87,7 @@
     "reservation_required": true,
     "genre": null,
     "note": "初心者向け",
-    "instructor_id": "i11199"
+    "instructor_id": "i11238"
   },
   {
     "gym_id": "jexer",
@@ -105,7 +105,25 @@
     "reservation_required": true,
     "genre": null,
     "note": null,
-    "instructor_id": "i11199"
+    "instructor_id": "i11238"
+  },
+  {
+    "gym_id": "jexer",
+    "store_id": "fitness_82",
+    "store": "ジェクサー・フィットネス＆スパ24 新潟",
+    "region": "中部・北陸",
+    "prefecture": "新潟県",
+    "day": "月",
+    "start": "18:10",
+    "end": "18:40",
+    "class_name": "BODY JAM",
+    "category": "JAZZ DANCE",
+    "instructor": "NAKATA",
+    "studio": "スタジオA",
+    "reservation_required": true,
+    "genre": null,
+    "note": null,
+    "instructor_id": "i11239"
   },
   {
     "gym_id": "jexer",
@@ -122,8 +140,8 @@
     "studio": "スタジオA",
     "reservation_required": true,
     "genre": null,
-    "note": "初心者向け・備品制限あり",
-    "instructor_id": "i11200"
+    "note": "備品制限あり",
+    "instructor_id": "i11240"
   },
   {
     "gym_id": "jexer",
@@ -141,7 +159,7 @@
     "reservation_required": true,
     "genre": null,
     "note": "備品制限あり",
-    "instructor_id": "i11201"
+    "instructor_id": "i11241"
   },
   {
     "gym_id": "jexer",
@@ -159,7 +177,7 @@
     "reservation_required": true,
     "genre": null,
     "note": null,
-    "instructor_id": "i11202"
+    "instructor_id": "i11242"
   },
   {
     "gym_id": "jexer",
@@ -177,7 +195,7 @@
     "reservation_required": true,
     "genre": null,
     "note": "備品制限あり",
-    "instructor_id": "i11203"
+    "instructor_id": "i11243"
   },
   {
     "gym_id": "jexer",
@@ -195,7 +213,7 @@
     "reservation_required": true,
     "genre": null,
     "note": null,
-    "instructor_id": "i11204"
+    "instructor_id": "i11244"
   },
   {
     "gym_id": "jexer",
@@ -213,7 +231,7 @@
     "reservation_required": true,
     "genre": null,
     "note": "初心者向け・備品制限あり",
-    "instructor_id": "i11205"
+    "instructor_id": "i11245"
   },
   {
     "gym_id": "jexer",
@@ -231,7 +249,7 @@
     "reservation_required": true,
     "genre": null,
     "note": "備品制限あり",
-    "instructor_id": "i11201"
+    "instructor_id": "i11241"
   },
   {
     "gym_id": "jexer",
@@ -244,12 +262,12 @@
     "end": "20:55",
     "class_name": "BODYATTACK",
     "category": "MARTIAL ARTS",
-    "instructor": "aika",
+    "instructor": "KUMAKURA",
     "studio": "スタジオB",
     "reservation_required": true,
     "genre": null,
-    "note": "初心者向け",
-    "instructor_id": "i11206"
+    "note": null,
+    "instructor_id": "i11246"
   },
   {
     "gym_id": "jexer",
@@ -321,7 +339,7 @@
     "reservation_required": true,
     "genre": null,
     "note": "初心者向け・備品制限あり",
-    "instructor_id": "i11207"
+    "instructor_id": "i11247"
   },
   {
     "gym_id": "jexer",
@@ -424,12 +442,12 @@
     "end": "20:00",
     "class_name": "THE TRIP",
     "category": "CYCLING",
-    "instructor": "BAMBA",
+    "instructor": null,
     "studio": "スタジオCHAIN",
-    "reservation_required": true,
+    "reservation_required": false,
     "genre": null,
     "note": "初心者向け・備品制限あり",
-    "instructor_id": "i11208"
+    "instructor_id": null
   },
   {
     "gym_id": "jexer",
@@ -483,7 +501,7 @@
     "reservation_required": true,
     "genre": null,
     "note": "初心者向け",
-    "instructor_id": "i11209"
+    "instructor_id": "i11248"
   },
   {
     "gym_id": "jexer",
@@ -501,7 +519,7 @@
     "reservation_required": true,
     "genre": null,
     "note": "初心者向け",
-    "instructor_id": "i11209"
+    "instructor_id": "i11248"
   },
   {
     "gym_id": "jexer",
@@ -519,7 +537,7 @@
     "reservation_required": true,
     "genre": null,
     "note": null,
-    "instructor_id": "i11210"
+    "instructor_id": "i11249"
   },
   {
     "gym_id": "jexer",
@@ -537,7 +555,7 @@
     "reservation_required": false,
     "genre": null,
     "note": null,
-    "instructor_id": "i11211"
+    "instructor_id": "i11250"
   },
   {
     "gym_id": "jexer",
@@ -555,7 +573,7 @@
     "reservation_required": false,
     "genre": null,
     "note": null,
-    "instructor_id": "i11212"
+    "instructor_id": "i11251"
   },
   {
     "gym_id": "jexer",
@@ -565,7 +583,25 @@
     "prefecture": "新潟県",
     "day": "月",
     "start": "11:10",
-    "end": "11:40",
+    "end": "11:30",
+    "class_name": "マンツーマンサポート",
+    "category": "WELLNESS",
+    "instructor": null,
+    "studio": "ジム",
+    "reservation_required": true,
+    "genre": null,
+    "note": "初心者向け・備品制限あり",
+    "instructor_id": null
+  },
+  {
+    "gym_id": "jexer",
+    "store_id": "fitness_82",
+    "store": "ジェクサー・フィットネス＆スパ24 新潟",
+    "region": "中部・北陸",
+    "prefecture": "新潟県",
+    "day": "月",
+    "start": "11:35",
+    "end": "11:55",
     "class_name": "マンツーマンサポート",
     "category": "WELLNESS",
     "instructor": null,
@@ -583,7 +619,25 @@
     "prefecture": "新潟県",
     "day": "月",
     "start": "13:10",
-    "end": "13:40",
+    "end": "13:30",
+    "class_name": "マンツーマンサポート",
+    "category": "WELLNESS",
+    "instructor": null,
+    "studio": "ジム",
+    "reservation_required": true,
+    "genre": null,
+    "note": "初心者向け・備品制限あり",
+    "instructor_id": null
+  },
+  {
+    "gym_id": "jexer",
+    "store_id": "fitness_82",
+    "store": "ジェクサー・フィットネス＆スパ24 新潟",
+    "region": "中部・北陸",
+    "prefecture": "新潟県",
+    "day": "月",
+    "start": "13:35",
+    "end": "13:55",
     "class_name": "マンツーマンサポート",
     "category": "WELLNESS",
     "instructor": null,
@@ -601,7 +655,25 @@
     "prefecture": "新潟県",
     "day": "月",
     "start": "19:10",
-    "end": "19:40",
+    "end": "19:30",
+    "class_name": "マンツーマンサポート",
+    "category": "WELLNESS",
+    "instructor": null,
+    "studio": "ジム",
+    "reservation_required": true,
+    "genre": null,
+    "note": "初心者向け・備品制限あり",
+    "instructor_id": null
+  },
+  {
+    "gym_id": "jexer",
+    "store_id": "fitness_82",
+    "store": "ジェクサー・フィットネス＆スパ24 新潟",
+    "region": "中部・北陸",
+    "prefecture": "新潟県",
+    "day": "月",
+    "start": "19:35",
+    "end": "19:55",
     "class_name": "マンツーマンサポート",
     "category": "WELLNESS",
     "instructor": null,
@@ -619,11 +691,65 @@
     "prefecture": "新潟県",
     "day": "月",
     "start": "20:10",
-    "end": "20:40",
+    "end": "20:30",
     "class_name": "マンツーマンサポート",
     "category": "WELLNESS",
     "instructor": null,
     "studio": "ジム",
+    "reservation_required": true,
+    "genre": null,
+    "note": "初心者向け・備品制限あり",
+    "instructor_id": null
+  },
+  {
+    "gym_id": "jexer",
+    "store_id": "fitness_82",
+    "store": "ジェクサー・フィットネス＆スパ24 新潟",
+    "region": "中部・北陸",
+    "prefecture": "新潟県",
+    "day": "月",
+    "start": "20:35",
+    "end": "20:55",
+    "class_name": "マンツーマンサポート",
+    "category": "WELLNESS",
+    "instructor": null,
+    "studio": "ジム",
+    "reservation_required": true,
+    "genre": null,
+    "note": "初心者向け・備品制限あり",
+    "instructor_id": null
+  },
+  {
+    "gym_id": "jexer",
+    "store_id": "fitness_82",
+    "store": "ジェクサー・フィットネス＆スパ24 新潟",
+    "region": "中部・北陸",
+    "prefecture": "新潟県",
+    "day": "月",
+    "start": "13:25",
+    "end": "14:10",
+    "class_name": "ダンススクール",
+    "category": "JAZZ DANCE",
+    "instructor": "TWS",
+    "studio": "11階スタジオ",
+    "reservation_required": false,
+    "genre": null,
+    "note": "限定保育園様用クラス",
+    "instructor_id": "i11250"
+  },
+  {
+    "gym_id": "jexer",
+    "store_id": "fitness_82",
+    "store": "ジェクサー・フィットネス＆スパ24 新潟",
+    "region": "中部・北陸",
+    "prefecture": "新潟県",
+    "day": "月",
+    "start": "19:20",
+    "end": "19:50",
+    "class_name": "マンツーマンサポートBODYATTACK",
+    "category": "MARTIAL ARTS",
+    "instructor": null,
+    "studio": "11階スタジオ",
     "reservation_required": true,
     "genre": null,
     "note": "初心者向け・備品制限あり",
@@ -645,7 +771,7 @@
     "reservation_required": true,
     "genre": null,
     "note": null,
-    "instructor_id": "i11201"
+    "instructor_id": "i11241"
   },
   {
     "gym_id": "jexer",
@@ -663,7 +789,7 @@
     "reservation_required": true,
     "genre": null,
     "note": "備品制限あり",
-    "instructor_id": "i11201"
+    "instructor_id": "i11241"
   },
   {
     "gym_id": "jexer",
@@ -680,8 +806,8 @@
     "studio": "スタジオA",
     "reservation_required": true,
     "genre": null,
-    "note": "初心者向け",
-    "instructor_id": "i11213"
+    "note": null,
+    "instructor_id": "i11252"
   },
   {
     "gym_id": "jexer",
@@ -699,7 +825,7 @@
     "reservation_required": true,
     "genre": null,
     "note": "備品制限あり",
-    "instructor_id": "i11214"
+    "instructor_id": "i11253"
   },
   {
     "gym_id": "jexer",
@@ -717,7 +843,7 @@
     "reservation_required": true,
     "genre": null,
     "note": "初心者向け・備品制限あり",
-    "instructor_id": "i2686"
+    "instructor_id": "i2637"
   },
   {
     "gym_id": "jexer",
@@ -735,7 +861,7 @@
     "reservation_required": true,
     "genre": null,
     "note": "備品制限あり",
-    "instructor_id": "i11202"
+    "instructor_id": "i11242"
   },
   {
     "gym_id": "jexer",
@@ -753,7 +879,7 @@
     "reservation_required": true,
     "genre": null,
     "note": "備品制限あり",
-    "instructor_id": "i11206"
+    "instructor_id": "i11254"
   },
   {
     "gym_id": "jexer",
@@ -771,7 +897,7 @@
     "reservation_required": true,
     "genre": null,
     "note": null,
-    "instructor_id": "i11202"
+    "instructor_id": "i11242"
   },
   {
     "gym_id": "jexer",
@@ -789,7 +915,7 @@
     "reservation_required": true,
     "genre": null,
     "note": "ホット・備品制限あり",
-    "instructor_id": "i11215"
+    "instructor_id": "i11255"
   },
   {
     "gym_id": "jexer",
@@ -807,7 +933,7 @@
     "reservation_required": true,
     "genre": null,
     "note": "ホット・備品制限あり",
-    "instructor_id": "i11203"
+    "instructor_id": "i11243"
   },
   {
     "gym_id": "jexer",
@@ -825,7 +951,7 @@
     "reservation_required": true,
     "genre": null,
     "note": "ホット・備品制限あり",
-    "instructor_id": "i11209"
+    "instructor_id": "i11248"
   },
   {
     "gym_id": "jexer",
@@ -843,7 +969,7 @@
     "reservation_required": true,
     "genre": null,
     "note": "ホット・備品制限あり",
-    "instructor_id": "i11203"
+    "instructor_id": "i11243"
   },
   {
     "gym_id": "jexer",
@@ -969,7 +1095,7 @@
     "reservation_required": true,
     "genre": null,
     "note": "初心者向け・備品制限あり",
-    "instructor_id": "i11208"
+    "instructor_id": "i11256"
   },
   {
     "gym_id": "jexer",
@@ -1014,13 +1140,13 @@
     "region": "中部・北陸",
     "prefecture": "新潟県",
     "day": "火",
-    "start": "19:00",
-    "end": "19:30",
-    "class_name": "sprint",
+    "start": "19:40",
+    "end": "20:00",
+    "class_name": "マンツーマンサポートTHE TRIP",
     "category": "CYCLING",
     "instructor": null,
     "studio": "スタジオCHAIN",
-    "reservation_required": false,
+    "reservation_required": true,
     "genre": null,
     "note": "初心者向け・備品制限あり",
     "instructor_id": null
@@ -1041,7 +1167,7 @@
     "reservation_required": true,
     "genre": null,
     "note": "初心者向け・備品制限あり",
-    "instructor_id": "i11214"
+    "instructor_id": "i11253"
   },
   {
     "gym_id": "jexer",
@@ -1077,7 +1203,7 @@
     "reservation_required": true,
     "genre": null,
     "note": "初心者向け",
-    "instructor_id": "i11208"
+    "instructor_id": "i11256"
   },
   {
     "gym_id": "jexer",
@@ -1095,7 +1221,25 @@
     "reservation_required": true,
     "genre": null,
     "note": "初心者向け",
-    "instructor_id": "i11208"
+    "instructor_id": "i11256"
+  },
+  {
+    "gym_id": "jexer",
+    "store_id": "fitness_82",
+    "store": "ジェクサー・フィットネス＆スパ24 新潟",
+    "region": "中部・北陸",
+    "prefecture": "新潟県",
+    "day": "火",
+    "start": "12:15",
+    "end": "13:15",
+    "class_name": "成人スイム",
+    "category": "SWIMMING",
+    "instructor": "TWS",
+    "studio": "プール",
+    "reservation_required": true,
+    "genre": null,
+    "note": null,
+    "instructor_id": "i11250"
   },
   {
     "gym_id": "jexer",
@@ -1131,7 +1275,7 @@
     "reservation_required": true,
     "genre": null,
     "note": "初心者向け",
-    "instructor_id": "i11209"
+    "instructor_id": "i11248"
   },
   {
     "gym_id": "jexer",
@@ -1149,7 +1293,7 @@
     "reservation_required": false,
     "genre": null,
     "note": null,
-    "instructor_id": "i11211"
+    "instructor_id": "i11250"
   },
   {
     "gym_id": "jexer",
@@ -1167,7 +1311,7 @@
     "reservation_required": true,
     "genre": null,
     "note": null,
-    "instructor_id": "i11212"
+    "instructor_id": "i11251"
   },
   {
     "gym_id": "jexer",
@@ -1177,7 +1321,25 @@
     "prefecture": "新潟県",
     "day": "火",
     "start": "11:10",
-    "end": "11:40",
+    "end": "11:30",
+    "class_name": "マンツーマンサポート",
+    "category": "WELLNESS",
+    "instructor": null,
+    "studio": "ジム",
+    "reservation_required": true,
+    "genre": null,
+    "note": "初心者向け・備品制限あり",
+    "instructor_id": null
+  },
+  {
+    "gym_id": "jexer",
+    "store_id": "fitness_82",
+    "store": "ジェクサー・フィットネス＆スパ24 新潟",
+    "region": "中部・北陸",
+    "prefecture": "新潟県",
+    "day": "火",
+    "start": "11:35",
+    "end": "11:55",
     "class_name": "マンツーマンサポート",
     "category": "WELLNESS",
     "instructor": null,
@@ -1195,7 +1357,25 @@
     "prefecture": "新潟県",
     "day": "火",
     "start": "13:10",
-    "end": "13:40",
+    "end": "13:30",
+    "class_name": "マンツーマンサポート",
+    "category": "WELLNESS",
+    "instructor": null,
+    "studio": "ジム",
+    "reservation_required": true,
+    "genre": null,
+    "note": "初心者向け・備品制限あり",
+    "instructor_id": null
+  },
+  {
+    "gym_id": "jexer",
+    "store_id": "fitness_82",
+    "store": "ジェクサー・フィットネス＆スパ24 新潟",
+    "region": "中部・北陸",
+    "prefecture": "新潟県",
+    "day": "火",
+    "start": "13:35",
+    "end": "13:55",
     "class_name": "マンツーマンサポート",
     "category": "WELLNESS",
     "instructor": null,
@@ -1213,7 +1393,25 @@
     "prefecture": "新潟県",
     "day": "火",
     "start": "19:10",
-    "end": "19:40",
+    "end": "19:30",
+    "class_name": "マンツーマンサポート",
+    "category": "WELLNESS",
+    "instructor": null,
+    "studio": "ジム",
+    "reservation_required": true,
+    "genre": null,
+    "note": "初心者向け・備品制限あり",
+    "instructor_id": null
+  },
+  {
+    "gym_id": "jexer",
+    "store_id": "fitness_82",
+    "store": "ジェクサー・フィットネス＆スパ24 新潟",
+    "region": "中部・北陸",
+    "prefecture": "新潟県",
+    "day": "火",
+    "start": "19:35",
+    "end": "19:55",
     "class_name": "マンツーマンサポート",
     "category": "WELLNESS",
     "instructor": null,
@@ -1231,11 +1429,47 @@
     "prefecture": "新潟県",
     "day": "火",
     "start": "20:10",
-    "end": "20:40",
+    "end": "20:30",
     "class_name": "マンツーマンサポート",
     "category": "WELLNESS",
     "instructor": null,
     "studio": "ジム",
+    "reservation_required": true,
+    "genre": null,
+    "note": "初心者向け・備品制限あり",
+    "instructor_id": null
+  },
+  {
+    "gym_id": "jexer",
+    "store_id": "fitness_82",
+    "store": "ジェクサー・フィットネス＆スパ24 新潟",
+    "region": "中部・北陸",
+    "prefecture": "新潟県",
+    "day": "火",
+    "start": "20:35",
+    "end": "20:55",
+    "class_name": "マンツーマンサポート",
+    "category": "WELLNESS",
+    "instructor": null,
+    "studio": "ジム",
+    "reservation_required": true,
+    "genre": null,
+    "note": "初心者向け・備品制限あり",
+    "instructor_id": null
+  },
+  {
+    "gym_id": "jexer",
+    "store_id": "fitness_82",
+    "store": "ジェクサー・フィットネス＆スパ24 新潟",
+    "region": "中部・北陸",
+    "prefecture": "新潟県",
+    "day": "火",
+    "start": "12:30",
+    "end": "13:00",
+    "class_name": "マンツーマンサポートBODYPUMP",
+    "category": "STRENGTH & CORE",
+    "instructor": null,
+    "studio": "11階スタジオ",
     "reservation_required": true,
     "genre": null,
     "note": "初心者向け・備品制限あり",
@@ -1257,7 +1491,7 @@
     "reservation_required": true,
     "genre": null,
     "note": null,
-    "instructor_id": "i11204"
+    "instructor_id": "i11244"
   },
   {
     "gym_id": "jexer",
@@ -1275,7 +1509,7 @@
     "reservation_required": true,
     "genre": null,
     "note": "備品制限あり",
-    "instructor_id": "i11216"
+    "instructor_id": "i11257"
   },
   {
     "gym_id": "jexer",
@@ -1293,7 +1527,7 @@
     "reservation_required": true,
     "genre": null,
     "note": "初心者向け",
-    "instructor_id": "i11199"
+    "instructor_id": "i11238"
   },
   {
     "gym_id": "jexer",
@@ -1311,7 +1545,7 @@
     "reservation_required": true,
     "genre": null,
     "note": null,
-    "instructor_id": "i11217"
+    "instructor_id": "i11258"
   },
   {
     "gym_id": "jexer",
@@ -1329,7 +1563,7 @@
     "reservation_required": true,
     "genre": null,
     "note": null,
-    "instructor_id": "i11210"
+    "instructor_id": "i11249"
   },
   {
     "gym_id": "jexer",
@@ -1338,34 +1572,52 @@
     "region": "中部・北陸",
     "prefecture": "新潟県",
     "day": "水",
-    "start": "19:00",
-    "end": "19:45",
-    "class_name": "BODY COMBAT",
-    "category": "MARTIAL ARTS",
-    "instructor": "貝沼小誉里",
-    "studio": "スタジオA",
-    "reservation_required": true,
-    "genre": null,
-    "note": null,
-    "instructor_id": "i11214"
-  },
-  {
-    "gym_id": "jexer",
-    "store_id": "fitness_82",
-    "store": "ジェクサー・フィットネス＆スパ24 新潟",
-    "region": "中部・北陸",
-    "prefecture": "新潟県",
-    "day": "水",
-    "start": "20:15",
-    "end": "21:00",
-    "class_name": "BODY PUMP",
-    "category": "STRENGTH & CORE",
-    "instructor": "貝沼小誉里",
+    "start": "18:30",
+    "end": "19:15",
+    "class_name": "ステップコンボI",
+    "category": "STEP",
+    "instructor": "橋本",
     "studio": "スタジオA",
     "reservation_required": true,
     "genre": null,
     "note": "備品制限あり",
-    "instructor_id": "i11214"
+    "instructor_id": "i9804"
+  },
+  {
+    "gym_id": "jexer",
+    "store_id": "fitness_82",
+    "store": "ジェクサー・フィットネス＆スパ24 新潟",
+    "region": "中部・北陸",
+    "prefecture": "新潟県",
+    "day": "水",
+    "start": "19:40",
+    "end": "20:25",
+    "class_name": "BODY COMBAT",
+    "category": "MARTIAL ARTS",
+    "instructor": "成海",
+    "studio": "スタジオA",
+    "reservation_required": true,
+    "genre": null,
+    "note": null,
+    "instructor_id": "i11259"
+  },
+  {
+    "gym_id": "jexer",
+    "store_id": "fitness_82",
+    "store": "ジェクサー・フィットネス＆スパ24 新潟",
+    "region": "中部・北陸",
+    "prefecture": "新潟県",
+    "day": "水",
+    "start": "20:45",
+    "end": "21:15",
+    "class_name": "BODY PUMP",
+    "category": "STRENGTH & CORE",
+    "instructor": "淳悟",
+    "studio": "スタジオA",
+    "reservation_required": true,
+    "genre": null,
+    "note": "備品制限あり",
+    "instructor_id": "i11260"
   },
   {
     "gym_id": "jexer",
@@ -1383,7 +1635,7 @@
     "reservation_required": true,
     "genre": null,
     "note": "ホット・備品制限あり",
-    "instructor_id": "i11203"
+    "instructor_id": "i11243"
   },
   {
     "gym_id": "jexer",
@@ -1410,6 +1662,42 @@
     "region": "中部・北陸",
     "prefecture": "新潟県",
     "day": "水",
+    "start": "12:00",
+    "end": "12:15",
+    "class_name": "ホットスタジオ体験・出入り自由",
+    "category": "OTHER",
+    "instructor": "mito",
+    "studio": "スタジオB",
+    "reservation_required": false,
+    "genre": null,
+    "note": "ホット・備品制限あり",
+    "instructor_id": "i11243"
+  },
+  {
+    "gym_id": "jexer",
+    "store_id": "fitness_82",
+    "store": "ジェクサー・フィットネス＆スパ24 新潟",
+    "region": "中部・北陸",
+    "prefecture": "新潟県",
+    "day": "水",
+    "start": "12:25",
+    "end": "13:10",
+    "class_name": "ホットヨガビギナー",
+    "category": "HOT YOGA",
+    "instructor": "mito",
+    "studio": "スタジオB",
+    "reservation_required": true,
+    "genre": null,
+    "note": "ホット・備品制限あり",
+    "instructor_id": "i11243"
+  },
+  {
+    "gym_id": "jexer",
+    "store_id": "fitness_82",
+    "store": "ジェクサー・フィットネス＆スパ24 新潟",
+    "region": "中部・北陸",
+    "prefecture": "新潟県",
+    "day": "水",
     "start": "13:30",
     "end": "14:15",
     "class_name": "ホットヨガ 骨盤調整",
@@ -1419,7 +1707,7 @@
     "reservation_required": true,
     "genre": null,
     "note": "ホット・備品制限あり",
-    "instructor_id": "i11216"
+    "instructor_id": "i11257"
   },
   {
     "gym_id": "jexer",
@@ -1437,7 +1725,7 @@
     "reservation_required": true,
     "genre": null,
     "note": "備品制限あり",
-    "instructor_id": "i11206"
+    "instructor_id": "i11254"
   },
   {
     "gym_id": "jexer",
@@ -1446,16 +1734,16 @@
     "region": "中部・北陸",
     "prefecture": "新潟県",
     "day": "水",
-    "start": "19:20",
-    "end": "20:05",
+    "start": "19:45",
+    "end": "20:30",
     "class_name": "エアロビクスコンボI",
     "category": "AEROBICS",
-    "instructor": "NAKATA",
+    "instructor": "橋本",
     "studio": "スタジオB",
     "reservation_required": true,
     "genre": null,
-    "note": null,
-    "instructor_id": "i11218"
+    "note": "備品制限あり",
+    "instructor_id": "i9804"
   },
   {
     "gym_id": "jexer",
@@ -1527,7 +1815,7 @@
     "reservation_required": true,
     "genre": null,
     "note": "初心者向け・備品制限あり",
-    "instructor_id": "i11214"
+    "instructor_id": "i11253"
   },
   {
     "gym_id": "jexer",
@@ -1617,7 +1905,7 @@
     "reservation_required": true,
     "genre": null,
     "note": "初心者向け・備品制限あり",
-    "instructor_id": "i11219"
+    "instructor_id": "i4773"
   },
   {
     "gym_id": "jexer",
@@ -1644,16 +1932,34 @@
     "region": "中部・北陸",
     "prefecture": "新潟県",
     "day": "水",
+    "start": "10:00",
+    "end": "10:50",
+    "class_name": "スイミングスクール",
+    "category": "SWIMMING",
+    "instructor": "TWS",
+    "studio": "プール",
+    "reservation_required": false,
+    "genre": null,
+    "note": null,
+    "instructor_id": "i11250"
+  },
+  {
+    "gym_id": "jexer",
+    "store_id": "fitness_82",
+    "store": "ジェクサー・フィットネス＆スパ24 新潟",
+    "region": "中部・北陸",
+    "prefecture": "新潟県",
+    "day": "水",
     "start": "11:15",
     "end": "11:45",
     "class_name": "週替わりテクニカルスイム",
     "category": "SWIMMING",
-    "instructor": "NAKATA",
+    "instructor": "新保",
     "studio": "プール",
     "reservation_required": true,
     "genre": null,
     "note": "初心者向け",
-    "instructor_id": "i11218"
+    "instructor_id": "i11261"
   },
   {
     "gym_id": "jexer",
@@ -1671,7 +1977,7 @@
     "reservation_required": true,
     "genre": null,
     "note": null,
-    "instructor_id": "i11216"
+    "instructor_id": "i11257"
   },
   {
     "gym_id": "jexer",
@@ -1689,7 +1995,7 @@
     "reservation_required": false,
     "genre": null,
     "note": null,
-    "instructor_id": "i11211"
+    "instructor_id": "i11250"
   },
   {
     "gym_id": "jexer",
@@ -1707,7 +2013,7 @@
     "reservation_required": false,
     "genre": null,
     "note": null,
-    "instructor_id": "i11211"
+    "instructor_id": "i11250"
   },
   {
     "gym_id": "jexer",
@@ -1717,7 +2023,25 @@
     "prefecture": "新潟県",
     "day": "水",
     "start": "11:10",
-    "end": "11:40",
+    "end": "11:30",
+    "class_name": "マンツーマンサポート",
+    "category": "WELLNESS",
+    "instructor": null,
+    "studio": "ジム",
+    "reservation_required": true,
+    "genre": null,
+    "note": "初心者向け・備品制限あり",
+    "instructor_id": null
+  },
+  {
+    "gym_id": "jexer",
+    "store_id": "fitness_82",
+    "store": "ジェクサー・フィットネス＆スパ24 新潟",
+    "region": "中部・北陸",
+    "prefecture": "新潟県",
+    "day": "水",
+    "start": "11:35",
+    "end": "11:55",
     "class_name": "マンツーマンサポート",
     "category": "WELLNESS",
     "instructor": null,
@@ -1735,7 +2059,25 @@
     "prefecture": "新潟県",
     "day": "水",
     "start": "13:10",
-    "end": "13:40",
+    "end": "13:30",
+    "class_name": "マンツーマンサポート",
+    "category": "WELLNESS",
+    "instructor": null,
+    "studio": "ジム",
+    "reservation_required": true,
+    "genre": null,
+    "note": "初心者向け・備品制限あり",
+    "instructor_id": null
+  },
+  {
+    "gym_id": "jexer",
+    "store_id": "fitness_82",
+    "store": "ジェクサー・フィットネス＆スパ24 新潟",
+    "region": "中部・北陸",
+    "prefecture": "新潟県",
+    "day": "水",
+    "start": "13:35",
+    "end": "13:55",
     "class_name": "マンツーマンサポート",
     "category": "WELLNESS",
     "instructor": null,
@@ -1753,7 +2095,25 @@
     "prefecture": "新潟県",
     "day": "水",
     "start": "19:10",
-    "end": "19:40",
+    "end": "19:30",
+    "class_name": "マンツーマンサポート",
+    "category": "WELLNESS",
+    "instructor": null,
+    "studio": "ジム",
+    "reservation_required": true,
+    "genre": null,
+    "note": "初心者向け・備品制限あり",
+    "instructor_id": null
+  },
+  {
+    "gym_id": "jexer",
+    "store_id": "fitness_82",
+    "store": "ジェクサー・フィットネス＆スパ24 新潟",
+    "region": "中部・北陸",
+    "prefecture": "新潟県",
+    "day": "水",
+    "start": "19:35",
+    "end": "19:55",
     "class_name": "マンツーマンサポート",
     "category": "WELLNESS",
     "instructor": null,
@@ -1771,11 +2131,83 @@
     "prefecture": "新潟県",
     "day": "水",
     "start": "20:10",
-    "end": "20:40",
+    "end": "20:30",
     "class_name": "マンツーマンサポート",
     "category": "WELLNESS",
     "instructor": null,
     "studio": "ジム",
+    "reservation_required": true,
+    "genre": null,
+    "note": "初心者向け・備品制限あり",
+    "instructor_id": null
+  },
+  {
+    "gym_id": "jexer",
+    "store_id": "fitness_82",
+    "store": "ジェクサー・フィットネス＆スパ24 新潟",
+    "region": "中部・北陸",
+    "prefecture": "新潟県",
+    "day": "水",
+    "start": "20:35",
+    "end": "20:55",
+    "class_name": "マンツーマンサポート",
+    "category": "WELLNESS",
+    "instructor": null,
+    "studio": "ジム",
+    "reservation_required": true,
+    "genre": null,
+    "note": "初心者向け・備品制限あり",
+    "instructor_id": null
+  },
+  {
+    "gym_id": "jexer",
+    "store_id": "fitness_82",
+    "store": "ジェクサー・フィットネス＆スパ24 新潟",
+    "region": "中部・北陸",
+    "prefecture": "新潟県",
+    "day": "水",
+    "start": "17:00",
+    "end": "17:45",
+    "class_name": "ダンススクール",
+    "category": "JAZZ DANCE",
+    "instructor": "TWS",
+    "studio": "11階スタジオ",
+    "reservation_required": false,
+    "genre": null,
+    "note": "ヒップホップ",
+    "instructor_id": "i11250"
+  },
+  {
+    "gym_id": "jexer",
+    "store_id": "fitness_82",
+    "store": "ジェクサー・フィットネス＆スパ24 新潟",
+    "region": "中部・北陸",
+    "prefecture": "新潟県",
+    "day": "水",
+    "start": "19:00",
+    "end": "19:30",
+    "class_name": "マンツーマンサポートBODYCOMBAT",
+    "category": "MARTIAL ARTS",
+    "instructor": null,
+    "studio": "11階スタジオ",
+    "reservation_required": true,
+    "genre": null,
+    "note": "初心者向け・備品制限あり",
+    "instructor_id": null
+  },
+  {
+    "gym_id": "jexer",
+    "store_id": "fitness_82",
+    "store": "ジェクサー・フィットネス＆スパ24 新潟",
+    "region": "中部・北陸",
+    "prefecture": "新潟県",
+    "day": "水",
+    "start": "19:50",
+    "end": "20:20",
+    "class_name": "マンツーマンサポートBODYPUMP",
+    "category": "STRENGTH & CORE",
+    "instructor": null,
+    "studio": "11階スタジオ",
     "reservation_required": true,
     "genre": null,
     "note": "初心者向け・備品制限あり",
@@ -1797,7 +2229,7 @@
     "reservation_required": true,
     "genre": null,
     "note": "初心者向け・備品制限あり",
-    "instructor_id": "i11220"
+    "instructor_id": "i11262"
   },
   {
     "gym_id": "jexer",
@@ -1808,14 +2240,14 @@
     "day": "木",
     "start": "10:15",
     "end": "11:00",
-    "class_name": "アイアンガーヨガ",
+    "class_name": "リラックスヨガ",
     "category": "YOGA",
-    "instructor": "渋谷操",
+    "instructor": "モコ",
     "studio": "スタジオA",
     "reservation_required": true,
     "genre": null,
     "note": "初心者向け・備品制限あり",
-    "instructor_id": "i11221"
+    "instructor_id": "i11263"
   },
   {
     "gym_id": "jexer",
@@ -1833,7 +2265,7 @@
     "reservation_required": true,
     "genre": null,
     "note": null,
-    "instructor_id": "i11213"
+    "instructor_id": "i11252"
   },
   {
     "gym_id": "jexer",
@@ -1851,7 +2283,7 @@
     "reservation_required": true,
     "genre": null,
     "note": null,
-    "instructor_id": "i11214"
+    "instructor_id": "i11253"
   },
   {
     "gym_id": "jexer",
@@ -1869,7 +2301,7 @@
     "reservation_required": true,
     "genre": null,
     "note": "備品制限あり",
-    "instructor_id": "i11202"
+    "instructor_id": "i11242"
   },
   {
     "gym_id": "jexer",
@@ -1887,7 +2319,25 @@
     "reservation_required": true,
     "genre": null,
     "note": null,
-    "instructor_id": "i11202"
+    "instructor_id": "i11242"
+  },
+  {
+    "gym_id": "jexer",
+    "store_id": "fitness_82",
+    "store": "ジェクサー・フィットネス＆スパ24 新潟",
+    "region": "中部・北陸",
+    "prefecture": "新潟県",
+    "day": "木",
+    "start": "18:10",
+    "end": "18:40",
+    "class_name": "BODYPUMP",
+    "category": "STRENGTH & CORE",
+    "instructor": "KUMAKURA",
+    "studio": "スタジオA",
+    "reservation_required": true,
+    "genre": null,
+    "note": "備品制限あり",
+    "instructor_id": "i11246"
   },
   {
     "gym_id": "jexer",
@@ -1905,7 +2355,7 @@
     "reservation_required": true,
     "genre": null,
     "note": null,
-    "instructor_id": "i11217"
+    "instructor_id": "i11258"
   },
   {
     "gym_id": "jexer",
@@ -1923,7 +2373,7 @@
     "reservation_required": true,
     "genre": null,
     "note": null,
-    "instructor_id": "i11197"
+    "instructor_id": "i11236"
   },
   {
     "gym_id": "jexer",
@@ -1941,7 +2391,7 @@
     "reservation_required": true,
     "genre": null,
     "note": null,
-    "instructor_id": "i11197"
+    "instructor_id": "i11236"
   },
   {
     "gym_id": "jexer",
@@ -1959,7 +2409,7 @@
     "reservation_required": true,
     "genre": null,
     "note": "備品制限あり",
-    "instructor_id": "i11209"
+    "instructor_id": "i11248"
   },
   {
     "gym_id": "jexer",
@@ -1977,7 +2427,7 @@
     "reservation_required": true,
     "genre": null,
     "note": "備品制限あり",
-    "instructor_id": "i11203"
+    "instructor_id": "i11243"
   },
   {
     "gym_id": "jexer",
@@ -1995,7 +2445,7 @@
     "reservation_required": true,
     "genre": null,
     "note": "初心者向け・備品制限あり",
-    "instructor_id": "i2385"
+    "instructor_id": "i2456"
   },
   {
     "gym_id": "jexer",
@@ -2013,7 +2463,25 @@
     "reservation_required": true,
     "genre": null,
     "note": null,
-    "instructor_id": "i2385"
+    "instructor_id": "i2456"
+  },
+  {
+    "gym_id": "jexer",
+    "store_id": "fitness_82",
+    "store": "ジェクサー・フィットネス＆スパ24 新潟",
+    "region": "中部・北陸",
+    "prefecture": "新潟県",
+    "day": "木",
+    "start": "15:10",
+    "end": "15:40",
+    "class_name": "ストレッチ&ストレッチポール",
+    "category": "STRETCH & RELAX",
+    "instructor": "成海",
+    "studio": "スタジオB",
+    "reservation_required": true,
+    "genre": null,
+    "note": "初心者向け・備品制限あり",
+    "instructor_id": "i11259"
   },
   {
     "gym_id": "jexer",
@@ -2031,7 +2499,7 @@
     "reservation_required": true,
     "genre": null,
     "note": "ホット・備品制限あり",
-    "instructor_id": "i11220"
+    "instructor_id": "i11262"
   },
   {
     "gym_id": "jexer",
@@ -2049,7 +2517,7 @@
     "reservation_required": true,
     "genre": null,
     "note": "ホット・備品制限あり",
-    "instructor_id": "i11215"
+    "instructor_id": "i11255"
   },
   {
     "gym_id": "jexer",
@@ -2067,7 +2535,7 @@
     "reservation_required": true,
     "genre": null,
     "note": "ホット・備品制限あり",
-    "instructor_id": "i11215"
+    "instructor_id": "i11255"
   },
   {
     "gym_id": "jexer",
@@ -2121,7 +2589,7 @@
     "reservation_required": false,
     "genre": null,
     "note": "初心者向け・備品制限あり",
-    "instructor_id": "i11207"
+    "instructor_id": "i11247"
   },
   {
     "gym_id": "jexer",
@@ -2229,7 +2697,7 @@
     "reservation_required": true,
     "genre": null,
     "note": "初心者向け・備品制限あり",
-    "instructor_id": "i11214"
+    "instructor_id": "i11253"
   },
   {
     "gym_id": "jexer",
@@ -2283,7 +2751,7 @@
     "reservation_required": true,
     "genre": null,
     "note": null,
-    "instructor_id": "i11217"
+    "instructor_id": "i11258"
   },
   {
     "gym_id": "jexer",
@@ -2301,7 +2769,7 @@
     "reservation_required": false,
     "genre": null,
     "note": null,
-    "instructor_id": "i11211"
+    "instructor_id": "i11250"
   },
   {
     "gym_id": "jexer",
@@ -2319,7 +2787,7 @@
     "reservation_required": true,
     "genre": null,
     "note": "初心者向け",
-    "instructor_id": "i11209"
+    "instructor_id": "i11248"
   },
   {
     "gym_id": "jexer",
@@ -2337,7 +2805,43 @@
     "reservation_required": false,
     "genre": null,
     "note": null,
-    "instructor_id": "i11211"
+    "instructor_id": "i11250"
+  },
+  {
+    "gym_id": "jexer",
+    "store_id": "fitness_82",
+    "store": "ジェクサー・フィットネス＆スパ24 新潟",
+    "region": "中部・北陸",
+    "prefecture": "新潟県",
+    "day": "木",
+    "start": "18:50",
+    "end": "19:20",
+    "class_name": "テクニカルスイム",
+    "category": "SWIMMING",
+    "instructor": "永井涼子",
+    "studio": "プール",
+    "reservation_required": true,
+    "genre": null,
+    "note": "初心者向け",
+    "instructor_id": "i11248"
+  },
+  {
+    "gym_id": "jexer",
+    "store_id": "fitness_82",
+    "store": "ジェクサー・フィットネス＆スパ24 新潟",
+    "region": "中部・北陸",
+    "prefecture": "新潟県",
+    "day": "木",
+    "start": "19:30",
+    "end": "20:00",
+    "class_name": "スイムディスタンス",
+    "category": "SWIMMING",
+    "instructor": "新保",
+    "studio": "プール",
+    "reservation_required": true,
+    "genre": null,
+    "note": "初心者向け",
+    "instructor_id": "i11261"
   },
   {
     "gym_id": "jexer",
@@ -2347,7 +2851,25 @@
     "prefecture": "新潟県",
     "day": "木",
     "start": "11:10",
-    "end": "11:40",
+    "end": "11:30",
+    "class_name": "マンツーマンサポート",
+    "category": "WELLNESS",
+    "instructor": null,
+    "studio": "ジム",
+    "reservation_required": true,
+    "genre": null,
+    "note": "初心者向け・備品制限あり",
+    "instructor_id": null
+  },
+  {
+    "gym_id": "jexer",
+    "store_id": "fitness_82",
+    "store": "ジェクサー・フィットネス＆スパ24 新潟",
+    "region": "中部・北陸",
+    "prefecture": "新潟県",
+    "day": "木",
+    "start": "11:35",
+    "end": "11:55",
     "class_name": "マンツーマンサポート",
     "category": "WELLNESS",
     "instructor": null,
@@ -2365,7 +2887,25 @@
     "prefecture": "新潟県",
     "day": "木",
     "start": "13:10",
-    "end": "13:40",
+    "end": "13:30",
+    "class_name": "マンツーマンサポート",
+    "category": "WELLNESS",
+    "instructor": null,
+    "studio": "ジム",
+    "reservation_required": true,
+    "genre": null,
+    "note": "初心者向け・備品制限あり",
+    "instructor_id": null
+  },
+  {
+    "gym_id": "jexer",
+    "store_id": "fitness_82",
+    "store": "ジェクサー・フィットネス＆スパ24 新潟",
+    "region": "中部・北陸",
+    "prefecture": "新潟県",
+    "day": "木",
+    "start": "13:35",
+    "end": "13:55",
     "class_name": "マンツーマンサポート",
     "category": "WELLNESS",
     "instructor": null,
@@ -2383,7 +2923,25 @@
     "prefecture": "新潟県",
     "day": "木",
     "start": "19:10",
-    "end": "19:40",
+    "end": "19:30",
+    "class_name": "マンツーマンサポート",
+    "category": "WELLNESS",
+    "instructor": null,
+    "studio": "ジム",
+    "reservation_required": true,
+    "genre": null,
+    "note": "初心者向け・備品制限あり",
+    "instructor_id": null
+  },
+  {
+    "gym_id": "jexer",
+    "store_id": "fitness_82",
+    "store": "ジェクサー・フィットネス＆スパ24 新潟",
+    "region": "中部・北陸",
+    "prefecture": "新潟県",
+    "day": "木",
+    "start": "19:35",
+    "end": "19:55",
     "class_name": "マンツーマンサポート",
     "category": "WELLNESS",
     "instructor": null,
@@ -2401,7 +2959,25 @@
     "prefecture": "新潟県",
     "day": "木",
     "start": "20:10",
-    "end": "20:40",
+    "end": "20:30",
+    "class_name": "マンツーマンサポート",
+    "category": "WELLNESS",
+    "instructor": null,
+    "studio": "ジム",
+    "reservation_required": true,
+    "genre": null,
+    "note": "初心者向け・備品制限あり",
+    "instructor_id": null
+  },
+  {
+    "gym_id": "jexer",
+    "store_id": "fitness_82",
+    "store": "ジェクサー・フィットネス＆スパ24 新潟",
+    "region": "中部・北陸",
+    "prefecture": "新潟県",
+    "day": "木",
+    "start": "20:35",
+    "end": "20:55",
     "class_name": "マンツーマンサポート",
     "category": "WELLNESS",
     "instructor": null,
@@ -2427,7 +3003,7 @@
     "reservation_required": true,
     "genre": null,
     "note": null,
-    "instructor_id": "i11218"
+    "instructor_id": "i11239"
   },
   {
     "gym_id": "jexer",
@@ -2440,12 +3016,12 @@
     "end": "11:50",
     "class_name": "BODYPUMP",
     "category": "STRENGTH & CORE",
-    "instructor": "KUMAKURA",
+    "instructor": "淳悟",
     "studio": "スタジオA",
     "reservation_required": true,
     "genre": null,
     "note": "備品制限あり",
-    "instructor_id": "i11222"
+    "instructor_id": "i11260"
   },
   {
     "gym_id": "jexer",
@@ -2463,7 +3039,7 @@
     "reservation_required": false,
     "genre": null,
     "note": null,
-    "instructor_id": "i11213"
+    "instructor_id": "i11252"
   },
   {
     "gym_id": "jexer",
@@ -2481,7 +3057,7 @@
     "reservation_required": true,
     "genre": null,
     "note": "初心者向け",
-    "instructor_id": "i11214"
+    "instructor_id": "i11253"
   },
   {
     "gym_id": "jexer",
@@ -2499,7 +3075,7 @@
     "reservation_required": true,
     "genre": null,
     "note": null,
-    "instructor_id": "i11214"
+    "instructor_id": "i11253"
   },
   {
     "gym_id": "jexer",
@@ -2517,7 +3093,7 @@
     "reservation_required": true,
     "genre": null,
     "note": null,
-    "instructor_id": "i11214"
+    "instructor_id": "i11253"
   },
   {
     "gym_id": "jexer",
@@ -2535,7 +3111,7 @@
     "reservation_required": true,
     "genre": null,
     "note": "備品制限あり",
-    "instructor_id": "i11208"
+    "instructor_id": "i11256"
   },
   {
     "gym_id": "jexer",
@@ -2553,7 +3129,7 @@
     "reservation_required": true,
     "genre": null,
     "note": "備品制限あり",
-    "instructor_id": "i11202"
+    "instructor_id": "i11242"
   },
   {
     "gym_id": "jexer",
@@ -2571,7 +3147,7 @@
     "reservation_required": true,
     "genre": null,
     "note": "ホット・備品制限あり",
-    "instructor_id": "i11223"
+    "instructor_id": "i11264"
   },
   {
     "gym_id": "jexer",
@@ -2589,7 +3165,7 @@
     "reservation_required": true,
     "genre": null,
     "note": "ホット・備品制限あり",
-    "instructor_id": "i11220"
+    "instructor_id": "i11262"
   },
   {
     "gym_id": "jexer",
@@ -2607,7 +3183,7 @@
     "reservation_required": true,
     "genre": null,
     "note": "ホット・備品制限あり",
-    "instructor_id": "i11220"
+    "instructor_id": "i11262"
   },
   {
     "gym_id": "jexer",
@@ -2625,7 +3201,7 @@
     "reservation_required": true,
     "genre": null,
     "note": null,
-    "instructor_id": "i4695"
+    "instructor_id": "i11265"
   },
   {
     "gym_id": "jexer",
@@ -2638,12 +3214,12 @@
     "end": "17:00",
     "class_name": "ストレッチ&ストレッチポール",
     "category": "STRETCH & RELAX",
-    "instructor": "aika",
+    "instructor": "淳悟",
     "studio": "スタジオB",
     "reservation_required": true,
     "genre": null,
-    "note": "備品制限あり",
-    "instructor_id": "i11206"
+    "note": "初心者向け・備品制限あり",
+    "instructor_id": "i11260"
   },
   {
     "gym_id": "jexer",
@@ -2661,7 +3237,7 @@
     "reservation_required": true,
     "genre": null,
     "note": "初心者向け・備品制限あり",
-    "instructor_id": "i11208"
+    "instructor_id": "i11256"
   },
   {
     "gym_id": "jexer",
@@ -2715,7 +3291,7 @@
     "reservation_required": true,
     "genre": null,
     "note": "初心者向け・備品制限あり",
-    "instructor_id": "i11224"
+    "instructor_id": "i11266"
   },
   {
     "gym_id": "jexer",
@@ -2859,7 +3435,7 @@
     "reservation_required": false,
     "genre": null,
     "note": null,
-    "instructor_id": "i11211"
+    "instructor_id": "i11250"
   },
   {
     "gym_id": "jexer",
@@ -2895,7 +3471,7 @@
     "reservation_required": false,
     "genre": null,
     "note": null,
-    "instructor_id": "i11211"
+    "instructor_id": "i11250"
   },
   {
     "gym_id": "jexer",
@@ -2905,7 +3481,25 @@
     "prefecture": "新潟県",
     "day": "土",
     "start": "11:10",
-    "end": "11:40",
+    "end": "11:30",
+    "class_name": "マンツーマンサポート",
+    "category": "WELLNESS",
+    "instructor": null,
+    "studio": "ジム",
+    "reservation_required": true,
+    "genre": null,
+    "note": "初心者向け・備品制限あり",
+    "instructor_id": null
+  },
+  {
+    "gym_id": "jexer",
+    "store_id": "fitness_82",
+    "store": "ジェクサー・フィットネス＆スパ24 新潟",
+    "region": "中部・北陸",
+    "prefecture": "新潟県",
+    "day": "土",
+    "start": "11:35",
+    "end": "11:55",
     "class_name": "マンツーマンサポート",
     "category": "WELLNESS",
     "instructor": null,
@@ -2923,7 +3517,25 @@
     "prefecture": "新潟県",
     "day": "土",
     "start": "13:10",
-    "end": "13:40",
+    "end": "13:30",
+    "class_name": "マンツーマンサポート",
+    "category": "WELLNESS",
+    "instructor": null,
+    "studio": "ジム",
+    "reservation_required": true,
+    "genre": null,
+    "note": "初心者向け・備品制限あり",
+    "instructor_id": null
+  },
+  {
+    "gym_id": "jexer",
+    "store_id": "fitness_82",
+    "store": "ジェクサー・フィットネス＆スパ24 新潟",
+    "region": "中部・北陸",
+    "prefecture": "新潟県",
+    "day": "土",
+    "start": "13:35",
+    "end": "13:55",
     "class_name": "マンツーマンサポート",
     "category": "WELLNESS",
     "instructor": null,
@@ -2941,7 +3553,25 @@
     "prefecture": "新潟県",
     "day": "土",
     "start": "15:10",
-    "end": "15:40",
+    "end": "15:30",
+    "class_name": "マンツーマンサポート",
+    "category": "WELLNESS",
+    "instructor": null,
+    "studio": "ジム",
+    "reservation_required": true,
+    "genre": null,
+    "note": "初心者向け・備品制限あり",
+    "instructor_id": null
+  },
+  {
+    "gym_id": "jexer",
+    "store_id": "fitness_82",
+    "store": "ジェクサー・フィットネス＆スパ24 新潟",
+    "region": "中部・北陸",
+    "prefecture": "新潟県",
+    "day": "土",
+    "start": "15:35",
+    "end": "15:55",
     "class_name": "マンツーマンサポート",
     "category": "WELLNESS",
     "instructor": null,
@@ -2959,7 +3589,7 @@
     "prefecture": "新潟県",
     "day": "土",
     "start": "17:10",
-    "end": "17:40",
+    "end": "17:30",
     "class_name": "マンツーマンサポート",
     "category": "WELLNESS",
     "instructor": null,
@@ -2975,17 +3605,71 @@
     "store": "ジェクサー・フィットネス＆スパ24 新潟",
     "region": "中部・北陸",
     "prefecture": "新潟県",
+    "day": "土",
+    "start": "17:35",
+    "end": "17:55",
+    "class_name": "マンツーマンサポート",
+    "category": "WELLNESS",
+    "instructor": null,
+    "studio": "ジム",
+    "reservation_required": true,
+    "genre": null,
+    "note": "初心者向け・備品制限あり",
+    "instructor_id": null
+  },
+  {
+    "gym_id": "jexer",
+    "store_id": "fitness_82",
+    "store": "ジェクサー・フィットネス＆スパ24 新潟",
+    "region": "中部・北陸",
+    "prefecture": "新潟県",
+    "day": "土",
+    "start": "14:15",
+    "end": "14:45",
+    "class_name": "マンツーマンサポートBODYCOMBAT",
+    "category": "MARTIAL ARTS",
+    "instructor": null,
+    "studio": "11階スタジオ",
+    "reservation_required": true,
+    "genre": null,
+    "note": "初心者向け・備品制限あり",
+    "instructor_id": null
+  },
+  {
+    "gym_id": "jexer",
+    "store_id": "fitness_82",
+    "store": "ジェクサー・フィットネス＆スパ24 新潟",
+    "region": "中部・北陸",
+    "prefecture": "新潟県",
+    "day": "土",
+    "start": "17:00",
+    "end": "18:00",
+    "class_name": "ダンススクール",
+    "category": "JAZZ DANCE",
+    "instructor": "TWS",
+    "studio": "11階スタジオ",
+    "reservation_required": false,
+    "genre": null,
+    "note": "K-POP",
+    "instructor_id": "i11250"
+  },
+  {
+    "gym_id": "jexer",
+    "store_id": "fitness_82",
+    "store": "ジェクサー・フィットネス＆スパ24 新潟",
+    "region": "中部・北陸",
+    "prefecture": "新潟県",
     "day": "日",
     "start": "10:00",
     "end": "10:45",
-    "class_name": "エアロビクスコンボI",
+    "class_name": "エアロビクスライト",
     "category": "AEROBICS",
     "instructor": "池嶋",
     "studio": "スタジオA",
     "reservation_required": true,
     "genre": null,
-    "note": null,
-    "instructor_id": "i11225"
+    "note": "初心者向け",
+    "instructor_id": "i11267"
   },
   {
     "gym_id": "jexer",
@@ -3003,7 +3687,7 @@
     "reservation_required": true,
     "genre": null,
     "note": "備品制限あり",
-    "instructor_id": "i11225"
+    "instructor_id": "i11267"
   },
   {
     "gym_id": "jexer",
@@ -3021,7 +3705,7 @@
     "reservation_required": true,
     "genre": null,
     "note": "備品制限あり",
-    "instructor_id": "i11209"
+    "instructor_id": "i11248"
   },
   {
     "gym_id": "jexer",
@@ -3039,7 +3723,7 @@
     "reservation_required": true,
     "genre": null,
     "note": "初心者向け・備品制限あり",
-    "instructor_id": "i11210"
+    "instructor_id": "i11249"
   },
   {
     "gym_id": "jexer",
@@ -3057,7 +3741,7 @@
     "reservation_required": true,
     "genre": null,
     "note": null,
-    "instructor_id": "i11213"
+    "instructor_id": "i11252"
   },
   {
     "gym_id": "jexer",
@@ -3068,14 +3752,14 @@
     "day": "日",
     "start": "15:20",
     "end": "16:05",
-    "class_name": "週替わりレズミルズ",
-    "category": "OTHER",
+    "class_name": "BODYATTACK",
+    "category": "MARTIAL ARTS",
     "instructor": "吉谷亮平",
     "studio": "スタジオA",
     "reservation_required": true,
     "genre": null,
     "note": null,
-    "instructor_id": "i11202"
+    "instructor_id": "i11242"
   },
   {
     "gym_id": "jexer",
@@ -3093,7 +3777,7 @@
     "reservation_required": true,
     "genre": null,
     "note": null,
-    "instructor_id": "i11202"
+    "instructor_id": "i11242"
   },
   {
     "gym_id": "jexer",
@@ -3111,7 +3795,7 @@
     "reservation_required": true,
     "genre": null,
     "note": "ホット・備品制限あり",
-    "instructor_id": "i11220"
+    "instructor_id": "i11262"
   },
   {
     "gym_id": "jexer",
@@ -3129,7 +3813,7 @@
     "reservation_required": true,
     "genre": null,
     "note": "ホット・備品制限あり",
-    "instructor_id": "i11220"
+    "instructor_id": "i11262"
   },
   {
     "gym_id": "jexer",
@@ -3147,7 +3831,7 @@
     "reservation_required": true,
     "genre": null,
     "note": "ホット・備品制限あり",
-    "instructor_id": "i11216"
+    "instructor_id": "i11257"
   },
   {
     "gym_id": "jexer",
@@ -3165,7 +3849,7 @@
     "reservation_required": true,
     "genre": null,
     "note": "備品制限あり",
-    "instructor_id": "i11209"
+    "instructor_id": "i11248"
   },
   {
     "gym_id": "jexer",
@@ -3183,7 +3867,7 @@
     "reservation_required": true,
     "genre": null,
     "note": "初心者向け・備品制限あり",
-    "instructor_id": "i11209"
+    "instructor_id": "i11248"
   },
   {
     "gym_id": "jexer",
@@ -3201,7 +3885,7 @@
     "reservation_required": true,
     "genre": null,
     "note": null,
-    "instructor_id": "i11226"
+    "instructor_id": "i11268"
   },
   {
     "gym_id": "jexer",
@@ -3237,7 +3921,7 @@
     "reservation_required": true,
     "genre": null,
     "note": "初心者向け・備品制限あり",
-    "instructor_id": "i11219"
+    "instructor_id": "i4773"
   },
   {
     "gym_id": "jexer",
@@ -3309,7 +3993,7 @@
     "reservation_required": false,
     "genre": null,
     "note": "初心者向け・備品制限あり",
-    "instructor_id": "i11208"
+    "instructor_id": "i11256"
   },
   {
     "gym_id": "jexer",
@@ -3390,7 +4074,7 @@
     "region": "中部・北陸",
     "prefecture": "新潟県",
     "day": "日",
-    "start": "09:00",
+    "start": "08:45",
     "end": null,
     "class_name": "スイミングスクール",
     "category": "SWIMMING",
@@ -3399,7 +4083,7 @@
     "reservation_required": false,
     "genre": null,
     "note": null,
-    "instructor_id": "i11211"
+    "instructor_id": "i11250"
   },
   {
     "gym_id": "jexer",
@@ -3417,7 +4101,7 @@
     "reservation_required": true,
     "genre": null,
     "note": null,
-    "instructor_id": "i11216"
+    "instructor_id": "i11257"
   },
   {
     "gym_id": "jexer",
@@ -3435,7 +4119,7 @@
     "reservation_required": true,
     "genre": null,
     "note": null,
-    "instructor_id": "i11208"
+    "instructor_id": "i11256"
   },
   {
     "gym_id": "jexer",
@@ -3445,7 +4129,25 @@
     "prefecture": "新潟県",
     "day": "日",
     "start": "11:10",
-    "end": "11:40",
+    "end": "11:30",
+    "class_name": "マンツーマンサポート",
+    "category": "WELLNESS",
+    "instructor": null,
+    "studio": "ジム",
+    "reservation_required": true,
+    "genre": null,
+    "note": "初心者向け・備品制限あり",
+    "instructor_id": null
+  },
+  {
+    "gym_id": "jexer",
+    "store_id": "fitness_82",
+    "store": "ジェクサー・フィットネス＆スパ24 新潟",
+    "region": "中部・北陸",
+    "prefecture": "新潟県",
+    "day": "日",
+    "start": "11:35",
+    "end": "11:55",
     "class_name": "マンツーマンサポート",
     "category": "WELLNESS",
     "instructor": null,
@@ -3463,7 +4165,25 @@
     "prefecture": "新潟県",
     "day": "日",
     "start": "13:10",
-    "end": "13:40",
+    "end": "13:30",
+    "class_name": "マンツーマンサポート",
+    "category": "WELLNESS",
+    "instructor": null,
+    "studio": "ジム",
+    "reservation_required": true,
+    "genre": null,
+    "note": "初心者向け・備品制限あり",
+    "instructor_id": null
+  },
+  {
+    "gym_id": "jexer",
+    "store_id": "fitness_82",
+    "store": "ジェクサー・フィットネス＆スパ24 新潟",
+    "region": "中部・北陸",
+    "prefecture": "新潟県",
+    "day": "日",
+    "start": "13:35",
+    "end": "13:55",
     "class_name": "マンツーマンサポート",
     "category": "WELLNESS",
     "instructor": null,
@@ -3481,7 +4201,25 @@
     "prefecture": "新潟県",
     "day": "日",
     "start": "15:10",
-    "end": "15:40",
+    "end": "15:30",
+    "class_name": "マンツーマンサポート",
+    "category": "WELLNESS",
+    "instructor": null,
+    "studio": "ジム",
+    "reservation_required": true,
+    "genre": null,
+    "note": "初心者向け・備品制限あり",
+    "instructor_id": null
+  },
+  {
+    "gym_id": "jexer",
+    "store_id": "fitness_82",
+    "store": "ジェクサー・フィットネス＆スパ24 新潟",
+    "region": "中部・北陸",
+    "prefecture": "新潟県",
+    "day": "日",
+    "start": "15:35",
+    "end": "15:55",
     "class_name": "マンツーマンサポート",
     "category": "WELLNESS",
     "instructor": null,
@@ -3499,7 +4237,7 @@
     "prefecture": "新潟県",
     "day": "日",
     "start": "17:10",
-    "end": "17:40",
+    "end": "17:30",
     "class_name": "マンツーマンサポート",
     "category": "WELLNESS",
     "instructor": null,
@@ -3508,5 +4246,41 @@
     "genre": null,
     "note": "初心者向け・備品制限あり",
     "instructor_id": null
+  },
+  {
+    "gym_id": "jexer",
+    "store_id": "fitness_82",
+    "store": "ジェクサー・フィットネス＆スパ24 新潟",
+    "region": "中部・北陸",
+    "prefecture": "新潟県",
+    "day": "日",
+    "start": "17:35",
+    "end": "17:55",
+    "class_name": "マンツーマンサポート",
+    "category": "WELLNESS",
+    "instructor": null,
+    "studio": "ジム",
+    "reservation_required": true,
+    "genre": null,
+    "note": "初心者向け・備品制限あり",
+    "instructor_id": null
+  },
+  {
+    "gym_id": "jexer",
+    "store_id": "fitness_82",
+    "store": "ジェクサー・フィットネス＆スパ24 新潟",
+    "region": "中部・北陸",
+    "prefecture": "新潟県",
+    "day": "日",
+    "start": "11:00",
+    "end": "12:00",
+    "class_name": "ダンススクール",
+    "category": "JAZZ DANCE",
+    "instructor": "TWS",
+    "studio": "11階スタジオ",
+    "reservation_required": false,
+    "genre": null,
+    "note": "K-POP",
+    "instructor_id": "i11250"
   }
 ]

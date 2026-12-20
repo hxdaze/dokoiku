@@ -5,78 +5,6 @@
     "store": "ザバススポーツクラブ　デルタ 高槻",
     "region": "近畿",
     "prefecture": "大阪府",
-    "day": "日",
-    "start": "08:00",
-    "end": "10:00",
-    "class_name": "選手コース陸上トレーニング",
-    "category": "STRENGTH & CORE",
-    "instructor": null,
-    "studio": "スタジオ2",
-    "reservation_required": false,
-    "genre": "有料",
-    "note": null,
-    "instructor_id": null
-  },
-  {
-    "gym_id": "central",
-    "store_id": "csp-delta",
-    "store": "ザバススポーツクラブ　デルタ 高槻",
-    "region": "近畿",
-    "prefecture": "大阪府",
-    "day": "土",
-    "start": "08:20",
-    "end": "09:20",
-    "class_name": "選手コース陸上トレーニング",
-    "category": "STRENGTH & CORE",
-    "instructor": null,
-    "studio": "スタジオ1",
-    "reservation_required": false,
-    "genre": "有料",
-    "note": null,
-    "instructor_id": null
-  },
-  {
-    "gym_id": "central",
-    "store_id": "csp-delta",
-    "store": "ザバススポーツクラブ　デルタ 高槻",
-    "region": "近畿",
-    "prefecture": "大阪府",
-    "day": "日",
-    "start": "08:20",
-    "end": "10:00",
-    "class_name": "選手コース陸上トレーニング",
-    "category": "STRENGTH & CORE",
-    "instructor": null,
-    "studio": "スタジオ1",
-    "reservation_required": false,
-    "genre": "有料",
-    "note": null,
-    "instructor_id": null
-  },
-  {
-    "gym_id": "central",
-    "store_id": "csp-delta",
-    "store": "ザバススポーツクラブ　デルタ 高槻",
-    "region": "近畿",
-    "prefecture": "大阪府",
-    "day": "土",
-    "start": "09:15",
-    "end": "10:00",
-    "class_name": "選手コース陸上トレーニング",
-    "category": "STRENGTH & CORE",
-    "instructor": null,
-    "studio": "スタジオ2",
-    "reservation_required": false,
-    "genre": "有料",
-    "note": null,
-    "instructor_id": null
-  },
-  {
-    "gym_id": "central",
-    "store_id": "csp-delta",
-    "store": "ザバススポーツクラブ　デルタ 高槻",
-    "region": "近畿",
-    "prefecture": "大阪府",
     "day": "月",
     "start": "10:15",
     "end": "10:30",
@@ -195,7 +123,7 @@
     "reservation_required": false,
     "genre": null,
     "note": "R",
-    "instructor_id": "i3275"
+    "instructor_id": "i3206"
   },
   {
     "gym_id": "central",
@@ -213,7 +141,25 @@
     "reservation_required": false,
     "genre": null,
     "note": "*ｸﾗﾌﾞ限定",
-    "instructor_id": "i3276"
+    "instructor_id": "i3207"
+  },
+  {
+    "gym_id": "central",
+    "store_id": "csp-delta",
+    "store": "ザバススポーツクラブ　デルタ 高槻",
+    "region": "近畿",
+    "prefecture": "大阪府",
+    "day": "火",
+    "start": "10:30",
+    "end": "11:00",
+    "class_name": "アクアビクス",
+    "category": "AQUA",
+    "instructor": "岡井",
+    "studio": null,
+    "reservation_required": false,
+    "genre": null,
+    "note": null,
+    "instructor_id": "i3208"
   },
   {
     "gym_id": "central",
@@ -231,7 +177,7 @@
     "reservation_required": false,
     "genre": null,
     "note": null,
-    "instructor_id": "i3277"
+    "instructor_id": "i3209"
   },
   {
     "gym_id": "central",
@@ -241,32 +187,14 @@
     "prefecture": "大阪府",
     "day": "月",
     "start": "10:30",
-    "end": "10:50",
-    "class_name": "メディカルフィットネス/糖尿病予防・改善",
-    "category": "OTHER",
+    "end": "11:10",
+    "class_name": "シンプルエアロ",
+    "category": "AEROBICS",
     "instructor": null,
     "studio": "スタジオ2",
     "reservation_required": false,
     "genre": null,
     "note": "CSLive",
-    "instructor_id": null
-  },
-  {
-    "gym_id": "central",
-    "store_id": "csp-delta",
-    "store": "ザバススポーツクラブ　デルタ 高槻",
-    "region": "近畿",
-    "prefecture": "大阪府",
-    "day": "月",
-    "start": "10:30",
-    "end": "11:00",
-    "class_name": "スイミングセッション",
-    "category": "SWIMMING",
-    "instructor": null,
-    "studio": "メインプール",
-    "reservation_required": false,
-    "genre": null,
-    "note": null,
     "instructor_id": null
   },
   {
@@ -285,7 +213,7 @@
     "reservation_required": false,
     "genre": null,
     "note": null,
-    "instructor_id": "i3278"
+    "instructor_id": "i3210"
   },
   {
     "gym_id": "central",
@@ -296,14 +224,14 @@
     "day": "木",
     "start": "10:30",
     "end": "11:00",
-    "class_name": "AQUA ZUMBA",
-    "category": "ZUMBA",
-    "instructor": "梶村",
+    "class_name": "アクアビクス",
+    "category": "AQUA",
+    "instructor": "富井",
     "studio": "ラグジュアリープール",
     "reservation_required": false,
     "genre": null,
-    "note": "R / *ｸﾗﾌﾞ限定",
-    "instructor_id": "i3279"
+    "note": null,
+    "instructor_id": "i3211"
   },
   {
     "gym_id": "central",
@@ -321,7 +249,7 @@
     "reservation_required": false,
     "genre": null,
     "note": "R",
-    "instructor_id": "i3280"
+    "instructor_id": "i3212"
   },
   {
     "gym_id": "central",
@@ -332,14 +260,14 @@
     "day": "金",
     "start": "10:30",
     "end": "11:00",
-    "class_name": "アクアビクス",
+    "class_name": "アクアサーキット",
     "category": "AQUA",
     "instructor": "岡井",
     "studio": "ラグジュアリープール",
     "reservation_required": false,
     "genre": null,
     "note": null,
-    "instructor_id": "i3281"
+    "instructor_id": "i3208"
   },
   {
     "gym_id": "central",
@@ -357,7 +285,7 @@
     "reservation_required": false,
     "genre": null,
     "note": "*ｸﾗﾌﾞ限定",
-    "instructor_id": "i3282"
+    "instructor_id": "i3213"
   },
   {
     "gym_id": "central",
@@ -375,7 +303,7 @@
     "reservation_required": false,
     "genre": null,
     "note": null,
-    "instructor_id": "i3283"
+    "instructor_id": "i3214"
   },
   {
     "gym_id": "central",
@@ -386,14 +314,14 @@
     "day": "金",
     "start": "10:30",
     "end": "11:10",
-    "class_name": "シンプルエアロ",
-    "category": "AEROBICS",
-    "instructor": null,
+    "class_name": "ラテンダンス",
+    "category": "LATIN",
+    "instructor": "MIYUKI",
     "studio": "スタジオ2",
     "reservation_required": false,
     "genre": null,
-    "note": "CSLive",
-    "instructor_id": null
+    "note": null,
+    "instructor_id": "i218"
   },
   {
     "gym_id": "central",
@@ -411,7 +339,7 @@
     "reservation_required": false,
     "genre": null,
     "note": "*ｸﾗﾌﾞ限定",
-    "instructor_id": "i3284"
+    "instructor_id": "i3215"
   },
   {
     "gym_id": "central",
@@ -429,7 +357,7 @@
     "reservation_required": false,
     "genre": "有料",
     "note": null,
-    "instructor_id": "i3285"
+    "instructor_id": "i3216"
   },
   {
     "gym_id": "central",
@@ -447,7 +375,7 @@
     "reservation_required": false,
     "genre": null,
     "note": null,
-    "instructor_id": "i3277"
+    "instructor_id": "i3209"
   },
   {
     "gym_id": "central",
@@ -510,42 +438,6 @@
     "region": "近畿",
     "prefecture": "大阪府",
     "day": "月",
-    "start": "11:00",
-    "end": "11:20",
-    "class_name": "メディカルフィットネス/フレイル予防・改善",
-    "category": "OTHER",
-    "instructor": null,
-    "studio": "スタジオ2",
-    "reservation_required": false,
-    "genre": null,
-    "note": "CSLive",
-    "instructor_id": null
-  },
-  {
-    "gym_id": "central",
-    "store_id": "csp-delta",
-    "store": "ザバススポーツクラブ　デルタ 高槻",
-    "region": "近畿",
-    "prefecture": "大阪府",
-    "day": "月",
-    "start": "11:00",
-    "end": "12:15",
-    "class_name": "バドミントン",
-    "category": "OTHER",
-    "instructor": null,
-    "studio": null,
-    "reservation_required": false,
-    "genre": null,
-    "note": null,
-    "instructor_id": null
-  },
-  {
-    "gym_id": "central",
-    "store_id": "csp-delta",
-    "store": "ザバススポーツクラブ　デルタ 高槻",
-    "region": "近畿",
-    "prefecture": "大阪府",
-    "day": "月",
     "start": "11:05",
     "end": "11:30",
     "class_name": "はじめてサポート",
@@ -653,6 +545,24 @@
     "store": "ザバススポーツクラブ　デルタ 高槻",
     "region": "近畿",
     "prefecture": "大阪府",
+    "day": "火",
+    "start": "11:10",
+    "end": "11:40",
+    "class_name": "アクアウォーク&ジョグ",
+    "category": "AQUA",
+    "instructor": "岡井",
+    "studio": null,
+    "reservation_required": false,
+    "genre": null,
+    "note": null,
+    "instructor_id": "i3208"
+  },
+  {
+    "gym_id": "central",
+    "store_id": "csp-delta",
+    "store": "ザバススポーツクラブ　デルタ 高槻",
+    "region": "近畿",
+    "prefecture": "大阪府",
     "day": "月",
     "start": "11:10",
     "end": "11:40",
@@ -663,7 +573,7 @@
     "reservation_required": false,
     "genre": null,
     "note": null,
-    "instructor_id": "i3278"
+    "instructor_id": "i3210"
   },
   {
     "gym_id": "central",
@@ -673,15 +583,15 @@
     "prefecture": "大阪府",
     "day": "木",
     "start": "11:10",
-    "end": "11:55",
-    "class_name": "アクアビクス",
+    "end": "11:40",
+    "class_name": "アクアウォーク&ジョグ",
     "category": "AQUA",
-    "instructor": "梶村",
+    "instructor": "富井",
     "studio": "ラグジュアリープール",
     "reservation_required": false,
     "genre": null,
     "note": null,
-    "instructor_id": "i3279"
+    "instructor_id": "i3211"
   },
   {
     "gym_id": "central",
@@ -692,14 +602,14 @@
     "day": "金",
     "start": "11:10",
     "end": "11:40",
-    "class_name": "アクアウォーク&ジョグ",
-    "category": "AQUA",
-    "instructor": "岡井",
+    "class_name": "アクアダンス",
+    "category": "JAZZ DANCE",
+    "instructor": "小林",
     "studio": "ラグジュアリープール",
     "reservation_required": false,
     "genre": null,
     "note": null,
-    "instructor_id": "i3281"
+    "instructor_id": "i3217"
   },
   {
     "gym_id": "central",
@@ -717,7 +627,25 @@
     "reservation_required": false,
     "genre": null,
     "note": null,
-    "instructor_id": "i3283"
+    "instructor_id": "i3214"
+  },
+  {
+    "gym_id": "central",
+    "store_id": "csp-delta",
+    "store": "ザバススポーツクラブ　デルタ 高槻",
+    "region": "近畿",
+    "prefecture": "大阪府",
+    "day": "月",
+    "start": "11:20",
+    "end": "11:50",
+    "class_name": "フラエクササイズ",
+    "category": "HULA",
+    "instructor": null,
+    "studio": "スタジオ2",
+    "reservation_required": false,
+    "genre": null,
+    "note": "CSLive",
+    "instructor_id": null
   },
   {
     "gym_id": "central",
@@ -735,7 +663,25 @@
     "reservation_required": false,
     "genre": null,
     "note": null,
-    "instructor_id": "i3276"
+    "instructor_id": "i3207"
+  },
+  {
+    "gym_id": "central",
+    "store_id": "csp-delta",
+    "store": "ザバススポーツクラブ　デルタ 高槻",
+    "region": "近畿",
+    "prefecture": "大阪府",
+    "day": "金",
+    "start": "11:20",
+    "end": "12:00",
+    "class_name": "セルフボディコンディショニング",
+    "category": "WELLNESS",
+    "instructor": "山本",
+    "studio": "スタジオ2",
+    "reservation_required": false,
+    "genre": null,
+    "note": "*ｸﾗﾌﾞ限定",
+    "instructor_id": "i3215"
   },
   {
     "gym_id": "central",
@@ -771,7 +717,7 @@
     "reservation_required": false,
     "genre": null,
     "note": "*ｸﾗﾌﾞ限定",
-    "instructor_id": "i3277"
+    "instructor_id": "i3209"
   },
   {
     "gym_id": "central",
@@ -789,25 +735,7 @@
     "reservation_required": false,
     "genre": null,
     "note": null,
-    "instructor_id": "i3277"
-  },
-  {
-    "gym_id": "central",
-    "store_id": "csp-delta",
-    "store": "ザバススポーツクラブ　デルタ 高槻",
-    "region": "近畿",
-    "prefecture": "大阪府",
-    "day": "月",
-    "start": "11:30",
-    "end": "11:50",
-    "class_name": "メディカルフィットネス/高血圧改善ストレッチ",
-    "category": "STRETCH & RELAX",
-    "instructor": null,
-    "studio": "スタジオ2",
-    "reservation_required": false,
-    "genre": null,
-    "note": "CSLive",
-    "instructor_id": null
+    "instructor_id": "i3209"
   },
   {
     "gym_id": "central",
@@ -825,7 +753,7 @@
     "reservation_required": false,
     "genre": null,
     "note": null,
-    "instructor_id": "i3282"
+    "instructor_id": "i3213"
   },
   {
     "gym_id": "central",
@@ -843,7 +771,7 @@
     "reservation_required": false,
     "genre": null,
     "note": null,
-    "instructor_id": "i3278"
+    "instructor_id": "i3210"
   },
   {
     "gym_id": "central",
@@ -861,7 +789,7 @@
     "reservation_required": false,
     "genre": null,
     "note": null,
-    "instructor_id": "i3286"
+    "instructor_id": "i3218"
   },
   {
     "gym_id": "central",
@@ -872,7 +800,7 @@
     "day": "日",
     "start": "11:30",
     "end": "12:00",
-    "class_name": "エアサイクルフィットネス/パワーライド",
+    "class_name": "エアサイクルフィットネス パワーライド",
     "category": "CYCLING",
     "instructor": null,
     "studio": "スタジオ2",
@@ -896,7 +824,7 @@
     "studio": "ジムエリア",
     "reservation_required": false,
     "genre": null,
-    "note": "ｼﾞﾑｽﾓ",
+    "note": "ジムスモ",
     "instructor_id": null
   },
   {
@@ -914,7 +842,7 @@
     "studio": "ジムエリア",
     "reservation_required": false,
     "genre": null,
-    "note": "ｼﾞﾑｽﾓ",
+    "note": "ジムスモ",
     "instructor_id": null
   },
   {
@@ -932,7 +860,7 @@
     "studio": "ジムエリア",
     "reservation_required": false,
     "genre": null,
-    "note": "ｼﾞﾑｽﾓ",
+    "note": "ジムスモ",
     "instructor_id": null
   },
   {
@@ -950,7 +878,7 @@
     "studio": "ジムエリア",
     "reservation_required": false,
     "genre": null,
-    "note": "ｼﾞﾑｽﾓ",
+    "note": "ジムスモ",
     "instructor_id": null
   },
   {
@@ -968,7 +896,7 @@
     "studio": "ジムエリア",
     "reservation_required": false,
     "genre": null,
-    "note": "ｼﾞﾑｽﾓ",
+    "note": "ジムスモ",
     "instructor_id": null
   },
   {
@@ -986,7 +914,7 @@
     "studio": "ジムエリア",
     "reservation_required": false,
     "genre": null,
-    "note": "ｼﾞﾑｽﾓ",
+    "note": "ジムスモ",
     "instructor_id": null
   },
   {
@@ -1005,7 +933,7 @@
     "reservation_required": false,
     "genre": null,
     "note": null,
-    "instructor_id": "i3287"
+    "instructor_id": "i3219"
   },
   {
     "gym_id": "central",
@@ -1023,25 +951,7 @@
     "reservation_required": false,
     "genre": null,
     "note": null,
-    "instructor_id": "i3288"
-  },
-  {
-    "gym_id": "central",
-    "store_id": "csp-delta",
-    "store": "ザバススポーツクラブ　デルタ 高槻",
-    "region": "近畿",
-    "prefecture": "大阪府",
-    "day": "月",
-    "start": "12:00",
-    "end": "12:30",
-    "class_name": "ポールde健康体操",
-    "category": "WELLNESS",
-    "instructor": "前尾",
-    "studio": "スタジオ2",
-    "reservation_required": false,
-    "genre": null,
-    "note": null,
-    "instructor_id": "i3289"
+    "instructor_id": "i3220"
   },
   {
     "gym_id": "central",
@@ -1052,32 +962,14 @@
     "day": "金",
     "start": "12:00",
     "end": "12:45",
-    "class_name": "マスターズ練習会",
-    "category": "OTHER",
+    "class_name": "中級スイムトレーニング",
+    "category": "SWIMMING",
     "instructor": "柱谷",
     "studio": "メインプール",
     "reservation_required": false,
     "genre": null,
     "note": null,
-    "instructor_id": "i3290"
-  },
-  {
-    "gym_id": "central",
-    "store_id": "csp-delta",
-    "store": "ザバススポーツクラブ　デルタ 高槻",
-    "region": "近畿",
-    "prefecture": "大阪府",
-    "day": "日",
-    "start": "12:00",
-    "end": "12:30",
-    "class_name": "水泳入門",
-    "category": "SWIMMING",
-    "instructor": "尾田",
-    "studio": "メインプール",
-    "reservation_required": false,
-    "genre": null,
-    "note": null,
-    "instructor_id": "i3291"
+    "instructor_id": "i3221"
   },
   {
     "gym_id": "central",
@@ -1160,14 +1052,14 @@
     "day": "金",
     "start": "12:10",
     "end": "12:50",
-    "class_name": "ファイトアタックBEAT",
-    "category": "MARTIAL ARTS",
-    "instructor": null,
+    "class_name": "シェイプパンプ",
+    "category": "STRENGTH & CORE",
+    "instructor": "小谷",
     "studio": "スタジオ2",
     "reservation_required": false,
     "genre": null,
-    "note": "CSLive",
-    "instructor_id": null
+    "note": null,
+    "instructor_id": "i3222"
   },
   {
     "gym_id": "central",
@@ -1185,7 +1077,7 @@
     "reservation_required": false,
     "genre": null,
     "note": "*ｸﾗﾌﾞ限定",
-    "instructor_id": "i3284"
+    "instructor_id": "i3215"
   },
   {
     "gym_id": "central",
@@ -1196,14 +1088,14 @@
     "day": "月",
     "start": "12:15",
     "end": "13:00",
-    "class_name": "中級スイムトレーニング",
-    "category": "SWIMMING",
+    "class_name": "マスターズ練習会",
+    "category": "OTHER",
     "instructor": "小林",
     "studio": "メインプール",
     "reservation_required": false,
     "genre": null,
     "note": null,
-    "instructor_id": "i3292"
+    "instructor_id": "i3217"
   },
   {
     "gym_id": "central",
@@ -1221,7 +1113,7 @@
     "reservation_required": false,
     "genre": null,
     "note": null,
-    "instructor_id": "i3290"
+    "instructor_id": "i3221"
   },
   {
     "gym_id": "central",
@@ -1239,7 +1131,25 @@
     "reservation_required": false,
     "genre": null,
     "note": "R",
-    "instructor_id": "i3293"
+    "instructor_id": "i3223"
+  },
+  {
+    "gym_id": "central",
+    "store_id": "csp-delta",
+    "store": "ザバススポーツクラブ　デルタ 高槻",
+    "region": "近畿",
+    "prefecture": "大阪府",
+    "day": "月",
+    "start": "12:20",
+    "end": "12:50",
+    "class_name": "健康太極拳",
+    "category": "KUNG FU",
+    "instructor": null,
+    "studio": "スタジオ2",
+    "reservation_required": false,
+    "genre": null,
+    "note": "CSLive",
+    "instructor_id": null
   },
   {
     "gym_id": "central",
@@ -1250,14 +1160,14 @@
     "day": "木",
     "start": "12:20",
     "end": "12:50",
-    "class_name": "やせる!脂肪燃焼ダンス",
-    "category": "JAZZ DANCE",
-    "instructor": null,
+    "class_name": "ポールdeリラックス",
+    "category": "STRETCH & RELAX",
+    "instructor": "荒木",
     "studio": "スタジオ2",
     "reservation_required": false,
     "genre": null,
-    "note": "CSLive",
-    "instructor_id": null
+    "note": null,
+    "instructor_id": "i3224"
   },
   {
     "gym_id": "central",
@@ -1275,7 +1185,7 @@
     "reservation_required": false,
     "genre": null,
     "note": null,
-    "instructor_id": "i3294"
+    "instructor_id": "i3211"
   },
   {
     "gym_id": "central",
@@ -1286,14 +1196,14 @@
     "day": "木",
     "start": "12:20",
     "end": "12:50",
-    "class_name": "初級水泳",
+    "class_name": "水泳入門",
     "category": "SWIMMING",
     "instructor": "小林",
     "studio": "メインプール",
     "reservation_required": false,
     "genre": null,
     "note": null,
-    "instructor_id": "i3292"
+    "instructor_id": "i3217"
   },
   {
     "gym_id": "central",
@@ -1311,7 +1221,7 @@
     "reservation_required": false,
     "genre": null,
     "note": null,
-    "instructor_id": "i3295"
+    "instructor_id": "i3225"
   },
   {
     "gym_id": "central",
@@ -1329,24 +1239,6 @@
     "reservation_required": false,
     "genre": null,
     "note": "CSLive",
-    "instructor_id": null
-  },
-  {
-    "gym_id": "central",
-    "store_id": "csp-delta",
-    "store": "ザバススポーツクラブ　デルタ 高槻",
-    "region": "近畿",
-    "prefecture": "大阪府",
-    "day": "金",
-    "start": "12:30",
-    "end": "13:45",
-    "class_name": "バドミントン",
-    "category": "OTHER",
-    "instructor": null,
-    "studio": null,
-    "reservation_required": false,
-    "genre": null,
-    "note": null,
     "instructor_id": null
   },
   {
@@ -1365,7 +1257,7 @@
     "reservation_required": false,
     "genre": null,
     "note": null,
-    "instructor_id": "i3286"
+    "instructor_id": "i3218"
   },
   {
     "gym_id": "central",
@@ -1383,7 +1275,7 @@
     "reservation_required": false,
     "genre": null,
     "note": null,
-    "instructor_id": "i3296"
+    "instructor_id": "i3226"
   },
   {
     "gym_id": "central",
@@ -1400,7 +1292,7 @@
     "studio": "ジムエリア",
     "reservation_required": false,
     "genre": null,
-    "note": "ｼﾞﾑｽﾓ",
+    "note": "ジムスモ",
     "instructor_id": null
   },
   {
@@ -1418,7 +1310,7 @@
     "studio": "ジムエリア",
     "reservation_required": false,
     "genre": null,
-    "note": "ｼﾞﾑｽﾓ",
+    "note": "ジムスモ",
     "instructor_id": null
   },
   {
@@ -1436,7 +1328,7 @@
     "studio": "ジムエリア",
     "reservation_required": false,
     "genre": null,
-    "note": "ｼﾞﾑｽﾓ",
+    "note": "ジムスモ",
     "instructor_id": null
   },
   {
@@ -1454,7 +1346,7 @@
     "studio": "ジムエリア",
     "reservation_required": false,
     "genre": null,
-    "note": "ｼﾞﾑｽﾓ",
+    "note": "ジムスモ",
     "instructor_id": null
   },
   {
@@ -1473,25 +1365,7 @@
     "reservation_required": false,
     "genre": null,
     "note": null,
-    "instructor_id": "i3297"
-  },
-  {
-    "gym_id": "central",
-    "store_id": "csp-delta",
-    "store": "ザバススポーツクラブ　デルタ 高槻",
-    "region": "近畿",
-    "prefecture": "大阪府",
-    "day": "月",
-    "start": "12:40",
-    "end": "13:10",
-    "class_name": "はじめて太極拳",
-    "category": "KUNG FU",
-    "instructor": null,
-    "studio": "スタジオ2",
-    "reservation_required": false,
-    "genre": null,
-    "note": "CSLive",
-    "instructor_id": null
+    "instructor_id": "i3227"
   },
   {
     "gym_id": "central",
@@ -1509,7 +1383,7 @@
     "reservation_required": false,
     "genre": null,
     "note": null,
-    "instructor_id": "i3275"
+    "instructor_id": "i3206"
   },
   {
     "gym_id": "central",
@@ -1527,7 +1401,7 @@
     "reservation_required": false,
     "genre": null,
     "note": null,
-    "instructor_id": "i3286"
+    "instructor_id": "i3218"
   },
   {
     "gym_id": "central",
@@ -1545,7 +1419,7 @@
     "reservation_required": false,
     "genre": null,
     "note": "*ｸﾗﾌﾞ限定",
-    "instructor_id": "i3288"
+    "instructor_id": "i3220"
   },
   {
     "gym_id": "central",
@@ -1573,9 +1447,9 @@
     "prefecture": "大阪府",
     "day": "金",
     "start": "13:00",
-    "end": "13:30",
-    "class_name": "シェイプパンプPOWER",
-    "category": "STRENGTH & CORE",
+    "end": "13:40",
+    "class_name": "ファイトアタックBEAT",
+    "category": "MARTIAL ARTS",
     "instructor": null,
     "studio": "スタジオ2",
     "reservation_required": false,
@@ -1592,14 +1466,14 @@
     "day": "金",
     "start": "13:00",
     "end": "13:40",
-    "class_name": "ヨガ",
+    "class_name": "フィールヨガ",
     "category": "YOGA",
-    "instructor": "外山",
+    "instructor": "小林",
     "studio": "スタジオ1",
     "reservation_required": false,
     "genre": null,
     "note": null,
-    "instructor_id": "i3298"
+    "instructor_id": "i3217"
   },
   {
     "gym_id": "central",
@@ -1628,14 +1502,14 @@
     "day": "月",
     "start": "13:10",
     "end": "13:40",
-    "class_name": "水泳入門",
+    "class_name": "初級水泳",
     "category": "SWIMMING",
     "instructor": "岡井",
     "studio": "メインプール",
     "reservation_required": false,
     "genre": null,
     "note": null,
-    "instructor_id": "i3281"
+    "instructor_id": "i3208"
   },
   {
     "gym_id": "central",
@@ -1653,7 +1527,7 @@
     "reservation_required": false,
     "genre": null,
     "note": null,
-    "instructor_id": "i3278"
+    "instructor_id": "i3210"
   },
   {
     "gym_id": "central",
@@ -1664,14 +1538,14 @@
     "day": "木",
     "start": "13:10",
     "end": "13:40",
-    "class_name": "アクアサーキット",
+    "class_name": "アクアフロー",
     "category": "AQUA",
     "instructor": "岡井",
     "studio": "ラグジュアリープール",
     "reservation_required": false,
     "genre": null,
     "note": null,
-    "instructor_id": "i3281"
+    "instructor_id": "i3208"
   },
   {
     "gym_id": "central",
@@ -1697,24 +1571,6 @@
     "store": "ザバススポーツクラブ　デルタ 高槻",
     "region": "近畿",
     "prefecture": "大阪府",
-    "day": "日",
-    "start": "13:10",
-    "end": "13:50",
-    "class_name": "フリースタイルダンス",
-    "category": "JAZZ DANCE",
-    "instructor": "宮前",
-    "studio": "スタジオ1",
-    "reservation_required": false,
-    "genre": null,
-    "note": null,
-    "instructor_id": "i3299"
-  },
-  {
-    "gym_id": "central",
-    "store_id": "csp-delta",
-    "store": "ザバススポーツクラブ　デルタ 高槻",
-    "region": "近畿",
-    "prefecture": "大阪府",
     "day": "月",
     "start": "13:15",
     "end": "13:55",
@@ -1725,7 +1581,7 @@
     "reservation_required": false,
     "genre": null,
     "note": null,
-    "instructor_id": "i3300"
+    "instructor_id": "i3228"
   },
   {
     "gym_id": "central",
@@ -1743,7 +1599,7 @@
     "reservation_required": false,
     "genre": null,
     "note": null,
-    "instructor_id": "i3294"
+    "instructor_id": "i3211"
   },
   {
     "gym_id": "central",
@@ -1751,17 +1607,17 @@
     "store": "ザバススポーツクラブ　デルタ 高槻",
     "region": "近畿",
     "prefecture": "大阪府",
-    "day": "木",
+    "day": "日",
     "start": "13:15",
-    "end": "13:45",
-    "class_name": "ポールdeリラックス",
-    "category": "STRETCH & RELAX",
-    "instructor": "荒木",
-    "studio": "スタジオ2",
+    "end": "13:55",
+    "class_name": "シェイプパンプ",
+    "category": "STRENGTH & CORE",
+    "instructor": "岩永",
+    "studio": "スタジオ1",
     "reservation_required": false,
     "genre": null,
     "note": null,
-    "instructor_id": "i3301"
+    "instructor_id": "i3219"
   },
   {
     "gym_id": "central",
@@ -1775,11 +1631,29 @@
     "class_name": "ストリートダンス",
     "category": "STREET DANCE",
     "instructor": "ひらまい",
+    "studio": "スタジオ2",
+    "reservation_required": false,
+    "genre": null,
+    "note": null,
+    "instructor_id": "i3229"
+  },
+  {
+    "gym_id": "central",
+    "store_id": "csp-delta",
+    "store": "ザバススポーツクラブ　デルタ 高槻",
+    "region": "近畿",
+    "prefecture": "大阪府",
+    "day": "木",
+    "start": "13:20",
+    "end": "14:00",
+    "class_name": "ファンクショナルトレーニング",
+    "category": "STRENGTH & CORE",
+    "instructor": "東海林",
     "studio": "スタジオ1",
     "reservation_required": false,
     "genre": null,
     "note": null,
-    "instructor_id": "i3302"
+    "instructor_id": "i3230"
   },
   {
     "gym_id": "central",
@@ -1790,14 +1664,14 @@
     "day": "日",
     "start": "13:20",
     "end": "13:50",
-    "class_name": "初級スイムトレーニング",
+    "class_name": "初級水泳",
     "category": "SWIMMING",
-    "instructor": "尾田",
+    "instructor": "高橋",
     "studio": "メインプール",
     "reservation_required": false,
     "genre": null,
     "note": null,
-    "instructor_id": "i3291"
+    "instructor_id": "i3210"
   },
   {
     "gym_id": "central",
@@ -1815,25 +1689,7 @@
     "reservation_required": false,
     "genre": null,
     "note": null,
-    "instructor_id": "i3289"
-  },
-  {
-    "gym_id": "central",
-    "store_id": "csp-delta",
-    "store": "ザバススポーツクラブ　デルタ 高槻",
-    "region": "近畿",
-    "prefecture": "大阪府",
-    "day": "木",
-    "start": "13:30",
-    "end": "14:45",
-    "class_name": "バドミントン",
-    "category": "OTHER",
-    "instructor": null,
-    "studio": null,
-    "reservation_required": false,
-    "genre": null,
-    "note": null,
-    "instructor_id": null
+    "instructor_id": "i3231"
   },
   {
     "gym_id": "central",
@@ -1851,7 +1707,7 @@
     "reservation_required": false,
     "genre": null,
     "note": null,
-    "instructor_id": "i3287"
+    "instructor_id": "i3219"
   },
   {
     "gym_id": "central",
@@ -1869,7 +1725,25 @@
     "reservation_required": false,
     "genre": null,
     "note": null,
-    "instructor_id": "i3286"
+    "instructor_id": "i3218"
+  },
+  {
+    "gym_id": "central",
+    "store_id": "csp-delta",
+    "store": "ザバススポーツクラブ　デルタ 高槻",
+    "region": "近畿",
+    "prefecture": "大阪府",
+    "day": "火",
+    "start": "13:40",
+    "end": "14:20",
+    "class_name": "Pilates Shape",
+    "category": "PILATES",
+    "instructor": null,
+    "studio": "スタジオ2",
+    "reservation_required": false,
+    "genre": null,
+    "note": "CSLive",
+    "instructor_id": null
   },
   {
     "gym_id": "central",
@@ -1883,29 +1757,11 @@
     "class_name": "オリジナルエアロ",
     "category": "AEROBICS",
     "instructor": "四辻",
-    "studio": "スタジオ2",
-    "reservation_required": false,
-    "genre": null,
-    "note": null,
-    "instructor_id": "i3286"
-  },
-  {
-    "gym_id": "central",
-    "store_id": "csp-delta",
-    "store": "ザバススポーツクラブ　デルタ 高槻",
-    "region": "近畿",
-    "prefecture": "大阪府",
-    "day": "火",
-    "start": "13:40",
-    "end": "14:20",
-    "class_name": "ファンクショナルトレーニング",
-    "category": "STRENGTH & CORE",
-    "instructor": "東海林",
     "studio": "スタジオ1",
     "reservation_required": false,
     "genre": null,
     "note": null,
-    "instructor_id": "i3303"
+    "instructor_id": "i3218"
   },
   {
     "gym_id": "central",
@@ -1918,12 +1774,12 @@
     "end": "14:20",
     "class_name": "アクアダンス",
     "category": "JAZZ DANCE",
-    "instructor": "小林",
+    "instructor": "皆田",
     "studio": "ラグジュアリープール",
     "reservation_required": false,
     "genre": null,
     "note": null,
-    "instructor_id": "i3292"
+    "instructor_id": "i3232"
   },
   {
     "gym_id": "central",
@@ -1941,7 +1797,7 @@
     "reservation_required": false,
     "genre": null,
     "note": null,
-    "instructor_id": "i3292"
+    "instructor_id": "i3217"
   },
   {
     "gym_id": "central",
@@ -1977,7 +1833,7 @@
     "reservation_required": false,
     "genre": null,
     "note": null,
-    "instructor_id": "i3283"
+    "instructor_id": "i3214"
   },
   {
     "gym_id": "central",
@@ -1988,7 +1844,7 @@
     "day": "金",
     "start": "14:00",
     "end": "14:30",
-    "class_name": "エアサイクルフィットネス/リズムライド",
+    "class_name": "エアサイクルフィットネス リズムライド",
     "category": "JAZZ DANCE",
     "instructor": null,
     "studio": "スタジオ2",
@@ -2013,7 +1869,7 @@
     "reservation_required": false,
     "genre": null,
     "note": "*ｸﾗﾌﾞ限定",
-    "instructor_id": "i3277"
+    "instructor_id": "i3209"
   },
   {
     "gym_id": "central",
@@ -2042,7 +1898,7 @@
     "day": "日",
     "start": "14:00",
     "end": "14:40",
-    "class_name": "エアサイクルフィットネス/パワーライド",
+    "class_name": "エアサイクルフィットネス パワーライド",
     "category": "CYCLING",
     "instructor": null,
     "studio": "スタジオ2",
@@ -2067,7 +1923,7 @@
     "reservation_required": false,
     "genre": null,
     "note": null,
-    "instructor_id": "i3304"
+    "instructor_id": "i3233"
   },
   {
     "gym_id": "central",
@@ -2078,14 +1934,14 @@
     "day": "日",
     "start": "14:05",
     "end": "14:45",
-    "class_name": "シェイプパンプ",
-    "category": "STRENGTH & CORE",
-    "instructor": null,
+    "class_name": "フリースタイルダンス",
+    "category": "JAZZ DANCE",
+    "instructor": "宮前",
     "studio": "スタジオ1",
     "reservation_required": false,
     "genre": null,
-    "note": "CSLive",
-    "instructor_id": null
+    "note": null,
+    "instructor_id": "i3234"
   },
   {
     "gym_id": "central",
@@ -2103,7 +1959,7 @@
     "reservation_required": false,
     "genre": null,
     "note": null,
-    "instructor_id": "i3305"
+    "instructor_id": "i3235"
   },
   {
     "gym_id": "central",
@@ -2121,7 +1977,7 @@
     "reservation_required": false,
     "genre": null,
     "note": null,
-    "instructor_id": "i3278"
+    "instructor_id": "i3210"
   },
   {
     "gym_id": "central",
@@ -2150,14 +2006,14 @@
     "day": "火",
     "start": "14:35",
     "end": "15:05",
-    "class_name": "上級水泳",
+    "class_name": "中級水泳",
     "category": "SWIMMING",
-    "instructor": "高橋",
+    "instructor": "小林",
     "studio": "メインプール",
     "reservation_required": false,
     "genre": null,
     "note": null,
-    "instructor_id": "i3278"
+    "instructor_id": "i3217"
   },
   {
     "gym_id": "central",
@@ -2175,7 +2031,7 @@
     "reservation_required": false,
     "genre": null,
     "note": null,
-    "instructor_id": "i3298"
+    "instructor_id": "i3236"
   },
   {
     "gym_id": "central",
@@ -2222,8 +2078,8 @@
     "day": "金",
     "start": "14:50",
     "end": "15:30",
-    "class_name": "カラダデトックス",
-    "category": "STRETCH & RELAX",
+    "class_name": "Lati",
+    "category": "LATIN",
     "instructor": null,
     "studio": "スタジオ1",
     "reservation_required": false,
@@ -2265,7 +2121,7 @@
     "reservation_required": false,
     "genre": "有料",
     "note": null,
-    "instructor_id": "i3304"
+    "instructor_id": "i3233"
   },
   {
     "gym_id": "central",
@@ -2283,7 +2139,7 @@
     "reservation_required": false,
     "genre": null,
     "note": null,
-    "instructor_id": "i3278"
+    "instructor_id": "i3210"
   },
   {
     "gym_id": "central",
@@ -2294,7 +2150,7 @@
     "day": "日",
     "start": "15:00",
     "end": "15:30",
-    "class_name": "エアサイクルフィットネス/リズムライド",
+    "class_name": "エアサイクルフィットネス リズムライド",
     "category": "JAZZ DANCE",
     "instructor": null,
     "studio": "スタジオ2",
@@ -2319,7 +2175,7 @@
     "reservation_required": false,
     "genre": null,
     "note": null,
-    "instructor_id": "i3306"
+    "instructor_id": "i3237"
   },
   {
     "gym_id": "central",
@@ -2330,7 +2186,7 @@
     "day": "木",
     "start": "15:10",
     "end": "15:40",
-    "class_name": "エアサイクルフィットネス/リズムライド",
+    "class_name": "エアサイクルフィットネス リズムライド",
     "category": "JAZZ DANCE",
     "instructor": null,
     "studio": "スタジオ2",
@@ -2355,7 +2211,7 @@
     "reservation_required": false,
     "genre": null,
     "note": null,
-    "instructor_id": "i3307"
+    "instructor_id": "i3238"
   },
   {
     "gym_id": "central",
@@ -2373,7 +2229,7 @@
     "reservation_required": false,
     "genre": null,
     "note": null,
-    "instructor_id": "i3287"
+    "instructor_id": "i3219"
   },
   {
     "gym_id": "central",
@@ -2390,79 +2246,7 @@
     "studio": "ジムエリア",
     "reservation_required": false,
     "genre": null,
-    "note": "ｼﾞﾑｽﾓ",
-    "instructor_id": null
-  },
-  {
-    "gym_id": "central",
-    "store_id": "csp-delta",
-    "store": "ザバススポーツクラブ　デルタ 高槻",
-    "region": "近畿",
-    "prefecture": "大阪府",
-    "day": "土",
-    "start": "16:45",
-    "end": "18:00",
-    "class_name": "選手コース陸上トレーニング",
-    "category": "STRENGTH & CORE",
-    "instructor": null,
-    "studio": "スタジオ1",
-    "reservation_required": false,
-    "genre": "有料",
-    "note": null,
-    "instructor_id": null
-  },
-  {
-    "gym_id": "central",
-    "store_id": "csp-delta",
-    "store": "ザバススポーツクラブ　デルタ 高槻",
-    "region": "近畿",
-    "prefecture": "大阪府",
-    "day": "火",
-    "start": "17:00",
-    "end": "18:00",
-    "class_name": "選手コース陸上トレーニング",
-    "category": "STRENGTH & CORE",
-    "instructor": null,
-    "studio": "スタジオ1",
-    "reservation_required": false,
-    "genre": "有料",
-    "note": null,
-    "instructor_id": null
-  },
-  {
-    "gym_id": "central",
-    "store_id": "csp-delta",
-    "store": "ザバススポーツクラブ　デルタ 高槻",
-    "region": "近畿",
-    "prefecture": "大阪府",
-    "day": "日",
-    "start": "17:00",
-    "end": "18:30",
-    "class_name": "その他スポーツフリー入力",
-    "category": "OTHER",
-    "instructor": null,
-    "studio": null,
-    "reservation_required": true,
-    "genre": null,
-    "note": null,
-    "instructor_id": null
-  },
-  {
-    "gym_id": "central",
-    "store_id": "csp-delta",
-    "store": "ザバススポーツクラブ　デルタ 高槻",
-    "region": "近畿",
-    "prefecture": "大阪府",
-    "day": "金",
-    "start": "17:00",
-    "end": "18:00",
-    "class_name": "選手コース陸上トレーニング",
-    "category": "STRENGTH & CORE",
-    "instructor": null,
-    "studio": "スタジオ2",
-    "reservation_required": false,
-    "genre": "有料",
-    "note": null,
+    "note": "ジムスモ",
     "instructor_id": null
   },
   {
@@ -2498,7 +2282,7 @@
     "studio": "ジムエリア",
     "reservation_required": false,
     "genre": null,
-    "note": "ｼﾞﾑｽﾓ",
+    "note": "ジムスモ",
     "instructor_id": null
   },
   {
@@ -2517,7 +2301,7 @@
     "reservation_required": false,
     "genre": null,
     "note": "CSLive",
-    "instructor_id": "i3300"
+    "instructor_id": "i3228"
   },
   {
     "gym_id": "central",
@@ -2571,7 +2355,7 @@
     "reservation_required": false,
     "genre": null,
     "note": "MSP限定",
-    "instructor_id": "i3308"
+    "instructor_id": "i3239"
   },
   {
     "gym_id": "central",
@@ -2715,7 +2499,7 @@
     "reservation_required": false,
     "genre": null,
     "note": null,
-    "instructor_id": "i3292"
+    "instructor_id": "i3217"
   },
   {
     "gym_id": "central",
@@ -2726,7 +2510,7 @@
     "day": "木",
     "start": "19:10",
     "end": "19:40",
-    "class_name": "エアサイクルフィットネス/リズムライド",
+    "class_name": "エアサイクルフィットネス リズムライド",
     "category": "JAZZ DANCE",
     "instructor": null,
     "studio": "スタジオ2",
@@ -2751,7 +2535,7 @@
     "reservation_required": false,
     "genre": null,
     "note": null,
-    "instructor_id": "i3287"
+    "instructor_id": "i3219"
   },
   {
     "gym_id": "central",
@@ -2787,7 +2571,7 @@
     "reservation_required": false,
     "genre": null,
     "note": null,
-    "instructor_id": "i3287"
+    "instructor_id": "i3219"
   },
   {
     "gym_id": "central",
@@ -2805,7 +2589,7 @@
     "reservation_required": false,
     "genre": null,
     "note": null,
-    "instructor_id": "i3300"
+    "instructor_id": "i3228"
   },
   {
     "gym_id": "central",
@@ -2823,7 +2607,7 @@
     "reservation_required": false,
     "genre": null,
     "note": null,
-    "instructor_id": "i3309"
+    "instructor_id": "i3240"
   },
   {
     "gym_id": "central",
@@ -2841,7 +2625,7 @@
     "reservation_required": false,
     "genre": null,
     "note": null,
-    "instructor_id": "i3283"
+    "instructor_id": "i3214"
   },
   {
     "gym_id": "central",
@@ -2854,12 +2638,12 @@
     "end": "20:00",
     "class_name": "アクアダンス",
     "category": "JAZZ DANCE",
-    "instructor": "小林",
+    "instructor": "藤岡",
     "studio": "ラグジュアリープール",
     "reservation_required": false,
     "genre": null,
     "note": null,
-    "instructor_id": "i3292"
+    "instructor_id": "i3241"
   },
   {
     "gym_id": "central",
@@ -2877,7 +2661,7 @@
     "reservation_required": false,
     "genre": null,
     "note": null,
-    "instructor_id": "i3310"
+    "instructor_id": "i3242"
   },
   {
     "gym_id": "central",
@@ -2894,7 +2678,7 @@
     "studio": "ジムエリア",
     "reservation_required": false,
     "genre": null,
-    "note": "ｼﾞﾑｽﾓ",
+    "note": "ジムスモ",
     "instructor_id": null
   },
   {
@@ -2912,7 +2696,7 @@
     "studio": "ジムエリア",
     "reservation_required": false,
     "genre": null,
-    "note": "ｼﾞﾑｽﾓ",
+    "note": "ジムスモ",
     "instructor_id": null
   },
   {
@@ -2930,7 +2714,7 @@
     "studio": "ジムエリア",
     "reservation_required": false,
     "genre": null,
-    "note": "ｼﾞﾑｽﾓ",
+    "note": "ジムスモ",
     "instructor_id": null
   },
   {
@@ -2948,7 +2732,7 @@
     "studio": "ジムエリア",
     "reservation_required": false,
     "genre": null,
-    "note": "ｼﾞﾑｽﾓ",
+    "note": "ジムスモ",
     "instructor_id": null
   },
   {
@@ -2966,7 +2750,7 @@
     "studio": "ジムエリア",
     "reservation_required": false,
     "genre": null,
-    "note": "ｼﾞﾑｽﾓ",
+    "note": "ジムスモ",
     "instructor_id": null
   },
   {
@@ -2985,25 +2769,7 @@
     "reservation_required": false,
     "genre": null,
     "note": null,
-    "instructor_id": "i3309"
-  },
-  {
-    "gym_id": "central",
-    "store_id": "csp-delta",
-    "store": "ザバススポーツクラブ　デルタ 高槻",
-    "region": "近畿",
-    "prefecture": "大阪府",
-    "day": "月",
-    "start": "20:00",
-    "end": "21:30",
-    "class_name": "フットサル",
-    "category": "OTHER",
-    "instructor": "上谷",
-    "studio": null,
-    "reservation_required": false,
-    "genre": null,
-    "note": null,
-    "instructor_id": "i3311"
+    "instructor_id": "i3240"
   },
   {
     "gym_id": "central",
@@ -3021,7 +2787,7 @@
     "reservation_required": false,
     "genre": null,
     "note": null,
-    "instructor_id": "i3292"
+    "instructor_id": "i3217"
   },
   {
     "gym_id": "central",
@@ -3039,7 +2805,7 @@
     "reservation_required": false,
     "genre": null,
     "note": null,
-    "instructor_id": "i3312"
+    "instructor_id": "i3243"
   },
   {
     "gym_id": "central",
@@ -3067,26 +2833,8 @@
     "prefecture": "大阪府",
     "day": "金",
     "start": "20:00",
-    "end": "21:30",
-    "class_name": "フットサル",
-    "category": "OTHER",
-    "instructor": "上谷",
-    "studio": null,
-    "reservation_required": false,
-    "genre": null,
-    "note": null,
-    "instructor_id": "i3311"
-  },
-  {
-    "gym_id": "central",
-    "store_id": "csp-delta",
-    "store": "ザバススポーツクラブ　デルタ 高槻",
-    "region": "近畿",
-    "prefecture": "大阪府",
-    "day": "金",
-    "start": "20:00",
     "end": "20:40",
-    "class_name": "エアサイクルフィットネス/パワーライド",
+    "class_name": "エアサイクルフィットネス パワーライド",
     "category": "CYCLING",
     "instructor": null,
     "studio": "スタジオ2",
@@ -3111,7 +2859,7 @@
     "reservation_required": false,
     "genre": null,
     "note": null,
-    "instructor_id": "i3297"
+    "instructor_id": "i3227"
   },
   {
     "gym_id": "central",
@@ -3201,7 +2949,7 @@
     "reservation_required": false,
     "genre": null,
     "note": null,
-    "instructor_id": "i3296"
+    "instructor_id": "i3226"
   },
   {
     "gym_id": "central",
@@ -3212,14 +2960,14 @@
     "day": "火",
     "start": "20:10",
     "end": "20:40",
-    "class_name": "水泳入門",
+    "class_name": "初級水泳",
     "category": "SWIMMING",
     "instructor": "高橋",
     "studio": "メインプール",
     "reservation_required": false,
     "genre": null,
     "note": null,
-    "instructor_id": "i3278"
+    "instructor_id": "i3210"
   },
   {
     "gym_id": "central",
@@ -3237,7 +2985,7 @@
     "reservation_required": false,
     "genre": null,
     "note": null,
-    "instructor_id": "i3287"
+    "instructor_id": "i3219"
   },
   {
     "gym_id": "central",
@@ -3250,12 +2998,12 @@
     "end": "20:40",
     "class_name": "中級水泳",
     "category": "SWIMMING",
-    "instructor": "小林",
+    "instructor": "高橋",
     "studio": "メインプール",
     "reservation_required": false,
     "genre": null,
     "note": null,
-    "instructor_id": "i3292"
+    "instructor_id": "i3210"
   },
   {
     "gym_id": "central",
@@ -3273,7 +3021,7 @@
     "reservation_required": false,
     "genre": null,
     "note": null,
-    "instructor_id": "i3313"
+    "instructor_id": "i3244"
   },
   {
     "gym_id": "central",
@@ -3291,7 +3039,7 @@
     "reservation_required": false,
     "genre": null,
     "note": null,
-    "instructor_id": "i3314"
+    "instructor_id": "i3245"
   },
   {
     "gym_id": "central",
@@ -3308,7 +3056,7 @@
     "studio": "ジムエリア",
     "reservation_required": false,
     "genre": null,
-    "note": "ｼﾞﾑｽﾓ",
+    "note": "ジムスモ",
     "instructor_id": null
   },
   {
@@ -3326,7 +3074,7 @@
     "studio": "ジムエリア",
     "reservation_required": false,
     "genre": null,
-    "note": "ｼﾞﾑｽﾓ",
+    "note": "ジムスモ",
     "instructor_id": null
   },
   {
@@ -3344,7 +3092,7 @@
     "studio": "ジムエリア",
     "reservation_required": false,
     "genre": null,
-    "note": "ｼﾞﾑｽﾓ",
+    "note": "ジムスモ",
     "instructor_id": null
   },
   {
@@ -3363,7 +3111,7 @@
     "reservation_required": false,
     "genre": null,
     "note": null,
-    "instructor_id": "i3287"
+    "instructor_id": "i3219"
   },
   {
     "gym_id": "central",
@@ -3381,7 +3129,7 @@
     "reservation_required": false,
     "genre": null,
     "note": null,
-    "instructor_id": "i3315"
+    "instructor_id": "i3246"
   },
   {
     "gym_id": "central",
@@ -3392,8 +3140,8 @@
     "day": "火",
     "start": "20:50",
     "end": "21:30",
-    "class_name": "ピラティス",
-    "category": "PILATES",
+    "class_name": "スムース&ヒーリング",
+    "category": "OTHER",
     "instructor": null,
     "studio": "スタジオ2",
     "reservation_required": false,
@@ -3417,7 +3165,7 @@
     "reservation_required": false,
     "genre": null,
     "note": null,
-    "instructor_id": "i3300"
+    "instructor_id": "i3228"
   },
   {
     "gym_id": "central",
@@ -3435,7 +3183,7 @@
     "reservation_required": false,
     "genre": null,
     "note": null,
-    "instructor_id": "i3306"
+    "instructor_id": "i3237"
   },
   {
     "gym_id": "central",
@@ -3471,7 +3219,7 @@
     "reservation_required": false,
     "genre": null,
     "note": null,
-    "instructor_id": "i3296"
+    "instructor_id": "i3226"
   },
   {
     "gym_id": "central",
@@ -3489,7 +3237,7 @@
     "reservation_required": false,
     "genre": null,
     "note": null,
-    "instructor_id": "i3295"
+    "instructor_id": "i3225"
   },
   {
     "gym_id": "central",
@@ -3507,7 +3255,7 @@
     "reservation_required": false,
     "genre": null,
     "note": null,
-    "instructor_id": "i3316"
+    "instructor_id": "i3247"
   },
   {
     "gym_id": "central",
@@ -3542,7 +3290,7 @@
     "studio": "ジムエリア",
     "reservation_required": false,
     "genre": null,
-    "note": "ｼﾞﾑｽﾓ",
+    "note": "ジムスモ",
     "instructor_id": null
   }
 ]

@@ -15,7 +15,7 @@
     "reservation_required": false,
     "genre": null,
     "note": "R",
-    "instructor_id": "i3383"
+    "instructor_id": "i3313"
   },
   {
     "gym_id": "central",
@@ -23,17 +23,17 @@
     "store": "セントラルウェルネスクラブ おおたかの森",
     "region": "関東",
     "prefecture": "千葉県",
-    "day": "火",
+    "day": "月",
     "start": "09:45",
-    "end": "10:25",
-    "class_name": "ZUMBA GOLD",
-    "category": "ZUMBA",
-    "instructor": "金子",
-    "studio": "スタジオ2",
+    "end": "09:55",
+    "class_name": "プールサイド限定かんたんエクササイズ",
+    "category": "OTHER",
+    "instructor": "橋詰",
+    "studio": "大プール",
     "reservation_required": false,
     "genre": null,
-    "note": "R / *ｸﾗﾌﾞ限定",
-    "instructor_id": "i3383"
+    "note": "*クラブ限定",
+    "instructor_id": "i4831"
   },
   {
     "gym_id": "central",
@@ -51,7 +51,25 @@
     "reservation_required": false,
     "genre": null,
     "note": null,
-    "instructor_id": "i4227"
+    "instructor_id": "i4165"
+  },
+  {
+    "gym_id": "central",
+    "store_id": "ootakanomori",
+    "store": "セントラルウェルネスクラブ おおたかの森",
+    "region": "関東",
+    "prefecture": "千葉県",
+    "day": "火",
+    "start": "09:45",
+    "end": "10:25",
+    "class_name": "ZUMBA GOLD",
+    "category": "ZUMBA",
+    "instructor": "金子",
+    "studio": "スタジオ2",
+    "reservation_required": false,
+    "genre": null,
+    "note": "R / *ｸﾗﾌﾞ限定",
+    "instructor_id": "i3313"
   },
   {
     "gym_id": "central",
@@ -69,7 +87,7 @@
     "reservation_required": false,
     "genre": null,
     "note": null,
-    "instructor_id": "i4861"
+    "instructor_id": "i4832"
   },
   {
     "gym_id": "central",
@@ -87,7 +105,7 @@
     "reservation_required": false,
     "genre": null,
     "note": null,
-    "instructor_id": "i3237"
+    "instructor_id": "i3163"
   },
   {
     "gym_id": "central",
@@ -105,7 +123,7 @@
     "reservation_required": false,
     "genre": null,
     "note": null,
-    "instructor_id": "i4206"
+    "instructor_id": "i4143"
   },
   {
     "gym_id": "central",
@@ -123,7 +141,7 @@
     "reservation_required": false,
     "genre": null,
     "note": null,
-    "instructor_id": "i4862"
+    "instructor_id": "i4831"
   },
   {
     "gym_id": "central",
@@ -141,7 +159,7 @@
     "reservation_required": false,
     "genre": null,
     "note": null,
-    "instructor_id": "i4862"
+    "instructor_id": "i4831"
   },
   {
     "gym_id": "central",
@@ -159,43 +177,7 @@
     "reservation_required": false,
     "genre": null,
     "note": "CSLive",
-    "instructor_id": "i4862"
-  },
-  {
-    "gym_id": "central",
-    "store_id": "ootakanomori",
-    "store": "セントラルウェルネスクラブ おおたかの森",
-    "region": "関東",
-    "prefecture": "千葉県",
-    "day": "水",
-    "start": "09:50",
-    "end": "10:30",
-    "class_name": "ピラティス",
-    "category": "PILATES",
-    "instructor": "照井",
-    "studio": "スタジオ2",
-    "reservation_required": false,
-    "genre": null,
-    "note": null,
-    "instructor_id": "i4204"
-  },
-  {
-    "gym_id": "central",
-    "store_id": "ootakanomori",
-    "store": "セントラルウェルネスクラブ おおたかの森",
-    "region": "関東",
-    "prefecture": "千葉県",
-    "day": "水",
-    "start": "09:50",
-    "end": "10:30",
-    "class_name": "ヨガ",
-    "category": "YOGA",
-    "instructor": null,
-    "studio": "スタジオ3",
-    "reservation_required": false,
-    "genre": null,
-    "note": "CSLive",
-    "instructor_id": null
+    "instructor_id": "i4831"
   },
   {
     "gym_id": "central",
@@ -213,7 +195,7 @@
     "reservation_required": false,
     "genre": null,
     "note": null,
-    "instructor_id": "i4213"
+    "instructor_id": "i4151"
   },
   {
     "gym_id": "central",
@@ -221,28 +203,10 @@
     "store": "セントラルウェルネスクラブ おおたかの森",
     "region": "関東",
     "prefecture": "千葉県",
-    "day": "木",
+    "day": "水",
     "start": "09:50",
     "end": "10:30",
-    "class_name": "フレックスストレッチ",
-    "category": "STRETCH & RELAX",
-    "instructor": "皆川",
-    "studio": "スタジオ2",
-    "reservation_required": false,
-    "genre": null,
-    "note": null,
-    "instructor_id": "i4863"
-  },
-  {
-    "gym_id": "central",
-    "store_id": "ootakanomori",
-    "store": "セントラルウェルネスクラブ おおたかの森",
-    "region": "関東",
-    "prefecture": "千葉県",
-    "day": "木",
-    "start": "09:50",
-    "end": "10:30",
-    "class_name": "ZenYoga",
+    "class_name": "ヨガ",
     "category": "YOGA",
     "instructor": null,
     "studio": "スタジオ3",
@@ -250,6 +214,24 @@
     "genre": null,
     "note": "CSLive",
     "instructor_id": null
+  },
+  {
+    "gym_id": "central",
+    "store_id": "ootakanomori",
+    "store": "セントラルウェルネスクラブ おおたかの森",
+    "region": "関東",
+    "prefecture": "千葉県",
+    "day": "水",
+    "start": "09:50",
+    "end": "10:30",
+    "class_name": "ピラティス",
+    "category": "PILATES",
+    "instructor": "照井",
+    "studio": "スタジオ2",
+    "reservation_required": false,
+    "genre": null,
+    "note": null,
+    "instructor_id": "i4141"
   },
   {
     "gym_id": "central",
@@ -267,7 +249,43 @@
     "reservation_required": false,
     "genre": null,
     "note": null,
-    "instructor_id": "i3237"
+    "instructor_id": "i3163"
+  },
+  {
+    "gym_id": "central",
+    "store_id": "ootakanomori",
+    "store": "セントラルウェルネスクラブ おおたかの森",
+    "region": "関東",
+    "prefecture": "千葉県",
+    "day": "木",
+    "start": "09:50",
+    "end": "10:30",
+    "class_name": "フレックスストレッチ",
+    "category": "STRETCH & RELAX",
+    "instructor": "皆川",
+    "studio": "スタジオ3",
+    "reservation_required": false,
+    "genre": null,
+    "note": null,
+    "instructor_id": "i4833"
+  },
+  {
+    "gym_id": "central",
+    "store_id": "ootakanomori",
+    "store": "セントラルウェルネスクラブ おおたかの森",
+    "region": "関東",
+    "prefecture": "千葉県",
+    "day": "木",
+    "start": "09:50",
+    "end": "10:30",
+    "class_name": "ヨガ",
+    "category": "YOGA",
+    "instructor": "奥",
+    "studio": "スタジオ2",
+    "reservation_required": false,
+    "genre": null,
+    "note": null,
+    "instructor_id": "i4144"
   },
   {
     "gym_id": "central",
@@ -285,7 +303,7 @@
     "reservation_required": true,
     "genre": "有料",
     "note": "初中級",
-    "instructor_id": "i4234"
+    "instructor_id": "i4174"
   },
   {
     "gym_id": "central",
@@ -303,7 +321,7 @@
     "reservation_required": true,
     "genre": "有料",
     "note": "初級",
-    "instructor_id": "i4234"
+    "instructor_id": "i4174"
   },
   {
     "gym_id": "central",
@@ -321,7 +339,7 @@
     "reservation_required": true,
     "genre": "有料",
     "note": "初級",
-    "instructor_id": "i4864"
+    "instructor_id": "i4834"
   },
   {
     "gym_id": "central",
@@ -339,7 +357,7 @@
     "reservation_required": false,
     "genre": null,
     "note": null,
-    "instructor_id": "i4862"
+    "instructor_id": "i4831"
   },
   {
     "gym_id": "central",
@@ -357,7 +375,7 @@
     "reservation_required": false,
     "genre": null,
     "note": null,
-    "instructor_id": "i4865"
+    "instructor_id": "i4835"
   },
   {
     "gym_id": "central",
@@ -375,7 +393,7 @@
     "reservation_required": false,
     "genre": null,
     "note": null,
-    "instructor_id": "i4866"
+    "instructor_id": "i4836"
   },
   {
     "gym_id": "central",
@@ -393,7 +411,7 @@
     "reservation_required": false,
     "genre": null,
     "note": null,
-    "instructor_id": "i4657"
+    "instructor_id": "i4608"
   },
   {
     "gym_id": "central",
@@ -408,8 +426,8 @@
     "category": "HULA",
     "instructor": null,
     "studio": "スタジオ3",
-    "reservation_required": false,
-    "genre": null,
+    "reservation_required": true,
+    "genre": "有料",
     "note": null,
     "instructor_id": null
   },
@@ -429,7 +447,7 @@
     "reservation_required": false,
     "genre": null,
     "note": null,
-    "instructor_id": "i4219"
+    "instructor_id": "i4156"
   },
   {
     "gym_id": "central",
@@ -447,7 +465,7 @@
     "reservation_required": false,
     "genre": null,
     "note": null,
-    "instructor_id": "i2334"
+    "instructor_id": "i2590"
   },
   {
     "gym_id": "central",
@@ -458,14 +476,14 @@
     "day": "月",
     "start": "10:45",
     "end": "11:25",
-    "class_name": "シェイプパンプ40",
+    "class_name": "シェイプパンプ",
     "category": "STRENGTH & CORE",
     "instructor": "高橋",
     "studio": "スタジオ2",
     "reservation_required": false,
     "genre": null,
     "note": null,
-    "instructor_id": "i3237"
+    "instructor_id": "i3163"
   },
   {
     "gym_id": "central",
@@ -481,9 +499,9 @@
     "instructor": "矢田",
     "studio": "スタジオ3",
     "reservation_required": true,
-    "genre": null,
+    "genre": "有料",
     "note": null,
-    "instructor_id": "i4861"
+    "instructor_id": "i4832"
   },
   {
     "gym_id": "central",
@@ -501,7 +519,7 @@
     "reservation_required": false,
     "genre": null,
     "note": null,
-    "instructor_id": "i4864"
+    "instructor_id": "i4834"
   },
   {
     "gym_id": "central",
@@ -517,9 +535,27 @@
     "instructor": "酒木",
     "studio": "スタジオ1",
     "reservation_required": true,
-    "genre": null,
+    "genre": "有料",
     "note": null,
-    "instructor_id": "i4227"
+    "instructor_id": "i4165"
+  },
+  {
+    "gym_id": "central",
+    "store_id": "ootakanomori",
+    "store": "セントラルウェルネスクラブ おおたかの森",
+    "region": "関東",
+    "prefecture": "千葉県",
+    "day": "水",
+    "start": "10:45",
+    "end": "10:55",
+    "class_name": "かんたんストレッチ",
+    "category": "STRETCH & RELAX",
+    "instructor": "小林",
+    "studio": "スタジオ3",
+    "reservation_required": false,
+    "genre": null,
+    "note": "ジムスモ",
+    "instructor_id": "i2590"
   },
   {
     "gym_id": "central",
@@ -537,7 +573,7 @@
     "reservation_required": false,
     "genre": null,
     "note": null,
-    "instructor_id": "i4204"
+    "instructor_id": "i4141"
   },
   {
     "gym_id": "central",
@@ -545,16 +581,34 @@
     "store": "セントラルウェルネスクラブ おおたかの森",
     "region": "関東",
     "prefecture": "千葉県",
-    "day": "水",
+    "day": "木",
     "start": "10:45",
-    "end": "10:55",
-    "class_name": "かんたんストレッチ",
-    "category": "STRETCH & RELAX",
+    "end": "11:25",
+    "class_name": "シェイプパンプ",
+    "category": "STRENGTH & CORE",
+    "instructor": "高橋",
+    "studio": "スタジオ1",
+    "reservation_required": false,
+    "genre": null,
+    "note": null,
+    "instructor_id": "i3163"
+  },
+  {
+    "gym_id": "central",
+    "store_id": "ootakanomori",
+    "store": "セントラルウェルネスクラブ おおたかの森",
+    "region": "関東",
+    "prefecture": "千葉県",
+    "day": "木",
+    "start": "10:45",
+    "end": "11:25",
+    "class_name": "ピラティス",
+    "category": "PILATES",
     "instructor": null,
     "studio": "スタジオ3",
     "reservation_required": false,
     "genre": null,
-    "note": "ｼﾞﾑｽﾓ",
+    "note": "CSLive",
     "instructor_id": null
   },
   {
@@ -573,43 +627,7 @@
     "reservation_required": false,
     "genre": null,
     "note": null,
-    "instructor_id": "i4862"
-  },
-  {
-    "gym_id": "central",
-    "store_id": "ootakanomori",
-    "store": "セントラルウェルネスクラブ おおたかの森",
-    "region": "関東",
-    "prefecture": "千葉県",
-    "day": "木",
-    "start": "10:45",
-    "end": "11:25",
-    "class_name": "ピラティス",
-    "category": "PILATES",
-    "instructor": null,
-    "studio": "スタジオ3",
-    "reservation_required": false,
-    "genre": null,
-    "note": "CSLive",
-    "instructor_id": null
-  },
-  {
-    "gym_id": "central",
-    "store_id": "ootakanomori",
-    "store": "セントラルウェルネスクラブ おおたかの森",
-    "region": "関東",
-    "prefecture": "千葉県",
-    "day": "木",
-    "start": "10:45",
-    "end": "11:25",
-    "class_name": "シェイプパンプ",
-    "category": "STRENGTH & CORE",
-    "instructor": "高橋",
-    "studio": "スタジオ1",
-    "reservation_required": false,
-    "genre": null,
-    "note": null,
-    "instructor_id": "i3237"
+    "instructor_id": "i4831"
   },
   {
     "gym_id": "central",
@@ -627,7 +645,7 @@
     "reservation_required": false,
     "genre": null,
     "note": "R",
-    "instructor_id": "i4867"
+    "instructor_id": "i4837"
   },
   {
     "gym_id": "central",
@@ -645,7 +663,7 @@
     "reservation_required": false,
     "genre": null,
     "note": null,
-    "instructor_id": "i3386"
+    "instructor_id": "i3316"
   },
   {
     "gym_id": "central",
@@ -663,7 +681,7 @@
     "reservation_required": false,
     "genre": null,
     "note": null,
-    "instructor_id": "i4865"
+    "instructor_id": "i4835"
   },
   {
     "gym_id": "central",
@@ -681,7 +699,7 @@
     "reservation_required": false,
     "genre": null,
     "note": null,
-    "instructor_id": "i4866"
+    "instructor_id": "i4836"
   },
   {
     "gym_id": "central",
@@ -699,25 +717,7 @@
     "reservation_required": false,
     "genre": null,
     "note": null,
-    "instructor_id": "i4863"
-  },
-  {
-    "gym_id": "central",
-    "store_id": "ootakanomori",
-    "store": "セントラルウェルネスクラブ おおたかの森",
-    "region": "関東",
-    "prefecture": "千葉県",
-    "day": "水",
-    "start": "11:10",
-    "end": "11:55",
-    "class_name": "アクアビクス",
-    "category": "AQUA",
-    "instructor": "池田",
-    "studio": "大プール",
-    "reservation_required": false,
-    "genre": null,
-    "note": null,
-    "instructor_id": "i4213"
+    "instructor_id": "i4833"
   },
   {
     "gym_id": "central",
@@ -735,7 +735,25 @@
     "reservation_required": false,
     "genre": null,
     "note": null,
-    "instructor_id": "i2334"
+    "instructor_id": "i2590"
+  },
+  {
+    "gym_id": "central",
+    "store_id": "ootakanomori",
+    "store": "セントラルウェルネスクラブ おおたかの森",
+    "region": "関東",
+    "prefecture": "千葉県",
+    "day": "水",
+    "start": "11:10",
+    "end": "11:55",
+    "class_name": "アクアビクス",
+    "category": "AQUA",
+    "instructor": "池田",
+    "studio": "大プール",
+    "reservation_required": false,
+    "genre": null,
+    "note": null,
+    "instructor_id": "i4151"
   },
   {
     "gym_id": "central",
@@ -753,25 +771,7 @@
     "reservation_required": false,
     "genre": null,
     "note": null,
-    "instructor_id": "i4863"
-  },
-  {
-    "gym_id": "central",
-    "store_id": "ootakanomori",
-    "store": "セントラルウェルネスクラブ おおたかの森",
-    "region": "関東",
-    "prefecture": "千葉県",
-    "day": "月",
-    "start": "11:20",
-    "end": "11:50",
-    "class_name": "初級クロール",
-    "category": "SWIMMING",
-    "instructor": "神戸",
-    "studio": "小プール",
-    "reservation_required": false,
-    "genre": null,
-    "note": null,
-    "instructor_id": "i4864"
+    "instructor_id": "i4833"
   },
   {
     "gym_id": "central",
@@ -789,7 +789,25 @@
     "reservation_required": false,
     "genre": null,
     "note": "R",
-    "instructor_id": "i4665"
+    "instructor_id": "i4616"
+  },
+  {
+    "gym_id": "central",
+    "store_id": "ootakanomori",
+    "store": "セントラルウェルネスクラブ おおたかの森",
+    "region": "関東",
+    "prefecture": "千葉県",
+    "day": "月",
+    "start": "11:25",
+    "end": "11:55",
+    "class_name": "初級クロール",
+    "category": "SWIMMING",
+    "instructor": "神戸",
+    "studio": "小プール",
+    "reservation_required": false,
+    "genre": null,
+    "note": null,
+    "instructor_id": "i4834"
   },
   {
     "gym_id": "central",
@@ -800,14 +818,14 @@
     "day": "火",
     "start": "11:30",
     "end": "12:10",
-    "class_name": "ビューティプロジェクト/スムース&ヒーリング",
-    "category": "OTHER",
-    "instructor": null,
+    "class_name": "エアロサーキット",
+    "category": "STRENGTH & CORE",
+    "instructor": "中島",
     "studio": "スタジオ3",
     "reservation_required": false,
     "genre": null,
     "note": null,
-    "instructor_id": null
+    "instructor_id": "i4143"
   },
   {
     "gym_id": "central",
@@ -818,7 +836,7 @@
     "day": "日",
     "start": "11:30",
     "end": "12:10",
-    "class_name": "ピラティス",
+    "class_name": "Pilates Shape",
     "category": "PILATES",
     "instructor": null,
     "studio": "スタジオ3",
@@ -826,24 +844,6 @@
     "genre": null,
     "note": "CSLive",
     "instructor_id": null
-  },
-  {
-    "gym_id": "central",
-    "store_id": "ootakanomori",
-    "store": "セントラルウェルネスクラブ おおたかの森",
-    "region": "関東",
-    "prefecture": "千葉県",
-    "day": "月",
-    "start": "11:40",
-    "end": "12:25",
-    "class_name": "スイムトレーニング",
-    "category": "SWIMMING",
-    "instructor": "中村",
-    "studio": "大プール",
-    "reservation_required": false,
-    "genre": null,
-    "note": null,
-    "instructor_id": "i4234"
   },
   {
     "gym_id": "central",
@@ -861,7 +861,7 @@
     "reservation_required": false,
     "genre": null,
     "note": null,
-    "instructor_id": "i2334"
+    "instructor_id": "i2590"
   },
   {
     "gym_id": "central",
@@ -879,7 +879,7 @@
     "reservation_required": false,
     "genre": null,
     "note": "R",
-    "instructor_id": "i4214"
+    "instructor_id": "i4163"
   },
   {
     "gym_id": "central",
@@ -895,9 +895,27 @@
     "instructor": "矢田",
     "studio": "スタジオ3",
     "reservation_required": true,
+    "genre": "有料",
+    "note": null,
+    "instructor_id": "i4832"
+  },
+  {
+    "gym_id": "central",
+    "store_id": "ootakanomori",
+    "store": "セントラルウェルネスクラブ おおたかの森",
+    "region": "関東",
+    "prefecture": "千葉県",
+    "day": "月",
+    "start": "11:40",
+    "end": "12:20",
+    "class_name": "スイムトレーニング",
+    "category": "SWIMMING",
+    "instructor": "中村",
+    "studio": "大プール",
+    "reservation_required": false,
     "genre": null,
     "note": null,
-    "instructor_id": "i4861"
+    "instructor_id": "i4174"
   },
   {
     "gym_id": "central",
@@ -908,14 +926,14 @@
     "day": "火",
     "start": "11:40",
     "end": "12:20",
-    "class_name": "フラエクササイズ",
-    "category": "HULA",
-    "instructor": "佐々木",
+    "class_name": "ビューティプロジェクト/スムース&ヒーリング",
+    "category": "OTHER",
+    "instructor": "橋詰",
     "studio": "スタジオ2",
     "reservation_required": false,
     "genre": null,
     "note": null,
-    "instructor_id": "i3190"
+    "instructor_id": "i4831"
   },
   {
     "gym_id": "central",
@@ -933,7 +951,7 @@
     "reservation_required": false,
     "genre": null,
     "note": null,
-    "instructor_id": "i3237"
+    "instructor_id": "i3163"
   },
   {
     "gym_id": "central",
@@ -944,32 +962,14 @@
     "day": "火",
     "start": "11:45",
     "end": "12:25",
-    "class_name": "エアロサーキット",
-    "category": "STRENGTH & CORE",
-    "instructor": "中島",
+    "class_name": "フラエクササイズ",
+    "category": "HULA",
+    "instructor": "HIROMI",
     "studio": "スタジオ1",
     "reservation_required": false,
     "genre": null,
     "note": null,
-    "instructor_id": "i4206"
-  },
-  {
-    "gym_id": "central",
-    "store_id": "ootakanomori",
-    "store": "セントラルウェルネスクラブ おおたかの森",
-    "region": "関東",
-    "prefecture": "千葉県",
-    "day": "木",
-    "start": "11:45",
-    "end": "12:25",
-    "class_name": "有料セッション/太極拳",
-    "category": "KUNG FU",
-    "instructor": "大場",
-    "studio": "スタジオ3",
-    "reservation_required": true,
-    "genre": null,
-    "note": null,
-    "instructor_id": "i4868"
+    "instructor_id": "i1880"
   },
   {
     "gym_id": "central",
@@ -987,7 +987,25 @@
     "reservation_required": false,
     "genre": null,
     "note": null,
-    "instructor_id": "i3270"
+    "instructor_id": "i3199"
+  },
+  {
+    "gym_id": "central",
+    "store_id": "ootakanomori",
+    "store": "セントラルウェルネスクラブ おおたかの森",
+    "region": "関東",
+    "prefecture": "千葉県",
+    "day": "木",
+    "start": "11:45",
+    "end": "12:25",
+    "class_name": "有料セッション/太極拳",
+    "category": "KUNG FU",
+    "instructor": "大場",
+    "studio": "スタジオ3",
+    "reservation_required": true,
+    "genre": "有料",
+    "note": null,
+    "instructor_id": "i4838"
   },
   {
     "gym_id": "central",
@@ -1005,43 +1023,7 @@
     "reservation_required": false,
     "genre": null,
     "note": null,
-    "instructor_id": "i4714"
-  },
-  {
-    "gym_id": "central",
-    "store_id": "ootakanomori",
-    "store": "セントラルウェルネスクラブ おおたかの森",
-    "region": "関東",
-    "prefecture": "千葉県",
-    "day": "水",
-    "start": "11:50",
-    "end": "12:30",
-    "class_name": "コンビネーションエアロ",
-    "category": "AEROBICS",
-    "instructor": "江村",
-    "studio": "スタジオ2",
-    "reservation_required": false,
-    "genre": null,
-    "note": null,
-    "instructor_id": "i4867"
-  },
-  {
-    "gym_id": "central",
-    "store_id": "ootakanomori",
-    "store": "セントラルウェルネスクラブ おおたかの森",
-    "region": "関東",
-    "prefecture": "千葉県",
-    "day": "水",
-    "start": "11:50",
-    "end": "12:30",
-    "class_name": "ボッチャ",
-    "category": "OTHER",
-    "instructor": null,
-    "studio": "スタジオ3",
-    "reservation_required": false,
-    "genre": null,
-    "note": null,
-    "instructor_id": null
+    "instructor_id": "i4680"
   },
   {
     "gym_id": "central",
@@ -1059,7 +1041,43 @@
     "reservation_required": false,
     "genre": null,
     "note": null,
-    "instructor_id": "i4861"
+    "instructor_id": "i4832"
+  },
+  {
+    "gym_id": "central",
+    "store_id": "ootakanomori",
+    "store": "セントラルウェルネスクラブ おおたかの森",
+    "region": "関東",
+    "prefecture": "千葉県",
+    "day": "水",
+    "start": "11:50",
+    "end": "12:30",
+    "class_name": "ボッチャ",
+    "category": "OTHER",
+    "instructor": "高橋",
+    "studio": "スタジオ3",
+    "reservation_required": false,
+    "genre": null,
+    "note": null,
+    "instructor_id": "i3163"
+  },
+  {
+    "gym_id": "central",
+    "store_id": "ootakanomori",
+    "store": "セントラルウェルネスクラブ おおたかの森",
+    "region": "関東",
+    "prefecture": "千葉県",
+    "day": "水",
+    "start": "11:50",
+    "end": "12:30",
+    "class_name": "コンビネーションエアロ",
+    "category": "AEROBICS",
+    "instructor": "江村",
+    "studio": "スタジオ2",
+    "reservation_required": false,
+    "genre": null,
+    "note": null,
+    "instructor_id": "i4837"
   },
   {
     "gym_id": "central",
@@ -1077,7 +1095,7 @@
     "reservation_required": false,
     "genre": null,
     "note": null,
-    "instructor_id": "i4219"
+    "instructor_id": "i4156"
   },
   {
     "gym_id": "central",
@@ -1088,14 +1106,14 @@
     "day": "木",
     "start": "12:00",
     "end": "12:30",
-    "class_name": "初級クロール",
+    "class_name": "初級背泳ぎ",
     "category": "SWIMMING",
     "instructor": "岡",
     "studio": "小プール",
     "reservation_required": false,
     "genre": null,
     "note": null,
-    "instructor_id": "i4869"
+    "instructor_id": "i4839"
   },
   {
     "gym_id": "central",
@@ -1113,7 +1131,7 @@
     "reservation_required": false,
     "genre": null,
     "note": null,
-    "instructor_id": "i4714"
+    "instructor_id": "i4680"
   },
   {
     "gym_id": "central",
@@ -1123,8 +1141,8 @@
     "prefecture": "千葉県",
     "day": "土",
     "start": "12:05",
-    "end": "12:45",
-    "class_name": "ファイトアタックPRO",
+    "end": "12:35",
+    "class_name": "X−CORE FIGHTING",
     "category": "MARTIAL ARTS",
     "instructor": null,
     "studio": "スタジオ3",
@@ -1149,7 +1167,7 @@
     "reservation_required": false,
     "genre": null,
     "note": null,
-    "instructor_id": "i4234"
+    "instructor_id": "i4174"
   },
   {
     "gym_id": "central",
@@ -1162,30 +1180,12 @@
     "end": "13:00",
     "class_name": "シェイプパンプ",
     "category": "STRENGTH & CORE",
-    "instructor": "藤澤",
+    "instructor": "相澤",
     "studio": "スタジオ1",
     "reservation_required": false,
     "genre": null,
     "note": null,
-    "instructor_id": "i4870"
-  },
-  {
-    "gym_id": "central",
-    "store_id": "ootakanomori",
-    "store": "セントラルウェルネスクラブ おおたかの森",
-    "region": "関東",
-    "prefecture": "千葉県",
-    "day": "日",
-    "start": "12:20",
-    "end": "13:00",
-    "class_name": "シェイプパンプ",
-    "category": "STRENGTH & CORE",
-    "instructor": "小林",
-    "studio": "スタジオ1",
-    "reservation_required": false,
-    "genre": null,
-    "note": null,
-    "instructor_id": "i2334"
+    "instructor_id": "i4840"
   },
   {
     "gym_id": "central",
@@ -1214,14 +1214,14 @@
     "day": "月",
     "start": "12:30",
     "end": "13:00",
-    "class_name": "中級バタフライ",
-    "category": "HULA",
+    "class_name": "中級平泳ぎ",
+    "category": "SWIMMING",
     "instructor": "中村",
     "studio": "大プール",
     "reservation_required": false,
     "genre": null,
     "note": null,
-    "instructor_id": "i4234"
+    "instructor_id": "i4174"
   },
   {
     "gym_id": "central",
@@ -1232,14 +1232,14 @@
     "day": "火",
     "start": "12:30",
     "end": "13:00",
-    "class_name": "中級背泳ぎ",
+    "class_name": "中級クロール",
     "category": "SWIMMING",
     "instructor": "柳",
     "studio": "大プール",
     "reservation_required": false,
     "genre": null,
     "note": null,
-    "instructor_id": "i4714"
+    "instructor_id": "i4680"
   },
   {
     "gym_id": "central",
@@ -1257,7 +1257,43 @@
     "reservation_required": false,
     "genre": null,
     "note": null,
-    "instructor_id": "i4214"
+    "instructor_id": "i4163"
+  },
+  {
+    "gym_id": "central",
+    "store_id": "ootakanomori",
+    "store": "セントラルウェルネスクラブ おおたかの森",
+    "region": "関東",
+    "prefecture": "千葉県",
+    "day": "月",
+    "start": "12:40",
+    "end": "13:30",
+    "class_name": "有料セッション/ダンス",
+    "category": "JAZZ DANCE",
+    "instructor": "木川",
+    "studio": "スタジオ3",
+    "reservation_required": true,
+    "genre": "有料",
+    "note": null,
+    "instructor_id": "i4163"
+  },
+  {
+    "gym_id": "central",
+    "store_id": "ootakanomori",
+    "store": "セントラルウェルネスクラブ おおたかの森",
+    "region": "関東",
+    "prefecture": "千葉県",
+    "day": "月",
+    "start": "12:40",
+    "end": "13:20",
+    "class_name": "エアサイクルフィットネス/リズムライド",
+    "category": "JAZZ DANCE",
+    "instructor": "高橋",
+    "studio": "スタジオ2",
+    "reservation_required": false,
+    "genre": null,
+    "note": null,
+    "instructor_id": "i3163"
   },
   {
     "gym_id": "central",
@@ -1270,12 +1306,12 @@
     "end": "13:10",
     "class_name": "スイムトレーニング",
     "category": "SWIMMING",
-    "instructor": null,
+    "instructor": "高橋",
     "studio": "小プール",
     "reservation_required": false,
     "genre": null,
     "note": null,
-    "instructor_id": null
+    "instructor_id": "i3163"
   },
   {
     "gym_id": "central",
@@ -1286,14 +1322,14 @@
     "day": "火",
     "start": "12:40",
     "end": "13:20",
-    "class_name": "シェイプパンプ",
-    "category": "STRENGTH & CORE",
-    "instructor": "小林",
-    "studio": "スタジオ2",
+    "class_name": "ヨガ",
+    "category": "YOGA",
+    "instructor": "前田",
+    "studio": "スタジオ1",
     "reservation_required": false,
     "genre": null,
     "note": null,
-    "instructor_id": "i2334"
+    "instructor_id": "i4156"
   },
   {
     "gym_id": "central",
@@ -1304,7 +1340,7 @@
     "day": "火",
     "start": "12:40",
     "end": "13:20",
-    "class_name": "エアサイクルフィットネス/パワーライド",
+    "class_name": "エアサイクルフィットネス パワーライド",
     "category": "CYCLING",
     "instructor": null,
     "studio": "スタジオ3",
@@ -1322,14 +1358,14 @@
     "day": "火",
     "start": "12:40",
     "end": "13:20",
-    "class_name": "ヨガ",
-    "category": "YOGA",
-    "instructor": "前田",
-    "studio": "スタジオ1",
+    "class_name": "シェイプパンプ",
+    "category": "STRENGTH & CORE",
+    "instructor": "高橋",
+    "studio": "スタジオ2",
     "reservation_required": false,
     "genre": null,
     "note": null,
-    "instructor_id": "i4219"
+    "instructor_id": "i3163"
   },
   {
     "gym_id": "central",
@@ -1347,7 +1383,7 @@
     "reservation_required": false,
     "genre": null,
     "note": null,
-    "instructor_id": "i3381"
+    "instructor_id": "i3311"
   },
   {
     "gym_id": "central",
@@ -1363,27 +1399,9 @@
     "instructor": "稲葉",
     "studio": "スタジオ1",
     "reservation_required": false,
-    "genre": null,
+    "genre": "有料",
     "note": null,
-    "instructor_id": "i4871"
-  },
-  {
-    "gym_id": "central",
-    "store_id": "ootakanomori",
-    "store": "セントラルウェルネスクラブ おおたかの森",
-    "region": "関東",
-    "prefecture": "千葉県",
-    "day": "水",
-    "start": "12:45",
-    "end": "13:25",
-    "class_name": "有料セッション/ウェーブヨガ",
-    "category": "YOGA",
-    "instructor": "前田",
-    "studio": "スタジオ2",
-    "reservation_required": true,
-    "genre": null,
-    "note": null,
-    "instructor_id": "i4219"
+    "instructor_id": "i4841"
   },
   {
     "gym_id": "central",
@@ -1396,12 +1414,48 @@
     "end": "13:25",
     "class_name": "ファイトアタックBEAT",
     "category": "MARTIAL ARTS",
-    "instructor": null,
+    "instructor": "高橋",
     "studio": "スタジオ3",
     "reservation_required": false,
     "genre": null,
     "note": null,
-    "instructor_id": null
+    "instructor_id": "i3163"
+  },
+  {
+    "gym_id": "central",
+    "store_id": "ootakanomori",
+    "store": "セントラルウェルネスクラブ おおたかの森",
+    "region": "関東",
+    "prefecture": "千葉県",
+    "day": "水",
+    "start": "12:45",
+    "end": "13:25",
+    "class_name": "有料セッション",
+    "category": "OTHER",
+    "instructor": "前田",
+    "studio": "スタジオ2",
+    "reservation_required": true,
+    "genre": "有料",
+    "note": null,
+    "instructor_id": "i4156"
+  },
+  {
+    "gym_id": "central",
+    "store_id": "ootakanomori",
+    "store": "セントラルウェルネスクラブ おおたかの森",
+    "region": "関東",
+    "prefecture": "千葉県",
+    "day": "木",
+    "start": "12:45",
+    "end": "13:45",
+    "class_name": "有料セッション/ダンス",
+    "category": "JAZZ DANCE",
+    "instructor": "小林",
+    "studio": "スタジオ3",
+    "reservation_required": true,
+    "genre": "有料",
+    "note": null,
+    "instructor_id": "i2590"
   },
   {
     "gym_id": "central",
@@ -1419,25 +1473,7 @@
     "reservation_required": false,
     "genre": null,
     "note": null,
-    "instructor_id": "i4868"
-  },
-  {
-    "gym_id": "central",
-    "store_id": "ootakanomori",
-    "store": "セントラルウェルネスクラブ おおたかの森",
-    "region": "関東",
-    "prefecture": "千葉県",
-    "day": "木",
-    "start": "12:45",
-    "end": "13:25",
-    "class_name": "ヨガ",
-    "category": "YOGA",
-    "instructor": "奥",
-    "studio": "スタジオ3",
-    "reservation_required": false,
-    "genre": null,
-    "note": null,
-    "instructor_id": "i4207"
+    "instructor_id": "i4838"
   },
   {
     "gym_id": "central",
@@ -1455,7 +1491,7 @@
     "reservation_required": false,
     "genre": null,
     "note": null,
-    "instructor_id": "i4861"
+    "instructor_id": "i4832"
   },
   {
     "gym_id": "central",
@@ -1473,7 +1509,7 @@
     "reservation_required": false,
     "genre": null,
     "note": null,
-    "instructor_id": "i4227"
+    "instructor_id": "i4165"
   },
   {
     "gym_id": "central",
@@ -1483,15 +1519,15 @@
     "prefecture": "千葉県",
     "day": "土",
     "start": "12:50",
-    "end": "13:30",
-    "class_name": "有料セッション/ボディバランス",
-    "category": "RUNNING",
+    "end": "13:20",
+    "class_name": "有料セッション",
+    "category": "OTHER",
     "instructor": "稲葉",
     "studio": "スタジオ1",
     "reservation_required": false,
-    "genre": null,
+    "genre": "有料",
     "note": null,
-    "instructor_id": "i4871"
+    "instructor_id": "i4841"
   },
   {
     "gym_id": "central",
@@ -1509,7 +1545,7 @@
     "reservation_required": false,
     "genre": null,
     "note": null,
-    "instructor_id": "i4234"
+    "instructor_id": "i4174"
   },
   {
     "gym_id": "central",
@@ -1520,14 +1556,14 @@
     "day": "火",
     "start": "13:10",
     "end": "13:40",
-    "class_name": "初級バタフライ",
-    "category": "HULA",
+    "class_name": "初級平泳ぎ",
+    "category": "SWIMMING",
     "instructor": "柳",
     "studio": "大プール",
     "reservation_required": false,
     "genre": null,
     "note": null,
-    "instructor_id": "i4714"
+    "instructor_id": "i4680"
   },
   {
     "gym_id": "central",
@@ -1538,14 +1574,14 @@
     "day": "水",
     "start": "13:10",
     "end": "13:40",
-    "class_name": "中級平泳ぎ",
-    "category": "SWIMMING",
+    "class_name": "中級バタフライ",
+    "category": "HULA",
     "instructor": "柳",
     "studio": "大プール",
     "reservation_required": false,
     "genre": null,
     "note": null,
-    "instructor_id": "i4714"
+    "instructor_id": "i4680"
   },
   {
     "gym_id": "central",
@@ -1556,32 +1592,14 @@
     "day": "日",
     "start": "13:15",
     "end": "13:45",
-    "class_name": "EXCITE-BODY",
-    "category": "OTHER",
-    "instructor": "藤澤",
-    "studio": "スタジオ1",
-    "reservation_required": false,
-    "genre": null,
-    "note": null,
-    "instructor_id": "i4870"
-  },
-  {
-    "gym_id": "central",
-    "store_id": "ootakanomori",
-    "store": "セントラルウェルネスクラブ おおたかの森",
-    "region": "関東",
-    "prefecture": "千葉県",
-    "day": "日",
-    "start": "13:15",
-    "end": "13:45",
-    "class_name": "Down-Up Core",
+    "class_name": "ボディメイクトレーニング",
     "category": "STRENGTH & CORE",
-    "instructor": "小林",
+    "instructor": "相澤",
     "studio": "スタジオ1",
     "reservation_required": false,
     "genre": null,
     "note": null,
-    "instructor_id": "i2334"
+    "instructor_id": "i4840"
   },
   {
     "gym_id": "central",
@@ -1599,7 +1617,7 @@
     "reservation_required": false,
     "genre": null,
     "note": null,
-    "instructor_id": "i3237"
+    "instructor_id": "i3163"
   },
   {
     "gym_id": "central",
@@ -1610,14 +1628,14 @@
     "day": "日",
     "start": "13:20",
     "end": "13:50",
-    "class_name": "初級バタフライ",
-    "category": "HULA",
+    "class_name": "初級平泳ぎ",
+    "category": "SWIMMING",
     "instructor": "佐野",
     "studio": "小プール",
     "reservation_required": false,
     "genre": null,
     "note": null,
-    "instructor_id": "i3381"
+    "instructor_id": "i3311"
   },
   {
     "gym_id": "central",
@@ -1627,9 +1645,9 @@
     "prefecture": "千葉県",
     "day": "日",
     "start": "13:20",
-    "end": "13:40",
-    "class_name": "メディカルフィットネス/糖尿病予防・改善",
-    "category": "OTHER",
+    "end": "14:00",
+    "class_name": "エアサイクルフィットネス パワーライド",
+    "category": "CYCLING",
     "instructor": null,
     "studio": "スタジオ3",
     "reservation_required": false,
@@ -1653,25 +1671,7 @@
     "reservation_required": false,
     "genre": null,
     "note": null,
-    "instructor_id": "i4219"
-  },
-  {
-    "gym_id": "central",
-    "store_id": "ootakanomori",
-    "store": "セントラルウェルネスクラブ おおたかの森",
-    "region": "関東",
-    "prefecture": "千葉県",
-    "day": "日",
-    "start": "13:35",
-    "end": "14:05",
-    "class_name": "エアサイクルフィットネス/リズムライド",
-    "category": "JAZZ DANCE",
-    "instructor": "竹澤",
-    "studio": "スタジオ2",
-    "reservation_required": false,
-    "genre": null,
-    "note": null,
-    "instructor_id": "i4872"
+    "instructor_id": "i4156"
   },
   {
     "gym_id": "central",
@@ -1689,7 +1689,7 @@
     "reservation_required": false,
     "genre": null,
     "note": null,
-    "instructor_id": "i4871"
+    "instructor_id": "i4841"
   },
   {
     "gym_id": "central",
@@ -1707,25 +1707,7 @@
     "reservation_required": false,
     "genre": null,
     "note": null,
-    "instructor_id": "i4865"
-  },
-  {
-    "gym_id": "central",
-    "store_id": "ootakanomori",
-    "store": "セントラルウェルネスクラブ おおたかの森",
-    "region": "関東",
-    "prefecture": "千葉県",
-    "day": "月",
-    "start": "13:45",
-    "end": "14:05",
-    "class_name": "メディカルフィットネス/糖尿病予防・改善",
-    "category": "OTHER",
-    "instructor": null,
-    "studio": "スタジオ3",
-    "reservation_required": false,
-    "genre": null,
-    "note": "CSLive",
-    "instructor_id": null
+    "instructor_id": "i4835"
   },
   {
     "gym_id": "central",
@@ -1743,7 +1725,25 @@
     "reservation_required": false,
     "genre": null,
     "note": null,
-    "instructor_id": "i4871"
+    "instructor_id": "i4841"
+  },
+  {
+    "gym_id": "central",
+    "store_id": "ootakanomori",
+    "store": "セントラルウェルネスクラブ おおたかの森",
+    "region": "関東",
+    "prefecture": "千葉県",
+    "day": "月",
+    "start": "13:45",
+    "end": "14:05",
+    "class_name": "メディカルフィットネス/ロコモ予防・改善",
+    "category": "WELLNESS",
+    "instructor": null,
+    "studio": "スタジオ3",
+    "reservation_required": false,
+    "genre": null,
+    "note": "CSLive",
+    "instructor_id": null
   },
   {
     "gym_id": "central",
@@ -1761,25 +1761,7 @@
     "reservation_required": false,
     "genre": null,
     "note": null,
-    "instructor_id": "i4214"
-  },
-  {
-    "gym_id": "central",
-    "store_id": "ootakanomori",
-    "store": "セントラルウェルネスクラブ おおたかの森",
-    "region": "関東",
-    "prefecture": "千葉県",
-    "day": "火",
-    "start": "13:45",
-    "end": "14:45",
-    "class_name": "成人スイミングスクール",
-    "category": "SWIMMING",
-    "instructor": "柳",
-    "studio": "大プール",
-    "reservation_required": false,
-    "genre": "有料",
-    "note": "初級",
-    "instructor_id": "i4714"
+    "instructor_id": "i4163"
   },
   {
     "gym_id": "central",
@@ -1805,17 +1787,17 @@
     "store": "セントラルウェルネスクラブ おおたかの森",
     "region": "関東",
     "prefecture": "千葉県",
-    "day": "水",
+    "day": "火",
     "start": "13:45",
     "end": "14:45",
     "class_name": "成人スイミングスクール",
     "category": "SWIMMING",
     "instructor": "柳",
     "studio": "大プール",
-    "reservation_required": false,
+    "reservation_required": true,
     "genre": "有料",
-    "note": "中級",
-    "instructor_id": "i4714"
+    "note": "初級",
+    "instructor_id": "i4680"
   },
   {
     "gym_id": "central",
@@ -1833,7 +1815,25 @@
     "reservation_required": false,
     "genre": null,
     "note": null,
-    "instructor_id": "i4873"
+    "instructor_id": "i4842"
+  },
+  {
+    "gym_id": "central",
+    "store_id": "ootakanomori",
+    "store": "セントラルウェルネスクラブ おおたかの森",
+    "region": "関東",
+    "prefecture": "千葉県",
+    "day": "水",
+    "start": "13:45",
+    "end": "14:45",
+    "class_name": "成人スイミングスクール",
+    "category": "SWIMMING",
+    "instructor": "柳",
+    "studio": "大プール",
+    "reservation_required": true,
+    "genre": "有料",
+    "note": "中級",
+    "instructor_id": "i4680"
   },
   {
     "gym_id": "central",
@@ -1849,9 +1849,9 @@
     "instructor": "矢田",
     "studio": "スタジオ3",
     "reservation_required": true,
-    "genre": null,
+    "genre": "有料",
     "note": null,
-    "instructor_id": "i4861"
+    "instructor_id": "i4832"
   },
   {
     "gym_id": "central",
@@ -1864,12 +1864,12 @@
     "end": "14:30",
     "class_name": "コンビネーションステップ",
     "category": "STEP",
-    "instructor": null,
+    "instructor": "高橋",
     "studio": "スタジオ1",
     "reservation_required": false,
     "genre": null,
     "note": null,
-    "instructor_id": null
+    "instructor_id": "i3163"
   },
   {
     "gym_id": "central",
@@ -1882,12 +1882,30 @@
     "end": "14:30",
     "class_name": "ポールde健康体操",
     "category": "WELLNESS",
-    "instructor": null,
-    "studio": "スタジオ2",
+    "instructor": "高橋",
+    "studio": "スタジオ3",
     "reservation_required": false,
     "genre": null,
     "note": null,
-    "instructor_id": null
+    "instructor_id": "i3163"
+  },
+  {
+    "gym_id": "central",
+    "store_id": "ootakanomori",
+    "store": "セントラルウェルネスクラブ おおたかの森",
+    "region": "関東",
+    "prefecture": "千葉県",
+    "day": "木",
+    "start": "14:00",
+    "end": "14:30",
+    "class_name": "ジャズヒップホップ",
+    "category": "HIP HOP",
+    "instructor": "小林",
+    "studio": "スタジオ2",
+    "reservation_required": false,
+    "genre": null,
+    "note": "*ｸﾗﾌﾞ限定",
+    "instructor_id": "i2590"
   },
   {
     "gym_id": "central",
@@ -1905,7 +1923,7 @@
     "reservation_required": false,
     "genre": null,
     "note": null,
-    "instructor_id": "i4219"
+    "instructor_id": "i4156"
   },
   {
     "gym_id": "central",
@@ -1923,25 +1941,7 @@
     "reservation_required": false,
     "genre": null,
     "note": null,
-    "instructor_id": "i4864"
-  },
-  {
-    "gym_id": "central",
-    "store_id": "ootakanomori",
-    "store": "セントラルウェルネスクラブ おおたかの森",
-    "region": "関東",
-    "prefecture": "千葉県",
-    "day": "日",
-    "start": "14:20",
-    "end": "15:00",
-    "class_name": "ZUMBA",
-    "category": "ZUMBA",
-    "instructor": "田上",
-    "studio": "スタジオ2",
-    "reservation_required": false,
-    "genre": null,
-    "note": "R",
-    "instructor_id": "i4874"
+    "instructor_id": "i4834"
   },
   {
     "gym_id": "central",
@@ -1952,14 +1952,14 @@
     "day": "日",
     "start": "14:20",
     "end": "14:50",
-    "class_name": "エアサイクルフィットネス/パワーライド",
-    "category": "CYCLING",
-    "instructor": null,
-    "studio": "スタジオ3",
+    "class_name": "エアサイクルフィットネス/リズムライド",
+    "category": "JAZZ DANCE",
+    "instructor": "相澤",
+    "studio": "スタジオ2",
     "reservation_required": false,
     "genre": null,
-    "note": "CSLive",
-    "instructor_id": null
+    "note": null,
+    "instructor_id": "i4840"
   },
   {
     "gym_id": "central",
@@ -1969,15 +1969,15 @@
     "prefecture": "千葉県",
     "day": "土",
     "start": "14:30",
-    "end": "15:00",
-    "class_name": "有料セッション/ボディトレーニング",
-    "category": "STRENGTH & CORE",
+    "end": "15:15",
+    "class_name": "有料セッション/ヨガ",
+    "category": "YOGA",
     "instructor": "稲葉",
     "studio": "スタジオ1",
     "reservation_required": true,
-    "genre": null,
+    "genre": "有料",
     "note": null,
-    "instructor_id": "i4871"
+    "instructor_id": "i4841"
   },
   {
     "gym_id": "central",
@@ -1993,9 +1993,9 @@
     "instructor": "菊地",
     "studio": "スタジオ1",
     "reservation_required": true,
-    "genre": null,
+    "genre": "有料",
     "note": null,
-    "instructor_id": "i4873"
+    "instructor_id": "i4842"
   },
   {
     "gym_id": "central",
@@ -2013,7 +2013,7 @@
     "reservation_required": false,
     "genre": null,
     "note": null,
-    "instructor_id": "i4871"
+    "instructor_id": "i4841"
   },
   {
     "gym_id": "central",
@@ -2031,7 +2031,7 @@
     "reservation_required": false,
     "genre": null,
     "note": null,
-    "instructor_id": "i4219"
+    "instructor_id": "i4156"
   },
   {
     "gym_id": "central",
@@ -2049,7 +2049,7 @@
     "reservation_required": false,
     "genre": null,
     "note": null,
-    "instructor_id": "i4659"
+    "instructor_id": "i4610"
   },
   {
     "gym_id": "central",
@@ -2058,16 +2058,16 @@
     "region": "関東",
     "prefecture": "千葉県",
     "day": "土",
-    "start": "15:30",
-    "end": "16:00",
-    "class_name": "EXCITE-BODY",
-    "category": "OTHER",
+    "start": "16:10",
+    "end": "16:50",
+    "class_name": "シェイプパンプ",
+    "category": "STRENGTH & CORE",
     "instructor": "小林",
     "studio": "スタジオ1",
     "reservation_required": false,
     "genre": null,
     "note": null,
-    "instructor_id": "i2334"
+    "instructor_id": "i2590"
   },
   {
     "gym_id": "central",
@@ -2076,34 +2076,16 @@
     "region": "関東",
     "prefecture": "千葉県",
     "day": "日",
-    "start": "16:05",
-    "end": "16:45",
-    "class_name": "ヨガ",
-    "category": "YOGA",
+    "start": "16:10",
+    "end": "16:50",
+    "class_name": "Lati",
+    "category": "LATIN",
     "instructor": null,
     "studio": "スタジオ3",
     "reservation_required": false,
     "genre": null,
     "note": "CSLive",
     "instructor_id": null
-  },
-  {
-    "gym_id": "central",
-    "store_id": "ootakanomori",
-    "store": "セントラルウェルネスクラブ おおたかの森",
-    "region": "関東",
-    "prefecture": "千葉県",
-    "day": "土",
-    "start": "16:05",
-    "end": "16:45",
-    "class_name": "シェイプパンプ",
-    "category": "STRENGTH & CORE",
-    "instructor": "小林",
-    "studio": "スタジオ1",
-    "reservation_required": false,
-    "genre": null,
-    "note": null,
-    "instructor_id": "i2334"
   },
   {
     "gym_id": "central",
@@ -2121,7 +2103,7 @@
     "reservation_required": false,
     "genre": null,
     "note": null,
-    "instructor_id": "i4233"
+    "instructor_id": "i4173"
   },
   {
     "gym_id": "central",
@@ -2134,12 +2116,12 @@
     "end": "18:45",
     "class_name": "パドルフリーコース",
     "category": "OTHER",
-    "instructor": "竹澤",
+    "instructor": null,
     "studio": "大プール",
     "reservation_required": false,
     "genre": null,
-    "note": "*ｸﾗﾌﾞ限定",
-    "instructor_id": "i4872"
+    "note": "*クラブ限定",
+    "instructor_id": null
   },
   {
     "gym_id": "central",
@@ -2175,7 +2157,7 @@
     "reservation_required": false,
     "genre": null,
     "note": "R",
-    "instructor_id": "i3224"
+    "instructor_id": "i3154"
   },
   {
     "gym_id": "central",
@@ -2193,7 +2175,7 @@
     "reservation_required": false,
     "genre": null,
     "note": null,
-    "instructor_id": "i4875"
+    "instructor_id": "i4843"
   },
   {
     "gym_id": "central",
@@ -2211,7 +2193,7 @@
     "reservation_required": false,
     "genre": null,
     "note": null,
-    "instructor_id": "i4663"
+    "instructor_id": "i4614"
   },
   {
     "gym_id": "central",
@@ -2224,12 +2206,12 @@
     "end": "19:45",
     "class_name": "パドルフリーコース",
     "category": "OTHER",
-    "instructor": "竹澤",
+    "instructor": null,
     "studio": "大プール",
     "reservation_required": false,
     "genre": null,
-    "note": "*ｸﾗﾌﾞ限定",
-    "instructor_id": "i4872"
+    "note": "*クラブ限定",
+    "instructor_id": null
   },
   {
     "gym_id": "central",
@@ -2247,7 +2229,7 @@
     "reservation_required": false,
     "genre": null,
     "note": null,
-    "instructor_id": "i4872"
+    "instructor_id": "i4844"
   },
   {
     "gym_id": "central",
@@ -2258,14 +2240,14 @@
     "day": "火",
     "start": "19:15",
     "end": "19:45",
-    "class_name": "初級クロール",
+    "class_name": "初級背泳ぎ",
     "category": "SWIMMING",
     "instructor": "望月",
     "studio": "大プール",
     "reservation_required": false,
     "genre": null,
     "note": null,
-    "instructor_id": "i4876"
+    "instructor_id": "i4845"
   },
   {
     "gym_id": "central",
@@ -2276,14 +2258,32 @@
     "day": "水",
     "start": "19:15",
     "end": "19:45",
-    "class_name": "中級バタフライ",
-    "category": "HULA",
+    "class_name": "中級平泳ぎ",
+    "category": "SWIMMING",
     "instructor": "西元",
     "studio": "大プール",
     "reservation_required": false,
     "genre": null,
     "note": null,
-    "instructor_id": "i4877"
+    "instructor_id": "i4846"
+  },
+  {
+    "gym_id": "central",
+    "store_id": "ootakanomori",
+    "store": "セントラルウェルネスクラブ おおたかの森",
+    "region": "関東",
+    "prefecture": "千葉県",
+    "day": "月",
+    "start": "19:20",
+    "end": "20:00",
+    "class_name": "コンビネーションエアロ",
+    "category": "AEROBICS",
+    "instructor": "瀬下",
+    "studio": "スタジオ1",
+    "reservation_required": false,
+    "genre": null,
+    "note": null,
+    "instructor_id": "i4610"
   },
   {
     "gym_id": "central",
@@ -2319,25 +2319,7 @@
     "reservation_required": false,
     "genre": null,
     "note": null,
-    "instructor_id": "i4870"
-  },
-  {
-    "gym_id": "central",
-    "store_id": "ootakanomori",
-    "store": "セントラルウェルネスクラブ おおたかの森",
-    "region": "関東",
-    "prefecture": "千葉県",
-    "day": "月",
-    "start": "19:20",
-    "end": "20:00",
-    "class_name": "コンビネーションエアロ",
-    "category": "AEROBICS",
-    "instructor": "瀬下",
-    "studio": "スタジオ1",
-    "reservation_required": false,
-    "genre": null,
-    "note": null,
-    "instructor_id": "i4659"
+    "instructor_id": "i4847"
   },
   {
     "gym_id": "central",
@@ -2348,26 +2330,8 @@
     "day": "火",
     "start": "19:20",
     "end": "20:00",
-    "class_name": "シンプルエアロ",
-    "category": "AEROBICS",
-    "instructor": "関",
-    "studio": "スタジオ2",
-    "reservation_required": false,
-    "genre": null,
-    "note": null,
-    "instructor_id": "i4203"
-  },
-  {
-    "gym_id": "central",
-    "store_id": "ootakanomori",
-    "store": "セントラルウェルネスクラブ おおたかの森",
-    "region": "関東",
-    "prefecture": "千葉県",
-    "day": "火",
-    "start": "19:20",
-    "end": "20:00",
-    "class_name": "ヨガ",
-    "category": "YOGA",
+    "class_name": "カラダデトックス",
+    "category": "STRETCH & RELAX",
     "instructor": null,
     "studio": "スタジオ3",
     "reservation_required": false,
@@ -2391,7 +2355,25 @@
     "reservation_required": false,
     "genre": null,
     "note": null,
-    "instructor_id": "i4871"
+    "instructor_id": "i4841"
+  },
+  {
+    "gym_id": "central",
+    "store_id": "ootakanomori",
+    "store": "セントラルウェルネスクラブ おおたかの森",
+    "region": "関東",
+    "prefecture": "千葉県",
+    "day": "火",
+    "start": "19:20",
+    "end": "20:00",
+    "class_name": "シンプルエアロ",
+    "category": "AEROBICS",
+    "instructor": "関",
+    "studio": "スタジオ2",
+    "reservation_required": false,
+    "genre": null,
+    "note": null,
+    "instructor_id": "i4140"
   },
   {
     "gym_id": "central",
@@ -2405,7 +2387,7 @@
     "class_name": "コンビネーションエアロ",
     "category": "AEROBICS",
     "instructor": "佐藤",
-    "studio": "スタジオ2",
+    "studio": "スタジオ1",
     "reservation_required": false,
     "genre": null,
     "note": null,
@@ -2419,33 +2401,15 @@
     "prefecture": "千葉県",
     "day": "水",
     "start": "19:20",
-    "end": "19:50",
-    "class_name": "ストレッチ",
-    "category": "STRETCH & RELAX",
-    "instructor": "水口",
-    "studio": "スタジオ1",
-    "reservation_required": false,
-    "genre": null,
-    "note": null,
-    "instructor_id": "i4878"
-  },
-  {
-    "gym_id": "central",
-    "store_id": "ootakanomori",
-    "store": "セントラルウェルネスクラブ おおたかの森",
-    "region": "関東",
-    "prefecture": "千葉県",
-    "day": "木",
-    "start": "19:20",
     "end": "20:00",
-    "class_name": "シンプルエアロ",
-    "category": "AEROBICS",
-    "instructor": "佐藤",
+    "class_name": "フレックスストレッチ",
+    "category": "STRETCH & RELAX",
+    "instructor": "小林",
     "studio": "スタジオ2",
     "reservation_required": false,
     "genre": null,
     "note": null,
-    "instructor_id": "i27"
+    "instructor_id": "i2590"
   },
   {
     "gym_id": "central",
@@ -2481,7 +2445,25 @@
     "reservation_required": false,
     "genre": null,
     "note": null,
-    "instructor_id": "i2334"
+    "instructor_id": "i2590"
+  },
+  {
+    "gym_id": "central",
+    "store_id": "ootakanomori",
+    "store": "セントラルウェルネスクラブ おおたかの森",
+    "region": "関東",
+    "prefecture": "千葉県",
+    "day": "木",
+    "start": "19:20",
+    "end": "20:00",
+    "class_name": "シンプルエアロ",
+    "category": "AEROBICS",
+    "instructor": "佐藤",
+    "studio": "スタジオ2",
+    "reservation_required": false,
+    "genre": null,
+    "note": null,
+    "instructor_id": "i27"
   },
   {
     "gym_id": "central",
@@ -2499,7 +2481,7 @@
     "reservation_required": false,
     "genre": null,
     "note": null,
-    "instructor_id": "i4213"
+    "instructor_id": "i4151"
   },
   {
     "gym_id": "central",
@@ -2517,7 +2499,7 @@
     "reservation_required": false,
     "genre": null,
     "note": null,
-    "instructor_id": "i4879"
+    "instructor_id": "i4848"
   },
   {
     "gym_id": "central",
@@ -2546,14 +2528,14 @@
     "day": "水",
     "start": "20:15",
     "end": "20:55",
-    "class_name": "ピラティス",
-    "category": "PILATES",
-    "instructor": "水口",
-    "studio": "スタジオ2",
+    "class_name": "ZUMBA",
+    "category": "ZUMBA",
+    "instructor": "佐藤",
+    "studio": "スタジオ1",
     "reservation_required": false,
     "genre": null,
-    "note": null,
-    "instructor_id": "i4878"
+    "note": "R",
+    "instructor_id": "i27"
   },
   {
     "gym_id": "central",
@@ -2563,15 +2545,15 @@
     "prefecture": "千葉県",
     "day": "水",
     "start": "20:15",
-    "end": "20:55",
-    "class_name": "ZUMBA",
-    "category": "ZUMBA",
-    "instructor": "佐藤",
-    "studio": "スタジオ1",
+    "end": "20:45",
+    "class_name": "ヒップホップ",
+    "category": "HIP HOP",
+    "instructor": "小林",
+    "studio": "スタジオ2",
     "reservation_required": false,
     "genre": null,
-    "note": "R",
-    "instructor_id": "i27"
+    "note": null,
+    "instructor_id": "i2590"
   },
   {
     "gym_id": "central",
@@ -2589,7 +2571,7 @@
     "reservation_required": false,
     "genre": null,
     "note": null,
-    "instructor_id": "i2334"
+    "instructor_id": "i2590"
   },
   {
     "gym_id": "central",
@@ -2597,35 +2579,17 @@
     "store": "セントラルウェルネスクラブ おおたかの森",
     "region": "関東",
     "prefecture": "千葉県",
-    "day": "月",
-    "start": "20:20",
-    "end": "21:00",
-    "class_name": "シンプルエアロ",
-    "category": "AEROBICS",
-    "instructor": "瀬下",
-    "studio": "スタジオ3",
-    "reservation_required": false,
-    "genre": null,
-    "note": null,
-    "instructor_id": "i4659"
-  },
-  {
-    "gym_id": "central",
-    "store_id": "ootakanomori",
-    "store": "セントラルウェルネスクラブ おおたかの森",
-    "region": "関東",
-    "prefecture": "千葉県",
-    "day": "月",
-    "start": "20:20",
-    "end": "21:00",
-    "class_name": "ヨガ",
-    "category": "YOGA",
-    "instructor": "荒巻",
+    "day": "木",
+    "start": "20:15",
+    "end": "20:55",
+    "class_name": "シェイプパンプ",
+    "category": "STRENGTH & CORE",
+    "instructor": "恵比原",
     "studio": "スタジオ2",
     "reservation_required": false,
     "genre": null,
     "note": null,
-    "instructor_id": "i4231"
+    "instructor_id": "i4175"
   },
   {
     "gym_id": "central",
@@ -2643,7 +2607,7 @@
     "reservation_required": false,
     "genre": null,
     "note": null,
-    "instructor_id": "i4663"
+    "instructor_id": "i4614"
   },
   {
     "gym_id": "central",
@@ -2651,17 +2615,35 @@
     "store": "セントラルウェルネスクラブ おおたかの森",
     "region": "関東",
     "prefecture": "千葉県",
-    "day": "火",
+    "day": "月",
     "start": "20:20",
     "end": "21:00",
-    "class_name": "コンビネーションステップ",
-    "category": "STEP",
-    "instructor": "関",
+    "class_name": "シンプルエアロ",
+    "category": "AEROBICS",
+    "instructor": "瀬下",
+    "studio": "スタジオ3",
+    "reservation_required": false,
+    "genre": null,
+    "note": null,
+    "instructor_id": "i4610"
+  },
+  {
+    "gym_id": "central",
+    "store_id": "ootakanomori",
+    "store": "セントラルウェルネスクラブ おおたかの森",
+    "region": "関東",
+    "prefecture": "千葉県",
+    "day": "月",
+    "start": "20:20",
+    "end": "21:00",
+    "class_name": "ヨガ",
+    "category": "YOGA",
+    "instructor": "荒巻",
     "studio": "スタジオ2",
     "reservation_required": false,
     "genre": null,
     "note": null,
-    "instructor_id": "i4203"
+    "instructor_id": "i4171"
   },
   {
     "gym_id": "central",
@@ -2679,7 +2661,7 @@
     "reservation_required": false,
     "genre": null,
     "note": null,
-    "instructor_id": "i4880"
+    "instructor_id": "i4849"
   },
   {
     "gym_id": "central",
@@ -2697,7 +2679,25 @@
     "reservation_required": false,
     "genre": null,
     "note": null,
-    "instructor_id": "i4871"
+    "instructor_id": "i4841"
+  },
+  {
+    "gym_id": "central",
+    "store_id": "ootakanomori",
+    "store": "セントラルウェルネスクラブ おおたかの森",
+    "region": "関東",
+    "prefecture": "千葉県",
+    "day": "火",
+    "start": "20:20",
+    "end": "21:00",
+    "class_name": "コンビネーションステップ",
+    "category": "STEP",
+    "instructor": "関",
+    "studio": "スタジオ2",
+    "reservation_required": false,
+    "genre": null,
+    "note": null,
+    "instructor_id": "i4140"
   },
   {
     "gym_id": "central",
@@ -2708,7 +2708,7 @@
     "day": "水",
     "start": "20:20",
     "end": "20:50",
-    "class_name": "エアサイクルフィットネス/リズムライド",
+    "class_name": "エアサイクルフィットネス リズムライド",
     "category": "JAZZ DANCE",
     "instructor": null,
     "studio": "スタジオ3",
@@ -2716,24 +2716,6 @@
     "genre": null,
     "note": "CSLive",
     "instructor_id": null
-  },
-  {
-    "gym_id": "central",
-    "store_id": "ootakanomori",
-    "store": "セントラルウェルネスクラブ おおたかの森",
-    "region": "関東",
-    "prefecture": "千葉県",
-    "day": "木",
-    "start": "20:20",
-    "end": "20:50",
-    "class_name": "シェイプパンプ",
-    "category": "STRENGTH & CORE",
-    "instructor": "恵比原",
-    "studio": "スタジオ2",
-    "reservation_required": false,
-    "genre": null,
-    "note": null,
-    "instructor_id": "i4235"
   },
   {
     "gym_id": "central",
@@ -2764,12 +2746,12 @@
     "end": "22:15",
     "class_name": "パドルフリーコース",
     "category": "OTHER",
-    "instructor": "竹澤",
+    "instructor": null,
     "studio": "大プール",
     "reservation_required": false,
     "genre": null,
-    "note": "*ｸﾗﾌﾞ限定",
-    "instructor_id": "i4872"
+    "note": "*クラブ限定",
+    "instructor_id": null
   },
   {
     "gym_id": "central",
@@ -2782,12 +2764,12 @@
     "end": "22:15",
     "class_name": "パドルフリーコース",
     "category": "OTHER",
-    "instructor": "竹澤",
+    "instructor": null,
     "studio": "大プール",
     "reservation_required": false,
     "genre": null,
-    "note": "*ｸﾗﾌﾞ限定",
-    "instructor_id": "i4872"
+    "note": "*クラブ限定",
+    "instructor_id": null
   },
   {
     "gym_id": "central",
@@ -2800,12 +2782,30 @@
     "end": "22:15",
     "class_name": "パドルフリーコース",
     "category": "OTHER",
-    "instructor": "竹澤",
+    "instructor": null,
     "studio": "大プール",
     "reservation_required": false,
     "genre": null,
-    "note": "*ｸﾗﾌﾞ限定",
-    "instructor_id": "i4872"
+    "note": "*クラブ限定",
+    "instructor_id": null
+  },
+  {
+    "gym_id": "central",
+    "store_id": "ootakanomori",
+    "store": "セントラルウェルネスクラブ おおたかの森",
+    "region": "関東",
+    "prefecture": "千葉県",
+    "day": "水",
+    "start": "21:00",
+    "end": "22:00",
+    "class_name": "有料セッション/ダンス",
+    "category": "JAZZ DANCE",
+    "instructor": "小林",
+    "studio": "スタジオ2",
+    "reservation_required": true,
+    "genre": "有料",
+    "note": null,
+    "instructor_id": "i2590"
   },
   {
     "gym_id": "central",
@@ -2818,12 +2818,12 @@
     "end": "22:15",
     "class_name": "パドルフリーコース",
     "category": "OTHER",
-    "instructor": "竹澤",
+    "instructor": null,
     "studio": "大プール",
     "reservation_required": false,
     "genre": null,
-    "note": "*ｸﾗﾌﾞ限定",
-    "instructor_id": "i4872"
+    "note": "*クラブ限定",
+    "instructor_id": null
   },
   {
     "gym_id": "central",
@@ -2833,33 +2833,15 @@
     "prefecture": "千葉県",
     "day": "火",
     "start": "21:10",
-    "end": "21:50",
-    "class_name": "シェイプパンプ40",
-    "category": "STRENGTH & CORE",
-    "instructor": "小林",
-    "studio": "スタジオ1",
+    "end": "22:00",
+    "class_name": "有料セッション/ダンス",
+    "category": "JAZZ DANCE",
+    "instructor": "朝倉",
+    "studio": "スタジオ2",
     "reservation_required": false,
-    "genre": null,
+    "genre": "有料",
     "note": null,
-    "instructor_id": "i2334"
-  },
-  {
-    "gym_id": "central",
-    "store_id": "ootakanomori",
-    "store": "セントラルウェルネスクラブ おおたかの森",
-    "region": "関東",
-    "prefecture": "千葉県",
-    "day": "水",
-    "start": "21:10",
-    "end": "21:50",
-    "class_name": "エアサイクルフィットネス/パワーライド",
-    "category": "CYCLING",
-    "instructor": null,
-    "studio": "スタジオ3",
-    "reservation_required": false,
-    "genre": null,
-    "note": "CSLive",
-    "instructor_id": null
+    "instructor_id": "i4849"
   },
   {
     "gym_id": "central",
@@ -2877,7 +2859,25 @@
     "reservation_required": false,
     "genre": null,
     "note": null,
-    "instructor_id": "i4877"
+    "instructor_id": "i4846"
+  },
+  {
+    "gym_id": "central",
+    "store_id": "ootakanomori",
+    "store": "セントラルウェルネスクラブ おおたかの森",
+    "region": "関東",
+    "prefecture": "千葉県",
+    "day": "水",
+    "start": "21:10",
+    "end": "21:50",
+    "class_name": "ピラティス",
+    "category": "PILATES",
+    "instructor": null,
+    "studio": "スタジオ3",
+    "reservation_required": false,
+    "genre": null,
+    "note": "CSLive",
+    "instructor_id": null
   },
   {
     "gym_id": "central",
@@ -2888,7 +2888,7 @@
     "day": "月",
     "start": "21:15",
     "end": "21:55",
-    "class_name": "エアサイクルフィットネス/パワーライド",
+    "class_name": "エアサイクルフィットネス パワーライド",
     "category": "CYCLING",
     "instructor": null,
     "studio": "スタジオ3",
@@ -2904,10 +2904,10 @@
     "region": "関東",
     "prefecture": "千葉県",
     "day": "火",
-    "start": "21:20",
-    "end": "22:00",
-    "class_name": "ビューティプロジェクト/アームス&バックライン",
-    "category": "STRENGTH & CORE",
+    "start": "21:15",
+    "end": "21:55",
+    "class_name": "ファイトアタックPRO",
+    "category": "MARTIAL ARTS",
     "instructor": null,
     "studio": "スタジオ3",
     "reservation_required": false,
@@ -2931,6 +2931,6 @@
     "reservation_required": false,
     "genre": null,
     "note": null,
-    "instructor_id": "i4235"
+    "instructor_id": "i4175"
   }
 ]

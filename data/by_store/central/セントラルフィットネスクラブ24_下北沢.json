@@ -14,7 +14,7 @@
     "studio": "ジム",
     "reservation_required": true,
     "genre": null,
-    "note": "ｼﾞﾑｽﾓ",
+    "note": "ジムスモ",
     "instructor_id": null
   },
   {
@@ -32,7 +32,7 @@
     "studio": "ジム",
     "reservation_required": true,
     "genre": null,
-    "note": "ｼﾞﾑｽﾓ",
+    "note": "ジムスモ",
     "instructor_id": null
   },
   {
@@ -50,7 +50,7 @@
     "studio": "ジム",
     "reservation_required": true,
     "genre": null,
-    "note": "ｼﾞﾑｽﾓ",
+    "note": "ジムスモ",
     "instructor_id": null
   },
   {
@@ -68,7 +68,7 @@
     "studio": "ジム",
     "reservation_required": true,
     "genre": null,
-    "note": "ｼﾞﾑｽﾓ",
+    "note": "ジムスモ",
     "instructor_id": null
   },
   {
@@ -86,8 +86,26 @@
     "studio": "ジム",
     "reservation_required": true,
     "genre": null,
-    "note": "ｼﾞﾑｽﾓ",
+    "note": "ジムスモ",
     "instructor_id": null
+  },
+  {
+    "gym_id": "central",
+    "store_id": "shimokitazawa",
+    "store": "セントラルフィットネスクラブ24 下北沢",
+    "region": "関東",
+    "prefecture": "東京都",
+    "day": "土",
+    "start": "09:15",
+    "end": "09:55",
+    "class_name": "エアサイクルフィットネス/パワーライド",
+    "category": "CYCLING",
+    "instructor": "小澤",
+    "studio": "第一スタジオ",
+    "reservation_required": true,
+    "genre": null,
+    "note": null,
+    "instructor_id": "i5001"
   },
   {
     "gym_id": "central",
@@ -105,7 +123,7 @@
     "reservation_required": true,
     "genre": null,
     "note": null,
-    "instructor_id": "i5040"
+    "instructor_id": "i5002"
   },
   {
     "gym_id": "central",
@@ -123,7 +141,7 @@
     "reservation_required": true,
     "genre": null,
     "note": null,
-    "instructor_id": "i4501"
+    "instructor_id": "i4451"
   },
   {
     "gym_id": "central",
@@ -141,7 +159,7 @@
     "reservation_required": true,
     "genre": null,
     "note": null,
-    "instructor_id": "i5041"
+    "instructor_id": "i5003"
   },
   {
     "gym_id": "central",
@@ -159,7 +177,7 @@
     "reservation_required": true,
     "genre": null,
     "note": null,
-    "instructor_id": "i4512"
+    "instructor_id": "i4462"
   },
   {
     "gym_id": "central",
@@ -177,7 +195,7 @@
     "reservation_required": false,
     "genre": null,
     "note": null,
-    "instructor_id": "i4699"
+    "instructor_id": "i5001"
   },
   {
     "gym_id": "central",
@@ -195,25 +213,7 @@
     "reservation_required": false,
     "genre": null,
     "note": null,
-    "instructor_id": "i5040"
-  },
-  {
-    "gym_id": "central",
-    "store_id": "shimokitazawa",
-    "store": "セントラルフィットネスクラブ24 下北沢",
-    "region": "関東",
-    "prefecture": "東京都",
-    "day": "土",
-    "start": "10:00",
-    "end": "10:40",
-    "class_name": "HOTヨガ",
-    "category": "HOT YOGA",
-    "instructor": "高畠",
-    "studio": "第一スタジオ",
-    "reservation_required": true,
-    "genre": null,
-    "note": null,
-    "instructor_id": "i4501"
+    "instructor_id": "i5002"
   },
   {
     "gym_id": "central",
@@ -230,7 +230,7 @@
     "studio": "ジム",
     "reservation_required": true,
     "genre": null,
-    "note": "ｼﾞﾑｽﾓ",
+    "note": "ジムスモ",
     "instructor_id": null
   },
   {
@@ -248,7 +248,7 @@
     "studio": "ジム",
     "reservation_required": true,
     "genre": null,
-    "note": "ｼﾞﾑｽﾓ",
+    "note": "ジムスモ",
     "instructor_id": null
   },
   {
@@ -267,7 +267,7 @@
     "reservation_required": true,
     "genre": null,
     "note": null,
-    "instructor_id": "i5041"
+    "instructor_id": "i5003"
   },
   {
     "gym_id": "central",
@@ -284,7 +284,7 @@
     "studio": "ジム",
     "reservation_required": true,
     "genre": null,
-    "note": "ｼﾞﾑｽﾓ",
+    "note": "ジムスモ",
     "instructor_id": null
   },
   {
@@ -302,7 +302,7 @@
     "studio": "ジム",
     "reservation_required": true,
     "genre": null,
-    "note": "ｼﾞﾑｽﾓ",
+    "note": "ジムスモ",
     "instructor_id": null
   },
   {
@@ -320,7 +320,7 @@
     "studio": "ジム",
     "reservation_required": true,
     "genre": null,
-    "note": "ｼﾞﾑｽﾓ",
+    "note": "ジムスモ",
     "instructor_id": null
   },
   {
@@ -338,8 +338,44 @@
     "studio": "ジム",
     "reservation_required": true,
     "genre": null,
-    "note": "ｼﾞﾑｽﾓ",
+    "note": "ジムスモ",
     "instructor_id": null
+  },
+  {
+    "gym_id": "central",
+    "store_id": "shimokitazawa",
+    "store": "セントラルフィットネスクラブ24 下北沢",
+    "region": "関東",
+    "prefecture": "東京都",
+    "day": "日",
+    "start": "10:10",
+    "end": "10:50",
+    "class_name": "ファンクショナルコンディショニング",
+    "category": "STRENGTH & CORE",
+    "instructor": "小澤",
+    "studio": "第一スタジオ",
+    "reservation_required": true,
+    "genre": null,
+    "note": null,
+    "instructor_id": "i5001"
+  },
+  {
+    "gym_id": "central",
+    "store_id": "shimokitazawa",
+    "store": "セントラルフィットネスクラブ24 下北沢",
+    "region": "関東",
+    "prefecture": "東京都",
+    "day": "土",
+    "start": "10:15",
+    "end": "10:55",
+    "class_name": "HOTヨガ",
+    "category": "HOT YOGA",
+    "instructor": "高畠",
+    "studio": "第一スタジオ",
+    "reservation_required": true,
+    "genre": null,
+    "note": null,
+    "instructor_id": "i4451"
   },
   {
     "gym_id": "central",
@@ -357,7 +393,7 @@
     "reservation_required": false,
     "genre": null,
     "note": null,
-    "instructor_id": "i2376"
+    "instructor_id": "i2351"
   },
   {
     "gym_id": "central",
@@ -375,7 +411,7 @@
     "reservation_required": false,
     "genre": null,
     "note": null,
-    "instructor_id": "i5040"
+    "instructor_id": "i5002"
   },
   {
     "gym_id": "central",
@@ -393,7 +429,7 @@
     "reservation_required": true,
     "genre": null,
     "note": null,
-    "instructor_id": "i2307"
+    "instructor_id": "i2293"
   },
   {
     "gym_id": "central",
@@ -411,25 +447,7 @@
     "reservation_required": false,
     "genre": null,
     "note": null,
-    "instructor_id": "i4699"
-  },
-  {
-    "gym_id": "central",
-    "store_id": "shimokitazawa",
-    "store": "セントラルフィットネスクラブ24 下北沢",
-    "region": "関東",
-    "prefecture": "東京都",
-    "day": "日",
-    "start": "10:20",
-    "end": "11:00",
-    "class_name": "ファンクショナルコンディショニング",
-    "category": "STRENGTH & CORE",
-    "instructor": "小澤",
-    "studio": "第一スタジオ",
-    "reservation_required": true,
-    "genre": null,
-    "note": null,
-    "instructor_id": "i4699"
+    "instructor_id": "i5001"
   },
   {
     "gym_id": "central",
@@ -447,7 +465,7 @@
     "reservation_required": true,
     "genre": null,
     "note": null,
-    "instructor_id": "i5041"
+    "instructor_id": "i5003"
   },
   {
     "gym_id": "central",
@@ -465,7 +483,7 @@
     "reservation_required": false,
     "genre": "有料",
     "note": "初中級",
-    "instructor_id": "i4489"
+    "instructor_id": "i4437"
   },
   {
     "gym_id": "central",
@@ -483,7 +501,7 @@
     "reservation_required": true,
     "genre": null,
     "note": null,
-    "instructor_id": "i4895"
+    "instructor_id": "i4864"
   },
   {
     "gym_id": "central",
@@ -501,7 +519,7 @@
     "reservation_required": true,
     "genre": "有料",
     "note": "初級",
-    "instructor_id": "i5040"
+    "instructor_id": "i5002"
   },
   {
     "gym_id": "central",
@@ -519,7 +537,7 @@
     "reservation_required": false,
     "genre": null,
     "note": null,
-    "instructor_id": "i5040"
+    "instructor_id": "i5002"
   },
   {
     "gym_id": "central",
@@ -555,7 +573,7 @@
     "reservation_required": false,
     "genre": "有料",
     "note": "上級",
-    "instructor_id": "i5042"
+    "instructor_id": "i5004"
   },
   {
     "gym_id": "central",
@@ -572,7 +590,7 @@
     "studio": "ジム",
     "reservation_required": true,
     "genre": null,
-    "note": "ｼﾞﾑｽﾓ",
+    "note": "ジムスモ",
     "instructor_id": null
   },
   {
@@ -590,7 +608,7 @@
     "studio": "ジム",
     "reservation_required": true,
     "genre": null,
-    "note": "ｼﾞﾑｽﾓ",
+    "note": "ジムスモ",
     "instructor_id": null
   },
   {
@@ -608,7 +626,7 @@
     "studio": "ジム",
     "reservation_required": true,
     "genre": null,
-    "note": "ｼﾞﾑｽﾓ",
+    "note": "ジムスモ",
     "instructor_id": null
   },
   {
@@ -626,7 +644,7 @@
     "studio": "ジム",
     "reservation_required": true,
     "genre": null,
-    "note": "ｼﾞﾑｽﾓ",
+    "note": "ジムスモ",
     "instructor_id": null
   },
   {
@@ -644,7 +662,25 @@
     "studio": "ジム",
     "reservation_required": true,
     "genre": null,
-    "note": "ｼﾞﾑｽﾓ",
+    "note": "ジムスモ",
+    "instructor_id": null
+  },
+  {
+    "gym_id": "central",
+    "store_id": "shimokitazawa",
+    "store": "セントラルフィットネスクラブ24 下北沢",
+    "region": "関東",
+    "prefecture": "東京都",
+    "day": "日",
+    "start": "11:10",
+    "end": "11:20",
+    "class_name": "かんたんストレッチ",
+    "category": "STRETCH & RELAX",
+    "instructor": null,
+    "studio": "ジム",
+    "reservation_required": true,
+    "genre": null,
+    "note": "ジムスモ",
     "instructor_id": null
   },
   {
@@ -663,25 +699,7 @@
     "reservation_required": true,
     "genre": "有料",
     "note": "上級",
-    "instructor_id": "i5040"
-  },
-  {
-    "gym_id": "central",
-    "store_id": "shimokitazawa",
-    "store": "セントラルフィットネスクラブ24 下北沢",
-    "region": "関東",
-    "prefecture": "東京都",
-    "day": "日",
-    "start": "11:10",
-    "end": "11:20",
-    "class_name": "かんたんストレッチ",
-    "category": "STRETCH & RELAX",
-    "instructor": null,
-    "studio": "ジム",
-    "reservation_required": true,
-    "genre": null,
-    "note": "ｼﾞﾑｽﾓ",
-    "instructor_id": null
+    "instructor_id": "i5002"
   },
   {
     "gym_id": "central",
@@ -699,7 +717,7 @@
     "reservation_required": true,
     "genre": null,
     "note": null,
-    "instructor_id": "i4699"
+    "instructor_id": "i5001"
   },
   {
     "gym_id": "central",
@@ -717,7 +735,7 @@
     "reservation_required": true,
     "genre": null,
     "note": "R",
-    "instructor_id": "i3530"
+    "instructor_id": "i3458"
   },
   {
     "gym_id": "central",
@@ -771,7 +789,7 @@
     "reservation_required": true,
     "genre": null,
     "note": null,
-    "instructor_id": "i3865"
+    "instructor_id": "i3803"
   },
   {
     "gym_id": "central",
@@ -782,32 +800,14 @@
     "day": "土",
     "start": "12:00",
     "end": "12:40",
-    "class_name": "エアサイクルフィットネス/パワーライド",
-    "category": "CYCLING",
-    "instructor": "小澤",
+    "class_name": "シンプルステップ",
+    "category": "STEP",
+    "instructor": "馬場",
     "studio": "第一スタジオ",
     "reservation_required": true,
     "genre": null,
     "note": null,
-    "instructor_id": "i4699"
-  },
-  {
-    "gym_id": "central",
-    "store_id": "shimokitazawa",
-    "store": "セントラルフィットネスクラブ24 下北沢",
-    "region": "関東",
-    "prefecture": "東京都",
-    "day": "日",
-    "start": "12:00",
-    "end": "12:30",
-    "class_name": "X-CORE TRAINING",
-    "category": "STRENGTH & CORE",
-    "instructor": "小澤",
-    "studio": "第一スタジオ",
-    "reservation_required": true,
-    "genre": null,
-    "note": null,
-    "instructor_id": "i4699"
+    "instructor_id": "i4462"
   },
   {
     "gym_id": "central",
@@ -824,7 +824,7 @@
     "studio": "ジム",
     "reservation_required": true,
     "genre": null,
-    "note": "ｼﾞﾑｽﾓ",
+    "note": "ジムスモ",
     "instructor_id": null
   },
   {
@@ -841,9 +841,27 @@
     "instructor": null,
     "studio": null,
     "reservation_required": true,
-    "genre": null,
+    "genre": "有料",
     "note": null,
     "instructor_id": null
+  },
+  {
+    "gym_id": "central",
+    "store_id": "shimokitazawa",
+    "store": "セントラルフィットネスクラブ24 下北沢",
+    "region": "関東",
+    "prefecture": "東京都",
+    "day": "日",
+    "start": "12:10",
+    "end": "12:40",
+    "class_name": "X-CORE TRAINING",
+    "category": "STRENGTH & CORE",
+    "instructor": "小澤",
+    "studio": "第一スタジオ",
+    "reservation_required": true,
+    "genre": null,
+    "note": null,
+    "instructor_id": "i5001"
   },
   {
     "gym_id": "central",
@@ -871,15 +889,15 @@
     "prefecture": "東京都",
     "day": "水",
     "start": "12:20",
-    "end": "13:00",
-    "class_name": "シェイプパンプ",
-    "category": "STRENGTH & CORE",
-    "instructor": "林",
+    "end": "12:50",
+    "class_name": "健康太極拳",
+    "category": "KUNG FU",
+    "instructor": "犬塚",
     "studio": "第一スタジオ",
     "reservation_required": true,
     "genre": null,
     "note": null,
-    "instructor_id": "i3829"
+    "instructor_id": "i5005"
   },
   {
     "gym_id": "central",
@@ -897,7 +915,7 @@
     "reservation_required": true,
     "genre": null,
     "note": null,
-    "instructor_id": "i4699"
+    "instructor_id": "i5001"
   },
   {
     "gym_id": "central",
@@ -915,7 +933,25 @@
     "reservation_required": true,
     "genre": null,
     "note": null,
-    "instructor_id": "i3865"
+    "instructor_id": "i3803"
+  },
+  {
+    "gym_id": "central",
+    "store_id": "shimokitazawa",
+    "store": "セントラルフィットネスクラブ24 下北沢",
+    "region": "関東",
+    "prefecture": "東京都",
+    "day": "水",
+    "start": "13:00",
+    "end": "13:50",
+    "class_name": "有料セッション/太極拳",
+    "category": "KUNG FU",
+    "instructor": "犬塚",
+    "studio": "第一スタジオ",
+    "reservation_required": true,
+    "genre": "有料",
+    "note": null,
+    "instructor_id": "i5005"
   },
   {
     "gym_id": "central",
@@ -924,16 +960,16 @@
     "region": "関東",
     "prefecture": "東京都",
     "day": "土",
-    "start": "12:50",
-    "end": "13:30",
-    "class_name": "シンプルステップ",
-    "category": "STEP",
-    "instructor": "馬場",
+    "start": "13:00",
+    "end": "13:40",
+    "class_name": "パワーヨガ",
+    "category": "YOGA",
+    "instructor": null,
     "studio": "第一スタジオ",
     "reservation_required": true,
     "genre": null,
-    "note": null,
-    "instructor_id": "i4512"
+    "note": "CSLive",
+    "instructor_id": null
   },
   {
     "gym_id": "central",
@@ -951,7 +987,7 @@
     "reservation_required": false,
     "genre": "有料",
     "note": null,
-    "instructor_id": "i5043"
+    "instructor_id": "i5006"
   },
   {
     "gym_id": "central",
@@ -969,7 +1005,7 @@
     "reservation_required": true,
     "genre": null,
     "note": null,
-    "instructor_id": "i5044"
+    "instructor_id": "i5007"
   },
   {
     "gym_id": "central",
@@ -980,14 +1016,14 @@
     "day": "月",
     "start": "13:10",
     "end": "13:40",
-    "class_name": "Down-Up Core",
-    "category": "STRENGTH & CORE",
+    "class_name": "ポールdeリラックス",
+    "category": "STRETCH & RELAX",
     "instructor": "佐伯",
     "studio": "第一スタジオ",
     "reservation_required": true,
     "genre": null,
     "note": null,
-    "instructor_id": "i5045"
+    "instructor_id": "i5008"
   },
   {
     "gym_id": "central",
@@ -1003,27 +1039,9 @@
     "instructor": null,
     "studio": null,
     "reservation_required": true,
-    "genre": null,
+    "genre": "有料",
     "note": null,
     "instructor_id": null
-  },
-  {
-    "gym_id": "central",
-    "store_id": "shimokitazawa",
-    "store": "セントラルフィットネスクラブ24 下北沢",
-    "region": "関東",
-    "prefecture": "東京都",
-    "day": "水",
-    "start": "13:20",
-    "end": "14:05",
-    "class_name": "有料セッション/太極拳",
-    "category": "KUNG FU",
-    "instructor": "犬塚",
-    "studio": "第一スタジオ",
-    "reservation_required": true,
-    "genre": null,
-    "note": null,
-    "instructor_id": "i5046"
   },
   {
     "gym_id": "central",
@@ -1034,14 +1052,14 @@
     "day": "火",
     "start": "13:30",
     "end": "14:20",
-    "class_name": "有料セッション/バレトン",
-    "category": "BALLET",
+    "class_name": "有料セッション",
+    "category": "OTHER",
     "instructor": "原",
     "studio": "第一スタジオ",
     "reservation_required": true,
-    "genre": null,
+    "genre": "有料",
     "note": null,
-    "instructor_id": "i3865"
+    "instructor_id": "i3803"
   },
   {
     "gym_id": "central",
@@ -1059,7 +1077,7 @@
     "reservation_required": false,
     "genre": null,
     "note": null,
-    "instructor_id": "i4699"
+    "instructor_id": "i5001"
   },
   {
     "gym_id": "central",
@@ -1070,14 +1088,14 @@
     "day": "水",
     "start": "13:50",
     "end": "14:20",
-    "class_name": "初級水泳",
+    "class_name": "スイムアラカルト",
     "category": "SWIMMING",
     "instructor": "大関",
     "studio": null,
     "reservation_required": false,
     "genre": null,
     "note": null,
-    "instructor_id": "i5044"
+    "instructor_id": "i5007"
   },
   {
     "gym_id": "central",
@@ -1095,7 +1113,7 @@
     "reservation_required": false,
     "genre": null,
     "note": null,
-    "instructor_id": "i5045"
+    "instructor_id": "i5008"
   },
   {
     "gym_id": "central",
@@ -1113,7 +1131,7 @@
     "reservation_required": true,
     "genre": null,
     "note": null,
-    "instructor_id": "i2307"
+    "instructor_id": "i2293"
   },
   {
     "gym_id": "central",
@@ -1124,14 +1142,14 @@
     "day": "土",
     "start": "14:00",
     "end": "14:40",
-    "class_name": "ZUMBA",
-    "category": "ZUMBA",
+    "class_name": "HOTピラティス",
+    "category": "PILATES",
     "instructor": "渡辺",
     "studio": "第一スタジオ",
     "reservation_required": true,
     "genre": null,
-    "note": "R",
-    "instructor_id": "i4171"
+    "note": null,
+    "instructor_id": "i4111"
   },
   {
     "gym_id": "central",
@@ -1142,14 +1160,14 @@
     "day": "日",
     "start": "14:00",
     "end": "14:40",
-    "class_name": "オリジナルエアロ",
-    "category": "AEROBICS",
+    "class_name": "オリジナルステップ",
+    "category": "STEP",
     "instructor": "中尾",
     "studio": "第一スタジオ",
     "reservation_required": true,
     "genre": null,
     "note": null,
-    "instructor_id": "i4992"
+    "instructor_id": "i4960"
   },
   {
     "gym_id": "central",
@@ -1167,7 +1185,7 @@
     "reservation_required": false,
     "genre": null,
     "note": null,
-    "instructor_id": "i5044"
+    "instructor_id": "i5007"
   },
   {
     "gym_id": "central",
@@ -1185,7 +1203,7 @@
     "reservation_required": false,
     "genre": null,
     "note": null,
-    "instructor_id": "i5045"
+    "instructor_id": "i5008"
   },
   {
     "gym_id": "central",
@@ -1203,7 +1221,7 @@
     "reservation_required": true,
     "genre": null,
     "note": null,
-    "instructor_id": "i5047"
+    "instructor_id": "i5009"
   },
   {
     "gym_id": "central",
@@ -1214,14 +1232,14 @@
     "day": "金",
     "start": "14:20",
     "end": "14:50",
-    "class_name": "アクアウォーク&トレーニング",
-    "category": "AQUA",
-    "instructor": "林",
+    "class_name": "アクアダンス",
+    "category": "JAZZ DANCE",
+    "instructor": "大内",
     "studio": null,
     "reservation_required": false,
     "genre": null,
     "note": null,
-    "instructor_id": "i3829"
+    "instructor_id": "i5010"
   },
   {
     "gym_id": "central",
@@ -1257,7 +1275,7 @@
     "reservation_required": false,
     "genre": null,
     "note": null,
-    "instructor_id": "i2376"
+    "instructor_id": "i2351"
   },
   {
     "gym_id": "central",
@@ -1291,7 +1309,7 @@
     "instructor": null,
     "studio": null,
     "reservation_required": true,
-    "genre": null,
+    "genre": "有料",
     "note": null,
     "instructor_id": null
   },
@@ -1322,14 +1340,14 @@
     "day": "土",
     "start": "15:00",
     "end": "15:40",
-    "class_name": "ピラティス",
-    "category": "PILATES",
+    "class_name": "ZUMBA",
+    "category": "ZUMBA",
     "instructor": "渡辺",
     "studio": "第一スタジオ",
     "reservation_required": true,
     "genre": null,
-    "note": null,
-    "instructor_id": "i4171"
+    "note": "R",
+    "instructor_id": "i4111"
   },
   {
     "gym_id": "central",
@@ -1346,8 +1364,8 @@
     "studio": "第一スタジオ",
     "reservation_required": true,
     "genre": null,
-    "note": null,
-    "instructor_id": "i2461"
+    "note": "*ｸﾗﾌﾞ限定",
+    "instructor_id": "i2430"
   },
   {
     "gym_id": "central",
@@ -1365,25 +1383,7 @@
     "reservation_required": true,
     "genre": null,
     "note": null,
-    "instructor_id": "i5047"
-  },
-  {
-    "gym_id": "central",
-    "store_id": "shimokitazawa",
-    "store": "セントラルフィットネスクラブ24 下北沢",
-    "region": "関東",
-    "prefecture": "東京都",
-    "day": "土",
-    "start": "15:10",
-    "end": "15:40",
-    "class_name": "アクアビクス",
-    "category": "AQUA",
-    "instructor": "佐伯",
-    "studio": null,
-    "reservation_required": false,
-    "genre": null,
-    "note": null,
-    "instructor_id": "i5045"
+    "instructor_id": "i5009"
   },
   {
     "gym_id": "central",
@@ -1401,7 +1401,25 @@
     "reservation_required": true,
     "genre": null,
     "note": "R",
-    "instructor_id": "i2461"
+    "instructor_id": "i2430"
+  },
+  {
+    "gym_id": "central",
+    "store_id": "shimokitazawa",
+    "store": "セントラルフィットネスクラブ24 下北沢",
+    "region": "関東",
+    "prefecture": "東京都",
+    "day": "土",
+    "start": "15:50",
+    "end": "16:50",
+    "class_name": "マスターズ練習会",
+    "category": "OTHER",
+    "instructor": "大関",
+    "studio": null,
+    "reservation_required": false,
+    "genre": null,
+    "note": null,
+    "instructor_id": "i5007"
   },
   {
     "gym_id": "central",
@@ -1419,7 +1437,7 @@
     "reservation_required": true,
     "genre": null,
     "note": null,
-    "instructor_id": "i3581"
+    "instructor_id": "i3513"
   },
   {
     "gym_id": "central",
@@ -1437,7 +1455,7 @@
     "reservation_required": false,
     "genre": null,
     "note": null,
-    "instructor_id": "i3873"
+    "instructor_id": "i3811"
   },
   {
     "gym_id": "central",
@@ -1454,7 +1472,7 @@
     "studio": "ジム",
     "reservation_required": true,
     "genre": null,
-    "note": "ｼﾞﾑｽﾓ",
+    "note": "ジムスモ",
     "instructor_id": null
   },
   {
@@ -1472,7 +1490,7 @@
     "studio": "ジム",
     "reservation_required": true,
     "genre": null,
-    "note": "ｼﾞﾑｽﾓ",
+    "note": "ジムスモ",
     "instructor_id": null
   },
   {
@@ -1491,7 +1509,7 @@
     "reservation_required": false,
     "genre": null,
     "note": null,
-    "instructor_id": "i5044"
+    "instructor_id": "i5007"
   },
   {
     "gym_id": "central",
@@ -1502,7 +1520,7 @@
     "day": "日",
     "start": "16:40",
     "end": "17:20",
-    "class_name": "エアサイクルフィットネス/パワーライド",
+    "class_name": "エアサイクルフィットネス パワーライド",
     "category": "CYCLING",
     "instructor": null,
     "studio": "第一スタジオ",
@@ -1525,9 +1543,9 @@
     "instructor": "飯田",
     "studio": null,
     "reservation_required": true,
-    "genre": null,
+    "genre": "有料",
     "note": null,
-    "instructor_id": "i5043"
+    "instructor_id": "i5006"
   },
   {
     "gym_id": "central",
@@ -1545,7 +1563,7 @@
     "reservation_required": true,
     "genre": null,
     "note": null,
-    "instructor_id": "i3581"
+    "instructor_id": "i3513"
   },
   {
     "gym_id": "central",
@@ -1562,7 +1580,7 @@
     "studio": "ジム",
     "reservation_required": true,
     "genre": null,
-    "note": "ｼﾞﾑｽﾓ",
+    "note": "ジムスモ",
     "instructor_id": null
   },
   {
@@ -1580,7 +1598,7 @@
     "studio": "ジム",
     "reservation_required": true,
     "genre": null,
-    "note": "ｼﾞﾑｽﾓ",
+    "note": "ジムスモ",
     "instructor_id": null
   },
   {
@@ -1590,33 +1608,15 @@
     "region": "関東",
     "prefecture": "東京都",
     "day": "土",
-    "start": "18:00",
-    "end": "18:20",
-    "class_name": "ミニファイトジム",
+    "start": "17:50",
+    "end": "18:05",
+    "class_name": "ファイトアタック",
     "category": "MARTIAL ARTS",
-    "instructor": null,
-    "studio": "ジム",
-    "reservation_required": true,
-    "genre": null,
-    "note": null,
-    "instructor_id": null
-  },
-  {
-    "gym_id": "central",
-    "store_id": "shimokitazawa",
-    "store": "セントラルフィットネスクラブ24 下北沢",
-    "region": "関東",
-    "prefecture": "東京都",
-    "day": "土",
-    "start": "18:00",
-    "end": "18:40",
-    "class_name": "ZenYoga",
-    "category": "YOGA",
     "instructor": null,
     "studio": "第一スタジオ",
     "reservation_required": true,
     "genre": null,
-    "note": "CSLive",
+    "note": null,
     "instructor_id": null
   },
   {
@@ -1643,6 +1643,42 @@
     "store": "セントラルフィットネスクラブ24 下北沢",
     "region": "関東",
     "prefecture": "東京都",
+    "day": "土",
+    "start": "18:15",
+    "end": "19:45",
+    "class_name": "有料セッション",
+    "category": "OTHER",
+    "instructor": "佐藤",
+    "studio": "第一スタジオ",
+    "reservation_required": false,
+    "genre": "有料",
+    "note": null,
+    "instructor_id": "i2293"
+  },
+  {
+    "gym_id": "central",
+    "store_id": "shimokitazawa",
+    "store": "セントラルフィットネスクラブ24 下北沢",
+    "region": "関東",
+    "prefecture": "東京都",
+    "day": "火",
+    "start": "18:30",
+    "end": "19:00",
+    "class_name": "プライベートレッスン",
+    "category": "OTHER",
+    "instructor": "飯田",
+    "studio": null,
+    "reservation_required": true,
+    "genre": "有料",
+    "note": null,
+    "instructor_id": "i5006"
+  },
+  {
+    "gym_id": "central",
+    "store_id": "shimokitazawa",
+    "store": "セントラルフィットネスクラブ24 下北沢",
+    "region": "関東",
+    "prefecture": "東京都",
     "day": "水",
     "start": "19:00",
     "end": "19:40",
@@ -1653,7 +1689,7 @@
     "reservation_required": true,
     "genre": null,
     "note": null,
-    "instructor_id": "i4895"
+    "instructor_id": "i4864"
   },
   {
     "gym_id": "central",
@@ -1671,25 +1707,7 @@
     "reservation_required": true,
     "genre": null,
     "note": null,
-    "instructor_id": "i5043"
-  },
-  {
-    "gym_id": "central",
-    "store_id": "shimokitazawa",
-    "store": "セントラルフィットネスクラブ24 下北沢",
-    "region": "関東",
-    "prefecture": "東京都",
-    "day": "土",
-    "start": "19:00",
-    "end": "19:40",
-    "class_name": "有料セッション/ジャズダンス",
-    "category": "JAZZ DANCE",
-    "instructor": "佐藤",
-    "studio": "第一スタジオ",
-    "reservation_required": false,
-    "genre": null,
-    "note": null,
-    "instructor_id": "i2307"
+    "instructor_id": "i5006"
   },
   {
     "gym_id": "central",
@@ -1725,7 +1743,7 @@
     "reservation_required": true,
     "genre": null,
     "note": null,
-    "instructor_id": "i3829"
+    "instructor_id": "i3773"
   },
   {
     "gym_id": "central",
@@ -1742,7 +1760,7 @@
     "studio": "ジム",
     "reservation_required": true,
     "genre": null,
-    "note": "ｼﾞﾑｽﾓ",
+    "note": "ジムスモ",
     "instructor_id": null
   },
   {
@@ -1760,7 +1778,7 @@
     "studio": "ジム",
     "reservation_required": true,
     "genre": null,
-    "note": "ｼﾞﾑｽﾓ",
+    "note": "ジムスモ",
     "instructor_id": null
   },
   {
@@ -1796,7 +1814,7 @@
     "studio": "ジム",
     "reservation_required": true,
     "genre": null,
-    "note": "ｼﾞﾑｽﾓ",
+    "note": "ジムスモ",
     "instructor_id": null
   },
   {
@@ -1815,7 +1833,7 @@
     "reservation_required": false,
     "genre": null,
     "note": null,
-    "instructor_id": "i3873"
+    "instructor_id": "i3811"
   },
   {
     "gym_id": "central",
@@ -1833,7 +1851,7 @@
     "reservation_required": true,
     "genre": null,
     "note": "R",
-    "instructor_id": "i5048"
+    "instructor_id": "i5011"
   },
   {
     "gym_id": "central",
@@ -1851,7 +1869,7 @@
     "reservation_required": false,
     "genre": null,
     "note": null,
-    "instructor_id": "i5042"
+    "instructor_id": "i5004"
   },
   {
     "gym_id": "central",
@@ -1887,7 +1905,7 @@
     "reservation_required": false,
     "genre": "有料",
     "note": "中級",
-    "instructor_id": "i5043"
+    "instructor_id": "i5006"
   },
   {
     "gym_id": "central",
@@ -1905,7 +1923,7 @@
     "reservation_required": true,
     "genre": null,
     "note": null,
-    "instructor_id": "i5046"
+    "instructor_id": "i5005"
   },
   {
     "gym_id": "central",
@@ -1923,7 +1941,7 @@
     "reservation_required": false,
     "genre": null,
     "note": null,
-    "instructor_id": "i5043"
+    "instructor_id": "i5006"
   },
   {
     "gym_id": "central",
@@ -1934,7 +1952,7 @@
     "day": "金",
     "start": "20:00",
     "end": "20:40",
-    "class_name": "エアサイクルフィットネス/パワーライド",
+    "class_name": "エアサイクルフィットネス パワーライド",
     "category": "CYCLING",
     "instructor": null,
     "studio": "第一スタジオ",
@@ -1958,7 +1976,7 @@
     "studio": "ジム",
     "reservation_required": true,
     "genre": null,
-    "note": "ｼﾞﾑｽﾓ",
+    "note": "ジムスモ",
     "instructor_id": null
   },
   {
@@ -1970,13 +1988,13 @@
     "day": "火",
     "start": "20:10",
     "end": "20:20",
-    "class_name": "コアポールヨガ",
-    "category": "YOGA",
+    "class_name": "コアポールエクササイズ",
+    "category": "STRENGTH & CORE",
     "instructor": null,
     "studio": "ジム",
     "reservation_required": true,
     "genre": null,
-    "note": "*ｸﾗﾌﾞ限定",
+    "note": "ジムスモ",
     "instructor_id": null
   },
   {
@@ -1994,7 +2012,7 @@
     "studio": "ジム",
     "reservation_required": true,
     "genre": null,
-    "note": "ｼﾞﾑｽﾓ",
+    "note": "ジムスモ",
     "instructor_id": null
   },
   {
@@ -2031,7 +2049,7 @@
     "reservation_required": false,
     "genre": null,
     "note": null,
-    "instructor_id": "i5042"
+    "instructor_id": "i5004"
   },
   {
     "gym_id": "central",
@@ -2049,7 +2067,7 @@
     "reservation_required": true,
     "genre": null,
     "note": null,
-    "instructor_id": "i3581"
+    "instructor_id": "i3513"
   },
   {
     "gym_id": "central",
@@ -2059,9 +2077,9 @@
     "prefecture": "東京都",
     "day": "月",
     "start": "21:00",
-    "end": "21:30",
-    "class_name": "ボディメイクトレーニング",
-    "category": "STRENGTH & CORE",
+    "end": "21:40",
+    "class_name": "Pilates Shape",
+    "category": "PILATES",
     "instructor": null,
     "studio": "第一スタジオ",
     "reservation_required": true,
@@ -2093,6 +2111,24 @@
     "store": "セントラルフィットネスクラブ24 下北沢",
     "region": "関東",
     "prefecture": "東京都",
+    "day": "金",
+    "start": "21:00",
+    "end": "21:40",
+    "class_name": "HOTヨガ",
+    "category": "HOT YOGA",
+    "instructor": null,
+    "studio": "第一スタジオ",
+    "reservation_required": true,
+    "genre": null,
+    "note": "CSLive",
+    "instructor_id": null
+  },
+  {
+    "gym_id": "central",
+    "store_id": "shimokitazawa",
+    "store": "セントラルフィットネスクラブ24 下北沢",
+    "region": "関東",
+    "prefecture": "東京都",
     "day": "月",
     "start": "21:10",
     "end": "21:20",
@@ -2102,7 +2138,7 @@
     "studio": "ジム",
     "reservation_required": true,
     "genre": null,
-    "note": "ｼﾞﾑｽﾓ",
+    "note": "ジムスモ",
     "instructor_id": null
   },
   {
@@ -2120,7 +2156,7 @@
     "studio": "ジム",
     "reservation_required": true,
     "genre": null,
-    "note": "ｼﾞﾑｽﾓ",
+    "note": "ジムスモ",
     "instructor_id": null
   },
   {
@@ -2138,7 +2174,7 @@
     "studio": "ジム",
     "reservation_required": true,
     "genre": null,
-    "note": "ｼﾞﾑｽﾓ",
+    "note": "ジムスモ",
     "instructor_id": null
   },
   {
@@ -2156,25 +2192,7 @@
     "studio": "ジム",
     "reservation_required": true,
     "genre": null,
-    "note": "ｼﾞﾑｽﾓ",
+    "note": "ジムスモ",
     "instructor_id": null
-  },
-  {
-    "gym_id": "central",
-    "store_id": "shimokitazawa",
-    "store": "セントラルフィットネスクラブ24 下北沢",
-    "region": "関東",
-    "prefecture": "東京都",
-    "day": "金",
-    "start": "21:10",
-    "end": "21:40",
-    "class_name": "ダンスファン",
-    "category": "JAZZ DANCE",
-    "instructor": "歌川",
-    "studio": "第一スタジオ",
-    "reservation_required": true,
-    "genre": null,
-    "note": null,
-    "instructor_id": "i3505"
   }
 ]

@@ -5,6 +5,24 @@
     "store": "コパンスポーツクラブ近江八幡",
     "region": "近畿",
     "prefecture": "滋賀県",
+    "day": "火",
+    "start": "09:45",
+    "end": "10:30",
+    "class_name": "初級ステップ",
+    "category": "STEP",
+    "instructor": null,
+    "studio": "スタジオ",
+    "reservation_required": false,
+    "genre": null,
+    "note": null,
+    "instructor_id": null
+  },
+  {
+    "gym_id": "copan",
+    "store_id": "omihachiman",
+    "store": "コパンスポーツクラブ近江八幡",
+    "region": "近畿",
+    "prefecture": "滋賀県",
     "day": "水",
     "start": "09:30",
     "end": "10:00",
@@ -15,7 +33,7 @@
     "reservation_required": false,
     "genre": null,
     "note": null,
-    "instructor_id": "i6230"
+    "instructor_id": "i6238"
   },
   {
     "gym_id": "copan",
@@ -33,7 +51,7 @@
     "reservation_required": false,
     "genre": null,
     "note": null,
-    "instructor_id": "i6231"
+    "instructor_id": "i6239"
   },
   {
     "gym_id": "copan",
@@ -51,61 +69,7 @@
     "reservation_required": false,
     "genre": null,
     "note": null,
-    "instructor_id": "i6232"
-  },
-  {
-    "gym_id": "copan",
-    "store_id": "omihachiman",
-    "store": "コパンスポーツクラブ近江八幡",
-    "region": "近畿",
-    "prefecture": "滋賀県",
-    "day": "水",
-    "start": "10:15",
-    "end": "11:00",
-    "class_name": "初級エアロ",
-    "category": "AEROBICS",
-    "instructor": "前田妙子",
-    "studio": "スタジオ",
-    "reservation_required": false,
-    "genre": null,
-    "note": null,
-    "instructor_id": "i6230"
-  },
-  {
-    "gym_id": "copan",
-    "store_id": "omihachiman",
-    "store": "コパンスポーツクラブ近江八幡",
-    "region": "近畿",
-    "prefecture": "滋賀県",
-    "day": "金",
-    "start": "10:30",
-    "end": "11:15",
-    "class_name": "リラクゼーションヨガ",
-    "category": "YOGA",
-    "instructor": "福田美和",
-    "studio": "スタジオ",
-    "reservation_required": false,
-    "genre": null,
-    "note": null,
-    "instructor_id": "i6231"
-  },
-  {
-    "gym_id": "copan",
-    "store_id": "omihachiman",
-    "store": "コパンスポーツクラブ近江八幡",
-    "region": "近畿",
-    "prefecture": "滋賀県",
-    "day": "土",
-    "start": "10:30",
-    "end": "11:15",
-    "class_name": "初級ステップ",
-    "category": "STEP",
-    "instructor": "北村郁",
-    "studio": "スタジオ",
-    "reservation_required": false,
-    "genre": null,
-    "note": null,
-    "instructor_id": "i6232"
+    "instructor_id": "i6240"
   },
   {
     "gym_id": "copan",
@@ -118,12 +82,12 @@
     "end": "11:30",
     "class_name": "ヨガ",
     "category": "YOGA",
-    "instructor": "東あゆみ",
+    "instructor": "福田美和",
     "studio": "スタジオ",
     "reservation_required": false,
     "genre": null,
     "note": null,
-    "instructor_id": "i6233"
+    "instructor_id": "i6239"
   },
   {
     "gym_id": "copan",
@@ -141,25 +105,7 @@
     "reservation_required": false,
     "genre": null,
     "note": null,
-    "instructor_id": "i6231"
-  },
-  {
-    "gym_id": "copan",
-    "store_id": "omihachiman",
-    "store": "コパンスポーツクラブ近江八幡",
-    "region": "近畿",
-    "prefecture": "滋賀県",
-    "day": "火",
-    "start": "10:00",
-    "end": "10:30",
-    "class_name": "初級ステップ",
-    "category": "STEP",
-    "instructor": "國友",
-    "studio": "スタジオ",
-    "reservation_required": false,
-    "genre": null,
-    "note": "國友",
-    "instructor_id": "i6234"
+    "instructor_id": "i6239"
   },
   {
     "gym_id": "copan",
@@ -170,14 +116,14 @@
     "day": "火",
     "start": "10:45",
     "end": "11:30",
-    "class_name": "ダンスエアロ",
-    "category": "JAZZ DANCE",
-    "instructor": "國友",
+    "class_name": "エアロビクス",
+    "category": "AEROBICS",
+    "instructor": null,
     "studio": "スタジオ",
     "reservation_required": false,
     "genre": null,
-    "note": "國友",
-    "instructor_id": "i6234"
+    "note": null,
+    "instructor_id": null
   },
   {
     "gym_id": "copan",
@@ -186,16 +132,16 @@
     "region": "近畿",
     "prefecture": "滋賀県",
     "day": "水",
-    "start": "11:15",
-    "end": "12:00",
-    "class_name": "ストリートダンス",
-    "category": "STREET DANCE",
-    "instructor": "小針菜穂子",
+    "start": "10:15",
+    "end": "11:00",
+    "class_name": "初級エアロ",
+    "category": "AEROBICS",
+    "instructor": "前田妙子",
     "studio": "スタジオ",
     "reservation_required": false,
     "genre": null,
     "note": null,
-    "instructor_id": "i6235"
+    "instructor_id": "i6238"
   },
   {
     "gym_id": "copan",
@@ -204,16 +150,34 @@
     "region": "近畿",
     "prefecture": "滋賀県",
     "day": "金",
-    "start": "11:30",
-    "end": "12:15",
-    "class_name": "初級エアロ",
-    "category": "AEROBICS",
+    "start": "10:30",
+    "end": "11:15",
+    "class_name": "リラクゼーションヨガ",
+    "category": "YOGA",
+    "instructor": "福田美和",
+    "studio": "スタジオ",
+    "reservation_required": false,
+    "genre": null,
+    "note": null,
+    "instructor_id": "i6239"
+  },
+  {
+    "gym_id": "copan",
+    "store_id": "omihachiman",
+    "store": "コパンスポーツクラブ近江八幡",
+    "region": "近畿",
+    "prefecture": "滋賀県",
+    "day": "土",
+    "start": "10:30",
+    "end": "11:15",
+    "class_name": "初級ステップ",
+    "category": "STEP",
     "instructor": "北村郁",
     "studio": "スタジオ",
     "reservation_required": false,
     "genre": null,
     "note": null,
-    "instructor_id": "i6232"
+    "instructor_id": "i6240"
   },
   {
     "gym_id": "copan",
@@ -224,14 +188,14 @@
     "day": "日",
     "start": "11:45",
     "end": "12:15",
-    "class_name": "体幹トレーニング",
-    "category": "STRENGTH & CORE",
-    "instructor": "東あゆみ",
+    "class_name": "ストレッチ",
+    "category": "STRETCH & RELAX",
+    "instructor": "福田美和",
     "studio": "スタジオ",
     "reservation_required": false,
     "genre": null,
     "note": null,
-    "instructor_id": "i6233"
+    "instructor_id": "i6239"
   },
   {
     "gym_id": "copan",
@@ -249,7 +213,7 @@
     "reservation_required": false,
     "genre": null,
     "note": null,
-    "instructor_id": "i6233"
+    "instructor_id": "i6241"
   },
   {
     "gym_id": "copan",
@@ -285,7 +249,7 @@
     "reservation_required": false,
     "genre": null,
     "note": null,
-    "instructor_id": "i6236"
+    "instructor_id": "i6242"
   },
   {
     "gym_id": "copan",
@@ -294,16 +258,16 @@
     "region": "近畿",
     "prefecture": "滋賀県",
     "day": "水",
-    "start": "12:15",
-    "end": "13:00",
-    "class_name": "ヨガ",
-    "category": "YOGA",
-    "instructor": "鈴木真弥",
+    "start": "11:15",
+    "end": "12:00",
+    "class_name": "ストリートダンス",
+    "category": "STREET DANCE",
+    "instructor": "小針菜穂子",
     "studio": "スタジオ",
     "reservation_required": false,
     "genre": null,
     "note": null,
-    "instructor_id": "i6237"
+    "instructor_id": "i6243"
   },
   {
     "gym_id": "copan",
@@ -312,16 +276,16 @@
     "region": "近畿",
     "prefecture": "滋賀県",
     "day": "金",
-    "start": "12:30",
-    "end": "13:15",
-    "class_name": "RITMOS",
-    "category": "RITMOS",
-    "instructor": "RIE",
+    "start": "11:30",
+    "end": "12:15",
+    "class_name": "初級エアロ",
+    "category": "AEROBICS",
+    "instructor": "北村郁",
     "studio": "スタジオ",
     "reservation_required": false,
     "genre": null,
     "note": null,
-    "instructor_id": "i6238"
+    "instructor_id": "i6240"
   },
   {
     "gym_id": "copan",
@@ -330,34 +294,16 @@
     "region": "近畿",
     "prefecture": "滋賀県",
     "day": "土",
-    "start": "12:00",
+    "start": "11:45",
     "end": "12:30",
-    "class_name": "フィギュア8",
-    "category": "OTHER",
-    "instructor": "和香",
+    "class_name": "ビートボクシング",
+    "category": "BOXING",
+    "instructor": "村田IR",
     "studio": "スタジオ",
     "reservation_required": false,
     "genre": null,
     "note": null,
-    "instructor_id": "i6239"
-  },
-  {
-    "gym_id": "copan",
-    "store_id": "omihachiman",
-    "store": "コパンスポーツクラブ近江八幡",
-    "region": "近畿",
-    "prefecture": "滋賀県",
-    "day": "土",
-    "start": "12:45",
-    "end": "13:30",
-    "class_name": "ピラティス",
-    "category": "PILATES",
-    "instructor": "和香",
-    "studio": "スタジオ",
-    "reservation_required": false,
-    "genre": null,
-    "note": null,
-    "instructor_id": "i6239"
+    "instructor_id": "i6244"
   },
   {
     "gym_id": "copan",
@@ -375,7 +321,7 @@
     "reservation_required": false,
     "genre": null,
     "note": null,
-    "instructor_id": "i6239"
+    "instructor_id": "i6245"
   },
   {
     "gym_id": "copan",
@@ -393,7 +339,7 @@
     "reservation_required": false,
     "genre": null,
     "note": null,
-    "instructor_id": "i6236"
+    "instructor_id": "i6242"
   },
   {
     "gym_id": "copan",
@@ -402,16 +348,16 @@
     "region": "近畿",
     "prefecture": "滋賀県",
     "day": "水",
-    "start": "13:15",
-    "end": "14:00",
-    "class_name": "RITMOS",
-    "category": "RITMOS",
+    "start": "12:15",
+    "end": "13:00",
+    "class_name": "ヨガ",
+    "category": "YOGA",
     "instructor": "鈴木真弥",
     "studio": "スタジオ",
     "reservation_required": false,
     "genre": null,
     "note": null,
-    "instructor_id": "i6237"
+    "instructor_id": "i6246"
   },
   {
     "gym_id": "copan",
@@ -420,16 +366,16 @@
     "region": "近畿",
     "prefecture": "滋賀県",
     "day": "金",
-    "start": "13:30",
-    "end": "14:15",
-    "class_name": "SALSATIONR",
-    "category": "SALSATION",
+    "start": "12:30",
+    "end": "13:15",
+    "class_name": "RITMOS",
+    "category": "RITMOS",
     "instructor": "RIE",
     "studio": "スタジオ",
     "reservation_required": false,
     "genre": null,
     "note": null,
-    "instructor_id": "i6238"
+    "instructor_id": "i6247"
   },
   {
     "gym_id": "copan",
@@ -438,16 +384,16 @@
     "region": "近畿",
     "prefecture": "滋賀県",
     "day": "土",
-    "start": "13:45",
-    "end": "14:30",
-    "class_name": "ヨガ",
-    "category": "YOGA",
-    "instructor": "小林勤",
+    "start": "12:45",
+    "end": "13:30",
+    "class_name": "自重トレーニング",
+    "category": "STRENGTH & CORE",
+    "instructor": "村田IR",
     "studio": "スタジオ",
     "reservation_required": false,
     "genre": null,
     "note": null,
-    "instructor_id": "i6240"
+    "instructor_id": "i6244"
   },
   {
     "gym_id": "copan",
@@ -465,7 +411,7 @@
     "reservation_required": false,
     "genre": null,
     "note": null,
-    "instructor_id": "i6239"
+    "instructor_id": "i6245"
   },
   {
     "gym_id": "copan",
@@ -483,7 +429,7 @@
     "reservation_required": false,
     "genre": null,
     "note": null,
-    "instructor_id": "i6232"
+    "instructor_id": "i6240"
   },
   {
     "gym_id": "copan",
@@ -492,16 +438,16 @@
     "region": "近畿",
     "prefecture": "滋賀県",
     "day": "水",
-    "start": "19:30",
-    "end": "20:15",
-    "class_name": "バレトン",
-    "category": "BALLET",
-    "instructor": "和香",
+    "start": "13:15",
+    "end": "14:00",
+    "class_name": "RITMOS",
+    "category": "RITMOS",
+    "instructor": "鈴木真弥",
     "studio": "スタジオ",
     "reservation_required": false,
     "genre": null,
     "note": null,
-    "instructor_id": "i6239"
+    "instructor_id": "i6246"
   },
   {
     "gym_id": "copan",
@@ -510,16 +456,16 @@
     "region": "近畿",
     "prefecture": "滋賀県",
     "day": "金",
-    "start": "19:15",
-    "end": "20:00",
-    "class_name": "エアロビクス",
-    "category": "AEROBICS",
-    "instructor": "伊庭麻理子",
+    "start": "13:30",
+    "end": "14:15",
+    "class_name": "SALSATIONR",
+    "category": "SALSATION",
+    "instructor": "RIE",
     "studio": "スタジオ",
     "reservation_required": false,
     "genre": null,
     "note": null,
-    "instructor_id": "i6241"
+    "instructor_id": "i6247"
   },
   {
     "gym_id": "copan",
@@ -528,34 +474,16 @@
     "region": "近畿",
     "prefecture": "滋賀県",
     "day": "土",
-    "start": "19:00",
-    "end": "19:30",
-    "class_name": "お腹スッキリ",
-    "category": "STRENGTH & CORE",
-    "instructor": "東あゆみ",
+    "start": "13:45",
+    "end": "14:30",
+    "class_name": "ヨガ",
+    "category": "YOGA",
+    "instructor": "小林勤",
     "studio": "スタジオ",
     "reservation_required": false,
     "genre": null,
     "note": null,
-    "instructor_id": "i6233"
-  },
-  {
-    "gym_id": "copan",
-    "store_id": "omihachiman",
-    "store": "コパンスポーツクラブ近江八幡",
-    "region": "近畿",
-    "prefecture": "滋賀県",
-    "day": "土",
-    "start": "19:45",
-    "end": "20:30",
-    "class_name": "ストレッチポール",
-    "category": "STRETCH & RELAX",
-    "instructor": "東あゆみ",
-    "studio": "スタジオ",
-    "reservation_required": false,
-    "genre": null,
-    "note": null,
-    "instructor_id": "i6233"
+    "instructor_id": "i6248"
   },
   {
     "gym_id": "copan",
@@ -573,7 +501,7 @@
     "reservation_required": false,
     "genre": null,
     "note": null,
-    "instructor_id": "i6230"
+    "instructor_id": "i6238"
   },
   {
     "gym_id": "copan",
@@ -591,7 +519,7 @@
     "reservation_required": false,
     "genre": null,
     "note": null,
-    "instructor_id": "i6242"
+    "instructor_id": "i6249"
   },
   {
     "gym_id": "copan",
@@ -600,16 +528,16 @@
     "region": "近畿",
     "prefecture": "滋賀県",
     "day": "水",
-    "start": "20:30",
-    "end": "21:15",
-    "class_name": "ピラティス",
-    "category": "PILATES",
+    "start": "19:30",
+    "end": "20:15",
+    "class_name": "バレトン",
+    "category": "BALLET",
     "instructor": "和香",
     "studio": "スタジオ",
     "reservation_required": false,
     "genre": null,
     "note": null,
-    "instructor_id": "i6239"
+    "instructor_id": "i6245"
   },
   {
     "gym_id": "copan",
@@ -618,11 +546,47 @@
     "region": "近畿",
     "prefecture": "滋賀県",
     "day": "金",
-    "start": "20:15",
-    "end": "21:00",
-    "class_name": "初級ステップ",
-    "category": "STEP",
+    "start": "19:15",
+    "end": "20:00",
+    "class_name": "エアロビクス",
+    "category": "AEROBICS",
     "instructor": "伊庭麻理子",
+    "studio": "スタジオ",
+    "reservation_required": false,
+    "genre": null,
+    "note": null,
+    "instructor_id": "i6250"
+  },
+  {
+    "gym_id": "copan",
+    "store_id": "omihachiman",
+    "store": "コパンスポーツクラブ近江八幡",
+    "region": "近畿",
+    "prefecture": "滋賀県",
+    "day": "土",
+    "start": "19:00",
+    "end": "19:30",
+    "class_name": "お腹スッキリ",
+    "category": "STRENGTH & CORE",
+    "instructor": "東あゆみ",
+    "studio": "スタジオ",
+    "reservation_required": false,
+    "genre": null,
+    "note": null,
+    "instructor_id": "i6241"
+  },
+  {
+    "gym_id": "copan",
+    "store_id": "omihachiman",
+    "store": "コパンスポーツクラブ近江八幡",
+    "region": "近畿",
+    "prefecture": "滋賀県",
+    "day": "土",
+    "start": "19:45",
+    "end": "20:30",
+    "class_name": "ヨガ",
+    "category": "YOGA",
+    "instructor": "東あゆみ",
     "studio": "スタジオ",
     "reservation_required": false,
     "genre": null,
@@ -645,7 +609,7 @@
     "reservation_required": false,
     "genre": null,
     "note": null,
-    "instructor_id": "i6230"
+    "instructor_id": "i6238"
   },
   {
     "gym_id": "copan",
@@ -663,7 +627,43 @@
     "reservation_required": false,
     "genre": null,
     "note": null,
-    "instructor_id": "i6242"
+    "instructor_id": "i6249"
+  },
+  {
+    "gym_id": "copan",
+    "store_id": "omihachiman",
+    "store": "コパンスポーツクラブ近江八幡",
+    "region": "近畿",
+    "prefecture": "滋賀県",
+    "day": "水",
+    "start": "20:30",
+    "end": "21:15",
+    "class_name": "ピラティス",
+    "category": "PILATES",
+    "instructor": "和香",
+    "studio": "スタジオ",
+    "reservation_required": false,
+    "genre": null,
+    "note": null,
+    "instructor_id": "i6245"
+  },
+  {
+    "gym_id": "copan",
+    "store_id": "omihachiman",
+    "store": "コパンスポーツクラブ近江八幡",
+    "region": "近畿",
+    "prefecture": "滋賀県",
+    "day": "金",
+    "start": "20:15",
+    "end": "21:00",
+    "class_name": "初級ステップ",
+    "category": "STEP",
+    "instructor": "伊庭麻理子",
+    "studio": "スタジオ",
+    "reservation_required": false,
+    "genre": null,
+    "note": null,
+    "instructor_id": "i6250"
   },
   {
     "gym_id": "copan",
@@ -681,6 +681,6 @@
     "reservation_required": false,
     "genre": null,
     "note": null,
-    "instructor_id": "i6243"
+    "instructor_id": "i6251"
   }
 ]

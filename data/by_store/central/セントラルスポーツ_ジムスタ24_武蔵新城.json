@@ -15,7 +15,7 @@
     "reservation_required": false,
     "genre": null,
     "note": "R",
-    "instructor_id": "i3768"
+    "instructor_id": "i3706"
   },
   {
     "gym_id": "central",
@@ -28,12 +28,12 @@
     "end": "10:00",
     "class_name": "ポールde健康体操",
     "category": "WELLNESS",
-    "instructor": "野尻",
+    "instructor": "中村",
     "studio": "スタジオ",
     "reservation_required": false,
     "genre": null,
     "note": null,
-    "instructor_id": "i3769"
+    "instructor_id": "i3529"
   },
   {
     "gym_id": "central",
@@ -51,7 +51,7 @@
     "reservation_required": false,
     "genre": null,
     "note": null,
-    "instructor_id": "i3018"
+    "instructor_id": "i2956"
   },
   {
     "gym_id": "central",
@@ -69,7 +69,7 @@
     "reservation_required": false,
     "genre": null,
     "note": "*ｸﾗﾌﾞ限定",
-    "instructor_id": "i3002"
+    "instructor_id": "i2939"
   },
   {
     "gym_id": "central",
@@ -80,14 +80,14 @@
     "day": "金",
     "start": "10:20",
     "end": "10:50",
-    "class_name": "ビューティプロジェクト/KUBIRE",
-    "category": "OTHER",
-    "instructor": "野尻",
+    "class_name": "ビューティプロジェクト/ウエストライン",
+    "category": "STRENGTH & CORE",
+    "instructor": "中村",
     "studio": "スタジオ",
     "reservation_required": false,
     "genre": null,
     "note": null,
-    "instructor_id": "i3769"
+    "instructor_id": "i3529"
   },
   {
     "gym_id": "central",
@@ -105,7 +105,7 @@
     "reservation_required": false,
     "genre": null,
     "note": null,
-    "instructor_id": "i3345"
+    "instructor_id": "i3274"
   },
   {
     "gym_id": "central",
@@ -123,7 +123,7 @@
     "reservation_required": false,
     "genre": null,
     "note": null,
-    "instructor_id": "i3340"
+    "instructor_id": "i3269"
   },
   {
     "gym_id": "central",
@@ -141,7 +141,7 @@
     "reservation_required": false,
     "genre": null,
     "note": null,
-    "instructor_id": "i3002"
+    "instructor_id": "i2939"
   },
   {
     "gym_id": "central",
@@ -159,7 +159,7 @@
     "reservation_required": false,
     "genre": null,
     "note": null,
-    "instructor_id": "i3018"
+    "instructor_id": "i2956"
   },
   {
     "gym_id": "central",
@@ -195,7 +195,7 @@
     "reservation_required": false,
     "genre": null,
     "note": null,
-    "instructor_id": "i3340"
+    "instructor_id": "i3269"
   },
   {
     "gym_id": "central",
@@ -229,9 +229,9 @@
     "instructor": "パーソナルトレーナー",
     "studio": "パーソナルエリア",
     "reservation_required": true,
-    "genre": null,
+    "genre": "有料",
     "note": null,
-    "instructor_id": "i3770"
+    "instructor_id": "i3707"
   },
   {
     "gym_id": "central",
@@ -267,7 +267,7 @@
     "reservation_required": false,
     "genre": null,
     "note": null,
-    "instructor_id": "i3319"
+    "instructor_id": "i3250"
   },
   {
     "gym_id": "central",
@@ -285,7 +285,7 @@
     "reservation_required": false,
     "genre": null,
     "note": "*ｸﾗﾌﾞ限定",
-    "instructor_id": "i3345"
+    "instructor_id": "i3274"
   },
   {
     "gym_id": "central",
@@ -311,24 +311,6 @@
     "store": "セントラルスポーツ ジムスタ24 武蔵新城",
     "region": "関東",
     "prefecture": "神奈川県",
-    "day": "水",
-    "start": "19:20",
-    "end": "20:00",
-    "class_name": "骨盤エクササイズ",
-    "category": "WELLNESS",
-    "instructor": "坂本",
-    "studio": "スタジオ",
-    "reservation_required": false,
-    "genre": null,
-    "note": "*ｸﾗﾌﾞ限定",
-    "instructor_id": "i3476"
-  },
-  {
-    "gym_id": "central",
-    "store_id": "gs-musashishinjo",
-    "store": "セントラルスポーツ ジムスタ24 武蔵新城",
-    "region": "関東",
-    "prefecture": "神奈川県",
     "day": "金",
     "start": "19:20",
     "end": "20:00",
@@ -339,6 +321,6 @@
     "reservation_required": false,
     "genre": null,
     "note": "R",
-    "instructor_id": "i3345"
+    "instructor_id": "i3274"
   }
 ]

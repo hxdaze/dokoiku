@@ -82,12 +82,12 @@
     "end": "12:00",
     "class_name": "リンパストレッチ/オンライン",
     "category": "STRETCH & RELAX",
-    "instructor": "アーカイヴ",
+    "instructor": "アーカイブ",
     "studio": "第二スタジオ",
     "reservation_required": false,
     "genre": null,
     "note": null,
-    "instructor_id": "i12410"
+    "instructor_id": "i12332"
   },
   {
     "gym_id": "konami",
@@ -98,14 +98,14 @@
     "day": "月",
     "start": "12:30",
     "end": "13:00",
-    "class_name": "美姿勢エクササイズ/オンライン",
-    "category": "WELLNESS",
-    "instructor": "アーカイブ",
+    "class_name": "レズミルズダンス30",
+    "category": "JAZZ DANCE",
+    "instructor": null,
     "studio": "第二スタジオ",
     "reservation_required": false,
     "genre": null,
-    "note": null,
-    "instructor_id": "i12276"
+    "note": "バーチャル",
+    "instructor_id": null
   },
   {
     "gym_id": "konami",
@@ -115,15 +115,15 @@
     "prefecture": "熊本県",
     "day": "月",
     "start": "13:30",
-    "end": "14:00",
-    "class_name": "ファンクショナルストレッチ30/オンライン",
-    "category": "STRENGTH & CORE",
+    "end": "14:15",
+    "class_name": "ヴィンヤサフローヨガ45/オンライン",
+    "category": "YOGA",
     "instructor": "OLL桜庭絵奈",
     "studio": "第二スタジオ",
     "reservation_required": false,
     "genre": null,
     "note": null,
-    "instructor_id": "i12411"
+    "instructor_id": "i12467"
   },
   {
     "gym_id": "konami",
@@ -134,14 +134,14 @@
     "day": "月",
     "start": "14:30",
     "end": "15:00",
-    "class_name": "ファンクショナルトレーニング30/オンライン",
-    "category": "STRENGTH & CORE",
-    "instructor": "OLL桜庭絵奈",
+    "class_name": "ストレッチ",
+    "category": "STRETCH & RELAX",
+    "instructor": "アーカイブ",
     "studio": "第二スタジオ",
     "reservation_required": false,
     "genre": null,
     "note": null,
-    "instructor_id": "i12411"
+    "instructor_id": "i12332"
   },
   {
     "gym_id": "konami",
@@ -195,7 +195,7 @@
     "reservation_required": false,
     "genre": null,
     "note": null,
-    "instructor_id": "i12412"
+    "instructor_id": "i12468"
   },
   {
     "gym_id": "konami",
@@ -278,14 +278,14 @@
     "day": "火",
     "start": "11:15",
     "end": "11:45",
-    "class_name": "ストレッチ/オンライン",
+    "class_name": "リンパストレッチ/オンライン",
     "category": "STRETCH & RELAX",
     "instructor": "アーカイブ",
     "studio": "第二スタジオ",
     "reservation_required": false,
     "genre": null,
     "note": null,
-    "instructor_id": "i12276"
+    "instructor_id": "i12332"
   },
   {
     "gym_id": "konami",
@@ -312,8 +312,8 @@
     "region": "九州・沖縄",
     "prefecture": "熊本県",
     "day": "火",
-    "start": "13:15",
-    "end": "14:00",
+    "start": "13:00",
+    "end": "13:45",
     "class_name": "筋膜リリース/オンライン",
     "category": "STRENGTH & CORE",
     "instructor": null,
@@ -332,8 +332,8 @@
     "day": "火",
     "start": "14:15",
     "end": "14:45",
-    "class_name": "ボディバランス30FX",
-    "category": "RUNNING",
+    "class_name": "レズミルズ・コア",
+    "category": "STRENGTH & CORE",
     "instructor": null,
     "studio": "第二スタジオ",
     "reservation_required": false,
@@ -429,7 +429,7 @@
     "reservation_required": false,
     "genre": null,
     "note": null,
-    "instructor_id": "i12412"
+    "instructor_id": "i12468"
   },
   {
     "gym_id": "konami",
@@ -456,16 +456,16 @@
     "region": "九州・沖縄",
     "prefecture": "熊本県",
     "day": "水",
-    "start": "11:15",
-    "end": "11:45",
-    "class_name": "美顔トレーニング/オンライン",
-    "category": "STRENGTH & CORE",
-    "instructor": "アーカイブ",
+    "start": "11:00",
+    "end": "11:30",
+    "class_name": "ポールストレッチ",
+    "category": "STRETCH & RELAX",
+    "instructor": "OLL松浦博之",
     "studio": "第二スタジオ",
     "reservation_required": false,
     "genre": null,
     "note": null,
-    "instructor_id": "i12276"
+    "instructor_id": "i12469"
   },
   {
     "gym_id": "konami",
@@ -483,7 +483,7 @@
     "reservation_required": false,
     "genre": null,
     "note": null,
-    "instructor_id": "i12413"
+    "instructor_id": "i12470"
   },
   {
     "gym_id": "konami",
@@ -501,7 +501,7 @@
     "reservation_required": false,
     "genre": null,
     "note": null,
-    "instructor_id": "i12413"
+    "instructor_id": "i12470"
   },
   {
     "gym_id": "konami",
@@ -512,14 +512,14 @@
     "day": "水",
     "start": "14:00",
     "end": "14:30",
-    "class_name": "レズミルズ・コア",
-    "category": "STRENGTH & CORE",
-    "instructor": null,
+    "class_name": "メガダンス30",
+    "category": "JAZZ DANCE",
+    "instructor": "アーカイブ",
     "studio": "第二スタジオ",
     "reservation_required": false,
     "genre": null,
-    "note": "バーチャル",
-    "instructor_id": null
+    "note": null,
+    "instructor_id": "i12332"
   },
   {
     "gym_id": "konami",
@@ -645,7 +645,7 @@
     "reservation_required": false,
     "genre": null,
     "note": null,
-    "instructor_id": "i12414"
+    "instructor_id": "i12471"
   },
   {
     "gym_id": "konami",
@@ -654,16 +654,16 @@
     "region": "九州・沖縄",
     "prefecture": "熊本県",
     "day": "木",
-    "start": "11:15",
-    "end": "11:45",
-    "class_name": "美姿勢エクササイズ/オンライン",
-    "category": "WELLNESS",
-    "instructor": null,
+    "start": "11:30",
+    "end": "12:00",
+    "class_name": "美顔トレーニング/オンライン",
+    "category": "STRENGTH & CORE",
+    "instructor": "アーカイブ",
     "studio": "第二スタジオ",
     "reservation_required": false,
     "genre": null,
     "note": null,
-    "instructor_id": null
+    "instructor_id": "i12332"
   },
   {
     "gym_id": "konami",
@@ -690,16 +690,16 @@
     "region": "九州・沖縄",
     "prefecture": "熊本県",
     "day": "木",
-    "start": "13:15",
-    "end": "13:45",
-    "class_name": "レズミルズダンス30",
+    "start": "13:45",
+    "end": "14:30",
+    "class_name": "レズミルズダンス45/オンライン",
     "category": "JAZZ DANCE",
-    "instructor": null,
+    "instructor": "OLL奥山妙子",
     "studio": "第二スタジオ",
     "reservation_required": false,
     "genre": null,
-    "note": "バーチャル",
-    "instructor_id": null
+    "note": null,
+    "instructor_id": "i12472"
   },
   {
     "gym_id": "konami",
@@ -708,8 +708,8 @@
     "region": "九州・沖縄",
     "prefecture": "熊本県",
     "day": "木",
-    "start": "14:15",
-    "end": "14:45",
+    "start": "14:45",
+    "end": "15:15",
     "class_name": "ストレッチ/オンライン",
     "category": "STRETCH & RELAX",
     "instructor": "アーカイブ",
@@ -717,7 +717,7 @@
     "reservation_required": false,
     "genre": null,
     "note": null,
-    "instructor_id": "i12276"
+    "instructor_id": "i12332"
   },
   {
     "gym_id": "konami",
@@ -854,14 +854,14 @@
     "day": "土",
     "start": "13:15",
     "end": "13:45",
-    "class_name": "ボディアタック30/オンライン",
-    "category": "MARTIAL ARTS",
+    "class_name": "ストレッチ",
+    "category": "STRETCH & RELAX",
     "instructor": "アーカイブ",
     "studio": "第二スタジオ",
     "reservation_required": false,
     "genre": null,
     "note": null,
-    "instructor_id": "i12276"
+    "instructor_id": "i12332"
   },
   {
     "gym_id": "konami",
@@ -879,7 +879,7 @@
     "reservation_required": false,
     "genre": null,
     "note": null,
-    "instructor_id": "i12276"
+    "instructor_id": "i12332"
   },
   {
     "gym_id": "konami",
@@ -915,7 +915,7 @@
     "reservation_required": false,
     "genre": null,
     "note": null,
-    "instructor_id": "i12276"
+    "instructor_id": "i12332"
   },
   {
     "gym_id": "konami",
@@ -962,14 +962,14 @@
     "day": "日",
     "start": "11:00",
     "end": "11:30",
-    "class_name": "ストレッチ/オンライン",
-    "category": "STRETCH & RELAX",
+    "class_name": "レズミルズダンス30",
+    "category": "JAZZ DANCE",
     "instructor": "アーカイブ",
     "studio": "第二スタジオ",
     "reservation_required": false,
     "genre": null,
-    "note": null,
-    "instructor_id": "i12276"
+    "note": "バーチャル",
+    "instructor_id": "i12332"
   },
   {
     "gym_id": "konami",
@@ -1023,7 +1023,7 @@
     "reservation_required": false,
     "genre": null,
     "note": null,
-    "instructor_id": "i12276"
+    "instructor_id": "i12332"
   },
   {
     "gym_id": "konami",

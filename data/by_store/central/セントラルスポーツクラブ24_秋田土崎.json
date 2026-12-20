@@ -15,7 +15,7 @@
     "reservation_required": true,
     "genre": null,
     "note": null,
-    "instructor_id": "i2865"
+    "instructor_id": "i2802"
   },
   {
     "gym_id": "central",
@@ -26,14 +26,14 @@
     "day": "火",
     "start": "10:10",
     "end": "10:50",
-    "class_name": "シンプルエアロ",
-    "category": "AEROBICS",
-    "instructor": "藤平",
+    "class_name": "ファンクショナルコンディショニング",
+    "category": "STRENGTH & CORE",
+    "instructor": "細部",
     "studio": "スタジオ",
     "reservation_required": false,
     "genre": null,
     "note": null,
-    "instructor_id": "i2869"
+    "instructor_id": "i2799"
   },
   {
     "gym_id": "central",
@@ -51,7 +51,7 @@
     "reservation_required": false,
     "genre": null,
     "note": null,
-    "instructor_id": "i2865"
+    "instructor_id": "i2802"
   },
   {
     "gym_id": "central",
@@ -69,7 +69,7 @@
     "reservation_required": false,
     "genre": null,
     "note": null,
-    "instructor_id": "i2874"
+    "instructor_id": "i2809"
   },
   {
     "gym_id": "central",
@@ -87,7 +87,7 @@
     "reservation_required": false,
     "genre": null,
     "note": null,
-    "instructor_id": "i2874"
+    "instructor_id": "i2809"
   },
   {
     "gym_id": "central",
@@ -105,7 +105,7 @@
     "reservation_required": false,
     "genre": null,
     "note": "R",
-    "instructor_id": "i2874"
+    "instructor_id": "i2809"
   },
   {
     "gym_id": "central",
@@ -123,7 +123,7 @@
     "reservation_required": false,
     "genre": null,
     "note": null,
-    "instructor_id": "i2883"
+    "instructor_id": "i2815"
   },
   {
     "gym_id": "central",
@@ -141,7 +141,7 @@
     "reservation_required": false,
     "genre": null,
     "note": null,
-    "instructor_id": "i2868"
+    "instructor_id": "i5239"
   },
   {
     "gym_id": "central",
@@ -154,12 +154,12 @@
     "end": "10:45",
     "class_name": "アクアウォーク&トレーニング",
     "category": "AQUA",
-    "instructor": "安田",
+    "instructor": "保坂",
     "studio": null,
     "reservation_required": false,
     "genre": null,
     "note": null,
-    "instructor_id": "i2865"
+    "instructor_id": "i2815"
   },
   {
     "gym_id": "central",
@@ -177,7 +177,7 @@
     "reservation_required": false,
     "genre": null,
     "note": null,
-    "instructor_id": "i5262"
+    "instructor_id": "i5240"
   },
   {
     "gym_id": "central",
@@ -188,7 +188,7 @@
     "day": "土",
     "start": "10:15",
     "end": "10:45",
-    "class_name": "ボディメイクトレーニング",
+    "class_name": "エアロサーキット",
     "category": "STRENGTH & CORE",
     "instructor": null,
     "studio": "スタジオ",
@@ -206,14 +206,14 @@
     "day": "日",
     "start": "10:15",
     "end": "10:45",
-    "class_name": "シンプルエアロ",
-    "category": "AEROBICS",
-    "instructor": "藤平",
+    "class_name": "シェイプパンプ",
+    "category": "STRENGTH & CORE",
+    "instructor": "松冨",
     "studio": "スタジオ",
     "reservation_required": false,
     "genre": null,
     "note": null,
-    "instructor_id": "i2869"
+    "instructor_id": "i5239"
   },
   {
     "gym_id": "central",
@@ -239,6 +239,24 @@
     "store": "セントラルスポーツクラブ24 秋田土崎",
     "region": "北海道・東北",
     "prefecture": "秋田県",
+    "day": "火",
+    "start": "11:00",
+    "end": "11:30",
+    "class_name": "水泳入門",
+    "category": "SWIMMING",
+    "instructor": "保坂",
+    "studio": null,
+    "reservation_required": false,
+    "genre": null,
+    "note": null,
+    "instructor_id": "i2815"
+  },
+  {
+    "gym_id": "central",
+    "store_id": "tsuchizaki",
+    "store": "セントラルスポーツクラブ24 秋田土崎",
+    "region": "北海道・東北",
+    "prefecture": "秋田県",
     "day": "水",
     "start": "11:00",
     "end": "11:40",
@@ -249,7 +267,7 @@
     "reservation_required": false,
     "genre": null,
     "note": null,
-    "instructor_id": "i2865"
+    "instructor_id": "i2802"
   },
   {
     "gym_id": "central",
@@ -267,7 +285,7 @@
     "reservation_required": false,
     "genre": null,
     "note": null,
-    "instructor_id": "i2883"
+    "instructor_id": "i2815"
   },
   {
     "gym_id": "central",
@@ -298,12 +316,12 @@
     "end": "11:30",
     "class_name": "バタフライ",
     "category": "HULA",
-    "instructor": "安田",
+    "instructor": "畠山",
     "studio": null,
     "reservation_required": false,
     "genre": null,
     "note": null,
-    "instructor_id": "i2865"
+    "instructor_id": "i5241"
   },
   {
     "gym_id": "central",
@@ -329,6 +347,24 @@
     "store": "セントラルスポーツクラブ24 秋田土崎",
     "region": "北海道・東北",
     "prefecture": "秋田県",
+    "day": "金",
+    "start": "11:00",
+    "end": "11:30",
+    "class_name": "平泳ぎ",
+    "category": "SWIMMING",
+    "instructor": "武田",
+    "studio": null,
+    "reservation_required": false,
+    "genre": null,
+    "note": null,
+    "instructor_id": "i5240"
+  },
+  {
+    "gym_id": "central",
+    "store_id": "tsuchizaki",
+    "store": "セントラルスポーツクラブ24 秋田土崎",
+    "region": "北海道・東北",
+    "prefecture": "秋田県",
     "day": "土",
     "start": "11:00",
     "end": "11:40",
@@ -339,43 +375,7 @@
     "reservation_required": false,
     "genre": null,
     "note": "*ｸﾗﾌﾞ限定",
-    "instructor_id": "i2870"
-  },
-  {
-    "gym_id": "central",
-    "store_id": "tsuchizaki",
-    "store": "セントラルスポーツクラブ24 秋田土崎",
-    "region": "北海道・東北",
-    "prefecture": "秋田県",
-    "day": "水",
-    "start": "11:40",
-    "end": "12:10",
-    "class_name": "クロール",
-    "category": "SWIMMING",
-    "instructor": "保坂",
-    "studio": null,
-    "reservation_required": false,
-    "genre": null,
-    "note": null,
-    "instructor_id": "i2883"
-  },
-  {
-    "gym_id": "central",
-    "store_id": "tsuchizaki",
-    "store": "セントラルスポーツクラブ24 秋田土崎",
-    "region": "北海道・東北",
-    "prefecture": "秋田県",
-    "day": "木",
-    "start": "11:40",
-    "end": "12:10",
-    "class_name": "背泳ぎ",
-    "category": "SWIMMING",
-    "instructor": "保坂",
-    "studio": null,
-    "reservation_required": false,
-    "genre": null,
-    "note": null,
-    "instructor_id": "i2883"
+    "instructor_id": "i2806"
   },
   {
     "gym_id": "central",
@@ -384,8 +384,44 @@
     "region": "北海道・東北",
     "prefecture": "秋田県",
     "day": "火",
-    "start": "11:50",
-    "end": "12:20",
+    "start": "11:45",
+    "end": "12:15",
+    "class_name": "スイムトレーニング",
+    "category": "SWIMMING",
+    "instructor": "畠山",
+    "studio": null,
+    "reservation_required": false,
+    "genre": null,
+    "note": null,
+    "instructor_id": "i5241"
+  },
+  {
+    "gym_id": "central",
+    "store_id": "tsuchizaki",
+    "store": "セントラルスポーツクラブ24 秋田土崎",
+    "region": "北海道・東北",
+    "prefecture": "秋田県",
+    "day": "水",
+    "start": "11:45",
+    "end": "12:15",
+    "class_name": "クロール",
+    "category": "SWIMMING",
+    "instructor": "保坂",
+    "studio": null,
+    "reservation_required": false,
+    "genre": null,
+    "note": null,
+    "instructor_id": "i2815"
+  },
+  {
+    "gym_id": "central",
+    "store_id": "tsuchizaki",
+    "store": "セントラルスポーツクラブ24 秋田土崎",
+    "region": "北海道・東北",
+    "prefecture": "秋田県",
+    "day": "木",
+    "start": "11:45",
+    "end": "12:15",
     "class_name": "背泳ぎ",
     "category": "SWIMMING",
     "instructor": "保坂",
@@ -393,7 +429,7 @@
     "reservation_required": false,
     "genre": null,
     "note": null,
-    "instructor_id": "i2883"
+    "instructor_id": "i2815"
   },
   {
     "gym_id": "central",
@@ -402,8 +438,8 @@
     "region": "北海道・東北",
     "prefecture": "秋田県",
     "day": "金",
-    "start": "11:50",
-    "end": "12:20",
+    "start": "11:45",
+    "end": "12:15",
     "class_name": "クロール",
     "category": "SWIMMING",
     "instructor": "保坂",
@@ -411,7 +447,7 @@
     "reservation_required": false,
     "genre": null,
     "note": null,
-    "instructor_id": "i2883"
+    "instructor_id": "i2815"
   },
   {
     "gym_id": "central",
@@ -422,8 +458,8 @@
     "day": "火",
     "start": "12:00",
     "end": "12:40",
-    "class_name": "ファイトアタックBEAT",
-    "category": "MARTIAL ARTS",
+    "class_name": "Pilates Shape",
+    "category": "PILATES",
     "instructor": null,
     "studio": "スタジオ",
     "reservation_required": false,
@@ -447,7 +483,7 @@
     "reservation_required": true,
     "genre": null,
     "note": null,
-    "instructor_id": "i2865"
+    "instructor_id": "i2802"
   },
   {
     "gym_id": "central",
@@ -465,7 +501,7 @@
     "reservation_required": true,
     "genre": null,
     "note": null,
-    "instructor_id": "i2868"
+    "instructor_id": "i5239"
   },
   {
     "gym_id": "central",
@@ -483,7 +519,7 @@
     "reservation_required": true,
     "genre": null,
     "note": null,
-    "instructor_id": "i2865"
+    "instructor_id": "i2802"
   },
   {
     "gym_id": "central",
@@ -501,7 +537,7 @@
     "reservation_required": false,
     "genre": null,
     "note": null,
-    "instructor_id": "i2868"
+    "instructor_id": "i5239"
   },
   {
     "gym_id": "central",
@@ -512,14 +548,14 @@
     "day": "木",
     "start": "12:00",
     "end": "12:40",
-    "class_name": "ファンクショナルトレーニング",
-    "category": "STRENGTH & CORE",
-    "instructor": "藤平",
+    "class_name": "ファイトアタックBEAT",
+    "category": "MARTIAL ARTS",
+    "instructor": "松冨",
     "studio": "スタジオ",
     "reservation_required": false,
     "genre": null,
     "note": null,
-    "instructor_id": "i2869"
+    "instructor_id": "i5239"
   },
   {
     "gym_id": "central",
@@ -537,7 +573,7 @@
     "reservation_required": false,
     "genre": null,
     "note": "R",
-    "instructor_id": "i2873"
+    "instructor_id": "i2808"
   },
   {
     "gym_id": "central",
@@ -555,43 +591,7 @@
     "reservation_required": false,
     "genre": null,
     "note": null,
-    "instructor_id": "i2873"
-  },
-  {
-    "gym_id": "central",
-    "store_id": "tsuchizaki",
-    "store": "セントラルスポーツクラブ24 秋田土崎",
-    "region": "北海道・東北",
-    "prefecture": "秋田県",
-    "day": "火",
-    "start": "12:30",
-    "end": "13:00",
-    "class_name": "フィンフリーコース",
-    "category": "SWIMMING",
-    "instructor": "保坂",
-    "studio": null,
-    "reservation_required": false,
-    "genre": null,
-    "note": null,
-    "instructor_id": "i2883"
-  },
-  {
-    "gym_id": "central",
-    "store_id": "tsuchizaki",
-    "store": "セントラルスポーツクラブ24 秋田土崎",
-    "region": "北海道・東北",
-    "prefecture": "秋田県",
-    "day": "金",
-    "start": "12:30",
-    "end": "13:00",
-    "class_name": "平泳ぎ",
-    "category": "SWIMMING",
-    "instructor": "松冨",
-    "studio": null,
-    "reservation_required": false,
-    "genre": null,
-    "note": null,
-    "instructor_id": "i2868"
+    "instructor_id": "i2808"
   },
   {
     "gym_id": "central",
@@ -600,16 +600,16 @@
     "region": "北海道・東北",
     "prefecture": "秋田県",
     "day": "日",
-    "start": "12:30",
+    "start": "12:20",
     "end": "13:00",
     "class_name": "ファイトアタックBEAT",
     "category": "MARTIAL ARTS",
-    "instructor": null,
+    "instructor": "松冨",
     "studio": "スタジオ",
     "reservation_required": false,
     "genre": null,
-    "note": "CSLive",
-    "instructor_id": null
+    "note": null,
+    "instructor_id": "i5239"
   },
   {
     "gym_id": "central",
@@ -617,17 +617,17 @@
     "store": "セントラルスポーツクラブ24 秋田土崎",
     "region": "北海道・東北",
     "prefecture": "秋田県",
-    "day": "木",
-    "start": "12:40",
-    "end": "13:10",
-    "class_name": "リズムCAMP",
-    "category": "JAZZ DANCE",
-    "instructor": null,
-    "studio": "スタジオ",
+    "day": "火",
+    "start": "12:25",
+    "end": "12:55",
+    "class_name": "フィンフリーコース",
+    "category": "SWIMMING",
+    "instructor": "保坂",
+    "studio": null,
     "reservation_required": false,
     "genre": null,
-    "note": "CSLive",
-    "instructor_id": null
+    "note": null,
+    "instructor_id": "i2815"
   },
   {
     "gym_id": "central",
@@ -645,7 +645,7 @@
     "reservation_required": false,
     "genre": null,
     "note": null,
-    "instructor_id": "i2874"
+    "instructor_id": "i2809"
   },
   {
     "gym_id": "central",
@@ -663,7 +663,25 @@
     "reservation_required": false,
     "genre": null,
     "note": null,
-    "instructor_id": "i2868"
+    "instructor_id": "i5239"
+  },
+  {
+    "gym_id": "central",
+    "store_id": "tsuchizaki",
+    "store": "セントラルスポーツクラブ24 秋田土崎",
+    "region": "北海道・東北",
+    "prefecture": "秋田県",
+    "day": "木",
+    "start": "12:50",
+    "end": "13:20",
+    "class_name": "リズムCAMP",
+    "category": "JAZZ DANCE",
+    "instructor": null,
+    "studio": "スタジオ",
+    "reservation_required": false,
+    "genre": null,
+    "note": "CSLive",
+    "instructor_id": null
   },
   {
     "gym_id": "central",
@@ -674,14 +692,14 @@
     "day": "金",
     "start": "12:50",
     "end": "13:20",
-    "class_name": "Down-Up Core",
-    "category": "STRENGTH & CORE",
+    "class_name": "フィールヨガ",
+    "category": "YOGA",
     "instructor": "武田",
     "studio": "スタジオ",
     "reservation_required": false,
     "genre": null,
     "note": null,
-    "instructor_id": "i5262"
+    "instructor_id": "i5240"
   },
   {
     "gym_id": "central",
@@ -699,7 +717,7 @@
     "reservation_required": true,
     "genre": null,
     "note": null,
-    "instructor_id": "i5263"
+    "instructor_id": "i5242"
   },
   {
     "gym_id": "central",
@@ -710,14 +728,14 @@
     "day": "日",
     "start": "13:20",
     "end": "14:00",
-    "class_name": "フィールヨガ",
-    "category": "YOGA",
+    "class_name": "Down-Up Core",
+    "category": "STRENGTH & CORE",
     "instructor": "武田",
     "studio": "スタジオ",
     "reservation_required": false,
     "genre": null,
     "note": null,
-    "instructor_id": "i5262"
+    "instructor_id": "i5240"
   },
   {
     "gym_id": "central",
@@ -735,7 +753,25 @@
     "reservation_required": false,
     "genre": null,
     "note": null,
-    "instructor_id": "i5264"
+    "instructor_id": "i5243"
+  },
+  {
+    "gym_id": "central",
+    "store_id": "tsuchizaki",
+    "store": "セントラルスポーツクラブ24 秋田土崎",
+    "region": "北海道・東北",
+    "prefecture": "秋田県",
+    "day": "日",
+    "start": "14:00",
+    "end": "14:40",
+    "class_name": "フィールヨガ",
+    "category": "YOGA",
+    "instructor": "武田",
+    "studio": "スタジオ",
+    "reservation_required": false,
+    "genre": null,
+    "note": null,
+    "instructor_id": "i5240"
   },
   {
     "gym_id": "central",
@@ -746,14 +782,32 @@
     "day": "日",
     "start": "14:10",
     "end": "14:40",
-    "class_name": "アクアダンス",
-    "category": "JAZZ DANCE",
-    "instructor": "武田",
+    "class_name": "AQUA SPLASH",
+    "category": "AQUA",
+    "instructor": "松冨",
     "studio": null,
     "reservation_required": false,
     "genre": null,
     "note": null,
-    "instructor_id": "i5262"
+    "instructor_id": "i5239"
+  },
+  {
+    "gym_id": "central",
+    "store_id": "tsuchizaki",
+    "store": "セントラルスポーツクラブ24 秋田土崎",
+    "region": "北海道・東北",
+    "prefecture": "秋田県",
+    "day": "日",
+    "start": "14:50",
+    "end": "15:10",
+    "class_name": "メディカルフィットネス/ロコモ予防・改善",
+    "category": "WELLNESS",
+    "instructor": null,
+    "studio": "スタジオ",
+    "reservation_required": false,
+    "genre": null,
+    "note": "CSLive",
+    "instructor_id": null
   },
   {
     "gym_id": "central",
@@ -771,7 +825,7 @@
     "reservation_required": true,
     "genre": null,
     "note": null,
-    "instructor_id": "i2865"
+    "instructor_id": "i2802"
   },
   {
     "gym_id": "central",
@@ -789,7 +843,7 @@
     "reservation_required": true,
     "genre": null,
     "note": null,
-    "instructor_id": "i2865"
+    "instructor_id": "i2802"
   },
   {
     "gym_id": "central",
@@ -802,12 +856,12 @@
     "end": "19:10",
     "class_name": "フィンフリーコース",
     "category": "SWIMMING",
-    "instructor": "武田",
+    "instructor": null,
     "studio": null,
     "reservation_required": false,
     "genre": null,
     "note": null,
-    "instructor_id": "i5262"
+    "instructor_id": null
   },
   {
     "gym_id": "central",
@@ -825,7 +879,7 @@
     "reservation_required": false,
     "genre": null,
     "note": null,
-    "instructor_id": "i2868"
+    "instructor_id": "i5239"
   },
   {
     "gym_id": "central",
@@ -843,7 +897,7 @@
     "reservation_required": false,
     "genre": null,
     "note": null,
-    "instructor_id": "i2865"
+    "instructor_id": "i2802"
   },
   {
     "gym_id": "central",
@@ -861,7 +915,7 @@
     "reservation_required": false,
     "genre": null,
     "note": null,
-    "instructor_id": "i2865"
+    "instructor_id": "i2802"
   },
   {
     "gym_id": "central",
@@ -897,7 +951,7 @@
     "reservation_required": false,
     "genre": null,
     "note": null,
-    "instructor_id": "i5262"
+    "instructor_id": "i5240"
   },
   {
     "gym_id": "central",
@@ -910,12 +964,12 @@
     "end": "19:50",
     "class_name": "シェイプパンプ",
     "category": "STRENGTH & CORE",
-    "instructor": null,
+    "instructor": "松冨",
     "studio": "スタジオ",
     "reservation_required": false,
     "genre": null,
-    "note": "CSLive",
-    "instructor_id": null
+    "note": null,
+    "instructor_id": "i5239"
   },
   {
     "gym_id": "central",
@@ -933,7 +987,7 @@
     "reservation_required": false,
     "genre": null,
     "note": "R",
-    "instructor_id": "i2883"
+    "instructor_id": "i2815"
   },
   {
     "gym_id": "central",
@@ -962,14 +1016,14 @@
     "day": "木",
     "start": "20:00",
     "end": "20:40",
-    "class_name": "フィールヨガ",
-    "category": "YOGA",
-    "instructor": "武田",
+    "class_name": "Pilates Shape",
+    "category": "PILATES",
+    "instructor": null,
     "studio": "スタジオ",
     "reservation_required": false,
     "genre": null,
-    "note": null,
-    "instructor_id": "i5262"
+    "note": "CSLive",
+    "instructor_id": null
   },
   {
     "gym_id": "central",
@@ -980,14 +1034,14 @@
     "day": "金",
     "start": "20:00",
     "end": "20:40",
-    "class_name": "ZenYoga",
-    "category": "YOGA",
+    "class_name": "ファイトアタックBEAT",
+    "category": "MARTIAL ARTS",
     "instructor": "松冨",
     "studio": "スタジオ",
     "reservation_required": false,
     "genre": null,
     "note": null,
-    "instructor_id": "i2868"
+    "instructor_id": "i5239"
   },
   {
     "gym_id": "central",
@@ -998,14 +1052,14 @@
     "day": "火",
     "start": "20:10",
     "end": "20:40",
-    "class_name": "クロール",
+    "class_name": "背泳ぎ",
     "category": "SWIMMING",
-    "instructor": "黒橋",
+    "instructor": "遠藤",
     "studio": null,
     "reservation_required": false,
     "genre": null,
     "note": null,
-    "instructor_id": "i5265"
+    "instructor_id": "i5244"
   },
   {
     "gym_id": "central",
@@ -1023,7 +1077,7 @@
     "reservation_required": false,
     "genre": null,
     "note": null,
-    "instructor_id": "i5262"
+    "instructor_id": "i5240"
   },
   {
     "gym_id": "central",
@@ -1034,14 +1088,14 @@
     "day": "木",
     "start": "20:10",
     "end": "20:40",
-    "class_name": "クロール",
+    "class_name": "初級水泳",
     "category": "SWIMMING",
-    "instructor": "杉山",
+    "instructor": "安田",
     "studio": null,
     "reservation_required": false,
     "genre": null,
     "note": null,
-    "instructor_id": "i5264"
+    "instructor_id": "i2802"
   },
   {
     "gym_id": "central",
@@ -1054,12 +1108,12 @@
     "end": "20:40",
     "class_name": "スイムトレーニング",
     "category": "SWIMMING",
-    "instructor": "杉山",
+    "instructor": "黒橋",
     "studio": null,
     "reservation_required": false,
     "genre": null,
     "note": null,
-    "instructor_id": "i5264"
+    "instructor_id": "i5245"
   },
   {
     "gym_id": "central",
@@ -1077,25 +1131,7 @@
     "reservation_required": true,
     "genre": null,
     "note": null,
-    "instructor_id": "i5263"
-  },
-  {
-    "gym_id": "central",
-    "store_id": "tsuchizaki",
-    "store": "セントラルスポーツクラブ24 秋田土崎",
-    "region": "北海道・東北",
-    "prefecture": "秋田県",
-    "day": "金",
-    "start": "20:40",
-    "end": "21:00",
-    "class_name": "カラダデトックス",
-    "category": "STRETCH & RELAX",
-    "instructor": null,
-    "studio": "スタジオ",
-    "reservation_required": false,
-    "genre": null,
-    "note": "CSLive",
-    "instructor_id": null
+    "instructor_id": "i5242"
   },
   {
     "gym_id": "central",
@@ -1106,13 +1142,13 @@
     "day": "火",
     "start": "20:50",
     "end": "21:10",
-    "class_name": "ボディメイクトレーニング",
-    "category": "STRENGTH & CORE",
+    "class_name": "X-CORE FIGHTING",
+    "category": "MARTIAL ARTS",
     "instructor": null,
     "studio": "スタジオ",
     "reservation_required": false,
     "genre": null,
-    "note": "CSLive",
+    "note": null,
     "instructor_id": null
   },
   {
@@ -1124,14 +1160,14 @@
     "day": "火",
     "start": "20:50",
     "end": "21:20",
-    "class_name": "背泳ぎ",
+    "class_name": "中級水泳",
     "category": "SWIMMING",
-    "instructor": "畠山",
+    "instructor": "武田",
     "studio": null,
     "reservation_required": false,
     "genre": null,
     "note": null,
-    "instructor_id": "i5266"
+    "instructor_id": "i5240"
   },
   {
     "gym_id": "central",
@@ -1160,14 +1196,14 @@
     "day": "水",
     "start": "20:50",
     "end": "21:20",
-    "class_name": "平泳ぎ",
+    "class_name": "クロール",
     "category": "SWIMMING",
     "instructor": "黒橋",
     "studio": null,
     "reservation_required": false,
     "genre": null,
     "note": null,
-    "instructor_id": "i5265"
+    "instructor_id": "i5245"
   },
   {
     "gym_id": "central",
@@ -1177,9 +1213,9 @@
     "prefecture": "秋田県",
     "day": "木",
     "start": "20:50",
-    "end": "21:20",
-    "class_name": "メディカルフィットネス/糖尿病予防・改善",
-    "category": "OTHER",
+    "end": "21:10",
+    "class_name": "X-CORE DANCING",
+    "category": "STRENGTH & CORE",
     "instructor": null,
     "studio": "スタジオ",
     "reservation_required": false,
@@ -1196,14 +1232,14 @@
     "day": "木",
     "start": "20:50",
     "end": "21:20",
-    "class_name": "平泳ぎ",
-    "category": "SWIMMING",
+    "class_name": "バタフライ",
+    "category": "HULA",
     "instructor": "杉山",
     "studio": null,
     "reservation_required": false,
     "genre": null,
     "note": null,
-    "instructor_id": "i5264"
+    "instructor_id": "i5243"
   },
   {
     "gym_id": "central",
@@ -1214,13 +1250,31 @@
     "day": "金",
     "start": "20:50",
     "end": "21:20",
-    "class_name": "バタフライ",
-    "category": "HULA",
+    "class_name": "フィンスイム",
+    "category": "SWIMMING",
     "instructor": "松冨",
     "studio": null,
     "reservation_required": false,
     "genre": null,
     "note": null,
-    "instructor_id": "i2868"
+    "instructor_id": "i5239"
+  },
+  {
+    "gym_id": "central",
+    "store_id": "tsuchizaki",
+    "store": "セントラルスポーツクラブ24 秋田土崎",
+    "region": "北海道・東北",
+    "prefecture": "秋田県",
+    "day": "金",
+    "start": "20:50",
+    "end": "21:30",
+    "class_name": "カラダデトックス",
+    "category": "STRETCH & RELAX",
+    "instructor": null,
+    "studio": "スタジオ",
+    "reservation_required": false,
+    "genre": null,
+    "note": "CSLive",
+    "instructor_id": null
   }
 ]

@@ -5,6 +5,24 @@
     "store": "コパンスポーツクラブ ベル",
     "region": "中部・北陸",
     "prefecture": "福井県",
+    "day": "月",
+    "start": "10:15",
+    "end": "11:00",
+    "class_name": "整美体操",
+    "category": "WELLNESS",
+    "instructor": "神平",
+    "studio": "スタジオ",
+    "reservation_required": false,
+    "genre": null,
+    "note": null,
+    "instructor_id": "i5957"
+  },
+  {
+    "gym_id": "copan",
+    "store_id": "bell",
+    "store": "コパンスポーツクラブ ベル",
+    "region": "中部・北陸",
+    "prefecture": "福井県",
     "day": "水",
     "start": "10:15",
     "end": "11:00",
@@ -15,7 +33,7 @@
     "reservation_required": false,
     "genre": null,
     "note": null,
-    "instructor_id": "i5975"
+    "instructor_id": "i5958"
   },
   {
     "gym_id": "copan",
@@ -33,7 +51,7 @@
     "reservation_required": false,
     "genre": null,
     "note": null,
-    "instructor_id": "i5976"
+    "instructor_id": "i5959"
   },
   {
     "gym_id": "copan",
@@ -51,25 +69,7 @@
     "reservation_required": false,
     "genre": null,
     "note": null,
-    "instructor_id": "i5977"
-  },
-  {
-    "gym_id": "copan",
-    "store_id": "bell",
-    "store": "コパンスポーツクラブ ベル",
-    "region": "中部・北陸",
-    "prefecture": "福井県",
-    "day": "月",
-    "start": "10:15",
-    "end": "11:00",
-    "class_name": "整美体操",
-    "category": "WELLNESS",
-    "instructor": "神平",
-    "studio": "スタジオ",
-    "reservation_required": false,
-    "genre": null,
-    "note": null,
-    "instructor_id": "i5978"
+    "instructor_id": "i5960"
   },
   {
     "gym_id": "copan",
@@ -87,7 +87,7 @@
     "reservation_required": false,
     "genre": null,
     "note": null,
-    "instructor_id": "i5979"
+    "instructor_id": "i5961"
   },
   {
     "gym_id": "copan",
@@ -105,7 +105,7 @@
     "reservation_required": false,
     "genre": null,
     "note": null,
-    "instructor_id": "i5979"
+    "instructor_id": "i5961"
   },
   {
     "gym_id": "copan",
@@ -123,7 +123,7 @@
     "reservation_required": false,
     "genre": null,
     "note": null,
-    "instructor_id": "i5979"
+    "instructor_id": "i5961"
   },
   {
     "gym_id": "copan",
@@ -141,7 +141,7 @@
     "reservation_required": false,
     "genre": null,
     "note": null,
-    "instructor_id": "i3039"
+    "instructor_id": "i2973"
   },
   {
     "gym_id": "copan",
@@ -154,12 +154,12 @@
     "end": "14:15",
     "class_name": "ステップサーキット",
     "category": "STEP",
-    "instructor": "漆崎",
+    "instructor": "Masaki",
     "studio": "スタジオ",
     "reservation_required": false,
     "genre": null,
     "note": null,
-    "instructor_id": "i5980"
+    "instructor_id": "i5962"
   },
   {
     "gym_id": "copan",
@@ -177,7 +177,25 @@
     "reservation_required": false,
     "genre": null,
     "note": null,
-    "instructor_id": "i3039"
+    "instructor_id": "i2973"
+  },
+  {
+    "gym_id": "copan",
+    "store_id": "bell",
+    "store": "コパンスポーツクラブ ベル",
+    "region": "中部・北陸",
+    "prefecture": "福井県",
+    "day": "日",
+    "start": "15:00",
+    "end": "15:45",
+    "class_name": "中級エアロ",
+    "category": "AEROBICS",
+    "instructor": "井田",
+    "studio": "スタジオ",
+    "reservation_required": false,
+    "genre": null,
+    "note": null,
+    "instructor_id": "i5960"
   },
   {
     "gym_id": "copan",
@@ -195,7 +213,7 @@
     "reservation_required": false,
     "genre": null,
     "note": null,
-    "instructor_id": "i5975"
+    "instructor_id": "i5958"
   },
   {
     "gym_id": "copan",
@@ -203,17 +221,17 @@
     "store": "コパンスポーツクラブ ベル",
     "region": "中部・北陸",
     "prefecture": "福井県",
-    "day": "日",
-    "start": "15:00",
-    "end": "15:45",
-    "class_name": "週替わりレッスン",
-    "category": "OTHER",
-    "instructor": null,
+    "day": "月",
+    "start": "18:15",
+    "end": "19:00",
+    "class_name": "ヨガ",
+    "category": "YOGA",
+    "instructor": "SAYURI",
     "studio": "スタジオ",
     "reservation_required": false,
     "genre": null,
     "note": null,
-    "instructor_id": null
+    "instructor_id": "i1086"
   },
   {
     "gym_id": "copan",
@@ -231,7 +249,7 @@
     "reservation_required": false,
     "genre": null,
     "note": null,
-    "instructor_id": "i3044"
+    "instructor_id": "i2978"
   },
   {
     "gym_id": "copan",
@@ -249,7 +267,7 @@
     "reservation_required": false,
     "genre": null,
     "note": null,
-    "instructor_id": "i5981"
+    "instructor_id": "i5963"
   },
   {
     "gym_id": "copan",
@@ -267,7 +285,7 @@
     "reservation_required": false,
     "genre": null,
     "note": null,
-    "instructor_id": "i5982"
+    "instructor_id": "i5964"
   },
   {
     "gym_id": "copan",
@@ -276,16 +294,16 @@
     "region": "中部・北陸",
     "prefecture": "福井県",
     "day": "月",
-    "start": "18:15",
-    "end": "19:00",
-    "class_name": "ヨガ",
-    "category": "YOGA",
+    "start": "19:15",
+    "end": "20:00",
+    "class_name": "ZUMBA",
+    "category": "ZUMBA",
     "instructor": "SAYURI",
     "studio": "スタジオ",
     "reservation_required": false,
     "genre": null,
     "note": null,
-    "instructor_id": "i1099"
+    "instructor_id": "i1086"
   },
   {
     "gym_id": "copan",
@@ -303,7 +321,7 @@
     "reservation_required": false,
     "genre": null,
     "note": null,
-    "instructor_id": "i5983"
+    "instructor_id": "i5962"
   },
   {
     "gym_id": "copan",
@@ -321,7 +339,7 @@
     "reservation_required": false,
     "genre": null,
     "note": null,
-    "instructor_id": "i5975"
+    "instructor_id": "i5958"
   },
   {
     "gym_id": "copan",
@@ -339,43 +357,7 @@
     "reservation_required": false,
     "genre": null,
     "note": null,
-    "instructor_id": "i5982"
-  },
-  {
-    "gym_id": "copan",
-    "store_id": "bell",
-    "store": "コパンスポーツクラブ ベル",
-    "region": "中部・北陸",
-    "prefecture": "福井県",
-    "day": "月",
-    "start": "19:15",
-    "end": "20:00",
-    "class_name": "ZUMBA",
-    "category": "ZUMBA",
-    "instructor": "SAYURI",
-    "studio": "スタジオ",
-    "reservation_required": false,
-    "genre": null,
-    "note": null,
-    "instructor_id": "i1099"
-  },
-  {
-    "gym_id": "copan",
-    "store_id": "bell",
-    "store": "コパンスポーツクラブ ベル",
-    "region": "中部・北陸",
-    "prefecture": "福井県",
-    "day": "木",
-    "start": "20:30",
-    "end": "21:00",
-    "class_name": "サーキット",
-    "category": "STRENGTH & CORE",
-    "instructor": "南",
-    "studio": "スタジオ",
-    "reservation_required": false,
-    "genre": null,
-    "note": null,
-    "instructor_id": "i5975"
+    "instructor_id": "i5964"
   },
   {
     "gym_id": "copan",
@@ -393,6 +375,24 @@
     "reservation_required": false,
     "genre": null,
     "note": null,
-    "instructor_id": "i5975"
+    "instructor_id": "i5958"
+  },
+  {
+    "gym_id": "copan",
+    "store_id": "bell",
+    "store": "コパンスポーツクラブ ベル",
+    "region": "中部・北陸",
+    "prefecture": "福井県",
+    "day": "木",
+    "start": "20:30",
+    "end": "21:00",
+    "class_name": "サーキット",
+    "category": "STRENGTH & CORE",
+    "instructor": "南",
+    "studio": "スタジオ",
+    "reservation_required": false,
+    "genre": null,
+    "note": null,
+    "instructor_id": "i5958"
   }
 ]

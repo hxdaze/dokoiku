@@ -15,7 +15,7 @@
     "reservation_required": false,
     "genre": null,
     "note": null,
-    "instructor_id": "i4029"
+    "instructor_id": "i3972"
   },
   {
     "gym_id": "central",
@@ -33,7 +33,7 @@
     "reservation_required": false,
     "genre": null,
     "note": null,
-    "instructor_id": "i4030"
+    "instructor_id": "i3973"
   },
   {
     "gym_id": "central",
@@ -51,7 +51,7 @@
     "reservation_required": false,
     "genre": null,
     "note": null,
-    "instructor_id": "i4031"
+    "instructor_id": "i3974"
   },
   {
     "gym_id": "central",
@@ -69,7 +69,7 @@
     "reservation_required": false,
     "genre": null,
     "note": null,
-    "instructor_id": "i4030"
+    "instructor_id": "i3973"
   },
   {
     "gym_id": "central",
@@ -87,7 +87,7 @@
     "reservation_required": false,
     "genre": null,
     "note": null,
-    "instructor_id": "i3388"
+    "instructor_id": "i3318"
   },
   {
     "gym_id": "central",
@@ -105,7 +105,7 @@
     "reservation_required": false,
     "genre": null,
     "note": null,
-    "instructor_id": "i4030"
+    "instructor_id": "i3973"
   },
   {
     "gym_id": "central",
@@ -123,7 +123,7 @@
     "reservation_required": false,
     "genre": null,
     "note": null,
-    "instructor_id": "i3388"
+    "instructor_id": "i3318"
   },
   {
     "gym_id": "central",
@@ -231,7 +231,7 @@
     "reservation_required": false,
     "genre": null,
     "note": null,
-    "instructor_id": "i4029"
+    "instructor_id": "i3972"
   },
   {
     "gym_id": "central",
@@ -249,7 +249,7 @@
     "reservation_required": false,
     "genre": null,
     "note": null,
-    "instructor_id": "i3793"
+    "instructor_id": "i3975"
   },
   {
     "gym_id": "central",
@@ -278,14 +278,14 @@
     "day": "月",
     "start": "12:05",
     "end": "12:35",
-    "class_name": "背泳ぎ",
+    "class_name": "クロール",
     "category": "SWIMMING",
-    "instructor": "竜野",
+    "instructor": "藤野",
     "studio": null,
     "reservation_required": false,
     "genre": null,
     "note": null,
-    "instructor_id": "i4032"
+    "instructor_id": "i3972"
   },
   {
     "gym_id": "central",
@@ -302,8 +302,8 @@
     "studio": null,
     "reservation_required": false,
     "genre": null,
-    "note": "*ｸﾗﾌﾞ限定",
-    "instructor_id": "i4033"
+    "note": "*クラブ限定",
+    "instructor_id": "i3976"
   },
   {
     "gym_id": "central",
@@ -314,14 +314,14 @@
     "day": "水",
     "start": "12:05",
     "end": "12:35",
-    "class_name": "平泳ぎ",
-    "category": "SWIMMING",
+    "class_name": "バタフライ",
+    "category": "HULA",
     "instructor": "小島",
     "studio": null,
     "reservation_required": false,
     "genre": null,
     "note": null,
-    "instructor_id": "i3793"
+    "instructor_id": "i3975"
   },
   {
     "gym_id": "central",
@@ -332,14 +332,14 @@
     "day": "木",
     "start": "12:05",
     "end": "12:35",
-    "class_name": "初級平泳ぎ",
-    "category": "SWIMMING",
+    "class_name": "初級バタフライ",
+    "category": "HULA",
     "instructor": "小島",
     "studio": null,
     "reservation_required": false,
     "genre": null,
     "note": null,
-    "instructor_id": "i3793"
+    "instructor_id": "i3975"
   },
   {
     "gym_id": "central",
@@ -375,7 +375,7 @@
     "reservation_required": false,
     "genre": null,
     "note": null,
-    "instructor_id": "i2990"
+    "instructor_id": "i2927"
   },
   {
     "gym_id": "central",
@@ -388,12 +388,12 @@
     "end": "13:10",
     "class_name": "スイムトレーニング",
     "category": "SWIMMING",
-    "instructor": "竜野",
+    "instructor": "成田",
     "studio": null,
     "reservation_required": false,
     "genre": null,
     "note": null,
-    "instructor_id": "i4032"
+    "instructor_id": "i3977"
   },
   {
     "gym_id": "central",
@@ -404,14 +404,14 @@
     "day": "水",
     "start": "12:40",
     "end": "13:10",
-    "class_name": "クロール",
+    "class_name": "背泳ぎ",
     "category": "SWIMMING",
     "instructor": "小島",
     "studio": null,
     "reservation_required": false,
     "genre": null,
     "note": null,
-    "instructor_id": "i3793"
+    "instructor_id": "i3975"
   },
   {
     "gym_id": "central",
@@ -499,7 +499,7 @@
     "instructor": null,
     "studio": null,
     "reservation_required": true,
-    "genre": null,
+    "genre": "有料",
     "note": null,
     "instructor_id": null
   },
@@ -527,60 +527,6 @@
     "store": "セントラルスイムクラブ 本郷台",
     "region": "関東",
     "prefecture": "神奈川県",
-    "day": "火",
-    "start": "18:00",
-    "end": "20:00",
-    "class_name": "競技水泳",
-    "category": "SWIMMING",
-    "instructor": "横浜",
-    "studio": null,
-    "reservation_required": false,
-    "genre": "有料",
-    "note": "選手コース",
-    "instructor_id": "i4034"
-  },
-  {
-    "gym_id": "central",
-    "store_id": "hongodai",
-    "store": "セントラルスイムクラブ 本郷台",
-    "region": "関東",
-    "prefecture": "神奈川県",
-    "day": "水",
-    "start": "18:00",
-    "end": "20:00",
-    "class_name": "競技水泳",
-    "category": "SWIMMING",
-    "instructor": "横浜",
-    "studio": null,
-    "reservation_required": false,
-    "genre": "有料",
-    "note": "選手コース",
-    "instructor_id": "i4034"
-  },
-  {
-    "gym_id": "central",
-    "store_id": "hongodai",
-    "store": "セントラルスイムクラブ 本郷台",
-    "region": "関東",
-    "prefecture": "神奈川県",
-    "day": "金",
-    "start": "18:00",
-    "end": "20:00",
-    "class_name": "競技水泳",
-    "category": "SWIMMING",
-    "instructor": null,
-    "studio": null,
-    "reservation_required": false,
-    "genre": "有料",
-    "note": "選手コース",
-    "instructor_id": null
-  },
-  {
-    "gym_id": "central",
-    "store_id": "hongodai",
-    "store": "セントラルスイムクラブ 本郷台",
-    "region": "関東",
-    "prefecture": "神奈川県",
     "day": "土",
     "start": "19:05",
     "end": "19:25",
@@ -591,7 +537,7 @@
     "reservation_required": false,
     "genre": null,
     "note": null,
-    "instructor_id": "i4029"
+    "instructor_id": "i3972"
   },
   {
     "gym_id": "central",
@@ -609,7 +555,7 @@
     "reservation_required": false,
     "genre": null,
     "note": null,
-    "instructor_id": "i3388"
+    "instructor_id": "i3318"
   },
   {
     "gym_id": "central",
@@ -627,7 +573,7 @@
     "reservation_required": false,
     "genre": null,
     "note": null,
-    "instructor_id": "i3388"
+    "instructor_id": "i3318"
   },
   {
     "gym_id": "central",
@@ -638,14 +584,14 @@
     "day": "木",
     "start": "20:05",
     "end": "20:35",
-    "class_name": "バタフライ",
-    "category": "HULA",
+    "class_name": "平泳ぎ",
+    "category": "SWIMMING",
     "instructor": "中田",
     "studio": null,
     "reservation_required": false,
     "genre": null,
     "note": null,
-    "instructor_id": "i2990"
+    "instructor_id": "i2927"
   },
   {
     "gym_id": "central",
@@ -658,12 +604,12 @@
     "end": "20:25",
     "class_name": "みんなで体操",
     "category": "WELLNESS",
-    "instructor": "横浜",
+    "instructor": "池本",
     "studio": null,
     "reservation_required": false,
     "genre": null,
     "note": null,
-    "instructor_id": "i4034"
+    "instructor_id": "i3978"
   },
   {
     "gym_id": "central",
@@ -680,8 +626,8 @@
     "studio": null,
     "reservation_required": false,
     "genre": null,
-    "note": "*ｸﾗﾌﾞ限定",
-    "instructor_id": "i4029"
+    "note": "*クラブ限定",
+    "instructor_id": "i3972"
   },
   {
     "gym_id": "central",

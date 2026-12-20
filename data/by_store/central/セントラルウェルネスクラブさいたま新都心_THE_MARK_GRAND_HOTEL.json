@@ -24,78 +24,6 @@
     "region": "関東",
     "prefecture": "埼玉県",
     "day": "火",
-    "start": "09:10",
-    "end": "09:20",
-    "class_name": "お腹シェイプ",
-    "category": "STRENGTH & CORE",
-    "instructor": null,
-    "studio": "ジム",
-    "reservation_required": false,
-    "genre": null,
-    "note": "ｼﾞﾑｽﾓ",
-    "instructor_id": null
-  },
-  {
-    "gym_id": "central",
-    "store_id": "shintoshin-saitama",
-    "store": "セントラルウェルネスクラブさいたま新都心 THE MARK GRAND HOTEL",
-    "region": "関東",
-    "prefecture": "埼玉県",
-    "day": "水",
-    "start": "09:10",
-    "end": "09:20",
-    "class_name": "みんなでストレッチ",
-    "category": "STRETCH & RELAX",
-    "instructor": null,
-    "studio": "ジム",
-    "reservation_required": false,
-    "genre": null,
-    "note": "ｼﾞﾑｽﾓ",
-    "instructor_id": null
-  },
-  {
-    "gym_id": "central",
-    "store_id": "shintoshin-saitama",
-    "store": "セントラルウェルネスクラブさいたま新都心 THE MARK GRAND HOTEL",
-    "region": "関東",
-    "prefecture": "埼玉県",
-    "day": "木",
-    "start": "09:10",
-    "end": "09:20",
-    "class_name": "お腹シェイプ",
-    "category": "STRENGTH & CORE",
-    "instructor": null,
-    "studio": "ジム",
-    "reservation_required": false,
-    "genre": null,
-    "note": "ｼﾞﾑｽﾓ",
-    "instructor_id": null
-  },
-  {
-    "gym_id": "central",
-    "store_id": "shintoshin-saitama",
-    "store": "セントラルウェルネスクラブさいたま新都心 THE MARK GRAND HOTEL",
-    "region": "関東",
-    "prefecture": "埼玉県",
-    "day": "金",
-    "start": "09:10",
-    "end": "09:20",
-    "class_name": "みんなでストレッチ",
-    "category": "STRETCH & RELAX",
-    "instructor": null,
-    "studio": "ジム",
-    "reservation_required": false,
-    "genre": null,
-    "note": "ｼﾞﾑｽﾓ",
-    "instructor_id": null
-  },
-  {
-    "gym_id": "central",
-    "store_id": "shintoshin-saitama",
-    "store": "セントラルウェルネスクラブさいたま新都心 THE MARK GRAND HOTEL",
-    "region": "関東",
-    "prefecture": "埼玉県",
-    "day": "火",
     "start": "09:20",
     "end": "09:50",
     "class_name": "ファイトアタックBEAT",
@@ -105,7 +33,7 @@
     "reservation_required": false,
     "genre": null,
     "note": null,
-    "instructor_id": "i3780"
+    "instructor_id": "i3717"
   },
   {
     "gym_id": "central",
@@ -123,7 +51,7 @@
     "reservation_required": false,
     "genre": null,
     "note": null,
-    "instructor_id": "i3426"
+    "instructor_id": "i3358"
   },
   {
     "gym_id": "central",
@@ -141,7 +69,7 @@
     "reservation_required": false,
     "genre": null,
     "note": null,
-    "instructor_id": "i5063"
+    "instructor_id": "i5026"
   },
   {
     "gym_id": "central",
@@ -159,7 +87,7 @@
     "reservation_required": false,
     "genre": null,
     "note": null,
-    "instructor_id": "i3780"
+    "instructor_id": "i3717"
   },
   {
     "gym_id": "central",
@@ -195,7 +123,7 @@
     "reservation_required": false,
     "genre": null,
     "note": null,
-    "instructor_id": "i3426"
+    "instructor_id": "i3358"
   },
   {
     "gym_id": "central",
@@ -213,7 +141,7 @@
     "reservation_required": false,
     "genre": null,
     "note": null,
-    "instructor_id": "i5064"
+    "instructor_id": "i5027"
   },
   {
     "gym_id": "central",
@@ -231,7 +159,7 @@
     "reservation_required": false,
     "genre": null,
     "note": null,
-    "instructor_id": "i5063"
+    "instructor_id": "i5026"
   },
   {
     "gym_id": "central",
@@ -242,14 +170,14 @@
     "day": "木",
     "start": "09:50",
     "end": "10:20",
-    "class_name": "初級バタフライ",
-    "category": "HULA",
+    "class_name": "初級平泳ぎ",
+    "category": "SWIMMING",
     "instructor": "原",
     "studio": null,
     "reservation_required": false,
     "genre": null,
     "note": null,
-    "instructor_id": "i5065"
+    "instructor_id": "i3371"
   },
   {
     "gym_id": "central",
@@ -285,7 +213,7 @@
     "reservation_required": false,
     "genre": null,
     "note": null,
-    "instructor_id": "i5066"
+    "instructor_id": "i5028"
   },
   {
     "gym_id": "central",
@@ -303,7 +231,7 @@
     "reservation_required": true,
     "genre": null,
     "note": null,
-    "instructor_id": "i3780"
+    "instructor_id": "i3717"
   },
   {
     "gym_id": "central",
@@ -321,7 +249,7 @@
     "reservation_required": false,
     "genre": null,
     "note": null,
-    "instructor_id": "i3426"
+    "instructor_id": "i3358"
   },
   {
     "gym_id": "central",
@@ -339,43 +267,7 @@
     "reservation_required": false,
     "genre": null,
     "note": null,
-    "instructor_id": "i3784"
-  },
-  {
-    "gym_id": "central",
-    "store_id": "shintoshin-saitama",
-    "store": "セントラルウェルネスクラブさいたま新都心 THE MARK GRAND HOTEL",
-    "region": "関東",
-    "prefecture": "埼玉県",
-    "day": "火",
-    "start": "10:10",
-    "end": "10:20",
-    "class_name": "みんなでストレッチ",
-    "category": "STRETCH & RELAX",
-    "instructor": null,
-    "studio": "ジム",
-    "reservation_required": false,
-    "genre": null,
-    "note": "ｼﾞﾑｽﾓ",
-    "instructor_id": null
-  },
-  {
-    "gym_id": "central",
-    "store_id": "shintoshin-saitama",
-    "store": "セントラルウェルネスクラブさいたま新都心 THE MARK GRAND HOTEL",
-    "region": "関東",
-    "prefecture": "埼玉県",
-    "day": "木",
-    "start": "10:10",
-    "end": "10:20",
-    "class_name": "みんなでストレッチ",
-    "category": "STRETCH & RELAX",
-    "instructor": null,
-    "studio": "ジム",
-    "reservation_required": false,
-    "genre": null,
-    "note": "ｼﾞﾑｽﾓ",
-    "instructor_id": null
+    "instructor_id": "i3721"
   },
   {
     "gym_id": "central",
@@ -393,7 +285,7 @@
     "reservation_required": false,
     "genre": null,
     "note": null,
-    "instructor_id": "i5064"
+    "instructor_id": "i5027"
   },
   {
     "gym_id": "central",
@@ -411,7 +303,7 @@
     "reservation_required": false,
     "genre": null,
     "note": null,
-    "instructor_id": "i5067"
+    "instructor_id": "i5029"
   },
   {
     "gym_id": "central",
@@ -429,7 +321,7 @@
     "reservation_required": false,
     "genre": null,
     "note": "*ｸﾗﾌﾞ限定",
-    "instructor_id": "i3762"
+    "instructor_id": "i3688"
   },
   {
     "gym_id": "central",
@@ -447,7 +339,7 @@
     "reservation_required": false,
     "genre": null,
     "note": null,
-    "instructor_id": "i4259"
+    "instructor_id": "i4198"
   },
   {
     "gym_id": "central",
@@ -465,7 +357,7 @@
     "reservation_required": false,
     "genre": null,
     "note": null,
-    "instructor_id": "i3761"
+    "instructor_id": "i3687"
   },
   {
     "gym_id": "central",
@@ -483,7 +375,7 @@
     "reservation_required": false,
     "genre": null,
     "note": null,
-    "instructor_id": "i3761"
+    "instructor_id": "i3687"
   },
   {
     "gym_id": "central",
@@ -501,7 +393,7 @@
     "reservation_required": false,
     "genre": null,
     "note": null,
-    "instructor_id": "i3061"
+    "instructor_id": "i2991"
   },
   {
     "gym_id": "central",
@@ -512,14 +404,14 @@
     "day": "木",
     "start": "10:25",
     "end": "10:55",
-    "class_name": "初級背泳ぎ",
-    "category": "SWIMMING",
+    "class_name": "初級バタフライ",
+    "category": "HULA",
     "instructor": "原",
     "studio": null,
     "reservation_required": false,
     "genre": null,
     "note": null,
-    "instructor_id": "i5065"
+    "instructor_id": "i3371"
   },
   {
     "gym_id": "central",
@@ -537,7 +429,7 @@
     "reservation_required": false,
     "genre": null,
     "note": null,
-    "instructor_id": "i5068"
+    "instructor_id": "i5030"
   },
   {
     "gym_id": "central",
@@ -555,7 +447,7 @@
     "reservation_required": false,
     "genre": null,
     "note": null,
-    "instructor_id": "i5069"
+    "instructor_id": "i5031"
   },
   {
     "gym_id": "central",
@@ -573,7 +465,7 @@
     "reservation_required": false,
     "genre": null,
     "note": null,
-    "instructor_id": "i3771"
+    "instructor_id": "i3708"
   },
   {
     "gym_id": "central",
@@ -584,14 +476,14 @@
     "day": "木",
     "start": "10:50",
     "end": "11:50",
-    "class_name": "有料セッション/姿勢改善",
-    "category": "WELLNESS",
+    "class_name": "有料セッション",
+    "category": "OTHER",
     "instructor": "香",
     "studio": "Ｂスタジオ",
     "reservation_required": false,
-    "genre": null,
+    "genre": "有料",
     "note": null,
-    "instructor_id": "i3426"
+    "instructor_id": "i3358"
   },
   {
     "gym_id": "central",
@@ -663,7 +555,7 @@
     "reservation_required": false,
     "genre": null,
     "note": null,
-    "instructor_id": "i5064"
+    "instructor_id": "i5027"
   },
   {
     "gym_id": "central",
@@ -689,78 +581,6 @@
     "store": "セントラルウェルネスクラブさいたま新都心 THE MARK GRAND HOTEL",
     "region": "関東",
     "prefecture": "埼玉県",
-    "day": "火",
-    "start": "11:10",
-    "end": "11:20",
-    "class_name": "みんなで筋トレ",
-    "category": "STRENGTH & CORE",
-    "instructor": null,
-    "studio": "ジム",
-    "reservation_required": false,
-    "genre": null,
-    "note": "ｼﾞﾑｽﾓ",
-    "instructor_id": null
-  },
-  {
-    "gym_id": "central",
-    "store_id": "shintoshin-saitama",
-    "store": "セントラルウェルネスクラブさいたま新都心 THE MARK GRAND HOTEL",
-    "region": "関東",
-    "prefecture": "埼玉県",
-    "day": "水",
-    "start": "11:10",
-    "end": "11:20",
-    "class_name": "お腹シェイプ",
-    "category": "STRENGTH & CORE",
-    "instructor": null,
-    "studio": "ジム",
-    "reservation_required": false,
-    "genre": null,
-    "note": "ｼﾞﾑｽﾓ",
-    "instructor_id": null
-  },
-  {
-    "gym_id": "central",
-    "store_id": "shintoshin-saitama",
-    "store": "セントラルウェルネスクラブさいたま新都心 THE MARK GRAND HOTEL",
-    "region": "関東",
-    "prefecture": "埼玉県",
-    "day": "木",
-    "start": "11:10",
-    "end": "11:20",
-    "class_name": "みんなで筋トレ",
-    "category": "STRENGTH & CORE",
-    "instructor": null,
-    "studio": "ジム",
-    "reservation_required": false,
-    "genre": null,
-    "note": "ｼﾞﾑｽﾓ",
-    "instructor_id": null
-  },
-  {
-    "gym_id": "central",
-    "store_id": "shintoshin-saitama",
-    "store": "セントラルウェルネスクラブさいたま新都心 THE MARK GRAND HOTEL",
-    "region": "関東",
-    "prefecture": "埼玉県",
-    "day": "金",
-    "start": "11:10",
-    "end": "11:20",
-    "class_name": "お腹シェイプ",
-    "category": "STRENGTH & CORE",
-    "instructor": null,
-    "studio": "ジム",
-    "reservation_required": false,
-    "genre": null,
-    "note": "ｼﾞﾑｽﾓ",
-    "instructor_id": null
-  },
-  {
-    "gym_id": "central",
-    "store_id": "shintoshin-saitama",
-    "store": "セントラルウェルネスクラブさいたま新都心 THE MARK GRAND HOTEL",
-    "region": "関東",
-    "prefecture": "埼玉県",
     "day": "水",
     "start": "11:10",
     "end": "11:50",
@@ -771,7 +591,7 @@
     "reservation_required": false,
     "genre": null,
     "note": null,
-    "instructor_id": "i4259"
+    "instructor_id": "i4198"
   },
   {
     "gym_id": "central",
@@ -807,7 +627,7 @@
     "reservation_required": false,
     "genre": null,
     "note": "R",
-    "instructor_id": "i3778"
+    "instructor_id": "i3715"
   },
   {
     "gym_id": "central",
@@ -825,7 +645,7 @@
     "reservation_required": false,
     "genre": null,
     "note": null,
-    "instructor_id": "i5012"
+    "instructor_id": "i4978"
   },
   {
     "gym_id": "central",
@@ -836,14 +656,14 @@
     "day": "火",
     "start": "11:20",
     "end": "12:05",
-    "class_name": "有料セッション/ジャズダンス",
-    "category": "JAZZ DANCE",
+    "class_name": "有料セッション",
+    "category": "OTHER",
     "instructor": "今",
     "studio": "Ｂスタジオ",
     "reservation_required": false,
-    "genre": null,
+    "genre": "有料",
     "note": null,
-    "instructor_id": "i5068"
+    "instructor_id": "i5030"
   },
   {
     "gym_id": "central",
@@ -861,7 +681,7 @@
     "reservation_required": false,
     "genre": null,
     "note": null,
-    "instructor_id": "i5064"
+    "instructor_id": "i5027"
   },
   {
     "gym_id": "central",
@@ -879,7 +699,7 @@
     "reservation_required": true,
     "genre": null,
     "note": null,
-    "instructor_id": "i3061"
+    "instructor_id": "i2991"
   },
   {
     "gym_id": "central",
@@ -897,7 +717,7 @@
     "reservation_required": false,
     "genre": null,
     "note": null,
-    "instructor_id": "i3771"
+    "instructor_id": "i3708"
   },
   {
     "gym_id": "central",
@@ -915,7 +735,7 @@
     "reservation_required": true,
     "genre": null,
     "note": null,
-    "instructor_id": "i3780"
+    "instructor_id": "i3717"
   },
   {
     "gym_id": "central",
@@ -933,7 +753,7 @@
     "reservation_required": false,
     "genre": null,
     "note": null,
-    "instructor_id": "i3761"
+    "instructor_id": "i3687"
   },
   {
     "gym_id": "central",
@@ -951,7 +771,7 @@
     "reservation_required": false,
     "genre": null,
     "note": null,
-    "instructor_id": "i5070"
+    "instructor_id": "i5032"
   },
   {
     "gym_id": "central",
@@ -962,8 +782,8 @@
     "day": "水",
     "start": "12:00",
     "end": "12:20",
-    "class_name": "メディカルフィットネス/膝痛予防・改善",
-    "category": "OTHER",
+    "class_name": "メディカルフィットネス/ロコモ予防・改善",
+    "category": "WELLNESS",
     "instructor": null,
     "studio": "Ｂスタジオ",
     "reservation_required": false,
@@ -987,7 +807,7 @@
     "reservation_required": true,
     "genre": null,
     "note": null,
-    "instructor_id": "i5071"
+    "instructor_id": "i5033"
   },
   {
     "gym_id": "central",
@@ -1000,48 +820,12 @@
     "end": "12:40",
     "class_name": "シェイプパンプ",
     "category": "STRENGTH & CORE",
-    "instructor": "霜山",
+    "instructor": "大井田",
     "studio": "Ａスタジオ",
     "reservation_required": true,
     "genre": null,
     "note": null,
-    "instructor_id": "i5072"
-  },
-  {
-    "gym_id": "central",
-    "store_id": "shintoshin-saitama",
-    "store": "セントラルウェルネスクラブさいたま新都心 THE MARK GRAND HOTEL",
-    "region": "関東",
-    "prefecture": "埼玉県",
-    "day": "金",
-    "start": "12:10",
-    "end": "12:20",
-    "class_name": "みんなで筋トレ",
-    "category": "STRENGTH & CORE",
-    "instructor": null,
-    "studio": "ジム",
-    "reservation_required": false,
-    "genre": null,
-    "note": "ｼﾞﾑｽﾓ",
-    "instructor_id": null
-  },
-  {
-    "gym_id": "central",
-    "store_id": "shintoshin-saitama",
-    "store": "セントラルウェルネスクラブさいたま新都心 THE MARK GRAND HOTEL",
-    "region": "関東",
-    "prefecture": "埼玉県",
-    "day": "日",
-    "start": "12:10",
-    "end": "12:20",
-    "class_name": "みんなで筋トレ",
-    "category": "STRENGTH & CORE",
-    "instructor": null,
-    "studio": "ジム",
-    "reservation_required": false,
-    "genre": null,
-    "note": "ｼﾞﾑｽﾓ",
-    "instructor_id": null
+    "instructor_id": "i5034"
   },
   {
     "gym_id": "central",
@@ -1054,12 +838,12 @@
     "end": "12:40",
     "class_name": "中級バタフライ",
     "category": "HULA",
-    "instructor": "下村",
+    "instructor": "北澤",
     "studio": null,
     "reservation_required": false,
     "genre": null,
     "note": null,
-    "instructor_id": "i5073"
+    "instructor_id": "i5035"
   },
   {
     "gym_id": "central",
@@ -1072,12 +856,12 @@
     "end": "12:55",
     "class_name": "スイムトレーニング",
     "category": "SWIMMING",
-    "instructor": "向井",
+    "instructor": "砂押",
     "studio": null,
     "reservation_required": false,
     "genre": null,
     "note": null,
-    "instructor_id": "i5074"
+    "instructor_id": "i3718"
   },
   {
     "gym_id": "central",
@@ -1090,12 +874,12 @@
     "end": "12:40",
     "class_name": "スキンダイビング",
     "category": "SWIMMING",
-    "instructor": "清住",
+    "instructor": "向井",
     "studio": null,
     "reservation_required": false,
     "genre": null,
     "note": null,
-    "instructor_id": "i5075"
+    "instructor_id": "i5036"
   },
   {
     "gym_id": "central",
@@ -1113,7 +897,7 @@
     "reservation_required": true,
     "genre": null,
     "note": null,
-    "instructor_id": "i5012"
+    "instructor_id": "i4978"
   },
   {
     "gym_id": "central",
@@ -1124,14 +908,14 @@
     "day": "水",
     "start": "12:15",
     "end": "12:45",
-    "class_name": "中級平泳ぎ",
+    "class_name": "中級クロール",
     "category": "SWIMMING",
     "instructor": "原",
     "studio": null,
     "reservation_required": false,
     "genre": null,
     "note": null,
-    "instructor_id": "i5065"
+    "instructor_id": "i3371"
   },
   {
     "gym_id": "central",
@@ -1142,14 +926,14 @@
     "day": "木",
     "start": "12:15",
     "end": "12:55",
-    "class_name": "ダンスWAVE",
-    "category": "JAZZ DANCE",
-    "instructor": "霜山",
+    "class_name": "ファイトアタックPRO",
+    "category": "MARTIAL ARTS",
+    "instructor": "向井",
     "studio": "Ａスタジオ",
     "reservation_required": false,
     "genre": null,
     "note": null,
-    "instructor_id": "i5072"
+    "instructor_id": "i5036"
   },
   {
     "gym_id": "central",
@@ -1167,7 +951,7 @@
     "reservation_required": false,
     "genre": null,
     "note": null,
-    "instructor_id": "i4321"
+    "instructor_id": "i4262"
   },
   {
     "gym_id": "central",
@@ -1178,8 +962,8 @@
     "day": "火",
     "start": "12:20",
     "end": "12:40",
-    "class_name": "メディカルフィットネス/膝痛予防・改善",
-    "category": "OTHER",
+    "class_name": "メディカルフィットネス/ロコモ予防・改善",
+    "category": "WELLNESS",
     "instructor": null,
     "studio": "Ｂスタジオ",
     "reservation_required": false,
@@ -1203,7 +987,7 @@
     "reservation_required": false,
     "genre": "有料",
     "note": null,
-    "instructor_id": "i5076"
+    "instructor_id": "i5037"
   },
   {
     "gym_id": "central",
@@ -1216,12 +1000,12 @@
     "end": "13:00",
     "class_name": "ヨガ",
     "category": "YOGA",
-    "instructor": "江川",
+    "instructor": "河瀬",
     "studio": "Ａスタジオ",
     "reservation_required": false,
     "genre": null,
     "note": null,
-    "instructor_id": "i5017"
+    "instructor_id": "i5038"
   },
   {
     "gym_id": "central",
@@ -1239,7 +1023,7 @@
     "reservation_required": false,
     "genre": null,
     "note": null,
-    "instructor_id": "i3442"
+    "instructor_id": "i3373"
   },
   {
     "gym_id": "central",
@@ -1257,7 +1041,7 @@
     "reservation_required": false,
     "genre": null,
     "note": null,
-    "instructor_id": "i5077"
+    "instructor_id": "i5039"
   },
   {
     "gym_id": "central",
@@ -1275,7 +1059,7 @@
     "reservation_required": false,
     "genre": null,
     "note": null,
-    "instructor_id": "i3780"
+    "instructor_id": "i3717"
   },
   {
     "gym_id": "central",
@@ -1293,7 +1077,7 @@
     "reservation_required": false,
     "genre": null,
     "note": null,
-    "instructor_id": "i5070"
+    "instructor_id": "i5032"
   },
   {
     "gym_id": "central",
@@ -1304,14 +1088,14 @@
     "day": "水",
     "start": "12:50",
     "end": "13:20",
-    "class_name": "中級クロール",
+    "class_name": "中級背泳ぎ",
     "category": "SWIMMING",
     "instructor": "原",
     "studio": null,
     "reservation_required": false,
     "genre": null,
     "note": null,
-    "instructor_id": "i5065"
+    "instructor_id": "i3371"
   },
   {
     "gym_id": "central",
@@ -1329,7 +1113,7 @@
     "reservation_required": false,
     "genre": null,
     "note": null,
-    "instructor_id": "i3780"
+    "instructor_id": "i3717"
   },
   {
     "gym_id": "central",
@@ -1347,7 +1131,7 @@
     "reservation_required": false,
     "genre": null,
     "note": null,
-    "instructor_id": "i4835"
+    "instructor_id": "i4807"
   },
   {
     "gym_id": "central",
@@ -1365,7 +1149,7 @@
     "reservation_required": false,
     "genre": null,
     "note": null,
-    "instructor_id": "i1918"
+    "instructor_id": "i1906"
   },
   {
     "gym_id": "central",
@@ -1378,12 +1162,12 @@
     "end": "13:30",
     "class_name": "初級クロール",
     "category": "SWIMMING",
-    "instructor": "清住",
+    "instructor": "野口",
     "studio": null,
     "reservation_required": false,
     "genre": null,
     "note": null,
-    "instructor_id": "i5075"
+    "instructor_id": "i4189"
   },
   {
     "gym_id": "central",
@@ -1401,7 +1185,7 @@
     "reservation_required": false,
     "genre": null,
     "note": null,
-    "instructor_id": "i5078"
+    "instructor_id": "i5034"
   },
   {
     "gym_id": "central",
@@ -1419,7 +1203,7 @@
     "reservation_required": false,
     "genre": null,
     "note": null,
-    "instructor_id": "i4321"
+    "instructor_id": "i4262"
   },
   {
     "gym_id": "central",
@@ -1437,7 +1221,7 @@
     "reservation_required": false,
     "genre": null,
     "note": null,
-    "instructor_id": "i5077"
+    "instructor_id": "i5039"
   },
   {
     "gym_id": "central",
@@ -1455,7 +1239,7 @@
     "reservation_required": false,
     "genre": null,
     "note": null,
-    "instructor_id": "i3761"
+    "instructor_id": "i3687"
   },
   {
     "gym_id": "central",
@@ -1468,12 +1252,12 @@
     "end": "14:00",
     "class_name": "シェイプパンプ",
     "category": "STRENGTH & CORE",
-    "instructor": "向井",
+    "instructor": "福田",
     "studio": "Ａスタジオ",
     "reservation_required": true,
     "genre": null,
     "note": null,
-    "instructor_id": "i5074"
+    "instructor_id": "i3691"
   },
   {
     "gym_id": "central",
@@ -1491,7 +1275,7 @@
     "reservation_required": false,
     "genre": null,
     "note": null,
-    "instructor_id": "i5079"
+    "instructor_id": "i5040"
   },
   {
     "gym_id": "central",
@@ -1509,7 +1293,7 @@
     "reservation_required": false,
     "genre": null,
     "note": null,
-    "instructor_id": "i5078"
+    "instructor_id": "i5034"
   },
   {
     "gym_id": "central",
@@ -1525,9 +1309,9 @@
     "instructor": "新野",
     "studio": "Ｂスタジオ",
     "reservation_required": false,
-    "genre": null,
+    "genre": "有料",
     "note": null,
-    "instructor_id": "i5079"
+    "instructor_id": "i5040"
   },
   {
     "gym_id": "central",
@@ -1563,7 +1347,7 @@
     "reservation_required": false,
     "genre": null,
     "note": null,
-    "instructor_id": "i5080"
+    "instructor_id": "i5041"
   },
   {
     "gym_id": "central",
@@ -1615,9 +1399,9 @@
     "instructor": "峰久",
     "studio": "Ｂスタジオ",
     "reservation_required": false,
-    "genre": null,
+    "genre": "有料",
     "note": null,
-    "instructor_id": "i3418"
+    "instructor_id": "i3351"
   },
   {
     "gym_id": "central",
@@ -1635,7 +1419,7 @@
     "reservation_required": false,
     "genre": null,
     "note": null,
-    "instructor_id": "i3051"
+    "instructor_id": "i2981"
   },
   {
     "gym_id": "central",
@@ -1653,7 +1437,7 @@
     "reservation_required": false,
     "genre": null,
     "note": null,
-    "instructor_id": "i5067"
+    "instructor_id": "i5029"
   },
   {
     "gym_id": "central",
@@ -1671,7 +1455,25 @@
     "reservation_required": false,
     "genre": null,
     "note": null,
-    "instructor_id": "i3452"
+    "instructor_id": "i4272"
+  },
+  {
+    "gym_id": "central",
+    "store_id": "shintoshin-saitama",
+    "store": "セントラルウェルネスクラブさいたま新都心 THE MARK GRAND HOTEL",
+    "region": "関東",
+    "prefecture": "埼玉県",
+    "day": "火",
+    "start": "14:10",
+    "end": "14:50",
+    "class_name": "Pilates Shape",
+    "category": "PILATES",
+    "instructor": null,
+    "studio": "Ｂスタジオ",
+    "reservation_required": false,
+    "genre": null,
+    "note": "CSLive",
+    "instructor_id": null
   },
   {
     "gym_id": "central",
@@ -1689,7 +1491,7 @@
     "reservation_required": false,
     "genre": null,
     "note": null,
-    "instructor_id": "i3761"
+    "instructor_id": "i3687"
   },
   {
     "gym_id": "central",
@@ -1725,25 +1527,7 @@
     "reservation_required": false,
     "genre": null,
     "note": "R",
-    "instructor_id": "i4323"
-  },
-  {
-    "gym_id": "central",
-    "store_id": "shintoshin-saitama",
-    "store": "セントラルウェルネスクラブさいたま新都心 THE MARK GRAND HOTEL",
-    "region": "関東",
-    "prefecture": "埼玉県",
-    "day": "火",
-    "start": "14:20",
-    "end": "14:50",
-    "class_name": "ビューティプロジェクト/レッグライン",
-    "category": "OTHER",
-    "instructor": null,
-    "studio": "Ｂスタジオ",
-    "reservation_required": false,
-    "genre": null,
-    "note": "CSLive",
-    "instructor_id": null
+    "instructor_id": "i4264"
   },
   {
     "gym_id": "central",
@@ -1754,14 +1538,14 @@
     "day": "日",
     "start": "14:20",
     "end": "15:00",
-    "class_name": "ファイトアタックPRO",
+    "class_name": "ファイトアタックBEAT",
     "category": "MARTIAL ARTS",
-    "instructor": "向井",
+    "instructor": "福田",
     "studio": "Ａスタジオ",
     "reservation_required": false,
     "genre": null,
     "note": null,
-    "instructor_id": "i5074"
+    "instructor_id": "i3691"
   },
   {
     "gym_id": "central",
@@ -1772,14 +1556,14 @@
     "day": "水",
     "start": "14:30",
     "end": "15:10",
-    "class_name": "有料セッション/コアトレーニング",
-    "category": "STRENGTH & CORE",
+    "class_name": "有料セッション",
+    "category": "OTHER",
     "instructor": "南部",
     "studio": "Ｂスタジオ",
     "reservation_required": false,
-    "genre": null,
+    "genre": "有料",
     "note": null,
-    "instructor_id": "i5077"
+    "instructor_id": "i5039"
   },
   {
     "gym_id": "central",
@@ -1797,7 +1581,7 @@
     "reservation_required": false,
     "genre": null,
     "note": null,
-    "instructor_id": "i5080"
+    "instructor_id": "i5041"
   },
   {
     "gym_id": "central",
@@ -1813,9 +1597,9 @@
     "instructor": "平岡",
     "studio": "Ａスタジオ",
     "reservation_required": false,
-    "genre": null,
+    "genre": "有料",
     "note": null,
-    "instructor_id": "i3780"
+    "instructor_id": "i3717"
   },
   {
     "gym_id": "central",
@@ -1828,12 +1612,12 @@
     "end": "16:10",
     "class_name": "マスターズ練習会",
     "category": "OTHER",
-    "instructor": null,
+    "instructor": "砂押",
     "studio": null,
     "reservation_required": false,
     "genre": null,
     "note": null,
-    "instructor_id": null
+    "instructor_id": "i3718"
   },
   {
     "gym_id": "central",
@@ -1851,7 +1635,7 @@
     "reservation_required": false,
     "genre": null,
     "note": null,
-    "instructor_id": "i3452"
+    "instructor_id": "i4272"
   },
   {
     "gym_id": "central",
@@ -1869,25 +1653,7 @@
     "reservation_required": false,
     "genre": "有料",
     "note": null,
-    "instructor_id": "i5067"
-  },
-  {
-    "gym_id": "central",
-    "store_id": "shintoshin-saitama",
-    "store": "セントラルウェルネスクラブさいたま新都心 THE MARK GRAND HOTEL",
-    "region": "関東",
-    "prefecture": "埼玉県",
-    "day": "土",
-    "start": "15:10",
-    "end": "15:20",
-    "class_name": "みんなで筋膜ほぐし",
-    "category": "STRENGTH & CORE",
-    "instructor": null,
-    "studio": "ジム",
-    "reservation_required": false,
-    "genre": null,
-    "note": "ｼﾞﾑｽﾓ",
-    "instructor_id": null
+    "instructor_id": "i5029"
   },
   {
     "gym_id": "central",
@@ -1903,9 +1669,9 @@
     "instructor": "豊田",
     "studio": "Ａスタジオ",
     "reservation_required": false,
-    "genre": null,
+    "genre": "有料",
     "note": null,
-    "instructor_id": "i3771"
+    "instructor_id": "i3708"
   },
   {
     "gym_id": "central",
@@ -1916,14 +1682,14 @@
     "day": "木",
     "start": "15:15",
     "end": "16:15",
-    "class_name": "有料セッション/ボディコンディショニング",
-    "category": "WELLNESS",
+    "class_name": "有料セッション",
+    "category": "OTHER",
     "instructor": "阿部",
     "studio": "Ａスタジオ",
     "reservation_required": false,
-    "genre": null,
+    "genre": "有料",
     "note": null,
-    "instructor_id": "i4321"
+    "instructor_id": "i4262"
   },
   {
     "gym_id": "central",
@@ -1941,7 +1707,7 @@
     "reservation_required": false,
     "genre": null,
     "note": "R",
-    "instructor_id": "i3418"
+    "instructor_id": "i3351"
   },
   {
     "gym_id": "central",
@@ -1954,12 +1720,12 @@
     "end": "16:00",
     "class_name": "エアサイクルフィットネス/パワーライド",
     "category": "CYCLING",
-    "instructor": null,
+    "instructor": "野口",
     "studio": "Ｂスタジオ",
     "reservation_required": true,
     "genre": null,
-    "note": "CSLive",
-    "instructor_id": null
+    "note": null,
+    "instructor_id": "i4189"
   },
   {
     "gym_id": "central",
@@ -1977,7 +1743,7 @@
     "reservation_required": false,
     "genre": null,
     "note": null,
-    "instructor_id": "i3071"
+    "instructor_id": "i3002"
   },
   {
     "gym_id": "central",
@@ -1993,27 +1759,9 @@
     "instructor": "平岡",
     "studio": "Ａスタジオ",
     "reservation_required": false,
-    "genre": null,
+    "genre": "有料",
     "note": null,
-    "instructor_id": "i3780"
-  },
-  {
-    "gym_id": "central",
-    "store_id": "shintoshin-saitama",
-    "store": "セントラルウェルネスクラブさいたま新都心 THE MARK GRAND HOTEL",
-    "region": "関東",
-    "prefecture": "埼玉県",
-    "day": "日",
-    "start": "16:10",
-    "end": "16:20",
-    "class_name": "お腹シェイプ",
-    "category": "STRENGTH & CORE",
-    "instructor": null,
-    "studio": "ジム",
-    "reservation_required": false,
-    "genre": null,
-    "note": "ｼﾞﾑｽﾓ",
-    "instructor_id": null
+    "instructor_id": "i3717"
   },
   {
     "gym_id": "central",
@@ -2049,7 +1797,7 @@
     "reservation_required": false,
     "genre": null,
     "note": null,
-    "instructor_id": "i3777"
+    "instructor_id": "i3714"
   },
   {
     "gym_id": "central",
@@ -2114,14 +1862,14 @@
     "day": "火",
     "start": "19:00",
     "end": "19:40",
-    "class_name": "Down-Up Core",
-    "category": "STRENGTH & CORE",
-    "instructor": "霜山",
+    "class_name": "ダンスWAVE",
+    "category": "JAZZ DANCE",
+    "instructor": "岩崎",
     "studio": "Ｂスタジオ",
     "reservation_required": false,
     "genre": null,
     "note": null,
-    "instructor_id": "i5072"
+    "instructor_id": "i5042"
   },
   {
     "gym_id": "central",
@@ -2132,14 +1880,14 @@
     "day": "水",
     "start": "19:00",
     "end": "19:40",
-    "class_name": "ピラティス",
-    "category": "PILATES",
-    "instructor": null,
+    "class_name": "ヨガ",
+    "category": "YOGA",
+    "instructor": "砂押",
     "studio": "Ａスタジオ",
     "reservation_required": false,
     "genre": null,
     "note": null,
-    "instructor_id": null
+    "instructor_id": "i3718"
   },
   {
     "gym_id": "central",
@@ -2157,7 +1905,7 @@
     "reservation_required": false,
     "genre": null,
     "note": null,
-    "instructor_id": "i5081"
+    "instructor_id": "i5043"
   },
   {
     "gym_id": "central",
@@ -2175,43 +1923,7 @@
     "reservation_required": false,
     "genre": null,
     "note": null,
-    "instructor_id": "i5021"
-  },
-  {
-    "gym_id": "central",
-    "store_id": "shintoshin-saitama",
-    "store": "セントラルウェルネスクラブさいたま新都心 THE MARK GRAND HOTEL",
-    "region": "関東",
-    "prefecture": "埼玉県",
-    "day": "火",
-    "start": "19:10",
-    "end": "19:20",
-    "class_name": "お腹シェイプ",
-    "category": "STRENGTH & CORE",
-    "instructor": null,
-    "studio": "ジム",
-    "reservation_required": false,
-    "genre": null,
-    "note": "ｼﾞﾑｽﾓ",
-    "instructor_id": null
-  },
-  {
-    "gym_id": "central",
-    "store_id": "shintoshin-saitama",
-    "store": "セントラルウェルネスクラブさいたま新都心 THE MARK GRAND HOTEL",
-    "region": "関東",
-    "prefecture": "埼玉県",
-    "day": "木",
-    "start": "19:10",
-    "end": "19:20",
-    "class_name": "お腹シェイプ",
-    "category": "STRENGTH & CORE",
-    "instructor": null,
-    "studio": "ジム",
-    "reservation_required": false,
-    "genre": null,
-    "note": "ｼﾞﾑｽﾓ",
-    "instructor_id": null
+    "instructor_id": "i3478"
   },
   {
     "gym_id": "central",
@@ -2224,12 +1936,12 @@
     "end": "20:30",
     "class_name": "シェイプパンプ",
     "category": "STRENGTH & CORE",
-    "instructor": "三角",
+    "instructor": "野口",
     "studio": "Ａスタジオ",
     "reservation_required": true,
     "genre": null,
     "note": null,
-    "instructor_id": "i5069"
+    "instructor_id": "i4189"
   },
   {
     "gym_id": "central",
@@ -2247,7 +1959,25 @@
     "reservation_required": false,
     "genre": null,
     "note": null,
-    "instructor_id": "i3780"
+    "instructor_id": "i3717"
+  },
+  {
+    "gym_id": "central",
+    "store_id": "shintoshin-saitama",
+    "store": "セントラルウェルネスクラブさいたま新都心 THE MARK GRAND HOTEL",
+    "region": "関東",
+    "prefecture": "埼玉県",
+    "day": "木",
+    "start": "19:50",
+    "end": "20:30",
+    "class_name": "Pilates Shape",
+    "category": "PILATES",
+    "instructor": null,
+    "studio": "Ｂスタジオ",
+    "reservation_required": false,
+    "genre": null,
+    "note": "CSLive",
+    "instructor_id": null
   },
   {
     "gym_id": "central",
@@ -2265,7 +1995,7 @@
     "reservation_required": false,
     "genre": null,
     "note": "R",
-    "instructor_id": "i3784"
+    "instructor_id": "i3721"
   },
   {
     "gym_id": "central",
@@ -2291,24 +2021,6 @@
     "store": "セントラルウェルネスクラブさいたま新都心 THE MARK GRAND HOTEL",
     "region": "関東",
     "prefecture": "埼玉県",
-    "day": "木",
-    "start": "20:00",
-    "end": "20:30",
-    "class_name": "ビューティプロジェクト/レッグライン",
-    "category": "OTHER",
-    "instructor": null,
-    "studio": "Ｂスタジオ",
-    "reservation_required": false,
-    "genre": null,
-    "note": "CSLive",
-    "instructor_id": null
-  },
-  {
-    "gym_id": "central",
-    "store_id": "shintoshin-saitama",
-    "store": "セントラルウェルネスクラブさいたま新都心 THE MARK GRAND HOTEL",
-    "region": "関東",
-    "prefecture": "埼玉県",
     "day": "金",
     "start": "20:00",
     "end": "20:40",
@@ -2319,7 +2031,7 @@
     "reservation_required": false,
     "genre": null,
     "note": null,
-    "instructor_id": "i4323"
+    "instructor_id": "i4264"
   },
   {
     "gym_id": "central",
@@ -2337,25 +2049,7 @@
     "reservation_required": true,
     "genre": null,
     "note": null,
-    "instructor_id": "i3780"
-  },
-  {
-    "gym_id": "central",
-    "store_id": "shintoshin-saitama",
-    "store": "セントラルウェルネスクラブさいたま新都心 THE MARK GRAND HOTEL",
-    "region": "関東",
-    "prefecture": "埼玉県",
-    "day": "水",
-    "start": "20:10",
-    "end": "20:20",
-    "class_name": "お腹シェイプ",
-    "category": "STRENGTH & CORE",
-    "instructor": null,
-    "studio": "ジム",
-    "reservation_required": false,
-    "genre": null,
-    "note": "ｼﾞﾑｽﾓ",
-    "instructor_id": null
+    "instructor_id": "i3717"
   },
   {
     "gym_id": "central",
@@ -2381,24 +2075,6 @@
     "store": "セントラルウェルネスクラブさいたま新都心 THE MARK GRAND HOTEL",
     "region": "関東",
     "prefecture": "埼玉県",
-    "day": "金",
-    "start": "20:10",
-    "end": "20:20",
-    "class_name": "お腹シェイプ",
-    "category": "STRENGTH & CORE",
-    "instructor": null,
-    "studio": "ジム",
-    "reservation_required": false,
-    "genre": null,
-    "note": "ｼﾞﾑｽﾓ",
-    "instructor_id": null
-  },
-  {
-    "gym_id": "central",
-    "store_id": "shintoshin-saitama",
-    "store": "セントラルウェルネスクラブさいたま新都心 THE MARK GRAND HOTEL",
-    "region": "関東",
-    "prefecture": "埼玉県",
     "day": "火",
     "start": "20:10",
     "end": "20:40",
@@ -2409,7 +2085,7 @@
     "reservation_required": false,
     "genre": null,
     "note": null,
-    "instructor_id": "i5082"
+    "instructor_id": "i5044"
   },
   {
     "gym_id": "central",
@@ -2427,7 +2103,7 @@
     "reservation_required": false,
     "genre": null,
     "note": null,
-    "instructor_id": "i5069"
+    "instructor_id": "i5031"
   },
   {
     "gym_id": "central",
@@ -2440,12 +2116,12 @@
     "end": "20:40",
     "class_name": "アクアダンス",
     "category": "JAZZ DANCE",
-    "instructor": "霜山",
+    "instructor": "野口",
     "studio": null,
     "reservation_required": false,
     "genre": null,
     "note": null,
-    "instructor_id": "i5072"
+    "instructor_id": "i4189"
   },
   {
     "gym_id": "central",
@@ -2492,14 +2168,14 @@
     "day": "木",
     "start": "20:45",
     "end": "21:25",
-    "class_name": "フィールヨガ",
-    "category": "YOGA",
-    "instructor": "清住",
+    "class_name": "ストレッチ",
+    "category": "STRETCH & RELAX",
+    "instructor": "平岡",
     "studio": "Ａスタジオ",
     "reservation_required": false,
     "genre": null,
     "note": null,
-    "instructor_id": "i5075"
+    "instructor_id": "i3717"
   },
   {
     "gym_id": "central",
@@ -2517,25 +2193,7 @@
     "reservation_required": false,
     "genre": null,
     "note": null,
-    "instructor_id": "i5074"
-  },
-  {
-    "gym_id": "central",
-    "store_id": "shintoshin-saitama",
-    "store": "セントラルウェルネスクラブさいたま新都心 THE MARK GRAND HOTEL",
-    "region": "関東",
-    "prefecture": "埼玉県",
-    "day": "火",
-    "start": "20:50",
-    "end": "21:20",
-    "class_name": "初級クロール",
-    "category": "SWIMMING",
-    "instructor": "三角",
-    "studio": null,
-    "reservation_required": false,
-    "genre": null,
-    "note": null,
-    "instructor_id": "i5069"
+    "instructor_id": "i5036"
   },
   {
     "gym_id": "central",
@@ -2553,7 +2211,25 @@
     "reservation_required": false,
     "genre": null,
     "note": "R",
-    "instructor_id": "i4323"
+    "instructor_id": "i4264"
+  },
+  {
+    "gym_id": "central",
+    "store_id": "shintoshin-saitama",
+    "store": "セントラルウェルネスクラブさいたま新都心 THE MARK GRAND HOTEL",
+    "region": "関東",
+    "prefecture": "埼玉県",
+    "day": "金",
+    "start": "20:50",
+    "end": "21:20",
+    "class_name": "初級クロール",
+    "category": "SWIMMING",
+    "instructor": "渋谷",
+    "studio": null,
+    "reservation_required": false,
+    "genre": null,
+    "note": null,
+    "instructor_id": "i5045"
   },
   {
     "gym_id": "central",
@@ -2589,7 +2265,7 @@
     "reservation_required": false,
     "genre": null,
     "note": null,
-    "instructor_id": "i5083"
+    "instructor_id": "i5046"
   },
   {
     "gym_id": "central",
@@ -2607,7 +2283,7 @@
     "reservation_required": false,
     "genre": null,
     "note": null,
-    "instructor_id": "i5074"
+    "instructor_id": "i5036"
   },
   {
     "gym_id": "central",

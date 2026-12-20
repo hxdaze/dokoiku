@@ -15,7 +15,7 @@
     "reservation_required": false,
     "genre": null,
     "note": null,
-    "instructor_id": "i3989"
+    "instructor_id": "i3933"
   },
   {
     "gym_id": "central",
@@ -33,7 +33,7 @@
     "reservation_required": false,
     "genre": null,
     "note": null,
-    "instructor_id": "i3990"
+    "instructor_id": "i3934"
   },
   {
     "gym_id": "central",
@@ -51,7 +51,7 @@
     "reservation_required": false,
     "genre": null,
     "note": null,
-    "instructor_id": "i3991"
+    "instructor_id": "i3935"
   },
   {
     "gym_id": "central",
@@ -69,25 +69,7 @@
     "reservation_required": false,
     "genre": null,
     "note": null,
-    "instructor_id": "i3992"
-  },
-  {
-    "gym_id": "central",
-    "store_id": "hirosaki",
-    "store": "セントラルフィットネスクラブ 弘前",
-    "region": "北海道・東北",
-    "prefecture": "青森県",
-    "day": "木",
-    "start": "10:40",
-    "end": "11:10",
-    "class_name": "アクアウォーク",
-    "category": "AQUA",
-    "instructor": "葛西",
-    "studio": null,
-    "reservation_required": false,
-    "genre": null,
-    "note": null,
-    "instructor_id": "i3993"
+    "instructor_id": "i3936"
   },
   {
     "gym_id": "central",
@@ -105,7 +87,25 @@
     "reservation_required": false,
     "genre": null,
     "note": null,
-    "instructor_id": "i3991"
+    "instructor_id": "i3935"
+  },
+  {
+    "gym_id": "central",
+    "store_id": "hirosaki",
+    "store": "セントラルフィットネスクラブ 弘前",
+    "region": "北海道・東北",
+    "prefecture": "青森県",
+    "day": "木",
+    "start": "10:50",
+    "end": "11:20",
+    "class_name": "アクアウォーク",
+    "category": "AQUA",
+    "instructor": "藤谷",
+    "studio": null,
+    "reservation_required": false,
+    "genre": null,
+    "note": null,
+    "instructor_id": "i3937"
   },
   {
     "gym_id": "central",
@@ -123,7 +123,7 @@
     "reservation_required": false,
     "genre": null,
     "note": null,
-    "instructor_id": "i3804"
+    "instructor_id": "i3750"
   },
   {
     "gym_id": "central",
@@ -149,6 +149,24 @@
     "store": "セントラルフィットネスクラブ 弘前",
     "region": "北海道・東北",
     "prefecture": "青森県",
+    "day": "日",
+    "start": "11:00",
+    "end": "12:40",
+    "class_name": "フィンフリーコース",
+    "category": "SWIMMING",
+    "instructor": null,
+    "studio": null,
+    "reservation_required": false,
+    "genre": null,
+    "note": null,
+    "instructor_id": null
+  },
+  {
+    "gym_id": "central",
+    "store_id": "hirosaki",
+    "store": "セントラルフィットネスクラブ 弘前",
+    "region": "北海道・東北",
+    "prefecture": "青森県",
     "day": "月",
     "start": "11:10",
     "end": "11:40",
@@ -159,7 +177,7 @@
     "reservation_required": false,
     "genre": null,
     "note": null,
-    "instructor_id": "i3989"
+    "instructor_id": "i3933"
   },
   {
     "gym_id": "central",
@@ -185,24 +203,6 @@
     "store": "セントラルフィットネスクラブ 弘前",
     "region": "北海道・東北",
     "prefecture": "青森県",
-    "day": "日",
-    "start": "11:10",
-    "end": "11:40",
-    "class_name": "アクアウォーク&ジョグ",
-    "category": "AQUA",
-    "instructor": "森",
-    "studio": null,
-    "reservation_required": false,
-    "genre": null,
-    "note": null,
-    "instructor_id": "i3994"
-  },
-  {
-    "gym_id": "central",
-    "store_id": "hirosaki",
-    "store": "セントラルフィットネスクラブ 弘前",
-    "region": "北海道・東北",
-    "prefecture": "青森県",
     "day": "火",
     "start": "11:15",
     "end": "11:55",
@@ -213,7 +213,7 @@
     "reservation_required": false,
     "genre": null,
     "note": null,
-    "instructor_id": "i3995"
+    "instructor_id": "i3938"
   },
   {
     "gym_id": "central",
@@ -231,7 +231,7 @@
     "reservation_required": false,
     "genre": null,
     "note": null,
-    "instructor_id": "i3991"
+    "instructor_id": "i3935"
   },
   {
     "gym_id": "central",
@@ -249,7 +249,7 @@
     "reservation_required": false,
     "genre": null,
     "note": null,
-    "instructor_id": "i3996"
+    "instructor_id": "i3939"
   },
   {
     "gym_id": "central",
@@ -267,7 +267,7 @@
     "reservation_required": false,
     "genre": null,
     "note": null,
-    "instructor_id": "i3995"
+    "instructor_id": "i3938"
   },
   {
     "gym_id": "central",
@@ -303,7 +303,7 @@
     "reservation_required": false,
     "genre": null,
     "note": null,
-    "instructor_id": "i3996"
+    "instructor_id": "i3939"
   },
   {
     "gym_id": "central",
@@ -321,25 +321,7 @@
     "reservation_required": false,
     "genre": null,
     "note": null,
-    "instructor_id": "i3997"
-  },
-  {
-    "gym_id": "central",
-    "store_id": "hirosaki",
-    "store": "セントラルフィットネスクラブ 弘前",
-    "region": "北海道・東北",
-    "prefecture": "青森県",
-    "day": "日",
-    "start": "11:40",
-    "end": "12:40",
-    "class_name": "フィンフリーコース",
-    "category": "SWIMMING",
-    "instructor": null,
-    "studio": null,
-    "reservation_required": false,
-    "genre": null,
-    "note": null,
-    "instructor_id": null
+    "instructor_id": "i3940"
   },
   {
     "gym_id": "central",
@@ -357,7 +339,7 @@
     "reservation_required": false,
     "genre": null,
     "note": null,
-    "instructor_id": "i3991"
+    "instructor_id": "i3935"
   },
   {
     "gym_id": "central",
@@ -375,7 +357,7 @@
     "reservation_required": false,
     "genre": null,
     "note": null,
-    "instructor_id": "i3998"
+    "instructor_id": "i3941"
   },
   {
     "gym_id": "central",
@@ -393,7 +375,7 @@
     "reservation_required": false,
     "genre": null,
     "note": null,
-    "instructor_id": "i3999"
+    "instructor_id": "i3942"
   },
   {
     "gym_id": "central",
@@ -411,7 +393,7 @@
     "reservation_required": false,
     "genre": null,
     "note": null,
-    "instructor_id": "i3998"
+    "instructor_id": "i3941"
   },
   {
     "gym_id": "central",
@@ -429,7 +411,7 @@
     "reservation_required": false,
     "genre": null,
     "note": null,
-    "instructor_id": "i3997"
+    "instructor_id": "i3940"
   },
   {
     "gym_id": "central",
@@ -447,7 +429,7 @@
     "reservation_required": false,
     "genre": null,
     "note": null,
-    "instructor_id": "i3804"
+    "instructor_id": "i3750"
   },
   {
     "gym_id": "central",
@@ -465,7 +447,7 @@
     "reservation_required": false,
     "genre": null,
     "note": null,
-    "instructor_id": "i4000"
+    "instructor_id": "i3943"
   },
   {
     "gym_id": "central",
@@ -483,7 +465,7 @@
     "reservation_required": false,
     "genre": null,
     "note": null,
-    "instructor_id": "i3992"
+    "instructor_id": "i3936"
   },
   {
     "gym_id": "central",
@@ -501,7 +483,7 @@
     "reservation_required": false,
     "genre": null,
     "note": null,
-    "instructor_id": "i3989"
+    "instructor_id": "i3933"
   },
   {
     "gym_id": "central",
@@ -519,7 +501,7 @@
     "reservation_required": false,
     "genre": null,
     "note": null,
-    "instructor_id": "i3998"
+    "instructor_id": "i3941"
   },
   {
     "gym_id": "central",
@@ -537,7 +519,7 @@
     "reservation_required": false,
     "genre": null,
     "note": "R",
-    "instructor_id": "i4001"
+    "instructor_id": "i3944"
   },
   {
     "gym_id": "central",
@@ -555,7 +537,7 @@
     "reservation_required": false,
     "genre": null,
     "note": null,
-    "instructor_id": "i3992"
+    "instructor_id": "i3936"
   },
   {
     "gym_id": "central",
@@ -573,7 +555,7 @@
     "reservation_required": false,
     "genre": null,
     "note": null,
-    "instructor_id": "i3992"
+    "instructor_id": "i3936"
   },
   {
     "gym_id": "central",
@@ -591,7 +573,25 @@
     "reservation_required": false,
     "genre": null,
     "note": null,
-    "instructor_id": "i3998"
+    "instructor_id": "i3941"
+  },
+  {
+    "gym_id": "central",
+    "store_id": "hirosaki",
+    "store": "セントラルフィットネスクラブ 弘前",
+    "region": "北海道・東北",
+    "prefecture": "青森県",
+    "day": "月",
+    "start": "12:50",
+    "end": "13:20",
+    "class_name": "初級水泳",
+    "category": "SWIMMING",
+    "instructor": "佐々木",
+    "studio": null,
+    "reservation_required": false,
+    "genre": null,
+    "note": null,
+    "instructor_id": "i3942"
   },
   {
     "gym_id": "central",
@@ -617,24 +617,6 @@
     "store": "セントラルフィットネスクラブ 弘前",
     "region": "北海道・東北",
     "prefecture": "青森県",
-    "day": "土",
-    "start": "13:00",
-    "end": "13:40",
-    "class_name": "エアサイクルフィットネス/リズムライド",
-    "category": "JAZZ DANCE",
-    "instructor": "松島",
-    "studio": "バイクスタジオ",
-    "reservation_required": true,
-    "genre": null,
-    "note": null,
-    "instructor_id": "i4002"
-  },
-  {
-    "gym_id": "central",
-    "store_id": "hirosaki",
-    "store": "セントラルフィットネスクラブ 弘前",
-    "region": "北海道・東北",
-    "prefecture": "青森県",
     "day": "火",
     "start": "13:15",
     "end": "13:45",
@@ -645,7 +627,7 @@
     "reservation_required": false,
     "genre": null,
     "note": null,
-    "instructor_id": "i3804"
+    "instructor_id": "i3750"
   },
   {
     "gym_id": "central",
@@ -663,7 +645,7 @@
     "reservation_required": false,
     "genre": null,
     "note": null,
-    "instructor_id": "i3999"
+    "instructor_id": "i3942"
   },
   {
     "gym_id": "central",
@@ -789,7 +771,7 @@
     "reservation_required": false,
     "genre": null,
     "note": null,
-    "instructor_id": "i4003"
+    "instructor_id": "i3945"
   },
   {
     "gym_id": "central",
@@ -825,7 +807,7 @@
     "reservation_required": false,
     "genre": null,
     "note": null,
-    "instructor_id": "i3999"
+    "instructor_id": "i3942"
   },
   {
     "gym_id": "central",
@@ -861,7 +843,7 @@
     "reservation_required": true,
     "genre": null,
     "note": null,
-    "instructor_id": "i3994"
+    "instructor_id": "i3946"
   },
   {
     "gym_id": "central",
@@ -944,8 +926,8 @@
     "day": "木",
     "start": "18:50",
     "end": "19:10",
-    "class_name": "メディカルF/骨盤底筋群トレーニング",
-    "category": "STRENGTH & CORE",
+    "class_name": "メディカルフィットネス/足底バランス改善",
+    "category": "RUNNING",
     "instructor": null,
     "studio": "スタジオ",
     "reservation_required": false,
@@ -969,7 +951,7 @@
     "reservation_required": false,
     "genre": null,
     "note": null,
-    "instructor_id": "i3989"
+    "instructor_id": "i3933"
   },
   {
     "gym_id": "central",
@@ -982,12 +964,12 @@
     "end": "19:40",
     "class_name": "エアサイクルフィットネス/リズムライド",
     "category": "JAZZ DANCE",
-    "instructor": "菅原",
+    "instructor": "松島",
     "studio": "バイクスタジオ",
     "reservation_required": false,
     "genre": null,
     "note": null,
-    "instructor_id": "i4004"
+    "instructor_id": "i3947"
   },
   {
     "gym_id": "central",
@@ -1005,7 +987,7 @@
     "reservation_required": false,
     "genre": null,
     "note": null,
-    "instructor_id": "i3996"
+    "instructor_id": "i3939"
   },
   {
     "gym_id": "central",
@@ -1023,7 +1005,7 @@
     "reservation_required": false,
     "genre": null,
     "note": null,
-    "instructor_id": "i3996"
+    "instructor_id": "i3939"
   },
   {
     "gym_id": "central",
@@ -1059,7 +1041,7 @@
     "reservation_required": false,
     "genre": null,
     "note": null,
-    "instructor_id": "i4003"
+    "instructor_id": "i3945"
   },
   {
     "gym_id": "central",
@@ -1077,7 +1059,7 @@
     "reservation_required": false,
     "genre": null,
     "note": null,
-    "instructor_id": "i3999"
+    "instructor_id": "i3942"
   },
   {
     "gym_id": "central",
@@ -1095,25 +1077,7 @@
     "reservation_required": false,
     "genre": null,
     "note": null,
-    "instructor_id": "i3995"
-  },
-  {
-    "gym_id": "central",
-    "store_id": "hirosaki",
-    "store": "セントラルフィットネスクラブ 弘前",
-    "region": "北海道・東北",
-    "prefecture": "青森県",
-    "day": "月",
-    "start": "19:30",
-    "end": "20:00",
-    "class_name": "アクアウォーク&ジョグ",
-    "category": "AQUA",
-    "instructor": "及川",
-    "studio": null,
-    "reservation_required": false,
-    "genre": null,
-    "note": null,
-    "instructor_id": "i4005"
+    "instructor_id": "i3938"
   },
   {
     "gym_id": "central",
@@ -1131,7 +1095,7 @@
     "reservation_required": false,
     "genre": null,
     "note": null,
-    "instructor_id": "i4006"
+    "instructor_id": "i3948"
   },
   {
     "gym_id": "central",
@@ -1149,7 +1113,7 @@
     "reservation_required": false,
     "genre": null,
     "note": null,
-    "instructor_id": "i3994"
+    "instructor_id": "i3946"
   },
   {
     "gym_id": "central",
@@ -1162,12 +1126,12 @@
     "end": "20:20",
     "class_name": "スイムトレーニング",
     "category": "SWIMMING",
-    "instructor": "福岡",
+    "instructor": "小笠原",
     "studio": null,
     "reservation_required": false,
     "genre": null,
     "note": null,
-    "instructor_id": "i4007"
+    "instructor_id": "i3949"
   },
   {
     "gym_id": "central",
@@ -1180,12 +1144,12 @@
     "end": "20:30",
     "class_name": "エアサイクルフィットネス/リズムライド",
     "category": "JAZZ DANCE",
-    "instructor": "松島",
+    "instructor": "菅原",
     "studio": "バイクスタジオ",
     "reservation_required": true,
     "genre": null,
     "note": null,
-    "instructor_id": "i4002"
+    "instructor_id": "i3950"
   },
   {
     "gym_id": "central",
@@ -1203,7 +1167,7 @@
     "reservation_required": false,
     "genre": null,
     "note": null,
-    "instructor_id": "i3994"
+    "instructor_id": "i3946"
   },
   {
     "gym_id": "central",
@@ -1221,7 +1185,7 @@
     "reservation_required": false,
     "genre": null,
     "note": "R",
-    "instructor_id": "i3995"
+    "instructor_id": "i3938"
   },
   {
     "gym_id": "central",
@@ -1239,25 +1203,7 @@
     "reservation_required": false,
     "genre": null,
     "note": null,
-    "instructor_id": "i4008"
-  },
-  {
-    "gym_id": "central",
-    "store_id": "hirosaki",
-    "store": "セントラルフィットネスクラブ 弘前",
-    "region": "北海道・東北",
-    "prefecture": "青森県",
-    "day": "月",
-    "start": "20:10",
-    "end": "20:40",
-    "class_name": "スキンダイビング",
-    "category": "SWIMMING",
-    "instructor": "川越",
-    "studio": null,
-    "reservation_required": false,
-    "genre": null,
-    "note": null,
-    "instructor_id": "i3997"
+    "instructor_id": "i3951"
   },
   {
     "gym_id": "central",
@@ -1275,7 +1221,7 @@
     "reservation_required": false,
     "genre": null,
     "note": null,
-    "instructor_id": "i3804"
+    "instructor_id": "i3750"
   },
   {
     "gym_id": "central",
@@ -1321,14 +1267,14 @@
     "prefecture": "青森県",
     "day": "金",
     "start": "20:55",
-    "end": "21:25",
-    "class_name": "ビューティプロジェクト/レッグライン",
-    "category": "OTHER",
+    "end": "21:35",
+    "class_name": "Pilates Shape",
+    "category": "PILATES",
     "instructor": null,
     "studio": "スタジオ",
     "reservation_required": false,
     "genre": null,
-    "note": "CSLive",
+    "note": null,
     "instructor_id": null
   }
 ]

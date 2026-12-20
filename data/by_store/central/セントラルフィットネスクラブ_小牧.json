@@ -8,8 +8,8 @@
     "day": "月",
     "start": "09:30",
     "end": "09:50",
-    "class_name": "メディカルフィットネス/糖尿病予防・改善",
-    "category": "OTHER",
+    "class_name": "メディカルフィットネス/ロコモ予防・改善",
+    "category": "WELLNESS",
     "instructor": null,
     "studio": "スタジオ２",
     "reservation_required": false,
@@ -33,7 +33,7 @@
     "reservation_required": false,
     "genre": null,
     "note": null,
-    "instructor_id": "i3107"
+    "instructor_id": "i3035"
   },
   {
     "gym_id": "central",
@@ -44,8 +44,26 @@
     "day": "火",
     "start": "09:30",
     "end": "09:50",
-    "class_name": "メディカルフィットネス/糖尿病予防・改善",
-    "category": "OTHER",
+    "class_name": "メディカルフィットネス/ロコモ予防・改善",
+    "category": "WELLNESS",
+    "instructor": null,
+    "studio": "スタジオ２",
+    "reservation_required": false,
+    "genre": null,
+    "note": "CSLive",
+    "instructor_id": null
+  },
+  {
+    "gym_id": "central",
+    "store_id": "cf-komaki",
+    "store": "セントラルフィットネスクラブ 小牧",
+    "region": "中部・北陸",
+    "prefecture": "愛知県",
+    "day": "水",
+    "start": "09:30",
+    "end": "09:50",
+    "class_name": "メディカルフィットネス/ロコモ予防・改善",
+    "category": "WELLNESS",
     "instructor": null,
     "studio": "スタジオ２",
     "reservation_required": false,
@@ -69,25 +87,7 @@
     "reservation_required": false,
     "genre": null,
     "note": null,
-    "instructor_id": "i3107"
-  },
-  {
-    "gym_id": "central",
-    "store_id": "cf-komaki",
-    "store": "セントラルフィットネスクラブ 小牧",
-    "region": "中部・北陸",
-    "prefecture": "愛知県",
-    "day": "水",
-    "start": "09:30",
-    "end": "09:50",
-    "class_name": "メディカルフィットネス/糖尿病予防・改善",
-    "category": "OTHER",
-    "instructor": null,
-    "studio": "スタジオ２",
-    "reservation_required": false,
-    "genre": null,
-    "note": "CSLive",
-    "instructor_id": null
+    "instructor_id": "i3035"
   },
   {
     "gym_id": "central",
@@ -98,8 +98,8 @@
     "day": "木",
     "start": "09:30",
     "end": "09:50",
-    "class_name": "メディカルフィットネス/糖尿病予防・改善",
-    "category": "OTHER",
+    "class_name": "メディカルフィットネス/ロコモ予防・改善",
+    "category": "WELLNESS",
     "instructor": null,
     "studio": "スタジオ２",
     "reservation_required": false,
@@ -123,7 +123,7 @@
     "reservation_required": false,
     "genre": null,
     "note": null,
-    "instructor_id": "i3108"
+    "instructor_id": "i3036"
   },
   {
     "gym_id": "central",
@@ -141,7 +141,7 @@
     "reservation_required": false,
     "genre": null,
     "note": null,
-    "instructor_id": "i3107"
+    "instructor_id": "i3035"
   },
   {
     "gym_id": "central",
@@ -195,7 +195,7 @@
     "reservation_required": false,
     "genre": null,
     "note": null,
-    "instructor_id": "i1353"
+    "instructor_id": "i1340"
   },
   {
     "gym_id": "central",
@@ -213,7 +213,7 @@
     "reservation_required": false,
     "genre": null,
     "note": null,
-    "instructor_id": "i3109"
+    "instructor_id": "i3037"
   },
   {
     "gym_id": "central",
@@ -231,7 +231,7 @@
     "reservation_required": false,
     "genre": null,
     "note": null,
-    "instructor_id": "i3110"
+    "instructor_id": "i3038"
   },
   {
     "gym_id": "central",
@@ -267,7 +267,7 @@
     "reservation_required": false,
     "genre": null,
     "note": null,
-    "instructor_id": "i3111"
+    "instructor_id": "i3039"
   },
   {
     "gym_id": "central",
@@ -285,7 +285,7 @@
     "reservation_required": false,
     "genre": null,
     "note": null,
-    "instructor_id": "i3112"
+    "instructor_id": "i3040"
   },
   {
     "gym_id": "central",
@@ -303,7 +303,7 @@
     "reservation_required": false,
     "genre": null,
     "note": null,
-    "instructor_id": "i3109"
+    "instructor_id": "i3037"
   },
   {
     "gym_id": "central",
@@ -339,7 +339,7 @@
     "reservation_required": false,
     "genre": null,
     "note": null,
-    "instructor_id": "i3111"
+    "instructor_id": "i3039"
   },
   {
     "gym_id": "central",
@@ -357,7 +357,7 @@
     "reservation_required": false,
     "genre": null,
     "note": null,
-    "instructor_id": "i1472"
+    "instructor_id": "i1459"
   },
   {
     "gym_id": "central",
@@ -375,7 +375,7 @@
     "reservation_required": false,
     "genre": null,
     "note": "ｼﾞﾑｽﾓ",
-    "instructor_id": "i3108"
+    "instructor_id": "i3036"
   },
   {
     "gym_id": "central",
@@ -393,7 +393,7 @@
     "reservation_required": false,
     "genre": null,
     "note": null,
-    "instructor_id": "i3112"
+    "instructor_id": "i3040"
   },
   {
     "gym_id": "central",
@@ -437,6 +437,24 @@
     "store": "セントラルフィットネスクラブ 小牧",
     "region": "中部・北陸",
     "prefecture": "愛知県",
+    "day": "日",
+    "start": "11:00",
+    "end": "12:00",
+    "class_name": "プライベートレッスン",
+    "category": "OTHER",
+    "instructor": null,
+    "studio": null,
+    "reservation_required": true,
+    "genre": null,
+    "note": null,
+    "instructor_id": null
+  },
+  {
+    "gym_id": "central",
+    "store_id": "cf-komaki",
+    "store": "セントラルフィットネスクラブ 小牧",
+    "region": "中部・北陸",
+    "prefecture": "愛知県",
     "day": "月",
     "start": "11:05",
     "end": "11:35",
@@ -447,7 +465,7 @@
     "reservation_required": false,
     "genre": null,
     "note": null,
-    "instructor_id": "i3107"
+    "instructor_id": "i3035"
   },
   {
     "gym_id": "central",
@@ -465,7 +483,7 @@
     "reservation_required": false,
     "genre": null,
     "note": "ｼﾞﾑｽﾓ",
-    "instructor_id": "i3109"
+    "instructor_id": "i3037"
   },
   {
     "gym_id": "central",
@@ -483,7 +501,25 @@
     "reservation_required": false,
     "genre": null,
     "note": null,
-    "instructor_id": "i3109"
+    "instructor_id": "i3037"
+  },
+  {
+    "gym_id": "central",
+    "store_id": "cf-komaki",
+    "store": "セントラルフィットネスクラブ 小牧",
+    "region": "中部・北陸",
+    "prefecture": "愛知県",
+    "day": "土",
+    "start": "11:20",
+    "end": "12:00",
+    "class_name": "Pilates Shape",
+    "category": "PILATES",
+    "instructor": null,
+    "studio": "スタジオ２",
+    "reservation_required": false,
+    "genre": null,
+    "note": "CSLive",
+    "instructor_id": null
   },
   {
     "gym_id": "central",
@@ -501,25 +537,7 @@
     "reservation_required": false,
     "genre": null,
     "note": null,
-    "instructor_id": "i3109"
-  },
-  {
-    "gym_id": "central",
-    "store_id": "cf-komaki",
-    "store": "セントラルフィットネスクラブ 小牧",
-    "region": "中部・北陸",
-    "prefecture": "愛知県",
-    "day": "土",
-    "start": "11:20",
-    "end": "12:00",
-    "class_name": "フィールピラティス",
-    "category": "PILATES",
-    "instructor": null,
-    "studio": "スタジオ２",
-    "reservation_required": false,
-    "genre": null,
-    "note": "CSLive",
-    "instructor_id": null
+    "instructor_id": "i3037"
   },
   {
     "gym_id": "central",
@@ -537,7 +555,7 @@
     "reservation_required": false,
     "genre": null,
     "note": null,
-    "instructor_id": "i3113"
+    "instructor_id": "i3041"
   },
   {
     "gym_id": "central",
@@ -573,7 +591,7 @@
     "reservation_required": false,
     "genre": null,
     "note": null,
-    "instructor_id": "i3109"
+    "instructor_id": "i3037"
   },
   {
     "gym_id": "central",
@@ -609,7 +627,7 @@
     "reservation_required": false,
     "genre": null,
     "note": "ｼﾞﾑｽﾓ",
-    "instructor_id": "i3109"
+    "instructor_id": "i3037"
   },
   {
     "gym_id": "central",
@@ -735,7 +753,7 @@
     "reservation_required": false,
     "genre": null,
     "note": "ｼﾞﾑｽﾓ",
-    "instructor_id": "i3112"
+    "instructor_id": "i3040"
   },
   {
     "gym_id": "central",
@@ -753,7 +771,7 @@
     "reservation_required": false,
     "genre": null,
     "note": null,
-    "instructor_id": "i3114"
+    "instructor_id": "i3042"
   },
   {
     "gym_id": "central",
@@ -789,7 +807,7 @@
     "reservation_required": false,
     "genre": null,
     "note": null,
-    "instructor_id": "i3108"
+    "instructor_id": "i3036"
   },
   {
     "gym_id": "central",
@@ -807,7 +825,7 @@
     "reservation_required": false,
     "genre": null,
     "note": "ｼﾞﾑｽﾓ",
-    "instructor_id": "i3107"
+    "instructor_id": "i3035"
   },
   {
     "gym_id": "central",
@@ -818,14 +836,14 @@
     "day": "水",
     "start": "12:50",
     "end": "13:30",
-    "class_name": "フィールピラティス",
+    "class_name": "Pilates Shape",
     "category": "PILATES",
     "instructor": "矢田",
     "studio": "スタジオ１",
     "reservation_required": false,
     "genre": null,
     "note": null,
-    "instructor_id": "i3108"
+    "instructor_id": "i3036"
   },
   {
     "gym_id": "central",
@@ -843,7 +861,7 @@
     "reservation_required": false,
     "genre": null,
     "note": "ｼﾞﾑｽﾓ",
-    "instructor_id": "i3108"
+    "instructor_id": "i3036"
   },
   {
     "gym_id": "central",
@@ -869,24 +887,6 @@
     "store": "セントラルフィットネスクラブ 小牧",
     "region": "中部・北陸",
     "prefecture": "愛知県",
-    "day": "木",
-    "start": "13:00",
-    "end": "13:40",
-    "class_name": "フィールヨガ",
-    "category": "YOGA",
-    "instructor": "山辺",
-    "studio": "スタジオ１",
-    "reservation_required": false,
-    "genre": null,
-    "note": null,
-    "instructor_id": "i3107"
-  },
-  {
-    "gym_id": "central",
-    "store_id": "cf-komaki",
-    "store": "セントラルフィットネスクラブ 小牧",
-    "region": "中部・北陸",
-    "prefecture": "愛知県",
     "day": "土",
     "start": "13:00",
     "end": "13:40",
@@ -898,6 +898,24 @@
     "genre": null,
     "note": "CSLive",
     "instructor_id": null
+  },
+  {
+    "gym_id": "central",
+    "store_id": "cf-komaki",
+    "store": "セントラルフィットネスクラブ 小牧",
+    "region": "中部・北陸",
+    "prefecture": "愛知県",
+    "day": "木",
+    "start": "13:00",
+    "end": "13:40",
+    "class_name": "フィールヨガ",
+    "category": "YOGA",
+    "instructor": "山辺",
+    "studio": "スタジオ１",
+    "reservation_required": false,
+    "genre": null,
+    "note": null,
+    "instructor_id": "i3035"
   },
   {
     "gym_id": "central",
@@ -962,14 +980,14 @@
     "day": "火",
     "start": "13:15",
     "end": "13:55",
-    "class_name": "フィールピラティス",
+    "class_name": "Pilates Shape",
     "category": "PILATES",
     "instructor": "春日井",
     "studio": "スタジオ１",
     "reservation_required": false,
     "genre": null,
     "note": null,
-    "instructor_id": "i3109"
+    "instructor_id": "i3037"
   },
   {
     "gym_id": "central",
@@ -996,8 +1014,8 @@
     "region": "中部・北陸",
     "prefecture": "愛知県",
     "day": "木",
-    "start": "13:45",
-    "end": "13:55",
+    "start": "13:50",
+    "end": "14:00",
     "class_name": "かんたん姿勢改善",
     "category": "WELLNESS",
     "instructor": "山辺",
@@ -1005,7 +1023,7 @@
     "reservation_required": false,
     "genre": null,
     "note": "ｼﾞﾑｽﾓ",
-    "instructor_id": "i3107"
+    "instructor_id": "i3035"
   },
   {
     "gym_id": "central",
@@ -1059,7 +1077,7 @@
     "reservation_required": false,
     "genre": null,
     "note": "ｼﾞﾑｽﾓ",
-    "instructor_id": "i3108"
+    "instructor_id": "i3036"
   },
   {
     "gym_id": "central",
@@ -1077,7 +1095,7 @@
     "reservation_required": false,
     "genre": null,
     "note": null,
-    "instructor_id": "i3107"
+    "instructor_id": "i3035"
   },
   {
     "gym_id": "central",
@@ -1095,7 +1113,7 @@
     "reservation_required": false,
     "genre": null,
     "note": null,
-    "instructor_id": "i3115"
+    "instructor_id": "i3043"
   },
   {
     "gym_id": "central",
@@ -1113,7 +1131,7 @@
     "reservation_required": false,
     "genre": null,
     "note": null,
-    "instructor_id": "i3109"
+    "instructor_id": "i3037"
   },
   {
     "gym_id": "central",
@@ -1131,7 +1149,7 @@
     "reservation_required": false,
     "genre": null,
     "note": "R",
-    "instructor_id": "i3110"
+    "instructor_id": "i3038"
   },
   {
     "gym_id": "central",
@@ -1178,14 +1196,14 @@
     "day": "木",
     "start": "14:50",
     "end": "15:20",
-    "class_name": "ファイトアタックBEAT",
-    "category": "MARTIAL ARTS",
-    "instructor": null,
+    "class_name": "動きタイム",
+    "category": "OTHER",
+    "instructor": "山崎",
     "studio": "スタジオ１",
     "reservation_required": false,
     "genre": null,
     "note": null,
-    "instructor_id": null
+    "instructor_id": "i270"
   },
   {
     "gym_id": "central",
@@ -1203,7 +1221,7 @@
     "reservation_required": false,
     "genre": null,
     "note": "ｼﾞﾑｽﾓ",
-    "instructor_id": "i3108"
+    "instructor_id": "i3036"
   },
   {
     "gym_id": "central",
@@ -1340,14 +1358,14 @@
     "day": "火",
     "start": "19:10",
     "end": "19:50",
-    "class_name": "Lati",
-    "category": "LATIN",
-    "instructor": null,
-    "studio": "スタジオ２",
+    "class_name": "ダンスWAVE",
+    "category": "JAZZ DANCE",
+    "instructor": "三輪",
+    "studio": "スタジオ１",
     "reservation_required": false,
     "genre": null,
-    "note": "CSLive",
-    "instructor_id": null
+    "note": null,
+    "instructor_id": "i3044"
   },
   {
     "gym_id": "central",
@@ -1402,24 +1420,6 @@
     "genre": null,
     "note": "R",
     "instructor_id": "i267"
-  },
-  {
-    "gym_id": "central",
-    "store_id": "cf-komaki",
-    "store": "セントラルフィットネスクラブ 小牧",
-    "region": "中部・北陸",
-    "prefecture": "愛知県",
-    "day": "月",
-    "start": "20:00",
-    "end": "20:40",
-    "class_name": "シェイプパンプ",
-    "category": "STRENGTH & CORE",
-    "instructor": null,
-    "studio": "スタジオ２",
-    "reservation_required": false,
-    "genre": null,
-    "note": "CSLive",
-    "instructor_id": null
   },
   {
     "gym_id": "central",
@@ -1545,7 +1545,7 @@
     "reservation_required": false,
     "genre": null,
     "note": null,
-    "instructor_id": "i3116"
+    "instructor_id": "i3045"
   },
   {
     "gym_id": "central",
@@ -1556,14 +1556,14 @@
     "day": "月",
     "start": "20:20",
     "end": "20:50",
-    "class_name": "シェイプパンプ30",
+    "class_name": "シェイプパンプ",
     "category": "STRENGTH & CORE",
     "instructor": "小川",
     "studio": "スタジオ１",
     "reservation_required": false,
     "genre": null,
     "note": null,
-    "instructor_id": "i1643"
+    "instructor_id": "i1630"
   },
   {
     "gym_id": "central",

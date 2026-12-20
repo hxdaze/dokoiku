@@ -8,8 +8,8 @@
     "day": "月",
     "start": "09:20",
     "end": "09:40",
-    "class_name": "メディカルフィットネス/糖尿病予防・改善",
-    "category": "OTHER",
+    "class_name": "メディカルフィットネス/ロコモ予防・改善",
+    "category": "WELLNESS",
     "instructor": null,
     "studio": "スタジオ1",
     "reservation_required": true,
@@ -59,6 +59,24 @@
     "store": "セントラルフィットネスクラブ24 本八幡",
     "region": "関東",
     "prefecture": "千葉県",
+    "day": "土",
+    "start": "09:40",
+    "end": "10:20",
+    "class_name": "コンビネーションエアロ",
+    "category": "AEROBICS",
+    "instructor": "大内",
+    "studio": "スタジオ1",
+    "reservation_required": true,
+    "genre": null,
+    "note": null,
+    "instructor_id": "i3109"
+  },
+  {
+    "gym_id": "central",
+    "store_id": "cf-motoyawata",
+    "store": "セントラルフィットネスクラブ24 本八幡",
+    "region": "関東",
+    "prefecture": "千葉県",
     "day": "月",
     "start": "10:00",
     "end": "10:40",
@@ -69,7 +87,7 @@
     "reservation_required": true,
     "genre": null,
     "note": null,
-    "instructor_id": "i3179"
+    "instructor_id": "i3110"
   },
   {
     "gym_id": "central",
@@ -87,7 +105,7 @@
     "reservation_required": false,
     "genre": null,
     "note": null,
-    "instructor_id": "i3180"
+    "instructor_id": "i3111"
   },
   {
     "gym_id": "central",
@@ -116,14 +134,14 @@
     "day": "水",
     "start": "10:00",
     "end": "10:30",
-    "class_name": "初級クロール",
+    "class_name": "初級背泳ぎ",
     "category": "SWIMMING",
     "instructor": "城和",
     "studio": null,
     "reservation_required": false,
     "genre": null,
     "note": null,
-    "instructor_id": "i3180"
+    "instructor_id": "i3111"
   },
   {
     "gym_id": "central",
@@ -141,7 +159,7 @@
     "reservation_required": true,
     "genre": null,
     "note": "ｼﾞﾑｽﾓ",
-    "instructor_id": "i3181"
+    "instructor_id": "i3112"
   },
   {
     "gym_id": "central",
@@ -177,7 +195,7 @@
     "reservation_required": true,
     "genre": null,
     "note": null,
-    "instructor_id": "i3182"
+    "instructor_id": "i3113"
   },
   {
     "gym_id": "central",
@@ -213,7 +231,7 @@
     "reservation_required": true,
     "genre": null,
     "note": null,
-    "instructor_id": "i3183"
+    "instructor_id": "i3114"
   },
   {
     "gym_id": "central",
@@ -231,43 +249,7 @@
     "reservation_required": false,
     "genre": null,
     "note": null,
-    "instructor_id": "i3180"
-  },
-  {
-    "gym_id": "central",
-    "store_id": "cf-motoyawata",
-    "store": "セントラルフィットネスクラブ24 本八幡",
-    "region": "関東",
-    "prefecture": "千葉県",
-    "day": "土",
-    "start": "10:00",
-    "end": "10:40",
-    "class_name": "コンビネーションエアロ",
-    "category": "AEROBICS",
-    "instructor": "大内",
-    "studio": "スタジオ1",
-    "reservation_required": true,
-    "genre": null,
-    "note": null,
-    "instructor_id": "i3184"
-  },
-  {
-    "gym_id": "central",
-    "store_id": "cf-motoyawata",
-    "store": "セントラルフィットネスクラブ24 本八幡",
-    "region": "関東",
-    "prefecture": "千葉県",
-    "day": "水",
-    "start": "10:30",
-    "end": "11:00",
-    "class_name": "クロール",
-    "category": "SWIMMING",
-    "instructor": "城和",
-    "studio": null,
-    "reservation_required": false,
-    "genre": null,
-    "note": null,
-    "instructor_id": "i3180"
+    "instructor_id": "i3111"
   },
   {
     "gym_id": "central",
@@ -293,6 +275,24 @@
     "store": "セントラルフィットネスクラブ24 本八幡",
     "region": "関東",
     "prefecture": "千葉県",
+    "day": "水",
+    "start": "10:30",
+    "end": "11:00",
+    "class_name": "クロール",
+    "category": "SWIMMING",
+    "instructor": "城和",
+    "studio": null,
+    "reservation_required": false,
+    "genre": null,
+    "note": null,
+    "instructor_id": "i3111"
+  },
+  {
+    "gym_id": "central",
+    "store_id": "cf-motoyawata",
+    "store": "セントラルフィットネスクラブ24 本八幡",
+    "region": "関東",
+    "prefecture": "千葉県",
     "day": "木",
     "start": "10:30",
     "end": "11:00",
@@ -303,25 +303,7 @@
     "reservation_required": true,
     "genre": null,
     "note": null,
-    "instructor_id": "i3180"
-  },
-  {
-    "gym_id": "central",
-    "store_id": "cf-motoyawata",
-    "store": "セントラルフィットネスクラブ24 本八幡",
-    "region": "関東",
-    "prefecture": "千葉県",
-    "day": "日",
-    "start": "10:30",
-    "end": "11:10",
-    "class_name": "パワーヨガ",
-    "category": "YOGA",
-    "instructor": null,
-    "studio": "スタジオ1",
-    "reservation_required": true,
-    "genre": null,
-    "note": "CSLive",
-    "instructor_id": null
+    "instructor_id": "i3111"
   },
   {
     "gym_id": "central",
@@ -347,6 +329,42 @@
     "store": "セントラルフィットネスクラブ24 本八幡",
     "region": "関東",
     "prefecture": "千葉県",
+    "day": "土",
+    "start": "10:40",
+    "end": "11:20",
+    "class_name": "ヨガ",
+    "category": "YOGA",
+    "instructor": "MIYUKI",
+    "studio": "スタジオ1",
+    "reservation_required": true,
+    "genre": null,
+    "note": null,
+    "instructor_id": "i218"
+  },
+  {
+    "gym_id": "central",
+    "store_id": "cf-motoyawata",
+    "store": "セントラルフィットネスクラブ24 本八幡",
+    "region": "関東",
+    "prefecture": "千葉県",
+    "day": "日",
+    "start": "10:40",
+    "end": "11:20",
+    "class_name": "パワーヨガ",
+    "category": "YOGA",
+    "instructor": null,
+    "studio": "スタジオ1",
+    "reservation_required": true,
+    "genre": null,
+    "note": "CSLive",
+    "instructor_id": null
+  },
+  {
+    "gym_id": "central",
+    "store_id": "cf-motoyawata",
+    "store": "セントラルフィットネスクラブ24 本八幡",
+    "region": "関東",
+    "prefecture": "千葉県",
     "day": "水",
     "start": "10:50",
     "end": "11:30",
@@ -357,7 +375,7 @@
     "reservation_required": true,
     "genre": null,
     "note": null,
-    "instructor_id": "i3185"
+    "instructor_id": "i3115"
   },
   {
     "gym_id": "central",
@@ -375,7 +393,7 @@
     "reservation_required": true,
     "genre": null,
     "note": null,
-    "instructor_id": "i3186"
+    "instructor_id": "i3116"
   },
   {
     "gym_id": "central",
@@ -386,14 +404,14 @@
     "day": "水",
     "start": "11:00",
     "end": "11:30",
-    "class_name": "平泳ぎ",
-    "category": "SWIMMING",
+    "class_name": "バタフライ",
+    "category": "HULA",
     "instructor": "城和",
     "studio": null,
     "reservation_required": false,
     "genre": null,
     "note": null,
-    "instructor_id": "i3180"
+    "instructor_id": "i3111"
   },
   {
     "gym_id": "central",
@@ -429,7 +447,7 @@
     "reservation_required": true,
     "genre": null,
     "note": "R",
-    "instructor_id": "i3185"
+    "instructor_id": "i3115"
   },
   {
     "gym_id": "central",
@@ -455,35 +473,17 @@
     "store": "セントラルフィットネスクラブ24 本八幡",
     "region": "関東",
     "prefecture": "千葉県",
-    "day": "土",
-    "start": "11:00",
-    "end": "11:40",
-    "class_name": "ヨガ",
-    "category": "YOGA",
-    "instructor": "MIYUKI",
-    "studio": "スタジオ1",
-    "reservation_required": true,
-    "genre": null,
-    "note": null,
-    "instructor_id": "i218"
-  },
-  {
-    "gym_id": "central",
-    "store_id": "cf-motoyawata",
-    "store": "セントラルフィットネスクラブ24 本八幡",
-    "region": "関東",
-    "prefecture": "千葉県",
     "day": "木",
     "start": "11:10",
     "end": "11:40",
-    "class_name": "バタフライ",
-    "category": "HULA",
+    "class_name": "背泳ぎ",
+    "category": "SWIMMING",
     "instructor": "城和",
     "studio": null,
     "reservation_required": false,
     "genre": null,
     "note": null,
-    "instructor_id": "i3180"
+    "instructor_id": "i3111"
   },
   {
     "gym_id": "central",
@@ -564,8 +564,8 @@
     "region": "関東",
     "prefecture": "千葉県",
     "day": "日",
-    "start": "11:30",
-    "end": "12:10",
+    "start": "11:35",
+    "end": "12:15",
     "class_name": "ファイトアタックPRO",
     "category": "MARTIAL ARTS",
     "instructor": "会田",
@@ -573,7 +573,25 @@
     "reservation_required": true,
     "genre": null,
     "note": null,
-    "instructor_id": "i3181"
+    "instructor_id": "i3112"
+  },
+  {
+    "gym_id": "central",
+    "store_id": "cf-motoyawata",
+    "store": "セントラルフィットネスクラブ24 本八幡",
+    "region": "関東",
+    "prefecture": "千葉県",
+    "day": "土",
+    "start": "11:40",
+    "end": "12:20",
+    "class_name": "ピラティス",
+    "category": "PILATES",
+    "instructor": null,
+    "studio": "スタジオ1",
+    "reservation_required": true,
+    "genre": null,
+    "note": null,
+    "instructor_id": null
   },
   {
     "gym_id": "central",
@@ -609,7 +627,7 @@
     "reservation_required": false,
     "genre": null,
     "note": null,
-    "instructor_id": "i3187"
+    "instructor_id": "i3117"
   },
   {
     "gym_id": "central",
@@ -627,7 +645,7 @@
     "reservation_required": false,
     "genre": null,
     "note": null,
-    "instructor_id": "i3180"
+    "instructor_id": "i3111"
   },
   {
     "gym_id": "central",
@@ -645,7 +663,7 @@
     "reservation_required": true,
     "genre": null,
     "note": null,
-    "instructor_id": "i3181"
+    "instructor_id": "i3112"
   },
   {
     "gym_id": "central",
@@ -717,7 +735,7 @@
     "reservation_required": true,
     "genre": null,
     "note": "R",
-    "instructor_id": "i3179"
+    "instructor_id": "i3110"
   },
   {
     "gym_id": "central",
@@ -735,25 +753,7 @@
     "reservation_required": true,
     "genre": null,
     "note": null,
-    "instructor_id": "i3185"
-  },
-  {
-    "gym_id": "central",
-    "store_id": "cf-motoyawata",
-    "store": "セントラルフィットネスクラブ24 本八幡",
-    "region": "関東",
-    "prefecture": "千葉県",
-    "day": "土",
-    "start": "12:00",
-    "end": "12:40",
-    "class_name": "ピラティス",
-    "category": "PILATES",
-    "instructor": null,
-    "studio": "スタジオ1",
-    "reservation_required": true,
-    "genre": null,
-    "note": null,
-    "instructor_id": null
+    "instructor_id": "i3115"
   },
   {
     "gym_id": "central",
@@ -807,7 +807,7 @@
     "reservation_required": false,
     "genre": null,
     "note": null,
-    "instructor_id": "i3188"
+    "instructor_id": "i3118"
   },
   {
     "gym_id": "central",
@@ -833,6 +833,24 @@
     "store": "セントラルフィットネスクラブ24 本八幡",
     "region": "関東",
     "prefecture": "千葉県",
+    "day": "土",
+    "start": "12:30",
+    "end": "13:10",
+    "class_name": "シェイプパンプ",
+    "category": "STRENGTH & CORE",
+    "instructor": "小林",
+    "studio": "スタジオ1",
+    "reservation_required": true,
+    "genre": null,
+    "note": null,
+    "instructor_id": "i2590"
+  },
+  {
+    "gym_id": "central",
+    "store_id": "cf-motoyawata",
+    "store": "セントラルフィットネスクラブ24 本八幡",
+    "region": "関東",
+    "prefecture": "千葉県",
     "day": "日",
     "start": "12:30",
     "end": "13:10",
@@ -843,7 +861,7 @@
     "reservation_required": true,
     "genre": null,
     "note": "R",
-    "instructor_id": "i3186"
+    "instructor_id": "i3116"
   },
   {
     "gym_id": "central",
@@ -879,7 +897,7 @@
     "reservation_required": false,
     "genre": null,
     "note": null,
-    "instructor_id": "i3189"
+    "instructor_id": "i3119"
   },
   {
     "gym_id": "central",
@@ -892,12 +910,30 @@
     "end": "13:30",
     "class_name": "エアサイクルフィットネス/リズムライド",
     "category": "JAZZ DANCE",
-    "instructor": "佐々木",
+    "instructor": null,
     "studio": "スタジオ1",
     "reservation_required": true,
     "genre": null,
     "note": null,
-    "instructor_id": "i3190"
+    "instructor_id": null
+  },
+  {
+    "gym_id": "central",
+    "store_id": "cf-motoyawata",
+    "store": "セントラルフィットネスクラブ24 本八幡",
+    "region": "関東",
+    "prefecture": "千葉県",
+    "day": "水",
+    "start": "12:50",
+    "end": "13:30",
+    "class_name": "エアサイクルフィットネス/パワーライド",
+    "category": "CYCLING",
+    "instructor": null,
+    "studio": "スタジオ1",
+    "reservation_required": true,
+    "genre": null,
+    "note": null,
+    "instructor_id": null
   },
   {
     "gym_id": "central",
@@ -933,25 +969,7 @@
     "reservation_required": true,
     "genre": null,
     "note": null,
-    "instructor_id": "i3189"
-  },
-  {
-    "gym_id": "central",
-    "store_id": "cf-motoyawata",
-    "store": "セントラルフィットネスクラブ24 本八幡",
-    "region": "関東",
-    "prefecture": "千葉県",
-    "day": "土",
-    "start": "13:00",
-    "end": "13:40",
-    "class_name": "シェイプパンプ",
-    "category": "STRENGTH & CORE",
-    "instructor": "小林",
-    "studio": "スタジオ1",
-    "reservation_required": true,
-    "genre": null,
-    "note": null,
-    "instructor_id": "i2334"
+    "instructor_id": "i3119"
   },
   {
     "gym_id": "central",
@@ -1005,7 +1023,7 @@
     "reservation_required": false,
     "genre": null,
     "note": null,
-    "instructor_id": "i3191"
+    "instructor_id": "i3120"
   },
   {
     "gym_id": "central",
@@ -1023,7 +1041,7 @@
     "reservation_required": false,
     "genre": null,
     "note": null,
-    "instructor_id": "i3192"
+    "instructor_id": "i3121"
   },
   {
     "gym_id": "central",
@@ -1041,7 +1059,7 @@
     "reservation_required": true,
     "genre": null,
     "note": null,
-    "instructor_id": "i3190"
+    "instructor_id": "i3122"
   },
   {
     "gym_id": "central",
@@ -1059,7 +1077,7 @@
     "reservation_required": false,
     "genre": "有料",
     "note": "中級",
-    "instructor_id": "i3180"
+    "instructor_id": "i3111"
   },
   {
     "gym_id": "central",
@@ -1095,7 +1113,7 @@
     "reservation_required": true,
     "genre": null,
     "note": null,
-    "instructor_id": "i3181"
+    "instructor_id": "i3112"
   },
   {
     "gym_id": "central",
@@ -1106,14 +1124,14 @@
     "day": "金",
     "start": "13:45",
     "end": "14:15",
-    "class_name": "アクアダンス",
-    "category": "JAZZ DANCE",
-    "instructor": "添田",
+    "class_name": "アクアビクス",
+    "category": "AQUA",
+    "instructor": "佐々木",
     "studio": null,
     "reservation_required": false,
     "genre": null,
     "note": null,
-    "instructor_id": "i3193"
+    "instructor_id": "i3122"
   },
   {
     "gym_id": "central",
@@ -1131,7 +1149,7 @@
     "reservation_required": true,
     "genre": null,
     "note": "R",
-    "instructor_id": "i3176"
+    "instructor_id": "i3123"
   },
   {
     "gym_id": "central",
@@ -1149,7 +1167,7 @@
     "reservation_required": true,
     "genre": null,
     "note": null,
-    "instructor_id": "i3194"
+    "instructor_id": "i3124"
   },
   {
     "gym_id": "central",
@@ -1167,7 +1185,25 @@
     "reservation_required": false,
     "genre": null,
     "note": null,
-    "instructor_id": "i3189"
+    "instructor_id": "i3119"
+  },
+  {
+    "gym_id": "central",
+    "store_id": "cf-motoyawata",
+    "store": "セントラルフィットネスクラブ24 本八幡",
+    "region": "関東",
+    "prefecture": "千葉県",
+    "day": "月",
+    "start": "14:15",
+    "end": "14:45",
+    "class_name": "初級水泳",
+    "category": "SWIMMING",
+    "instructor": "佐々木",
+    "studio": null,
+    "reservation_required": false,
+    "genre": null,
+    "note": null,
+    "instructor_id": "i3122"
   },
   {
     "gym_id": "central",
@@ -1185,25 +1221,7 @@
     "reservation_required": true,
     "genre": null,
     "note": null,
-    "instructor_id": "i3192"
-  },
-  {
-    "gym_id": "central",
-    "store_id": "cf-motoyawata",
-    "store": "セントラルフィットネスクラブ24 本八幡",
-    "region": "関東",
-    "prefecture": "千葉県",
-    "day": "月",
-    "start": "14:30",
-    "end": "15:00",
-    "class_name": "初級水泳",
-    "category": "SWIMMING",
-    "instructor": "小林",
-    "studio": null,
-    "reservation_required": false,
-    "genre": null,
-    "note": null,
-    "instructor_id": "i2334"
+    "instructor_id": "i3121"
   },
   {
     "gym_id": "central",
@@ -1221,7 +1239,7 @@
     "reservation_required": false,
     "genre": null,
     "note": null,
-    "instructor_id": "i3181"
+    "instructor_id": "i3112"
   },
   {
     "gym_id": "central",
@@ -1239,7 +1257,7 @@
     "reservation_required": true,
     "genre": null,
     "note": null,
-    "instructor_id": "i3195"
+    "instructor_id": "i3125"
   },
   {
     "gym_id": "central",
@@ -1257,7 +1275,7 @@
     "reservation_required": false,
     "genre": null,
     "note": null,
-    "instructor_id": "i3196"
+    "instructor_id": "i3126"
   },
   {
     "gym_id": "central",
@@ -1275,7 +1293,7 @@
     "reservation_required": false,
     "genre": null,
     "note": null,
-    "instructor_id": "i3189"
+    "instructor_id": "i3119"
   },
   {
     "gym_id": "central",
@@ -1293,7 +1311,7 @@
     "reservation_required": true,
     "genre": null,
     "note": null,
-    "instructor_id": "i3195"
+    "instructor_id": "i3125"
   },
   {
     "gym_id": "central",
@@ -1311,7 +1329,7 @@
     "reservation_required": false,
     "genre": null,
     "note": null,
-    "instructor_id": "i3189"
+    "instructor_id": "i3119"
   },
   {
     "gym_id": "central",
@@ -1337,17 +1355,71 @@
     "store": "セントラルフィットネスクラブ24 本八幡",
     "region": "関東",
     "prefecture": "千葉県",
+    "day": "水",
+    "start": "18:30",
+    "end": "20:30",
+    "class_name": "競技水泳",
+    "category": "SWIMMING",
+    "instructor": null,
+    "studio": null,
+    "reservation_required": false,
+    "genre": "有料",
+    "note": "選手コース",
+    "instructor_id": null
+  },
+  {
+    "gym_id": "central",
+    "store_id": "cf-motoyawata",
+    "store": "セントラルフィットネスクラブ24 本八幡",
+    "region": "関東",
+    "prefecture": "千葉県",
+    "day": "木",
+    "start": "18:30",
+    "end": "20:30",
+    "class_name": "競技水泳",
+    "category": "SWIMMING",
+    "instructor": null,
+    "studio": null,
+    "reservation_required": false,
+    "genre": "有料",
+    "note": "選手コース",
+    "instructor_id": null
+  },
+  {
+    "gym_id": "central",
+    "store_id": "cf-motoyawata",
+    "store": "セントラルフィットネスクラブ24 本八幡",
+    "region": "関東",
+    "prefecture": "千葉県",
+    "day": "金",
+    "start": "18:30",
+    "end": "20:30",
+    "class_name": "競技水泳",
+    "category": "SWIMMING",
+    "instructor": null,
+    "studio": null,
+    "reservation_required": false,
+    "genre": "有料",
+    "note": "選手コース",
+    "instructor_id": null
+  },
+  {
+    "gym_id": "central",
+    "store_id": "cf-motoyawata",
+    "store": "セントラルフィットネスクラブ24 本八幡",
+    "region": "関東",
+    "prefecture": "千葉県",
     "day": "月",
     "start": "19:10",
-    "end": "19:40",
-    "class_name": "ファイトアタックBEAT",
-    "category": "MARTIAL ARTS",
-    "instructor": "小林",
+    "end": "19:50",
+    "class_name": "シェイプパンプ",
+    "category": "STRENGTH & CORE",
+    "instructor": "会田",
     "studio": "スタジオ1",
     "reservation_required": true,
     "genre": null,
     "note": null,
-    "instructor_id": "i2334"
+    "instructor_id": "i3112"
   },
   {
     "gym_id": "central",
@@ -1358,14 +1430,14 @@
     "day": "水",
     "start": "19:10",
     "end": "19:50",
-    "class_name": "シェイプパンプ",
-    "category": "STRENGTH & CORE",
+    "class_name": "ファイトアタック",
+    "category": "MARTIAL ARTS",
     "instructor": "小林",
     "studio": "スタジオ1",
     "reservation_required": true,
     "genre": null,
     "note": null,
-    "instructor_id": "i2334"
+    "instructor_id": "i2590"
   },
   {
     "gym_id": "central",
@@ -1383,7 +1455,7 @@
     "reservation_required": true,
     "genre": null,
     "note": null,
-    "instructor_id": "i3197"
+    "instructor_id": "i3127"
   },
   {
     "gym_id": "central",
@@ -1401,7 +1473,7 @@
     "reservation_required": true,
     "genre": null,
     "note": null,
-    "instructor_id": "i3197"
+    "instructor_id": "i3127"
   },
   {
     "gym_id": "central",
@@ -1455,7 +1527,7 @@
     "reservation_required": false,
     "genre": null,
     "note": null,
-    "instructor_id": "i3191"
+    "instructor_id": "i3120"
   },
   {
     "gym_id": "central",
@@ -1473,25 +1545,7 @@
     "reservation_required": false,
     "genre": null,
     "note": null,
-    "instructor_id": "i3196"
-  },
-  {
-    "gym_id": "central",
-    "store_id": "cf-motoyawata",
-    "store": "セントラルフィットネスクラブ24 本八幡",
-    "region": "関東",
-    "prefecture": "千葉県",
-    "day": "金",
-    "start": "19:40",
-    "end": "20:40",
-    "class_name": "フィンフリーコース",
-    "category": "SWIMMING",
-    "instructor": null,
-    "studio": null,
-    "reservation_required": false,
-    "genre": null,
-    "note": null,
-    "instructor_id": null
+    "instructor_id": "i3126"
   },
   {
     "gym_id": "central",
@@ -1509,42 +1563,6 @@
     "reservation_required": false,
     "genre": "有料",
     "note": null,
-    "instructor_id": null
-  },
-  {
-    "gym_id": "central",
-    "store_id": "cf-motoyawata",
-    "store": "セントラルフィットネスクラブ24 本八幡",
-    "region": "関東",
-    "prefecture": "千葉県",
-    "day": "月",
-    "start": "20:00",
-    "end": "20:30",
-    "class_name": "アクアウォーク&ジョグ",
-    "category": "AQUA",
-    "instructor": "岸",
-    "studio": null,
-    "reservation_required": false,
-    "genre": null,
-    "note": null,
-    "instructor_id": "i3198"
-  },
-  {
-    "gym_id": "central",
-    "store_id": "cf-motoyawata",
-    "store": "セントラルフィットネスクラブ24 本八幡",
-    "region": "関東",
-    "prefecture": "千葉県",
-    "day": "月",
-    "start": "20:00",
-    "end": "20:40",
-    "class_name": "シェイプパンプ",
-    "category": "STRENGTH & CORE",
-    "instructor": null,
-    "studio": "スタジオ1",
-    "reservation_required": true,
-    "genre": null,
-    "note": "CSLive",
     "instructor_id": null
   },
   {
@@ -1571,6 +1589,42 @@
     "store": "セントラルフィットネスクラブ24 本八幡",
     "region": "関東",
     "prefecture": "千葉県",
+    "day": "月",
+    "start": "20:10",
+    "end": "20:40",
+    "class_name": "アクアウォーク&ジョグ",
+    "category": "AQUA",
+    "instructor": "岸",
+    "studio": null,
+    "reservation_required": false,
+    "genre": null,
+    "note": null,
+    "instructor_id": "i3128"
+  },
+  {
+    "gym_id": "central",
+    "store_id": "cf-motoyawata",
+    "store": "セントラルフィットネスクラブ24 本八幡",
+    "region": "関東",
+    "prefecture": "千葉県",
+    "day": "月",
+    "start": "20:10",
+    "end": "20:50",
+    "class_name": "ファイトアタックBEAT",
+    "category": "MARTIAL ARTS",
+    "instructor": null,
+    "studio": "スタジオ1",
+    "reservation_required": true,
+    "genre": null,
+    "note": "CSLive",
+    "instructor_id": null
+  },
+  {
+    "gym_id": "central",
+    "store_id": "cf-motoyawata",
+    "store": "セントラルフィットネスクラブ24 本八幡",
+    "region": "関東",
+    "prefecture": "千葉県",
     "day": "水",
     "start": "20:10",
     "end": "20:50",
@@ -1581,7 +1635,7 @@
     "reservation_required": true,
     "genre": null,
     "note": null,
-    "instructor_id": "i3199"
+    "instructor_id": "i3129"
   },
   {
     "gym_id": "central",
@@ -1599,25 +1653,7 @@
     "reservation_required": true,
     "genre": null,
     "note": "R",
-    "instructor_id": "i3200"
-  },
-  {
-    "gym_id": "central",
-    "store_id": "cf-motoyawata",
-    "store": "セントラルフィットネスクラブ24 本八幡",
-    "region": "関東",
-    "prefecture": "千葉県",
-    "day": "木",
-    "start": "20:10",
-    "end": "20:40",
-    "class_name": "初級水泳",
-    "category": "SWIMMING",
-    "instructor": "岸",
-    "studio": null,
-    "reservation_required": false,
-    "genre": null,
-    "note": null,
-    "instructor_id": "i3198"
+    "instructor_id": "i3130"
   },
   {
     "gym_id": "central",
@@ -1635,7 +1671,7 @@
     "reservation_required": true,
     "genre": null,
     "note": null,
-    "instructor_id": "i3181"
+    "instructor_id": "i3112"
   },
   {
     "gym_id": "central",
@@ -1644,16 +1680,34 @@
     "region": "関東",
     "prefecture": "千葉県",
     "day": "水",
-    "start": "20:15",
-    "end": "21:00",
+    "start": "20:40",
+    "end": "21:25",
     "class_name": "スイムトレーニング",
     "category": "SWIMMING",
-    "instructor": "添田",
+    "instructor": "照内",
     "studio": null,
     "reservation_required": false,
     "genre": null,
     "note": null,
-    "instructor_id": "i3193"
+    "instructor_id": "i3131"
+  },
+  {
+    "gym_id": "central",
+    "store_id": "cf-motoyawata",
+    "store": "セントラルフィットネスクラブ24 本八幡",
+    "region": "関東",
+    "prefecture": "千葉県",
+    "day": "木",
+    "start": "20:40",
+    "end": "21:10",
+    "class_name": "初級水泳",
+    "category": "SWIMMING",
+    "instructor": "岸",
+    "studio": null,
+    "reservation_required": false,
+    "genre": null,
+    "note": null,
+    "instructor_id": "i3128"
   },
   {
     "gym_id": "central",
@@ -1680,8 +1734,8 @@
     "region": "関東",
     "prefecture": "千葉県",
     "day": "月",
-    "start": "21:00",
-    "end": "21:30",
+    "start": "21:10",
+    "end": "21:40",
     "class_name": "エアサイクルフィットネス/リズムライド",
     "category": "JAZZ DANCE",
     "instructor": null,
@@ -1700,8 +1754,8 @@
     "day": "水",
     "start": "21:10",
     "end": "21:50",
-    "class_name": "ZenYoga",
-    "category": "YOGA",
+    "class_name": "ピラティス",
+    "category": "PILATES",
     "instructor": null,
     "studio": "スタジオ1",
     "reservation_required": true,
@@ -1725,7 +1779,7 @@
     "reservation_required": true,
     "genre": null,
     "note": null,
-    "instructor_id": "i2334"
+    "instructor_id": "i2590"
   },
   {
     "gym_id": "central",
@@ -1734,8 +1788,8 @@
     "region": "関東",
     "prefecture": "千葉県",
     "day": "金",
-    "start": "22:10",
-    "end": "22:50",
+    "start": "21:10",
+    "end": "21:50",
     "class_name": "ファイトアタックPRO",
     "category": "MARTIAL ARTS",
     "instructor": "会田",
@@ -1743,6 +1797,6 @@
     "reservation_required": true,
     "genre": null,
     "note": null,
-    "instructor_id": "i3181"
+    "instructor_id": "i3112"
   }
 ]

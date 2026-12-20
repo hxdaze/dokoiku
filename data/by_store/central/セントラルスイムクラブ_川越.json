@@ -15,7 +15,7 @@
     "reservation_required": false,
     "genre": null,
     "note": null,
-    "instructor_id": "i3058"
+    "instructor_id": "i2988"
   },
   {
     "gym_id": "central",
@@ -33,7 +33,7 @@
     "reservation_required": false,
     "genre": null,
     "note": null,
-    "instructor_id": "i4241"
+    "instructor_id": "i4181"
   },
   {
     "gym_id": "central",
@@ -51,7 +51,7 @@
     "reservation_required": false,
     "genre": null,
     "note": null,
-    "instructor_id": "i3058"
+    "instructor_id": "i2988"
   },
   {
     "gym_id": "central",
@@ -69,7 +69,7 @@
     "reservation_required": false,
     "genre": null,
     "note": null,
-    "instructor_id": "i3058"
+    "instructor_id": "i2988"
   },
   {
     "gym_id": "central",
@@ -80,32 +80,14 @@
     "day": "木",
     "start": "10:00",
     "end": "10:40",
-    "class_name": "レンタル",
+    "class_name": "コース開放",
     "category": "OTHER",
-    "instructor": "高橋",
+    "instructor": "飯島",
     "studio": null,
     "reservation_required": false,
     "genre": null,
     "note": null,
-    "instructor_id": "i3452"
-  },
-  {
-    "gym_id": "central",
-    "store_id": "kawagoe",
-    "store": "セントラルスイムクラブ 川越",
-    "region": "関東",
-    "prefecture": "埼玉県",
-    "day": "火",
-    "start": "10:10",
-    "end": "10:40",
-    "class_name": "初級水泳",
-    "category": "SWIMMING",
-    "instructor": "田坂",
-    "studio": null,
-    "reservation_required": false,
-    "genre": null,
-    "note": null,
-    "instructor_id": "i4242"
+    "instructor_id": "i4182"
   },
   {
     "gym_id": "central",
@@ -123,7 +105,7 @@
     "reservation_required": false,
     "genre": null,
     "note": null,
-    "instructor_id": "i4242"
+    "instructor_id": "i4183"
   },
   {
     "gym_id": "central",
@@ -141,7 +123,7 @@
     "reservation_required": false,
     "genre": null,
     "note": null,
-    "instructor_id": "i3550"
+    "instructor_id": "i3488"
   },
   {
     "gym_id": "central",
@@ -152,14 +134,14 @@
     "day": "日",
     "start": "11:10",
     "end": "11:50",
-    "class_name": "レンタル",
+    "class_name": "コース開放",
     "category": "OTHER",
     "instructor": "飯島",
     "studio": null,
     "reservation_required": false,
     "genre": null,
     "note": null,
-    "instructor_id": "i4243"
+    "instructor_id": "i4182"
   },
   {
     "gym_id": "central",
@@ -177,7 +159,7 @@
     "reservation_required": false,
     "genre": null,
     "note": null,
-    "instructor_id": "i4242"
+    "instructor_id": "i4183"
   },
   {
     "gym_id": "central",
@@ -195,7 +177,7 @@
     "reservation_required": false,
     "genre": null,
     "note": null,
-    "instructor_id": "i4108"
+    "instructor_id": "i4051"
   },
   {
     "gym_id": "central",
@@ -213,25 +195,7 @@
     "reservation_required": false,
     "genre": null,
     "note": null,
-    "instructor_id": "i4242"
-  },
-  {
-    "gym_id": "central",
-    "store_id": "kawagoe",
-    "store": "セントラルスイムクラブ 川越",
-    "region": "関東",
-    "prefecture": "埼玉県",
-    "day": "火",
-    "start": "12:15",
-    "end": "13:15",
-    "class_name": "成人スイミングスクール",
-    "category": "SWIMMING",
-    "instructor": "田坂",
-    "studio": null,
-    "reservation_required": false,
-    "genre": "有料",
-    "note": "初級",
-    "instructor_id": "i4242"
+    "instructor_id": "i4183"
   },
   {
     "gym_id": "central",
@@ -249,7 +213,25 @@
     "reservation_required": false,
     "genre": "有料",
     "note": "初級",
-    "instructor_id": "i4242"
+    "instructor_id": "i4183"
+  },
+  {
+    "gym_id": "central",
+    "store_id": "kawagoe",
+    "store": "セントラルスイムクラブ 川越",
+    "region": "関東",
+    "prefecture": "埼玉県",
+    "day": "火",
+    "start": "12:30",
+    "end": "13:00",
+    "class_name": "アクアダンス",
+    "category": "JAZZ DANCE",
+    "instructor": "水本",
+    "studio": null,
+    "reservation_required": false,
+    "genre": null,
+    "note": null,
+    "instructor_id": "i2983"
   },
   {
     "gym_id": "central",
@@ -267,7 +249,7 @@
     "reservation_required": false,
     "genre": null,
     "note": null,
-    "instructor_id": "i4242"
+    "instructor_id": "i4183"
   },
   {
     "gym_id": "central",
@@ -285,25 +267,7 @@
     "reservation_required": false,
     "genre": null,
     "note": null,
-    "instructor_id": "i4108"
-  },
-  {
-    "gym_id": "central",
-    "store_id": "kawagoe",
-    "store": "セントラルスイムクラブ 川越",
-    "region": "関東",
-    "prefecture": "埼玉県",
-    "day": "火",
-    "start": "13:30",
-    "end": "14:00",
-    "class_name": "アクアダンス",
-    "category": "JAZZ DANCE",
-    "instructor": "水本",
-    "studio": null,
-    "reservation_required": false,
-    "genre": null,
-    "note": null,
-    "instructor_id": "i3053"
+    "instructor_id": "i4051"
   },
   {
     "gym_id": "central",
@@ -321,7 +285,7 @@
     "reservation_required": false,
     "genre": "有料",
     "note": "初級",
-    "instructor_id": "i4241"
+    "instructor_id": "i4181"
   },
   {
     "gym_id": "central",
@@ -339,6 +303,6 @@
     "reservation_required": false,
     "genre": null,
     "note": null,
-    "instructor_id": "i3058"
+    "instructor_id": "i2988"
   }
 ]
